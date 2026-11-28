@@ -1641,6 +1641,20 @@ _GENERIC_LINK = re.compile(
 _MEETING_ID = re.compile(r"[?&](id|mtgid|event|eventid|meeting|meetingid|agendaid|key|m)=[^&]*\d", re.I)
 
 
+# Data feeds a scraper reads behind the scenes (JSON, APIs) are never shown as links: people
+# land on raw data (Connecticut's commevents.php feed, Nov 2026). Only pages count.
+_FEED_LINK = re.compile(r"/api/|commevents\.php|calendar-events|\.json(\?|$)|odataservice|[?&]\$format=", re.I)
+
+
+_DOCUMENT = re.compile(r"\.(pdf|docx?|html?)(\?|#|$)|/document/", re.I)
+
+
+def is_feed(url):
+    """A data feed (not a page or document a person can open). Georgia serves agenda PDFs
+    under /api/document/… — those are documents, so they count."""
+    return bool(_FEED_LINK.search(url or "")) and not _DOCUMENT.search(url or "")
+
+
 def specific_link(url, shared=()):
     """True when url can be one hearing's own page: not shared, not a calendar/list page."""
     if not url or url in shared:
@@ -1659,7 +1673,7 @@ def _os_link_candidates(ev):
                          " ".join(l.get("url") or "" for l in d.get("links") or []), re.I)
             for l in d.get("links") or []]
     media = [fix(l.get("url")) for m in ev.get("media") or [] for l in m.get("links") or []]
-    return [u for u in pages + docs + media if (u or "").startswith(("http://", "https://"))]
+    return [u for u in pages + docs + media if (u or "").startswith(("http://", "https://")) and not is_feed(u)]
 
 
 def _os_junk_name(name):
@@ -1763,7 +1777,7 @@ def _set_os_link(rec, shared=()):
     agenda of a committee under each meeting: "12-1-26 Agenda.pdf")."""
     days = _date_tokens(rec["scheduled_iso"]) if rec.get("scheduled_iso") else set()
     dated = lambda u: not _GENERIC_LINK.search(u) and any(t in urllib.parse.unquote(u) for t in days)
-    links = rec.pop("_links", [])
+    links = [u for u in rec.pop("_links", []) if not is_feed(u)]
     own = next((u for u in links if specific_link(u, shared) or dated(u)), None)
     if own:
         rec["details_url"] = own
@@ -1892,6 +1906,9 @@ def restore_from_archive(data_dir, codes, now):
             except (OSError, ValueError):
                 continue
             # A saved meeting with no official link at all can't be checked by anyone: leave it out.
+            for k in ("details_url", "calendar_url"):     # saved before feeds were ruled out
+                if is_feed(rec.get(k)):
+                    rec.pop(k)
             if (rec.get("scheduled_iso") or "")[:10] >= today and has_official_link(rec):
                 rec.pop("first_seen", None)
                 out.append(rec)
@@ -1900,7 +1917,7 @@ def restore_from_archive(data_dir, codes, now):
 
 def has_official_link(h):
     """Every hearing shown links somewhere official: its own page, a form, or its source calendar."""
-    return bool(h.get("details_url") or h.get("witness_slip_url") or h.get("calendar_url"))
+    return any(h.get(k) and not is_feed(h[k]) for k in ("details_url", "witness_slip_url", "calendar_url"))
 
 
 def update_status(data_dir, attempted, ok_codes, hearings, now):

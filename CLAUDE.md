@@ -53,6 +53,11 @@ you found when you report back:
   (`_date_tokens`, Kentucky's "12-1-26 Agenda.pdf"). Senate rows link their senate.gov video page or nothing.
   The page labels the link by what it opens (`linkLabel`: "Hearing details / Hearing agenda / Watch the hearing ↗").
   "See all N ↗" lists are the only links to a list. Tests: `HearingLinks`.
+- **Never link a data feed (per request, Nov 2026).** `is_feed` (`_FEED_LINK`: /api/, commevents.php, calendar-events,
+  .json, odataservice, $format=) — unless it's a document (`_DOCUMENT`: .pdf/.doc/.htm or /document/, e.g. Georgia's
+  agenda PDFs under /api/document/). Feeds are screened out of link candidates, `_set_os_link`, `has_official_link`
+  and saved copies on restore. Connecticut's Open States scraper keeps only its JSON feed as a source (it discards each
+  meeting's agenda link), so Connecticut's meetings have no page to link and aren't shown; tests `HearingLinks`.
 - **Never get around a block.** A scraper that uses a bot-protection bypass (`cloudscraper`:
   oh, mp) or a site that answers 403 (mi) is left out of `OS_STATES`, not worked around.
 

@@ -636,6 +636,17 @@ class HearingLinks(unittest.TestCase):
         self.assertIn("/live-proceedings/", got["nj"])                                     # its meeting page
         self.assertTrue(got["ky"].endswith("12-1-26%20Agenda.pdf"))                         # its dated agenda
 
+    def test_data_feeds_are_never_links(self):
+        rec = {"scheduled_iso": "2026-12-01T11:00:00",
+               "_links": ["https://www.cga.ct.gov/basin/api/v1/calendar-events/?comm_code=HSG",
+                          "http://www.cga.ct.gov/basin/fullcalendar/commevents.php?comm_code=PH"]}
+        main._set_os_link(rec)
+        self.assertNotIn("calendar_url", rec)
+        self.assertFalse(main.has_official_link({"calendar_url": "http://www.cga.ct.gov/basin/fullcalendar/commevents.php?comm_code=PH"}))
+        self.assertTrue(main.is_feed("https://api.oregonlegislature.gov/odata/odataservice.svc/CommitteeMeetings"))
+        self.assertFalse(main.is_feed("https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/JTFBE/2026-11-30-13-00"))
+        self.assertFalse(main.is_feed("https://www.legis.ga.gov/api/document/agendas/house/Appropriations%20Meeting%2012-17-26.pdf"))
+
     def test_no_page_of_its_own_keeps_its_source_calendar(self):
         rec = {"scheduled_iso": "2026-12-02T10:00:00", "_links": ["https://lis.virginia.gov/schedule"]}
         main._set_os_link(rec)
