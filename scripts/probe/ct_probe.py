@@ -1,26 +1,15 @@
-"""Temporary: look at what Connecticut's legislature site serves (run on GitHub's servers)."""
-import re, ssl, urllib.request
-UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
-ctx = ssl.create_default_context()
-import sys
+"""Temporary: a sample of Connecticut's upcoming calendar events (run on GitHub's servers)."""
+import collections, json, sys
 sys.path.insert(0, "scraper")
-import main as M   # the scraper's own fetcher: fills in a missing intermediate certificate like a browser does
-def get(u):
-    body = M.fetch_text(u, timeout=30)
-    return ("OK" if body is not None else "ERR"), "", body or ""
-for u in ["https://www.cga.ct.gov/basin/api/v1/calendar-events/",
-          "https://www.cga.ct.gov/basin/api/v1/calendar-events/?comm_code=HSG",
-          "https://www.cga.ct.gov/basin/fullcalendar/commevents.php?comm_code=PH",
-          "https://www.cga.ct.gov/basin/fullcalendar/commevents.php",
-          "https://www.cga.ct.gov/calendarofevents.asp",
-          "https://www.cga.ct.gov/asp/menu/cgacommittees.asp",
-          "https://www.cga.ct.gov/asp/content/committees.asp",
-          "https://www.cga.ct.gov/pub/data/committee.csv",
-          "https://www.cga.ct.gov/2025/RRdata/ca/pdf/2025ca-00128-R001100RR-ca.pdf"]:
-    st, ct, body = get(u)
-    print("=====", u, st, ct, len(body))
-    print(body[:700].replace("\n", " "))
-    codes = sorted(set(re.findall(r"comm_code=([A-Z0-9]+)", body)))
-    if codes: print("comm_codes:", len(codes), " ".join(codes))
-    urls = sorted(set(re.findall(r"(?:basin|fullcalendar|calendar)[^\"' )]*", body)))[:20]
-    if urls: print("data urls:", urls)
+import main as M   # the scraper's fetcher fills in Connecticut's missing intermediate certificate
+ev = json.loads(M.fetch_text("https://www.cga.ct.gov/basin/api/v1/calendar-events/", timeout=60) or "[]")
+print("events", len(ev))
+print("mtg_for", collections.Counter(e.get("mtg_for") for e in ev))
+print("mtg_type", collections.Counter(e.get("mtg_type") for e in ev))
+up = sorted([e for e in ev if (e.get("str_date") or "") >= "2026-11-28"], key=lambda e: e["str_date"])
+print("upcoming", len(up), collections.Counter(e.get("mtg_for") for e in up), collections.Counter(e.get("mtg_type") for e in up))
+print("with agenda url", sum(1 for e in up if e.get("url")))
+print("FIXTURE_START")
+print(json.dumps(up[:60], separators=(",", ":")))
+print("FIXTURE_END")
+print("titles:", sorted({e["title"] for e in up})[:80])
