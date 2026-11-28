@@ -574,6 +574,36 @@ class OregonMeetings(unittest.TestCase):
         self.assertEqual(main.parse_or_meetings("x", "", []), [])
 
 
+class ConnecticutCalendar(unittest.TestCase):
+    """cga.ct.gov's calendar feed (real events, Nov 28, 2026)."""
+
+    def load(self):
+        return main.parse_ct_events((RAW / "ct_calendar_events.json").read_text())
+
+    def test_committee_meetings_and_hearings_only(self):
+        hs = self.load()
+        self.assertEqual(len(hs), 9)                       # 60 events, most are flag raisings and press events
+        self.assertNotIn("Flag Raising", " ".join(h["committee"] for h in hs))
+        self.assertTrue(all(REQUIRED <= set(h) for h in hs))
+
+    def test_agenda_when_posted_else_the_public_calendar_never_the_feed(self):
+        hs = {h["id"]: h for h in self.load()}
+        fiscal = next(h for h in hs.values() if "Fiscal Accountability" in h["committee"])
+        self.assertTrue(fiscal["details_url"].startswith("https://www.cga.ct.gov/2026/APPdata/"))
+        for h in hs.values():
+            self.assertFalse(main.is_feed(h.get("details_url") or h.get("calendar_url")))
+            self.assertTrue(main.has_official_link(h))
+
+    def test_public_hearing_room_and_clean_name(self):
+        ph = next(h for h in self.load() if h["title"] == "Public hearing")
+        self.assertIn("Room 2C · Legislative Office Building, Hartford", ph["location"])
+        rr = next(h for h in self.load() if h["committee"] == "Regulation Review Committee Meeting")
+        self.assertEqual(rr["scheduled_iso"], "2026-12-15T11:00:00")
+
+    def test_bad_feed_is_empty(self):
+        self.assertEqual(main.parse_ct_events("<html>"), [])
+
+
 class CongressHearings(unittest.TestCase):
     """Real senate.gov and docs.house.gov files (Nov 2026)."""
 

@@ -40,7 +40,7 @@ jobs:
       # Every other state's committee calendar, read from its legislature's own website by
       # Open States' open-source "events" scrapers (the project Govbot's bills come from),
       # run here in their Docker image: code we run, not a service that can shut off.
-      # Left out on purpose: il wa ma ak or (our own scrapers; Oregon from its own open data); ca (needs its database
+      # Left out on purpose: il wa ma ak or ct (our own scrapers; Oregon and Connecticut from their own data); ca (needs its database
       # dump); ny dc in usa (need an API key); oh mp (their scrapers use a tool made to get
       # past Cloudflare's bot protection, which we don't do); mi (its site answers 403).
       # Each place writes event_*.json and gets an _ok file when its scraper finished
@@ -50,7 +50,7 @@ jobs:
         env:
           OS_IMAGE: openstates/scrapers:latest
           OS_STATES: >-
-            al ar az co ct de fl ga gu hi ia id ks ky la md me mn mo ms mt nc nd ne nh nj
+            al ar az co de fl ga gu hi ia id ks ky la md me mn mo ms mt nc nd ne nh nj
             nm nv ok pa ri sc sd tn tx ut va vi vt wi wv wy
         run: |
           set -u
@@ -102,7 +102,7 @@ jobs:
           set -uo pipefail
           out="$RUNNER_TEMP/out"; rm -rf "$out"; mkdir -p "$out"
           python3 scraper/main.py \
-            --jurisdictions il,wa,ma,ak,or,chi,ia,ny,usa,us \
+            --jurisdictions il,wa,ma,ak,or,ct,chi,ia,ny,usa,us \
             --output "$out/hearings.json" \
             --rss "$out/hearings.xml" \
             --rss-feeds-dir "$out/hearings" \

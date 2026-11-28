@@ -1366,6 +1366,70 @@ def fetch_or(now):
 
 
 # --------------------------------------------------------------------------- #
+# Connecticut: the General Assembly's own calendar feed
+# --------------------------------------------------------------------------- #
+# One request to cga.ct.gov's calendar data returns every event on its Calendar of Events:
+# committee meetings ("COM"), public hearings ("PHR"/"PHC"), and building events (flag
+# raisings, press conferences, "Organization"/"Legislator") which aren't hearings and are
+# skipped. Each event names its committee (office_code), room, and its agenda PDF once posted
+# (`url`); with no agenda yet, the row's source is the public Calendar of Events page (never
+# the feed itself). The site sends an incomplete certificate chain; fetch_text handles it.
+CT_EVENTS = "https://www.cga.ct.gov/basin/api/v1/calendar-events/"
+CT_CALENDAR = "https://www.cga.ct.gov/calendarofevents.asp"
+CT_BUILDINGS = {"LOB": "Legislative Office Building", "CAPITOL": "State Capitol"}
+
+
+def parse_ct_events(json_text):
+    """Connecticut's calendar feed -> hearing records (committee meetings + public hearings). Pure."""
+    try:
+        events = json.loads(json_text or "[]")
+    except ValueError:
+        return []
+    out = []
+    for e in events if isinstance(events, list) else []:
+        kind = (e.get("mtg_type") or "").strip().upper()
+        if e.get("mtg_for") != "Committee" and not kind.startswith("PH"):
+            continue                                   # flag raisings, press events, building notices
+        m = re.match(r"(\d{4}-\d\d-\d\d) (\d\d):(\d\d)", e.get("str_date") or "")
+        title = re.sub(r"\s+", " ", e.get("title") or "").strip()
+        if not (m and title and e.get("id")):
+            continue
+        canceled = bool(re.match(r"cancel", title, re.I))
+        title = re.sub(r"^cancel+ed:?\s*", "", title, flags=re.I)
+        committee = re.sub(r"\s*\((?:[^()]*zoom[^()]*|\d?[A-Z]\d?[A-Z]?)\)\s*$", "", title, flags=re.I).strip()
+        room = str(e.get("actualroom") or "").strip()
+        building = CT_BUILDINGS.get((e.get("building") or "").strip().upper(), (e.get("building") or "").strip())
+        where = []
+        if room and not room.upper().startswith("ZOOM"):
+            where.append(f"Room {room}")
+        if building and where:
+            where.append(building + ", Hartford")
+        if e.get("location"):
+            where.append(_plain(e["location"]))
+        agenda = (e.get("url") or "").strip()
+        rec = {
+            "id": f"ct-cal-{e['id']}", "jurisdiction": "ct",
+            "chamber": "joint",                       # Connecticut's committees are joint
+            "committee": committee, "title": "Public hearing" if kind.startswith("PH") else "",
+            "scheduled_iso": f"{m.group(1)}T{m.group(2)}:{m.group(3)}:00",
+            "scheduled_display": f"{m.group(1)}T{m.group(2)}:{m.group(3)}:00",
+            "timezone": "America/New_York", "location": " · ".join(where),
+            "status": "canceled" if canceled else "scheduled", "bills": [],
+            "witness_slip_url": None, "source": "cga.ct.gov",
+        }
+        if agenda:
+            rec["details_url"] = urllib.parse.urljoin("https://www.cga.ct.gov/", agenda)
+        else:
+            rec["calendar_url"] = CT_CALENDAR
+        out.append(rec)
+    return out
+
+
+def fetch_ct():
+    return parse_ct_events(fetch_text(CT_EVENTS, timeout=60) or "")
+
+
+# --------------------------------------------------------------------------- #
 # U.S. Congress committee hearings (code "usa", Govbot's code for federal bills)
 # --------------------------------------------------------------------------- #
 # Read straight from each chamber's own published schedule, no key and no API:
@@ -1840,7 +1904,7 @@ def participation_jurisdictions(path):
 ARCHIVE_SKIP = {"us"}
 # Places our own scrapers cover in full, so Open States' meetings for them are ignored. (Iowa is
 # not here: our scraper reads only its public hearings, Open States its committee meetings.)
-OS_SKIP = {"il", "wa", "ma", "ak", "or", "chi", "us", "usa"}       # federal comment periods are archived by the Federal Register
+OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "chi", "us", "usa"}       # federal comment periods are archived by the Federal Register
 
 
 def _archive_record(h):
@@ -2764,7 +2828,7 @@ def write_place_pages(doc, participation_path, out_dir, sitemap_path, downloads_
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--jurisdictions", default="il,wa,ma,ak,or,chi,ia,ny,usa,us",
+    ap.add_argument("--jurisdictions", default="il,wa,ma,ak,or,ct,chi,ia,ny,usa,us",
                     help="Comma-separated codes to scrape live (default: il,wa,ma,ak,chi,us; "
                          "'us' = federal comment periods from Regulations.gov)")
     ap.add_argument("--from-fixtures", default=None,
@@ -2836,12 +2900,14 @@ def main():
             hearings.extend(fetch_ny_hearings())
         if "or" in codes:                    # Oregon's committee meetings, from its own open data
             hearings.extend(fetch_or(now))
+        if "ct" in codes:                    # Connecticut's calendar feed (committee meetings + public hearings)
+            hearings.extend(fetch_ct())
         if "usa" in codes:                   # Congress's committee hearings
             hearings.extend(fetch_usa(now))
         if "us" in codes:                    # federal rules open for comment
             hearings.extend(fetch_us(now.date()))
         source = ("ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + "
-                  "chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + senate.gov + docs.house.gov + "
+                  "chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + senate.gov + docs.house.gov + "
                   "federalregister.gov (govbot scrape-hearings)")
         if args.os_events:
             # Places we scrape ourselves keep our own scraper; Open States fills the rest.

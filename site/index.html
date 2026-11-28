@@ -1382,6 +1382,7 @@
     // fits a hearing on bills; sign-in and comment forms work for any committee meeting.
     if (BILL_FORMS.has(p.participation) && !(h.bills && h.bills.length)) return null;
     if (/\(invited speakers only\)/i.test(h.title || "")) return null;   // the public can't testify at this one
+    if (h.jurisdiction === "ct" && !/^public hearing/i.test(h.title || "")) return null;   // CT takes testimony at public hearings
     return { href: p.participate_url, label: p.participate_label ? p.participate_label + " ↗" : ACT_LABEL[p.participation] };
   }
 
@@ -1455,7 +1456,7 @@
     main.append(eln("div", "h-committee", h.committee || "Committee"));
     // The published subject says what a meeting is about. Shown where the source gives a real one
     // (Chicago, Congress, and Open States' cleaned descriptions), at most three lines.
-    if (h.title && (h.jurisdiction === "chi" || h.jurisdiction === "usa" || h.id.includes("-os-") || /^(ia|ny)-hearing-|^or-/.test(h.id)))
+    if (h.title && (h.jurisdiction === "chi" || h.jurisdiction === "usa" || h.id.includes("-os-") || /^(ia|ny)-hearing-|^or-|^ct-cal-/.test(h.id)))
       main.append(eln("div", "h-loc h-subject", h.title));
     if (h.location) main.append(eln("div", "h-loc", h.location));
 

@@ -56,8 +56,8 @@ you found when you report back:
 - **Never link a data feed (per request, Nov 2026).** `is_feed` (`_FEED_LINK`: /api/, commevents.php, calendar-events,
   .json, odataservice, $format=) — unless it's a document (`_DOCUMENT`: .pdf/.doc/.htm or /document/, e.g. Georgia's
   agenda PDFs under /api/document/). Feeds are screened out of link candidates, `_set_os_link`, `has_official_link`
-  and saved copies on restore. Connecticut's Open States scraper keeps only its JSON feed as a source (it discards each
-  meeting's agenda link), so Connecticut's meetings have no page to link and aren't shown; tests `HearingLinks`.
+  and saved copies on restore. Connecticut's Open States scraper kept only its JSON feed as a source, so Connecticut now has its own
+  reader (below); tests `HearingLinks`.
 - **Never get around a block.** A scraper that uses a bot-protection bypass (`cloudscraper`:
   oh, mp) or a site that answers 403 (mi) is left out of `OS_STATES`, not worked around.
 
@@ -387,3 +387,15 @@ meetings from before the link rules had none, so Connecticut shows nothing until
 Housing Advisory Committee Meeting (ZOOM1)" looked unexplained). When a place's scraper broke and its meetings are saved
 copies, its jurisdiction entry carries `last_confirmed` (from `data/_status.json`), and the panel says "We couldn't read
 <place>'s legislature site on the latest refreshes, so these meetings were last confirmed <date>" (`.mp-stale`).
+
+**Connecticut from its own calendar feed (Nov 2026).** `parse_ct_events` / `fetch_ct`: one request to
+`CT_EVENTS` (cga.ct.gov/basin/api/v1/calendar-events/, no committee code = every event on the Calendar of Events; the site
+sends an incomplete certificate chain, which `fetch_text` completes like a browser). Kept: `mtg_for` "Committee" and
+public hearings (`mtg_type` PHR/PHC → subject "Public hearing"); skipped: "Organization"/"Legislator" building events
+(flag raisings, press conferences). Wall-clock time from `str_date` (the `start` field's "Z" isn't UTC). Committee = title
+minus its room tag ("(1B-ZOOM)"); location = Room + building (`CT_BUILDINGS`) + the event's location. Link: the meeting's
+agenda PDF once posted (`url` → `details_url`), else the public Calendar of Events page (`CT_CALENDAR`, as
+`calendar_url`) — never the feed. Connecticut's committees are joint. Its testify link shows on public hearings only
+(`takePart`). id `ct-cal-<id>`. `ct` is in `OS_SKIP` and out of `OS_STATES`. Found with a temporary probe workflow run on
+GitHub (the sandbox can't reach cga.ct.gov), since removed. Fixture `raw/ct_calendar_events.json`; tests
+`ConnecticutCalendar`.
