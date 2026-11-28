@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Education Committee Meeting",
+  "details_url": "https://www.cga.ct.gov/2026/EDdata/ca/pdf/2026ca-00406-R001400ED-ca.pdf",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-81901",
+  "jurisdiction": "ct",
+  "location": "Room 1E · Legislative Office Building, Hartford · Zoom and YouTube Live",
+  "scheduled_display": "2026-04-06T14:00:00",
+  "scheduled_iso": "2026-04-06T14:00:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

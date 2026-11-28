@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+  "chamber": "joint",
+  "committee": "Regulation Review Committee Meeting",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-83268",
+  "jurisdiction": "ct",
+  "location": "Room 1E · Legislative Office Building, Hartford · Zoom and YouTube Live",
+  "scheduled_display": "2027-10-26T11:00:00",
+  "scheduled_iso": "2027-10-26T11:00:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

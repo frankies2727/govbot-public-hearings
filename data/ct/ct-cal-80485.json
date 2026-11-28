@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+  "chamber": "joint",
+  "committee": "Task Force on the Regulation of Corporate Housing Acquisitions",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-80485",
+  "jurisdiction": "ct",
+  "location": "Zoom Remote Meeting",
+  "scheduled_display": "2025-12-17T11:00:00",
+  "scheduled_iso": "2025-12-17T11:00:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Appropriations, Human Services, and Public Health Committees Public Hearing re Block Grant Allocation Plans, followed by Committee Meetings",
+  "details_url": "https://www.cga.ct.gov/2026/APPdata/pha/pdf/2026pha00827-R001100APP-pha.pdf",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-82788",
+  "jurisdiction": "ct",
+  "location": "Room 2C · Legislative Office Building, Hartford · Zoom and YouTube Live",
+  "scheduled_display": "2026-08-27T11:00:00",
+  "scheduled_iso": "2026-08-27T11:00:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Public hearing",
+  "witness_slip_url": null
+}

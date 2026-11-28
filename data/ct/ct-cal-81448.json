@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Planning and Development Committee Public Hearing",
+  "details_url": "https://www.cga.ct.gov/2026/PDdata/pha/pdf/2026pha00311-R001030PD-pha.pdf",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-81448",
+  "jurisdiction": "ct",
+  "location": "Room 2A · Legislative Office Building, Hartford · Zoom and YouTube Live",
+  "scheduled_display": "2026-03-11T10:30:00",
+  "scheduled_iso": "2026-03-11T10:30:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Public hearing",
+  "witness_slip_url": null
+}

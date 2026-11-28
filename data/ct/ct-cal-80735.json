@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Sewage Disposal Working Group - Nitrogen & Environment",
+  "details_url": "https://www.cga.ct.gov/2026/PHdata/oa/pdf/2026oa-00114-R001000PH-oa.pdf",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-80735",
+  "jurisdiction": "ct",
+  "location": "Zoom and YouTube Live",
+  "scheduled_display": "2026-01-14T10:00:00",
+  "scheduled_iso": "2026-01-14T10:00:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

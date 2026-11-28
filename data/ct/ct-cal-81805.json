@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Judiciary Committee Public Hearing followed by a Committee Meeting",
+  "details_url": "https://www.cga.ct.gov/2026/JUDdata/pha/pdf/2026pha00402-R001000JUD-pha.pdf",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-81805",
+  "jurisdiction": "ct",
+  "location": "Room 2E · Legislative Office Building, Hartford · Zoom and YouTube Live",
+  "scheduled_display": "2026-04-02T10:00:00",
+  "scheduled_iso": "2026-04-02T10:00:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Public hearing",
+  "witness_slip_url": null
+}

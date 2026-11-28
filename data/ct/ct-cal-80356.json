@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+  "chamber": "joint",
+  "committee": "Working Group to Study Pharmacist Compensation",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-80356",
+  "jurisdiction": "ct",
+  "location": "Room 2D · Legislative Office Building, Hartford · Zoom and YouTube Live",
+  "scheduled_display": "2025-12-03T11:00:00",
+  "scheduled_iso": "2025-12-03T11:00:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

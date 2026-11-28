@@ -7,184 +7,186 @@ X-WR-CALNAME:Connecticut hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ct-os-f44986a93cd6@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83332@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20261201T000000Z
-SUMMARY:Veterinary Telemedicine Working Group Meeting (ZOOM1)
+SUMMARY:Veterinary Telemedicine Working Group Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Zoom and YouTube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-e328b1a2eabc@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83331@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20261201T160000Z
 SUMMARY:Interest on Real Estate Broker's Trust Account (IOREBTA) Housing Ad
- visory Committee Meeting (ZOOM1)
+ visory Committee Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Zoom and YouTube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-7d5b761b0c81@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83299@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20261203T150000Z
-SUMMARY:Voter Participation Task Force Meeting (1B-ZOOM)
+SUMMARY:Voter Participation Task Force Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Room 1B · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-1ed72d2377a9@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83302@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20261203T180000Z
-SUMMARY:Unconsolidated Boroughs Absentee Ballot Task Force Meeting (ZOOM1)
+SUMMARY:Unconsolidated Boroughs Absentee Ballot Task Force Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Zoom and YouTube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-059f667fb89d@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83282@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20261204T180000Z
 SUMMARY:Appropriations and Finance Committees Joint Fiscal Accountability R
- eport Presentations (2E-ZOOM)
-DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+ eport Presentations
+DESCRIPTION:https://www.cga.ct.gov/2026/APPdata/oa/pdf/2026oa-01204-R001300
+ APP-oa.pdf
+LOCATION:Room 2E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
+URL:https://www.cga.ct.gov/2026/APPdata/oa/pdf/2026oa-01204-R001300APP-oa.p
+ df
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-bfcafc125be6@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261204T180000Z
-SUMMARY:Appropriations and Finance Committees Joint Fiscal Accountability R
- eport Presentations (2E-ZOOM)
-DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
-END:VEVENT
-BEGIN:VEVENT
-UID:ct-os-736564e2f5b1@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83283@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20261214T180000Z
 SUMMARY:Appropriations and Human Services Committees Joint Public Hearing f
- ollowed by Committee Meetings (2C-ZOOM)
-DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+ ollowed by Committee Meetings
+DESCRIPTION:Public hearing
+LOCATION:Room 2C · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-8bd5df58053a@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261214T180000Z
-SUMMARY:Appropriations and Human Services Committees Joint Public Hearing f
- ollowed by Committee Meetings (2C-ZOOM)
-DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
-END:VEVENT
-BEGIN:VEVENT
-UID:ct-os-2aa15acfa40f@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-80306@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20261215T160000Z
-SUMMARY:Regulation Review Committee Meeting (1E-ZOOM)
+SUMMARY:Regulation Review Committee Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-b673fc851559@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83259@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20270126T160000Z
-SUMMARY:Regulation Review Committee Meeting (1E-ZOOM)
+SUMMARY:Regulation Review Committee Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-a82dc6cb492a@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83260@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20270223T160000Z
-SUMMARY:Regulation Review Committee Meeting (1E-ZOOM)
+SUMMARY:Regulation Review Committee Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-200fb7d86d9d@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83261@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20270323T150000Z
-SUMMARY:Regulation Review Committee Meeting (1E-ZOOM)
+SUMMARY:Regulation Review Committee Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-398818f1a7e8@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83262@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20270427T150000Z
-SUMMARY:Regulation Review Committee Meeting (1E-ZOOM)
+SUMMARY:Regulation Review Committee Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-09ffd9d8470a@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83263@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20270525T150000Z
-SUMMARY:Regulation Review Committee Meeting (1E-ZOOM)
+SUMMARY:Regulation Review Committee Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-0516d08a8d72@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83264@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20270622T150000Z
-SUMMARY:Regulation Review Committee Meeting (1E-ZOOM)
+SUMMARY:Regulation Review Committee Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-06c36eaa37bd@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83265@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20270727T150000Z
-SUMMARY:Regulation Review Committee Meeting (1E-ZOOM)
+SUMMARY:Regulation Review Committee Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-c8109aec9909@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83266@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20270824T150000Z
-SUMMARY:Regulation Review Committee Meeting (1E-ZOOM)
+SUMMARY:Regulation Review Committee Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-184b7461dac3@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83267@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20270928T150000Z
-SUMMARY:Regulation Review Committee Meeting (1E-ZOOM)
+SUMMARY:Regulation Review Committee Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-0f94a92576e6@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83268@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20271026T150000Z
-SUMMARY:Regulation Review Committee Meeting (1E-ZOOM)
+SUMMARY:Regulation Review Committee Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-5866a360d81b@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83269@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20271123T160000Z
-SUMMARY:Regulation Review Committee Meeting (1E-ZOOM)
+SUMMARY:Regulation Review Committee Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-81b2f8fd8241@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83270@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20271221T160000Z
-SUMMARY:Regulation Review Committee Meeting (1E-ZOOM)
+SUMMARY:Regulation Review Committee Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 BEGIN:VEVENT
-UID:ct-os-95593bb617ab@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ct-cal-83271@govbot-public-hearings
+DTSTAMP:20261128T235735Z
 DTSTART:20280125T160000Z
-SUMMARY:Regulation Review Committee Meeting (1E-ZOOM)
+SUMMARY:Regulation Review Committee Meeting
 DESCRIPTION:
-LOCATION:LOB Zoom and YouTube Live
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
 END:VEVENT
 END:VCALENDAR

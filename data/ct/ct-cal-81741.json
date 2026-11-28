@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Transportation Bonding Hearing with Dept. of Transportation",
+  "details_url": "https://www.cga.ct.gov/2026/FINdata/oa/pdf/2026oa-00320-R001300FIN-oa.pdf",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-81741",
+  "jurisdiction": "ct",
+  "location": "Room 2E · Legislative Office Building, Hartford · Zoom and YouTube Live",
+  "scheduled_display": "2026-03-20T13:00:00",
+  "scheduled_iso": "2026-03-20T13:00:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

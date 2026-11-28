@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (credit Govbot Public Hearings)",
-  "meetings": 3796,
+  "meetings": 4225,
   "places": [
     {
       "code": "ak",
@@ -54,9 +54,9 @@
       "code": "ct",
       "csv": "hearings-ct.csv",
       "ics": "ct.ics",
-      "meetings": 490,
+      "meetings": 919,
       "name": "Connecticut",
-      "upcoming": 22
+      "upcoming": 20
     },
     {
       "code": "ga",

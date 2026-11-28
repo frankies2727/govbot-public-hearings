@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Appropriations, Commerce, and Housing Committees Public Hearing re Small Cities Community Development Block Grant, followed by Committee Meetings",
+  "details_url": "https://www.cga.ct.gov/2026/APPdata/pha/pdf/2026pha00709-R001100APP-pha.pdf",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-82599",
+  "jurisdiction": "ct",
+  "location": "Room 2C · Legislative Office Building, Hartford · Zoom and YouTube Live",
+  "scheduled_display": "2026-07-09T11:00:00",
+  "scheduled_iso": "2026-07-09T11:00:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Public hearing",
+  "witness_slip_url": null
+}

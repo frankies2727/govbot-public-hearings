@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "DVCJREAC: Police Response Subcommittee",
+  "details_url": "https://www.cga.ct.gov/2026/JUDdata/oa/pdf/2026oa-01109-R001300JUD-oa.pdf",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-83187",
+  "jurisdiction": "ct",
+  "location": "Zoom and YouTube Live",
+  "scheduled_display": "2026-11-09T13:00:00",
+  "scheduled_iso": "2026-11-09T13:00:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

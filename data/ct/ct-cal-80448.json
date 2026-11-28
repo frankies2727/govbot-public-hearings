@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Domestic Violence Criminal Justice Advisory Council Meeting",
+  "details_url": "https://www.cga.ct.gov/2025/JUDdata/oa/pdf/2025oa-01217-R001230JUD-oa.pdf",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-80448",
+  "jurisdiction": "ct",
+  "location": "Room 2D · Legislative Office Building, Hartford · Zoom and YouTube Live",
+  "scheduled_display": "2025-12-17T12:30:00",
+  "scheduled_iso": "2025-12-17T12:30:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+  "chamber": "joint",
+  "committee": "The Pesticide Modernization Working Group will be having their first meeting",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-82811",
+  "jurisdiction": "ct",
+  "location": "Room 1C · Legislative Office Building, Hartford · Zoom and YouTube Live",
+  "scheduled_display": "2026-08-13T10:30:00",
+  "scheduled_iso": "2026-08-13T10:30:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

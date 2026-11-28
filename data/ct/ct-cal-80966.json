@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Veterans' and Military Affairs Committee Forum: Troops to Trades",
+  "details_url": "https://www.cga.ct.gov/2026/VAdata/oa/pdf/2026oa-00210-R001100VA-oa.pdf",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-80966",
+  "jurisdiction": "ct",
+  "location": "Room 1E · Legislative Office Building, Hartford · Zoom and YouTube Live",
+  "scheduled_display": "2026-02-10T11:00:00",
+  "scheduled_iso": "2026-02-10T11:00:00",
+  "source": "cga.ct.gov",
+  "status": "canceled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

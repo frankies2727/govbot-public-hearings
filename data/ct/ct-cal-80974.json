@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Planning and Development Committee Meeting",
+  "details_url": "https://www.cga.ct.gov/2026/PDdata/ca/pdf/2026ca-00213-R001030PD-ca.pdf",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-80974",
+  "jurisdiction": "ct",
+  "location": "Room 2B · Legislative Office Building, Hartford · Zoom and YouTube Live",
+  "scheduled_display": "2026-02-13T10:30:00",
+  "scheduled_iso": "2026-02-13T10:30:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Sewage Disposal Working Group - Process & Funding",
+  "details_url": "https://www.cga.ct.gov/2025/PHdata/oa/pdf/2025oa-01209-R001000PH-oa.pdf",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-80417",
+  "jurisdiction": "ct",
+  "location": "Zoom and YouTube Live",
+  "scheduled_display": "2025-12-09T10:00:00",
+  "scheduled_iso": "2025-12-09T10:00:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

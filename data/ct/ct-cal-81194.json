@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Government Administration and Elections Committee Public Hearing FULLY REMOTE",
+  "details_url": "https://www.cga.ct.gov/2026/GAEdata/pha/pdf/2026pha00223-R001030GAE-pha.pdf",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-81194",
+  "jurisdiction": "ct",
+  "location": "Room 1C · Legislative Office Building, Hartford · Zoom and YouTube Live",
+  "scheduled_display": "2026-02-23T10:30:00",
+  "scheduled_iso": "2026-02-23T10:30:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Public hearing",
+  "witness_slip_url": null
+}

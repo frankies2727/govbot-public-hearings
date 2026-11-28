@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Working Group to Evaluate Hospital Discharge Challenges",
+  "details_url": "https://www.cga.ct.gov/2025/PHdata/oa/pdf/2025oa-01215-R001200PH-oa.pdf",
+  "first_seen": "2026-11-28T23:57:35Z",
+  "id": "ct-cal-80338",
+  "jurisdiction": "ct",
+  "location": "Zoom and YouTube Live",
+  "scheduled_display": "2025-12-15T12:00:00",
+  "scheduled_iso": "2025-12-15T12:00:00",
+  "source": "cga.ct.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}
