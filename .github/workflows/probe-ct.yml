@@ -1,0 +1,15 @@
+# Temporary (removed after use): see what Connecticut's legislature site serves from GitHub's servers.
+name: Probe Connecticut
+on:
+  push:
+    branches: [claude/festive-mendel-p1z2x3]
+    paths: [scripts/probe/**, .github/workflows/probe-ct.yml]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 scripts/probe/ct_probe.py
