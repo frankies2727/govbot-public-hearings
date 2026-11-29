@@ -50,7 +50,7 @@ jobs:
         env:
           OS_IMAGE: openstates/scrapers:latest
           OS_STATES: >-
-            al ar az co de fl ga gu hi ia id ks ky la md me mn mo ms mt nc nd ne nh nj
+            al ar az co de fl ga gu hi ia id ks ky la md me mn mo ms mt nd ne nh nj
             nm nv ok pa ri sc sd tn tx ut va vi vt wi wv wy
         run: |
           set -u
@@ -102,7 +102,7 @@ jobs:
           set -uo pipefail
           out="$RUNNER_TEMP/out"; rm -rf "$out"; mkdir -p "$out"
           python3 scraper/main.py \
-            --jurisdictions il,wa,ma,ak,or,ct,chi,ia,ny,usa,us \
+            --jurisdictions il,wa,ma,ak,or,ct,dc,mi,mp,nc,chi,ia,ny,usa,us \
             --output "$out/hearings.json" \
             --rss "$out/hearings.xml" \
             --rss-feeds-dir "$out/hearings" \

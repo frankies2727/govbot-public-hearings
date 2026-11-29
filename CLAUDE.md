@@ -434,3 +434,27 @@ plain requests *and* to a real Chromium browser, from this sandbox and from GitH
 loosened rule). That is an outright block, not a challenge, so Hawaii stays as it is; the way in is asking the
 Legislature's webmaster to allow the refresh. A title that only repeats the committee
 name counts as no subject (Minnesota). Fixtures `raw/agendas/*.txt` (AR AZ CO CT GA RI SC VA); tests `AgendaSubjects`.
+
+**DC, Michigan, the Northern Mariana Islands and North Carolina from their own sites (Nov 29, 2026).** Found by checking
+every place with no hearings in a real browser, one by one (per request). `parse_dc_hearings` / `fetch_dc`: the DC
+Council's Hearings Management System is a JavaScript page that loads each month from a keyless JSON endpoint
+(`DC_CALENDAR_API`, POST `{"month","year","committeeId":0,"searchText":""}`, the page's own request; 3 months per
+refresh); each hearing links its own page (`/Hearings/hearings/<id>`) and hearings/roundtables/oversight hearings their
+own "Register to testify" form (`witness_slip_url`, "Register to testify ↗" in `takePart`); topics with a
+`legislationNumber` become bills (B26-0259 → B260259). `parse_mi_meeting_list` / `parse_mi_meeting` / `fetch_mi`:
+legislature.mi.gov's Committee Meetings page and each meeting page (room, time, agenda bills with their one-line
+descriptions); plain HTML — house.mi.gov answers 403, this site doesn't. `parse_mp_upcoming` / `parse_mp_event` /
+`fetch_mp`: cnmileg.net's "Upcoming Events" and each event page (time, place, its Notice & Agenda PDF = `details_url`, so
+the agenda reader fills the subject); floor sessions skipped; Open States' mp scraper (cloudscraper) stays off.
+`parse_nc_calendar` / `fetch_nc`: ncleg.gov's Legislative Calendar; committee/commission meetings link their own
+`/LegislativeCalendarEvent/<id>`; floor sessions skipped. ids `dc-`, `mi-`, `mp-`, `nc-cal-`; all four are in `OS_SKIP`
+(nc left `OS_STATES`). Fixtures `raw/dc_hearings.json`, `mi_meetings.html`, `mi_meeting_6211.html`, `mp_home.html`,
+`mp_event_9486.html`, `nc_calendar.html`; tests `MorePlaces`. A CSV/JSON/XML export link (`?export=csv`, `.csv`) counts
+as a feed (North Dakota's saved meetings linked one).
+Still empty, checked Nov 29, 2026: out of session with nothing posted — tx ("No meetings have been scheduled"), de, mo, ks,
+md, nv, id, nd (no December events yet), ca (Senate feed `api/dailyfile/fullcalendar-events` has only deadlines until
+session); blocked — fl (House "Request Rejected" WAF, Senate times out, also from GitHub), vi (Cloudflare "verify you are
+human" challenge, also in a real browser), hi (Cloudflare block); down — nm (www.nmlegis.gov doesn't resolve, from here or
+GitHub), wv (times out from GitHub); not yet found — oh (its committee schedule pages error; the old
+search-prod.lis.state.oh.us schedule API is gone), in (iga.in.gov stays blank in a real browser), pr (SUTRA loads but has
+no hearing calendar; the House site answers 502).

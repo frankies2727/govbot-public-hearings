@@ -54,6 +54,7 @@ import shutil
 import ssl
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -1280,6 +1281,250 @@ def fetch_ny_hearings():
     return parse_ny_public_hearings(fetch_text(NY_HEARINGS) or "")
 
 
+def _us_datetime(date_text, time_text=""):
+    """"12/01/2026" + "10:30 AM" (or "9:00 a.m.") -> "2026-12-01T10:30:00"; no time -> midnight."""
+    d = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", date_text or "")
+    if not d:
+        return None
+    t = re.search(r"(\d{1,2})(?::(\d\d))?\s*([ap])\.?\s*m", time_text or "", re.I)
+    hh, mm = (int(t.group(1)) % 12 + (12 if t.group(3).lower() == "p" else 0), t.group(2) or "00") if t else (0, "00")
+    return f"{d.group(3)}-{int(d.group(1)):02d}-{int(d.group(2)):02d}T{hh:02d}:{mm}:00"
+
+
+# --------------------------------------------------------------------------- #
+# District of Columbia: the Council's Hearings Management System (keyless JSON)
+# --------------------------------------------------------------------------- #
+# lims.dccouncil.gov/hearings is a JavaScript page; it loads each month's hearings from a
+# public JSON endpoint (POST {"month","year","committeeId":0,"searchText":""}), the same
+# request the page sends. Every hearing has its own page and, for hearings and roundtables,
+# its own "Register to testify" form.
+DC_CALENDAR_API = "https://lims.dccouncil.gov/Hearings/API/Public/GetHearingsCalendar"
+DC_HEARING = "https://lims.dccouncil.gov/Hearings/hearings/{}"
+DC_TESTIFY = "https://lims.dccouncil.gov/Hearings/register-to-testify/{}"
+DC_TESTIMONY_TYPES = ("hearing", "roundtable", "oversight hearing", "budget oversight hearing")
+
+
+def parse_dc_hearings(json_text):
+    """One or more months of the Council's hearings calendar -> hearing records. Pure."""
+    try:
+        data = json.loads(json_text or "[]")
+    except ValueError:
+        return []
+    out = []
+    for h in data if isinstance(data, list) else []:
+        hid, when = h.get("hearingId"), h.get("hearingDateTime") or ""
+        if not hid or not re.match(r"\d{4}-\d\d-\d\dT\d\d:\d\d", when):
+            continue
+        kind = (h.get("hearingType") or "Meeting").strip()
+        committee = (h.get("hearingTitle") or "Council of the District of Columbia").strip()
+        if h.get("jointHearingCommittees"):
+            committee += " (joint with " + h["jointHearingCommittees"].strip() + ")"
+        topics, bills = [], []
+        for t in h.get("topics") or []:
+            topic, num = _plain(t.get("topic") or ""), (t.get("legislationNumber") or "").strip()
+            if num:
+                bills.append({"id": num.replace("-", ""), "slips": None,
+                              "url": "https://lims.dccouncil.gov/Legislation/" + num})
+            if topic and not re.fullmatch(r"(additional )?meeting|legislative meeting( breakfast)?", topic, re.I):
+                topics.append(topic)
+        subject = "; ".join(topics[:4]) + (" …" if len(topics) > 4 else "")
+        if kind.lower() != "meeting" and subject:
+            subject = f"{kind}: {subject}"
+        place = ", ".join(x for x in ((h.get("location") or "").replace("Other", "").strip(),
+                                      (h.get("locationAddress") or h.get("address") or "").strip()) if x)
+        out.append({
+            "id": f"dc-{hid}", "jurisdiction": "dc", "chamber": "other",
+            "committee": committee, "title": subject,
+            "scheduled_iso": when[:16] + ":00", "scheduled_display": when[:16] + ":00", "timezone": "America/New_York",
+            "location": place, "status": "canceled" if re.search(r"cancel|postpone", subject + kind, re.I) else "scheduled",
+            "bills": bills, "details_url": DC_HEARING.format(hid),
+            "witness_slip_url": DC_TESTIFY.format(hid) if kind.lower() in DC_TESTIMONY_TYPES else None,
+            "source": "lims.dccouncil.gov",
+        })
+    return out
+
+
+def fetch_dc(now, months=3):
+    rows = []
+    for i in range(months):
+        y, m = now.year + (now.month - 1 + i) // 12, (now.month - 1 + i) % 12 + 1
+        req = urllib.request.Request(DC_CALENDAR_API, data=json.dumps(
+            {"month": m, "year": y, "committeeId": 0, "searchText": ""}).encode(),
+            headers={"content-type": "application/json", "user-agent": UA, "accept": "application/json"})
+        try:
+            with _open(req, FETCH_TIMEOUT) as r:
+                rows += json.loads(r.read().decode("utf-8", "replace"))
+        except Exception as e:  # noqa: BLE001 - fail-soft
+            print(f"warning: DC hearings {y}-{m}: {e}", file=sys.stderr)
+        time.sleep(1)
+    return parse_dc_hearings(json.dumps(rows))
+
+
+# --------------------------------------------------------------------------- #
+# Michigan: the Legislature's own Committee Meetings list (legislature.mi.gov)
+# --------------------------------------------------------------------------- #
+# One page lists every upcoming House and Senate committee meeting; each meeting has its own
+# page with the room, time and agenda (the bills, each with its one-line description). Plain
+# HTML, no key. (house.mi.gov, which Open States' scraper reads, answers 403; this site doesn't.)
+MI_MEETINGS = "https://www.legislature.mi.gov/Committees/Meetings"
+MI_MEETING = "https://www.legislature.mi.gov/Committees/Meeting?meetingID={}"
+
+
+def parse_mi_meeting_list(html_text):
+    """The Committee Meetings page -> [(meetingID, chamber)]. Pure."""
+    t, out = html_text or "", []
+    for chamber in ("senate", "house"):
+        sec = re.search(rf"<h2>\s*{chamber} Committee Meetings\s*</h2>(.*?)</ul>", t, re.S | re.I)
+        for mid in re.findall(r'href="/Committees/Meeting\?meetingID=(\d+)"', sec.group(1) if sec else ""):
+            if mid not in [m for m, _ in out]:
+                out.append((mid, chamber))
+    return out
+
+
+def parse_mi_meeting(html_text, mid, chamber):
+    """One meeting page -> a hearing record (None if it isn't one). Pure."""
+    f = {k.strip().lower(): v for k, v in re.findall(
+        r'<div class="formLeft">([^<]+)</div>\s*<div class="formRight">(.*?)</div>\s*</div>', html_text or "", re.S)}
+    iso = _us_datetime(_plain(f.get("date", "")), _plain(f.get("time", "")))
+    if not iso:
+        return None
+    agenda = f.get("agenda", "")
+    bills, topics = [], []
+    for part in re.split(r"(?:<br\s*/?>\s*){2,}", agenda):
+        b = re.search(r'docTypes=(House|Senate) (Bill|Joint Resolution|Resolution|Concurrent Resolution)&(?:amp;)?sessions=([\d-]+)&(?:amp;)?number=(\d+)">([^<]+)</a>', part)
+        text = _plain(part)
+        if b:
+            code = {"Bill": "B", "Joint Resolution": "JR", "Resolution": "R", "Concurrent Resolution": "CR"}[b.group(2)]
+            bid = b.group(1)[0] + code + b.group(4)
+            bills.append({"id": bid, "slips": None, "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName="
+                          + f"{b.group(3).split('-')[0]}-{b.group(1)[0]}{code}-{int(b.group(4)):04d}"})
+            text = re.sub(r"^[A-Z]+ \d+\s*(\([^)]*\))?\s*", "", text)
+            topics.append(f"{b.group(5).strip()}: {text}" if text else b.group(5).strip())
+        elif text and not re.match(r"and any other business|^time notes?$", text, re.I):
+            topics.append(text)
+    topics = [t.rstrip(". ") for t in topics]
+    topics = [t[:89].rsplit(" ", 1)[0].rstrip(";,") + "…" if len(t) > 90 else t for t in topics]
+    note = _plain(f.get("time notes", ""))
+    committee = _plain(f.get("committee(s)", "")) or "Michigan Legislature committee"
+    return {
+        "id": f"mi-{mid}", "jurisdiction": "mi", "chamber": chamber,
+        "committee": committee, "title": "; ".join(topics[:3]) + (" …" if len(topics) > 3 else ""),
+        "scheduled_iso": iso, "scheduled_display": iso, "timezone": "America/Detroit",
+        "location": _plain(f.get("location", "")) + (f" · {note}" if note else ""),
+        "status": "canceled" if re.search(r"cancel|postpone", note + committee, re.I) else "scheduled",
+        "bills": bills, "details_url": MI_MEETING.format(mid), "witness_slip_url": None,
+        "source": "legislature.mi.gov",
+    }
+
+
+def fetch_mi():
+    out = []
+    for mid, chamber in parse_mi_meeting_list(fetch_text(MI_MEETINGS) or "")[:150]:
+        rec = parse_mi_meeting(fetch_text(MI_MEETING.format(mid)) or "", mid, chamber)
+        if rec:
+            out.append(rec)
+        time.sleep(0.5)
+    return out
+
+
+# --------------------------------------------------------------------------- #
+# Northern Mariana Islands: the Commonwealth Legislature's own "Upcoming Events"
+# --------------------------------------------------------------------------- #
+# cnmileg.net's home page lists upcoming events; each opens a small event page with the time,
+# place and its "Notice & Agenda" PDF. Plain HTML. (Open States' scraper for it uses a
+# bot-protection bypass, so it isn't run; this needs none.)
+MP_HOME = "https://www.cnmileg.net/"
+MP_EVENT = "https://www.cnmileg.net/calendar_event.asp?calID={}"
+
+
+def parse_mp_upcoming(html_text):
+    """The home page's Upcoming Events -> [calID]. Pure."""
+    box = re.search(r'<div id="calhome">(.*?)</div>', html_text or "", re.S)
+    return list(dict.fromkeys(re.findall(r"calendar_event\.asp\?calID=(\d+)", box.group(1) if box else "")))
+
+
+def parse_mp_event(html_text, cal_id):
+    """One event page -> a hearing record, only for committee meetings and hearings. Pure."""
+    t = _plain(html_text or "")
+    m = re.search(r"(\d{1,2}/\d{1,2}/\d{4})\s+(.+?)\s+Time:\s*(.*?)\s+Location:\s*(.*?)\s+(?:Notice|Last updated|Close this)", t)
+    if not m:
+        return None
+    date, title, tm, place = m.groups()
+    if not re.search(r"committee|hearing|meeting|oversight", title, re.I):
+        return None                                   # floor sessions and Youth Congress days aren't hearings
+    notice = re.search(r'href="([^"]+\.pdf)"[^>]*>\s*Notice', html_text or "", re.I)
+    iso = _us_datetime(date, tm)
+    committee = re.sub(r"\s+(committee meeting|meeting|public hearing)$", "", title, flags=re.I).strip()
+    return {
+        "id": f"mp-{cal_id}", "jurisdiction": "mp", "chamber": _os_chamber(title),
+        "committee": committee or title, "title": "Public hearing" if re.search(r"public hearing", title, re.I) else "",
+        "scheduled_iso": iso, "scheduled_display": iso, "timezone": "Pacific/Saipan",
+        "location": place.rstrip("."), "status": "canceled" if re.search(r"cancel|postpone", title, re.I) else "scheduled",
+        "bills": [],
+        "details_url": urllib.parse.urljoin(MP_HOME, html.unescape(notice.group(1))) if notice else MP_EVENT.format(cal_id),
+        "witness_slip_url": None, "source": "cnmileg.net",
+    }
+
+
+def fetch_mp():
+    out = []
+    for cid in parse_mp_upcoming(fetch_text(MP_HOME) or "")[:40]:
+        rec = parse_mp_event(fetch_text(MP_EVENT.format(cid)) or "", cid)
+        if rec:
+            out.append(rec)
+        time.sleep(1)
+    return out
+
+
+# --------------------------------------------------------------------------- #
+# North Carolina: the General Assembly's own Legislative Calendar
+# --------------------------------------------------------------------------- #
+# ncleg.gov/LegislativeCalendar lists every committee, commission and floor meeting; a
+# committee or commission meeting links its own event page (/LegislativeCalendarEvent/<id>).
+# Floor sessions link the chamber dashboard instead and are skipped.
+NC_CALENDAR = "https://www.ncleg.gov/LegislativeCalendar"
+NC_EVENT = "https://www.ncleg.gov/LegislativeCalendarEvent/{}"
+
+
+def parse_nc_calendar(html_text):
+    """The Legislative Calendar page -> hearing records. Pure."""
+    out = []
+    for day in re.split(r'<div class="row cal-event-day">', html_text or "")[1:]:
+        dm = re.search(r'cal-event-day-full">\s*[A-Za-z]+,\s+([A-Za-z]+)\s+(\d{1,2}),\s+(\d{4})', day)
+        if not dm:
+            continue
+        mon = [m.lower() for m in _MONTHS].index(dm.group(1)[:3].lower()) + 1 if dm.group(1)[:3].lower() in [m.lower() for m in _MONTHS] else 0
+        if not mon:
+            continue
+        for ev in re.split(r'<div class="cal-event row">', day)[1:]:
+            link = re.search(r'href="/LegislativeCalendarEvent/(\d+)[^"]*"[^>]*title="Event details">([^<]*)</a>', ev)
+            if not link:
+                continue
+            cols = re.findall(r'<div class="col-12(?! cal-event-day-full)[^"]*">(.*?)</div>', ev, re.S)
+            tm = _plain(cols[0]) if cols else ""
+            who = re.search(r'<span class="text-dark fw-bold">([^<]*)</span>(.*?)$', cols[1] if len(cols) > 1 else "", re.S)
+            name = _plain(who.group(2)) if who else ""
+            house = (who.group(1) if who else "").strip(" :").lower()
+            if not name or re.search(r"\bsession\b|convenes|adjourn", name, re.I):
+                continue                              # floor sessions aren't hearings
+            iso = _us_datetime(f"{mon}/{dm.group(2)}/{dm.group(3)}", tm)
+            out.append({
+                "id": f"nc-cal-{link.group(1)}", "jurisdiction": "nc",
+                "chamber": house if house in ("house", "senate") else _os_chamber(name),
+                "committee": name, "title": "",
+                "scheduled_iso": iso, "scheduled_display": iso, "timezone": "America/New_York",
+                "location": _plain(link.group(2)),
+                "status": "canceled" if re.search(r"cancel|postpone", ev, re.I) else "scheduled",
+                "bills": [], "details_url": NC_EVENT.format(link.group(1)), "witness_slip_url": None,
+                "source": "ncleg.gov",
+            })
+    return out
+
+
+def fetch_nc():
+    return parse_nc_calendar(fetch_text(NC_CALENDAR) or "")
+
+
 # --------------------------------------------------------------------------- #
 # Oregon: the Legislature's own open data feed (OData, keyless)
 # --------------------------------------------------------------------------- #
@@ -1834,7 +2079,7 @@ _MEETING_ID = re.compile(r"[?&](id|mtgid|event|eventid|meeting|meetingid|agendai
 
 # Data feeds a scraper reads behind the scenes (JSON, APIs) are never shown as links: people
 # land on raw data (Connecticut's commevents.php feed, Nov 2026). Only pages count.
-_FEED_LINK = re.compile(r"/api/|commevents\.php|calendar-events|\.json(\?|$)|odataservice|[?&]\$format=", re.I)
+_FEED_LINK = re.compile(r"/api/|commevents\.php|calendar-events|\.json(\?|$)|odataservice|[?&]\$format=|[?&]export=(csv|json|xml)|\.csv(\?|$)", re.I)
 
 
 _DOCUMENT = re.compile(r"\.(pdf|docx?|html?)(\?|#|$)|/document/", re.I)
@@ -2092,7 +2337,7 @@ def participation_jurisdictions(path):
 ARCHIVE_SKIP = {"us"}
 # Places our own scrapers cover in full, so Open States' meetings for them are ignored. (Iowa is
 # not here: our scraper reads only its public hearings, Open States its committee meetings.)
-OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "chi", "us", "usa"}       # federal comment periods are archived by the Federal Register
+OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "mp", "nc", "chi", "us", "usa"}       # federal comment periods are archived by the Federal Register
 
 
 def _archive_record(h):
@@ -3016,7 +3261,7 @@ def write_place_pages(doc, participation_path, out_dir, sitemap_path, downloads_
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--jurisdictions", default="il,wa,ma,ak,or,ct,chi,ia,ny,usa,us",
+    ap.add_argument("--jurisdictions", default="il,wa,ma,ak,or,ct,dc,mi,mp,nc,chi,ia,ny,usa,us",
                     help="Comma-separated codes to scrape live (default: il,wa,ma,ak,chi,us; "
                          "'us' = federal comment periods from Regulations.gov)")
     ap.add_argument("--from-fixtures", default=None,
@@ -3090,12 +3335,21 @@ def main():
             hearings.extend(fetch_or(now))
         if "ct" in codes:                    # Connecticut's calendar feed (committee meetings + public hearings)
             hearings.extend(fetch_ct())
+        if "dc" in codes:                    # DC Council hearings (its Hearings Management System)
+            hearings.extend(fetch_dc(now))
+        if "mi" in codes:                    # Michigan's committee meetings (legislature.mi.gov)
+            hearings.extend(fetch_mi())
+        if "mp" in codes:                    # Northern Mariana Islands' upcoming committee meetings
+            hearings.extend(fetch_mp())
+        if "nc" in codes:                    # North Carolina's Legislative Calendar
+            hearings.extend(fetch_nc())
         if "usa" in codes:                   # Congress's committee hearings
             hearings.extend(fetch_usa(now))
         if "us" in codes:                    # federal rules open for comment
             hearings.extend(fetch_us(now.date()))
         source = ("ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + "
-                  "chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + senate.gov + docs.house.gov + "
+                  "chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + "
+                  "legislature.mi.gov + cnmileg.net + ncleg.gov + senate.gov + docs.house.gov + "
                   "federalregister.gov (govbot scrape-hearings)")
         if args.os_events:
             # Places we scrape ourselves keep our own scraper; Open States fills the rest.

@@ -36,6 +36,10 @@ Free, open source, nonpartisan. Built on [Govbot](https://chihacknight.github.io
 | 🗽 | **New York public hearings** | The Legislature's own [Public Hearing Calendar](https://nyassembly.gov/leg/?sh=hear) (Senate + Assembly standing committees) | Each hearing's notice says how to testify or send written testimony |
 | 🌲 | **Oregon** | The Legislature's own [open data](https://api.oregonlegislature.gov/odata/odataservice.svc/) (the records OLIS shows) | Each meeting's agenda; the Legislature's how-to-testify page |
 | ⚓ | **Connecticut** | The General Assembly's own [Calendar of Events](https://www.cga.ct.gov/calendarofevents.asp) data | Written testimony for public hearings |
+| 🏙️ | **District of Columbia** | The Council's own [Hearings Management System](https://lims.dccouncil.gov/Hearings/) | Each hearing's own "Register to testify" form |
+| 🌊 | **Michigan** | The Legislature's own [Committee Meetings](https://www.legislature.mi.gov/Committees/Meetings) list | Testify in person or write to the committee clerk |
+| 🌴 | **Northern Mariana Islands** | The Commonwealth Legislature's own [upcoming events](https://www.cnmileg.net/) | Each meeting's notice and agenda |
+| 🌲 | **North Carolina** | The General Assembly's own [Legislative Calendar](https://www.ncleg.gov/LegislativeCalendar) | Each meeting's own page |
 | 🏛️ | **U.S. Congress** (House + Senate committees) | The Senate's own [schedule file](https://www.senate.gov/general/committee_schedules/hearings.xml) and the House Clerk's [committee repository](https://docs.house.gov/Committee/Calendar/ByWeek.aspx) (each meeting's published XML) | Contact your representative and senators; some committees take written statements for the record |
 | 🗺️ | **Every other state, DC, Guam & the U.S. Virgin Islands** | Each legislature's own website, read by [Open States](https://github.com/openstates/openstates-scrapers)' open-source meeting scrapers, which we run ourselves twice a day | The state's own way to take part (on the map) |
 

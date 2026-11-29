@@ -1375,6 +1375,8 @@
     if (h.jurisdiction === "chi") return w ? { href: w, label: "How to comment: meeting notice ↗" } : null;
     // A hearing's own sign-up / comment form (Iowa's public hearings, while sign-up is open).
     if (h.jurisdiction === "ia" && w) return { href: w, label: "Sign up or comment ↗" };
+    // DC: each hearing and roundtable has its own "Register to testify" form.
+    if (h.jurisdiction === "dc") return w ? { href: w, label: "Register to testify ↗" } : null;
     if (!partBy) { partBy = {}; participation.forEach((j) => { partBy[j.code] = j; }); }
     const p = partBy[h.jurisdiction];
     if (!(p && p.participate_url && ACT_LABEL[p.participation])) return null;
@@ -1456,7 +1458,7 @@
     main.append(eln("div", "h-committee", h.committee || "Committee"));
     // The published subject says what a meeting is about. Shown where the source gives a real one
     // (Chicago, Congress, and Open States' cleaned descriptions), at most three lines.
-    if (h.title && (h.jurisdiction === "chi" || h.jurisdiction === "usa" || h.id.includes("-os-") || /^(ia|ny)-hearing-|^or-|^ct-cal-/.test(h.id)))
+    if (h.title && (h.jurisdiction === "chi" || h.jurisdiction === "usa" || h.id.includes("-os-") || /^(ia|ny)-hearing-|^(or|dc|mi|mp)-|^(ct|nc)-cal-/.test(h.id)))
       main.append(eln("div", "h-loc h-subject", h.title));
     if (h.location) main.append(eln("div", "h-loc", h.location));
 

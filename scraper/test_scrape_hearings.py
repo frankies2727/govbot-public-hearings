@@ -604,6 +604,54 @@ class ConnecticutCalendar(unittest.TestCase):
         self.assertEqual(main.parse_ct_events("<html>"), [])
 
 
+class MorePlaces(unittest.TestCase):
+    """DC, Michigan, the Northern Mariana Islands and North Carolina, each from its own site."""
+
+    def test_dc_hearings(self):
+        rows = main.parse_dc_hearings((RAW / "dc_hearings.json").read_text())
+        self.assertEqual(len(rows), 15)
+        health = next(r for r in rows if r["id"] == "dc-3466")
+        self.assertTrue(health["title"].startswith("Hearing: Personal Medical Record Fee Exemption Amendment Act of 2025"))
+        self.assertEqual(health["details_url"], "https://lims.dccouncil.gov/Hearings/hearings/3466")
+        self.assertEqual(health["witness_slip_url"], "https://lims.dccouncil.gov/Hearings/register-to-testify/3466")
+        cow = next(r for r in rows if r["id"] == "dc-3491")          # a business meeting: no testimony
+        self.assertIsNone(cow["witness_slip_url"])
+        self.assertIn("B260259", [b["id"] for b in cow["bills"]])
+        self.assertNotIn("Additional Meeting", cow["title"])
+        self.assertEqual(cow["scheduled_iso"], "2026-12-01T11:00:00")
+
+    def test_michigan(self):
+        self.assertEqual(main.parse_mi_meeting_list((RAW / "mi_meetings.html").read_text()),
+                         [("6211", "house"), ("6213", "house")])
+        r = main.parse_mi_meeting((RAW / "mi_meeting_6211.html").read_text(), "6211", "house")
+        self.assertEqual((r["committee"], r["scheduled_iso"], r["location"]),
+                         ("Finance", "2026-12-01T10:30:00", "Room 521, House Office Building"))
+        self.assertEqual([b["id"] for b in r["bills"]], ["HB6207", "SB1026", "SB1027", "SB1029", "SB1030"])
+        self.assertEqual(r["bills"][0]["url"], "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6207")
+        self.assertTrue(r["title"].startswith("HB 6207: Businesses: charitable organizations"))
+        self.assertNotIn("any other business", r["title"])
+
+    def test_northern_marianas(self):
+        self.assertEqual(main.parse_mp_upcoming((RAW / "mp_home.html").read_text()), ["9486"])
+        r = main.parse_mp_event((RAW / "mp_event_9486.html").read_text(), "9486")
+        self.assertEqual(r["committee"], "House Standing Committee on Judiciary & Governmental Operations")
+        self.assertEqual((r["scheduled_iso"], r["chamber"]), ("2026-11-30T09:00:00", "house"))
+        self.assertTrue(r["details_url"].endswith("JGO%20Committee%2011302026.pdf"))   # its Notice & Agenda
+        self.assertIsNone(main.parse_mp_event("<p>11/9/2026 House Seventh Day, Fourth Regular Session "
+                                              "Time: 1:30 p.m. Location: House Chamber Close this Window</p>", "1"))
+
+    def test_north_carolina(self):
+        rows = main.parse_nc_calendar((RAW / "nc_calendar.html").read_text())
+        self.assertEqual([r["id"] for r in rows], ["nc-cal-134383", "nc-cal-134384", "nc-cal-134385"])   # no floor sessions
+        self.assertEqual((rows[0]["committee"], rows[0]["scheduled_iso"], rows[0]["location"]),
+                         ("Blue Ribbon Commission on Public Education", "2026-12-14T10:00:00",
+                          "Friday Institute for Educational Innovation"))
+        self.assertEqual(rows[0]["details_url"], "https://www.ncleg.gov/LegislativeCalendarEvent/134383")
+
+    def test_csv_export_is_a_feed(self):
+        self.assertTrue(main.is_feed("https://www.ndlegis.gov/legend/committee/hearings/public-schedule/?export=csv"))
+
+
 class ReadableHearings(unittest.TestCase):
     """Names and rooms that say what they are."""
 
