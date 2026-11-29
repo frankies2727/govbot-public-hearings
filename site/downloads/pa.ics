@@ -10,7 +10,7 @@ BEGIN:VEVENT
 UID:pa-os-998684a2bf57@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261203T150000Z
-SUMMARY:INDEPENDENT REGULATORY REVIEW COMMISSION
+SUMMARY:Independent Regulatory Review Commission
 DESCRIPTION:Public hearing on A meeting of the Independent Regulatory Revie
  w Commission has been scheduled for December 3\, 2026 at 10:00 a.m. in the
   8th Floor Conference Room\, 555 Walnut Street. The agenda includes the fo
@@ -26,7 +26,7 @@ BEGIN:VEVENT
 UID:pa-os-ec457d514faf@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261203T150000Z
-SUMMARY:INDEPENDENT REGULATORY REVIEW COMMISSION
+SUMMARY:Independent Regulatory Review Commission
 DESCRIPTION:(public hearing agenda includes the following regulations: No. 
  3420 Pennsylvania Public Utility Commission #57-341: Regulations Governing
   the Public Utility Commission's General Provisions\, 52 Pa. Code Chapters
@@ -42,7 +42,7 @@ BEGIN:VEVENT
 UID:pa-os-811ae885a3b9@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261210T160000Z
-SUMMARY:PENNSYLVANIA COMMISSION ON SENTENCING
+SUMMARY:Pennsylvania Commission on Sentencing
 DESCRIPTION:Quarterly Business Meetingvia Zoom (https://bit.ly/PCSCommMtgDe
  c102026- opens in a new tab)
 LOCATION:523 Irvis Bldg.\,Capitol Complex\,Harrisburg\, PA
@@ -51,15 +51,15 @@ BEGIN:VEVENT
 UID:pa-os-abc6df7b2e59@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261210T160000Z
-SUMMARY:PENNSYLVANIA COMMISSION ON SENTENCING
+SUMMARY:Pennsylvania Commission on Sentencing
 DESCRIPTION:via Zoom https://bit.ly/PCSCommMtgDec102026- opens in a new tab
-LOCATION:523 Irvis Office\, Capital Complex\, Harrisburg\, PA\,\,
+LOCATION:523 Irvis Office\, Capital Complex\, Harrisburg\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:pa-os-7198b0270163@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261217T150000Z
-SUMMARY:CENTER FOR RURAL PENNSYLVANIA
+SUMMARY:Center for Rural Pennsylvania
 DESCRIPTION:Board of Directors Meeting The Board will meet to conduct regul
  ar business affairs of the Center. Any questions\, please contact Linda Hi
  nson at lhinson@rural.pa.gov
@@ -69,7 +69,7 @@ BEGIN:VEVENT
 UID:pa-os-ddf6fa02f454@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261217T150000Z
-SUMMARY:CENTER FOR RURAL PENNSYLVANIA
+SUMMARY:Center for Rural Pennsylvania
 DESCRIPTION:any questions\, please contact Linda Hinson at lhinson@rural.pa
  .gov
 LOCATION:2198 Sweet Root Rd.\,Bedford\, PA

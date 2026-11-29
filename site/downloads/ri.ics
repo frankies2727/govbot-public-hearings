@@ -20,7 +20,7 @@ BEGIN:VEVENT
 UID:ri-os-694e70fbdf82@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261130T200000Z
-SUMMARY:SENATE COMMITTEE ON JUDICIARY
+SUMMARY:Senate Committee on Judiciary
 DESCRIPTION:https://status.rilegislature.gov/documents/agenda-21785.aspx
 LOCATION:Room 313 - State House
 URL:https://status.rilegislature.gov/documents/agenda-21785.aspx
@@ -29,7 +29,7 @@ BEGIN:VEVENT
 UID:ri-os-15ece681e0a0@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261130T210000Z
-SUMMARY:SENATE COMMITTEE ON JUDICIARY
+SUMMARY:Senate Committee on Judiciary
 DESCRIPTION:https://status.rilegislature.gov/documents/agenda-21789.aspx
 LOCATION:Room 313 - State House
 URL:https://status.rilegislature.gov/documents/agenda-21789.aspx

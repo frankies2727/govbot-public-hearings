@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (credit Govbot Public Hearings)",
-  "meetings": 4225,
+  "meetings": 4227,
   "places": [
     {
       "code": "ak",
@@ -30,9 +30,9 @@
       "code": "az",
       "csv": "hearings-az.csv",
       "ics": "az.ics",
-      "meetings": 53,
+      "meetings": 55,
       "name": "Arizona",
-      "upcoming": 53
+      "upcoming": 55
     },
     {
       "code": "chi",

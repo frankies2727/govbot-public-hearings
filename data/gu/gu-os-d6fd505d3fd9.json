@@ -1,7 +1,7 @@
 {
   "bills": [
     {
-      "id": "B25238",
+      "id": "B25638",
       "slips": null,
       "url": "https://guamlegislature.gov/bills-page3/"
     },
@@ -11,14 +11,14 @@
       "url": "https://guamlegislature.gov/bills-page3/"
     },
     {
-      "id": "B25638",
+      "id": "B25238",
       "slips": null,
       "url": "https://guamlegislature.gov/bills-page3/"
     }
   ],
   "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/",
   "chamber": "other",
-  "committee": "PUBLIC HEARING – APRIL 2, 2026 -SENATOR VINCENT A. V. BORJA",
+  "committee": "Public Hearing – April 2, 2026 -Senator Vincent A. V. Borja",
   "first_seen": "2026-11-28T05:04:21Z",
   "id": "gu-os-d6fd505d3fd9",
   "jurisdiction": "gu",
