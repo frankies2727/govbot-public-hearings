@@ -504,6 +504,26 @@ abbreviations (P. del S. 1525 → PS1525, R. del S. 429 → RS429, R. C. de la C
 internal ids), description = the quoted text, cut at 220 characters. The PR House site answers 502. Fixtures
 `raw/oh_meetings_house.json`, `oh_meetings_senate.json`, `oh_committees.json`, `pr_senado_home.html`, `pr_senado_733.html`.
 
+**Local governments on Legistar: Cook County and Cleveland (Nov 29, 2026, step 2 of the plan).** One reader for any
+city or county that runs Legistar: `LEGISTAR` (code → client, name, time zone, the building a bare room name is in),
+`fetch_legistar` → its keyless data service (`webapi.legistar.com/v1/<client>/events`, the next `LEGISTAR_DAYS` (45), then
+each meeting's `eventitems`, at most `LEGISTAR_MAX` (60) meetings), `parse_legistar_events` / `parse_legistar_items` /
+`legistar_subject`: committee = body name, link = the meeting's own `MeetingDetail` page, subject = the meeting comment
+minus broadcast/notice boilerplate (`_LG_NOISE`), bills = agenda items with a file number (not "Item"/"Notice" filings),
+each with its title (≤220) and own `LegislationDetail` page; id `<code>-lg-<EventId>`. Codes may now be four letters
+(`cook`; both schemas' pattern is `^[a-z]{2,4}$`). Their place entries live in `JURISDICTIONS` with `how_to` from each
+one's own rules page (Cook County: register with the Board Secretary 24 hours ahead via each meeting's own form, email
+cookcounty.board@cookcountyil.gov, or a Record of Committee Witness; Cleveland: register noon Wednesday–2 p.m. Monday,
+10 speakers, 3 minutes, at regular Council meetings only, so its "Register to speak ↗" shows only on "City Council"
+rows). Jurisdiction entries now carry `participate_url` / `participate_label` when set. On the page, `LOCAL` (chi, cook,
+cle) gives each its short chip name, state flag and "Follow this city/county"; local places' panel button reads
+"Official meetings calendar ↗" when there's no form; place pages say "meeting" and use `LOCAL_ACTION`. Keyless Legistar
+clients found Nov 29, 2026 (candidates, each needs only a LEGISTAR line + how_to): seattle, boston, denver, austintexas,
+phoenix, cityofdallas, sanjose, columbus, charlottenc, milwaukee, baltimore, oakland, pittsburgh, kansascity, sacramento,
+nashville, lacounty, kingcounty, alameda, santaclara; nyc and phila need a token; houston, sandiego, indy, atlantacityga,
+stlouis, tucson, albuquerque, cityofmadison answer errors; Detroit isn't on Legistar. Fixtures `raw/cle_events.json`,
+`cle_eventitems.json`, `cook_events.json`; test `MorePlaces.test_legistar_local_governments`.
+
 **Each bill once, its description beside its number (Nov 29, 2026, per request).** `tidy_bills` runs on every hearing
 before archiving: repeated bill ids merge (first kept, missing title/link filled in), a subject piece "<bill number> –
 <description>" (or "HB 6207: …") moves onto that bill and out of the subject (`_BILL_LEAD`; a lowercase piece after it

@@ -119,6 +119,30 @@ JURISDICTIONS = {
         # "See all" goes to the Clerk's own meeting list, not the comment rules.
         "full_list_url": "https://chicityclerkelms.chicago.gov/Meetings/",
     },
+    # Local governments read from Legistar (LEGISTAR below). how_to is from each one's own rules page.
+    "cook": {
+        "code": "cook", "name": "Cook County Board", "participation": "public_comment",
+        "portal_url": "https://cook-county.legistar.com/Calendar.aspx",
+        "how_to": ("To speak at a Cook County Board or committee meeting, register with the Board Secretary at least "
+                   "24 hours before it (each meeting's notice links its sign-up form), then speak for up to three "
+                   "minutes in person or remotely on an item on that meeting's agenda. You can instead email written "
+                   "comments to cookcounty.board@cookcountyil.gov; those sent at least 24 hours ahead go to every "
+                   "commissioner and are posted with the meeting. Or file a Record of Committee Witness form to say you "
+                   "support or oppose an item without speaking."),
+        "full_list_url": "https://cook-county.legistar.com/Calendar.aspx",
+    },
+    "cle": {
+        "code": "cle", "name": "Cleveland City Council", "participation": "public_comment",
+        "portal_url": "https://www.clevelandcitycouncil.gov/public-comment",
+        "participate_url": "https://www.clevelandcitycouncil.gov/public-comment",
+        "participate_label": "Register to speak",
+        "how_to": ("To speak at a regular Monday evening Cleveland City Council meeting, register between noon the "
+                   "Wednesday before and 2 p.m. that Monday: online, in person at City Hall Room 220, or by emailing "
+                   "the form to publiccomment@clevelandcitycouncil.gov. The first 10 people to register speak, for "
+                   "three minutes each, and Council tells you by email or phone if you're one of them. Registrations "
+                   "and comments are public records."),
+        "full_list_url": "https://cityofcleveland.legistar.com/Calendar.aspx",
+    },
 }
 
 BILL_RE = re.compile(r"\b(HJR|SJR|HB|SB|HR|SR)\s*-?\s*(\d{1,5})\b", re.IGNORECASE)
@@ -1780,6 +1804,100 @@ def fetch_pr():
 
 
 # --------------------------------------------------------------------------- #
+# Local governments on Legistar (Cook County, Cleveland, …): their own meeting system's public data
+# --------------------------------------------------------------------------- #
+# Many cities and counties run their meetings and legislation on Legistar, and its keyless public
+# data service (webapi.legistar.com/v1/<client>/…) is what their own Legistar site shows: every
+# meeting (body, date, time, room, its own MeetingDetail page) and each meeting's agenda items, with
+# each piece of legislation's file number, title and own page. One reader serves them all; a place is
+# one line in LEGISTAR (code, client, name, time zone, the building a bare room name is in).
+LEGISTAR_API = "https://webapi.legistar.com/v1/{}/"
+LEGISTAR = {
+    "cook": ("cook-county", "Cook County Board", "America/Chicago", ""),
+    "cle": ("cityofcleveland", "Cleveland City Council", "America/New_York", "Cleveland City Hall, 601 Lakeside Ave E"),
+}
+LEGISTAR_DAYS = 45            # meetings this far ahead
+LEGISTAR_MAX = 60             # meetings read per place per refresh (each costs one agenda request)
+# Comment sentences that only say how to watch, or when the notice went out.
+_LG_NOISE = re.compile(r"live broadcast|youtube|livestream|channel \d+|tv ?20|see meeting notice|issued on|"
+                       r"tentative agenda|^www\.|https?://", re.I)
+
+
+def legistar_subject(comment):
+    """A meeting's comment, minus the sentences about broadcasts and notices. Pure."""
+    parts = re.split(r"(?<=[.!?])\s+|\s+\*\s+|\s+-\s+(?=[A-Z])", _plain(comment or ""))
+    return " ".join(p for p in parts if p and not _LG_NOISE.search(p)).strip()
+
+
+def parse_legistar_items(items_json, client):
+    """One meeting's agenda items -> its bills (legislation with a file number), in agenda order. Pure."""
+    try:
+        items = json.loads(items_json or "[]")
+    except ValueError:
+        return []
+    bills = []
+    for it in sorted(items if isinstance(items, list) else [], key=lambda x: x.get("EventItemAgendaSequence") or 0):
+        f = (it.get("EventItemMatterFile") or "").strip()
+        # "Item" filings are the meeting's own notices and papers, not legislation.
+        if not f or f in [b["id"] for b in bills] or (it.get("EventItemMatterType") or "").lower() in ("item", "notice"):
+            continue
+        title = _plain(it.get("EventItemTitle") or it.get("EventItemMatterName") or "")
+        title = title[:219].rsplit(" ", 1)[0].rstrip(",;") + "…" if len(title) > 220 else title
+        url = (f"https://{client}.legistar.com/LegislationDetail.aspx?ID={it['EventItemMatterId']}&GUID={it['EventItemMatterGuid']}"
+               if it.get("EventItemMatterId") and it.get("EventItemMatterGuid") else None)
+        bills.append({"id": f, "slips": None, "url": url, **({"title": title} if title else {})})
+    return bills[:40]
+
+
+def parse_legistar_events(events_json, code, items_by_event=None):
+    """A place's Legistar meetings -> hearing records. items_by_event: {EventId: items JSON}. Pure."""
+    client, name, tz, building = LEGISTAR[code]
+    try:
+        events = json.loads(events_json or "[]")
+    except ValueError:
+        return []
+    out = []
+    for e in events if isinstance(events, list) else []:
+        day = (e.get("EventDate") or "")[:10]
+        if not re.fullmatch(r"\d{4}-\d\d-\d\d", day) or not e.get("EventId"):
+            continue
+        t = re.match(r"(\d{1,2}):(\d\d)\s*([AP])M", e.get("EventTime") or "", re.I)
+        hh = (int(t.group(1)) % 12 + (12 if t.group(3).upper() == "P" else 0)) if t else 0
+        iso = f"{day}T{hh:02d}:{t.group(2) if t else '00'}:00"
+        comment = e.get("EventComment") or ""
+        status = (e.get("EventAgendaStatusName") or "") + " " + comment
+        out.append({
+            "id": f"{code}-lg-{e['EventId']}", "jurisdiction": code, "chamber": "other",
+            "committee": _plain(e.get("EventBodyName") or name), "title": legistar_subject(comment),
+            "scheduled_iso": iso, "scheduled_display": iso, "timezone": tz,
+            "location": ", ".join(x for x in (_plain(e.get("EventLocation") or "").rstrip("."), building)
+                                  if x and not (x == building and building.split(",")[0] in (e.get("EventLocation") or ""))),
+            "status": "canceled" if re.search(r"\bcancel", status, re.I) else "scheduled",
+            "bills": parse_legistar_items((items_by_event or {}).get(e["EventId"]), client),
+            "details_url": e.get("EventInSiteURL") or None, "witness_slip_url": None,
+            "source": f"{client}.legistar.com",
+        })
+    return out
+
+
+def fetch_legistar(code, now):
+    client = LEGISTAR[code][0]
+    api = LEGISTAR_API.format(client)
+    start, end = now.strftime("%Y-%m-%d"), (now + timedelta(days=LEGISTAR_DAYS)).strftime("%Y-%m-%d")
+    events_json = fetch_text(f"{api}events?$filter=EventDate+ge+datetime'{start}'+and+EventDate+lt+datetime'{end}'"
+                             "&$orderby=EventDate") or "[]"
+    try:
+        ids = [e["EventId"] for e in json.loads(events_json)][:LEGISTAR_MAX]
+    except (ValueError, KeyError, TypeError):
+        return []
+    items = {}
+    for eid in ids:
+        items[eid] = fetch_text(f"{api}events/{eid}/eventitems?AgendaNote=1&MinutesNote=0&Attachments=0") or "[]"
+        time.sleep(0.3)
+    return parse_legistar_events(events_json, code, items)
+
+
+# --------------------------------------------------------------------------- #
 # Oregon: the Legislature's own open data feed (OData, keyless)
 # --------------------------------------------------------------------------- #
 # api.oregonlegislature.gov publishes the same records OLIS shows: every committee meeting
@@ -2650,7 +2768,7 @@ def participation_jurisdictions(path):
 ARCHIVE_SKIP = {"us"}
 # Places our own scrapers cover in full, so Open States' meetings for them are ignored. (Iowa is
 # not here: our scraper reads only its public hearings, Open States its committee meetings.)
-OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "mp", "nc", "oh", "pr", "chi", "us", "usa"}       # federal comment periods are archived by the Federal Register
+OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "mp", "nc", "oh", "pr", "chi", "cook", "cle", "us", "usa"}       # federal comment periods are archived by the Federal Register
 
 
 def _archive_record(h):
@@ -2994,7 +3112,7 @@ def assemble(hearings, jurisdictions, source, now):
         "jurisdictions": [
             {**{k: v for k, v in JURISDICTIONS[j].items()
                 if k in ("code", "name", "participation", "portal_url", "full_list_url", "how_to",
-                         "last_confirmed")},
+                         "last_confirmed", "participate_url", "participate_label")},
              **extra.get(j, {})}
             for j in used if j in JURISDICTIONS
         ],
@@ -3367,6 +3485,12 @@ STEP = {
     "contact_only": "Email the committee chair before the hearing, or go to the hearing and testify in person.",
 }
 SLUG = {"us": "federal", "usa": "congress", "chi": "chicago"}
+# Local governments' own way in, said first on their place pages.
+LOCAL_ACTION = {
+    "chi": "send a written comment by the deadline in the meeting's notice",
+    "cook": "register with the Board Secretary at least 24 hours before the meeting, or email a written comment",
+    "cle": "register to speak between noon the Wednesday before and 2 p.m. on the meeting day",
+}
 PAGES_MAX = 40          # hearings listed (and labelled as Events) per place page
 
 
@@ -3453,12 +3577,13 @@ def place_page(p, hearings, generated_at, has_downloads, tips=()):
         h1 = "How to comment on a federal rule"
         what = "comment periods"
     else:
-        body = "City Council meeting" if code == "chi" else "legislative hearing"
+        local = code in LOCAL_ACTION
+        body = "meeting" if local else "legislative hearing"
         q1 = f"How do I take part in a {name} {body}?"
-        action = ("send a written comment by the deadline in the meeting's notice"
-                  if code == "chi" else ACTION.get(kind, ACTION["contact_only"]))
+        action = LOCAL_ACTION.get(code) or ACTION.get(kind, ACTION["contact_only"])
         lead = f"To weigh in at a {name} {body}, {action}."
         where = (f"Open {name}'s official form for taking part: {p['participate_url']}" if p.get("participate_url")
+                 else f"Follow the meeting notice; {name}'s official meetings calendar is {p.get('portal_url')}" if local
                  else f"Follow the hearing notice; {name}'s official legislature site is {p.get('portal_url')}")
         steps = [f"Find the hearing for the bill or topic you care about (upcoming {name} hearings are listed below).",
                  where,
@@ -3594,6 +3719,10 @@ def write_place_pages(doc, participation_path, out_dir, sitemap_path, downloads_
         places.setdefault(j["code"], {k: j[k] for k in ("code", "name", "participation", "portal_url")})
         if j.get("how_to"):
             how.setdefault(j["code"], j["how_to"])
+        if j.get("participate_url"):
+            tool.setdefault(j["code"], j["participate_url"])
+            if j.get("participate_label"):
+                tool_label.setdefault(j["code"], j["participate_label"])
     dl = set()
     if downloads_dir and (Path(downloads_dir) / "manifest.json").exists():
         dl = {m["code"] for m in json.loads((Path(downloads_dir) / "manifest.json").read_text())["places"]}
@@ -3618,7 +3747,7 @@ def write_place_pages(doc, participation_path, out_dir, sitemap_path, downloads_
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--jurisdictions", default="il,wa,ma,ak,or,ct,dc,mi,mp,nc,oh,pr,chi,ia,ny,usa,us",
+    ap.add_argument("--jurisdictions", default="il,wa,ma,ak,or,ct,dc,mi,mp,nc,oh,pr,chi,cook,cle,ia,ny,usa,us",
                     help="Comma-separated codes to scrape live (default: il,wa,ma,ak,chi,us; "
                          "'us' = federal comment periods from Regulations.gov)")
     ap.add_argument("--from-fixtures", default=None,
@@ -3702,6 +3831,9 @@ def main():
             hearings.extend(fetch_mp())
         if "nc" in codes:                    # North Carolina's Legislative Calendar
             hearings.extend(fetch_nc())
+        for code in LEGISTAR:                # local governments on Legistar (Cook County, Cleveland, …)
+            if code in codes:
+                hearings.extend(fetch_legistar(code, now))
         if "oh" in codes:                    # Ohio's committee meetings (the Legislature's own data service)
             hearings.extend(fetch_oh(now))
         if "pr" in codes:                    # Puerto Rico Senate's legislative calendar
@@ -3712,7 +3844,7 @@ def main():
             hearings.extend(fetch_us(now.date()))
         source = ("ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + "
                   "chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + "
-                  "legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + senate.gov + docs.house.gov + "
+                  "legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + senate.gov + docs.house.gov + "
                   "federalregister.gov (govbot scrape-hearings)")
         if args.os_events:
             # Places we scrape ourselves keep our own scraper; Open States fills the rest.

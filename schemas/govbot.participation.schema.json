@@ -16,7 +16,7 @@
         "required": ["code", "name", "participation", "portal_url"],
         "additionalProperties": false,
         "properties": {
-          "code": { "type": "string", "pattern": "^[a-z]{2,3}$" },
+          "code": { "type": "string", "pattern": "^[a-z]{2,4}$" },
           "name": { "type": "string" },
           "participation": {
             "type": "string",

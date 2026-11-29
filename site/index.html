@@ -1093,8 +1093,10 @@
       <a href="places/arkansas.html">Arkansas</a>
       <a href="places/california.html">California</a>
       <a href="places/chicago.html">Chicago City Council</a>
+      <a href="places/cleveland-city-council.html">Cleveland City Council</a>
       <a href="places/colorado.html">Colorado</a>
       <a href="places/connecticut.html">Connecticut</a>
+      <a href="places/cook-county-board.html">Cook County Board</a>
       <a href="places/delaware.html">Delaware</a>
       <a href="places/district-of-columbia.html">District of Columbia</a>
       <a href="places/florida.html">Florida</a>
@@ -1412,8 +1414,10 @@
     if (h.jurisdiction === "ia" && w) return { href: w, label: "Sign up or comment ↗" };
     // DC: each hearing and roundtable has its own "Register to testify" form.
     if (h.jurisdiction === "dc") return w ? { href: w, label: "Register to testify ↗" } : null;
-    if (!partBy) { partBy = {}; participation.forEach((j) => { partBy[j.code] = j; }); }
+    if (!partBy) { partBy = {}; participation.concat(Object.values(portals)).forEach((j) => { partBy[j.code] = Object.assign({}, partBy[j.code], j); }); }
     const p = partBy[h.jurisdiction];
+    // Cleveland takes public comment at its regular City Council meetings, not at committees.
+    if (h.jurisdiction === "cle" && h.committee !== "City Council") return null;
     if (!(p && p.participate_url && ACT_LABEL[p.participation])) return null;
     // A bill-based form (Request to Speak, witness slip, appearance form, position letter) only
     // fits a hearing on bills; sign-in and comment forms work for any committee meeting.
@@ -1493,7 +1497,7 @@
     main.append(eln("div", "h-committee", h.committee || "Committee"));
     // The published subject says what a meeting is about. Shown where the source gives a real one
     // (Chicago, Congress, and Open States' cleaned descriptions), at most three lines.
-    if (h.title && (h.jurisdiction === "chi" || h.jurisdiction === "usa" || h.id.includes("-os-") || /^(ia|ny)-hearing-|^(or|dc|mi|mp|oh)-|^(ct|nc)-cal-|^pr-senado-/.test(h.id)))
+    if (h.title && (h.jurisdiction === "chi" || h.jurisdiction === "usa" || h.id.includes("-os-") || /^(ia|ny)-hearing-|^(or|dc|mi|mp|oh)-|^(ct|nc)-cal-|^pr-senado-|-lg-/.test(h.id)))
       main.append(eln("div", "h-loc h-subject", h.title));
     if (h.location) main.append(eln("div", "h-loc", h.location));
 
@@ -1694,7 +1698,7 @@
   function flagSrc(code) { return code === "dc" ? "https://chihacknight.github.io/govbot/dashboard/flags/dc.svg" : "https://chihacknight.github.io/govbot/dashboard/flags/" + code + ".png"; }
   function mkFlag(code, name) {
     const img = eln("img", "mp-flag");
-    img.src = flagSrc(code === "chi" ? "il" : code === "usa" ? "us" : code);
+    img.src = flagSrc(LOCAL[code] ? LOCAL[code].state : code === "usa" ? "us" : code);
     img.alt = "";
     img.width = 36; img.decoding = "async";
     img.addEventListener("error", () => img.remove());  // degrade: the name still reads
@@ -1706,7 +1710,11 @@
   // Every place: the 56 jurisdictions of the participation directory plus any the feed adds
   // (Chicago), each with how to take part and how many hearings are coming up.
   const places = {};
-  const OFF_MAP = ["us", "usa", "chi", "dc", "pr", "gu", "vi", "mp"];   // chips under the map
+  const OFF_MAP = ["us", "usa", "chi", "cook", "cle", "dc", "pr", "gu", "vi", "mp"];   // chips under the map
+  // Local governments: a city or county, named short on chips and pills, flagged with their state's flag.
+  const LOCAL = { chi: { short: "Chicago", kind: "city", state: "il" }, cook: { short: "Cook County", kind: "county", state: "il" },
+    cle: { short: "Cleveland", kind: "city", state: "oh" } };
+  const shortName = (c) => c === "us" ? "USA (Federal)" : c === "usa" ? "Congress" : LOCAL[c] ? LOCAL[c].short : placeName(c);
   // Federal comment periods first, then Congress, then everyone else (A-Z).
   const fedRank = (c) => (c === "us" ? 0 : c === "usa" ? 1 : 2);
   function buildPlaces(data) {
@@ -1792,7 +1800,7 @@
     OFF_MAP.filter((c) => places[c]).forEach((c) => {
       const b = eln("button", "mp-chip" + (places[c].count ? " is-live" : ""));
       b.type = "button"; b.dataset.code = c;
-      b.append(eln("span", null, c === "us" ? "USA (Federal)" : c === "usa" ? "Congress" : c === "chi" ? "Chicago" : placeName(c)));
+      b.append(eln("span", null, shortName(c)));
       if (places[c].count) b.append(eln("span", "mp-chip-n", fmt(places[c].count)));
       b.setAttribute("aria-label", placeName(c) + ": " + countLabel(places[c].count));
       b.addEventListener("click", () => pick(c, true));
@@ -1863,7 +1871,7 @@
       a.href = it.href;
       if (it.gi != null) a.style.setProperty("--jc", zc(it.gi));
       const n = it.n != null ? it.n : upcomingN[it.code] || 0;
-      a.append(eln("span", null, it.name || (it.code === "chi" ? "Chicago" : placeName(it.code))), eln("span", "mp-chip-n", fmt(n)));
+      a.append(eln("span", null, it.name || (LOCAL[it.code] ? LOCAL[it.code].short : placeName(it.code))), eln("span", "mp-chip-n", fmt(n)));
       a.addEventListener("click", (e) => { e.preventDefault(); onPick(it.code); });
       jump.append(a);
       return a;
@@ -1928,7 +1936,8 @@
     const pUrl = tool ? p.participate_url : p.portal_url;
     if (pUrl) {
       const a = eln("a", "file-link", code === "usa" ? "Find your members of Congress ↗"
-        : code === "chi" ? "How public comment works ↗" : tool ? (p.participate_label ? p.participate_label + " ↗" : ACT_LABEL[p.participation]) : "Official legislature site ↗");
+        : code === "chi" ? "How public comment works ↗" : tool ? (p.participate_label ? p.participate_label + " ↗" : ACT_LABEL[p.participation])
+        : LOCAL[code] ? "Official meetings calendar ↗" : "Official legislature site ↗");
       a.href = pUrl; a.target = "_blank"; a.rel = "noopener";
       acts.append(a);
     }
@@ -2126,7 +2135,7 @@
     return btn;
   }
   function jurisdictionRssTrigger(code, name) {
-    return mkRssBtn(code === "chi" ? "Follow this city (RSS)" : code === "usa" ? "Follow Congress (RSS)" : "Follow this state (RSS)", "Follow all " + name + " hearings (RSS)", () => ({
+    return mkRssBtn(LOCAL[code] ? "Follow this " + LOCAL[code].kind + " (RSS)" : code === "usa" ? "Follow Congress (RSS)" : "Follow this state (RSS)", "Follow all " + name + " hearings (RSS)", () => ({
       title: "Follow " + name,
       sub: "Every upcoming " + name + " hearing in one feed: what it's about, when and where, the bills, and the form to weigh in.",
       url: new URL("hearings/" + jurisdictionFeedName(code), location.href).href,

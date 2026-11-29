@@ -42,6 +42,8 @@ Free, open source, nonpartisan. Built on [Govbot](https://chihacknight.github.io
 | 🌲 | **North Carolina** | The General Assembly's own [Legislative Calendar](https://www.ncleg.gov/LegislativeCalendar) | Each meeting's own page |
 | 🌰 | **Ohio** | The Legislature's own [data service](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/) behind ohiohouse.gov and ohiosenate.gov | Each meeting's page; the witness form on the committee notice |
 | 🌺 | **Puerto Rico** (Senate) | The Senate's own [legislative calendar](https://senado.pr.gov/) | Written testimony (a ponencia) to the committee |
+| 🌲 | **Cook County Board** | The County's own [meeting system](https://cook-county.legistar.com/Calendar.aspx) (Legistar) | Each meeting's sign-up form; written comment by email |
+| 🎸 | **Cleveland City Council** | The City Council's own [meeting system](https://cityofcleveland.legistar.com/Calendar.aspx) (Legistar) | [Register to speak](https://www.clevelandcitycouncil.gov/public-comment) at regular Council meetings |
 | 🏛️ | **U.S. Congress** (House + Senate committees) | The Senate's own [schedule file](https://www.senate.gov/general/committee_schedules/hearings.xml) and the House Clerk's [committee repository](https://docs.house.gov/Committee/Calendar/ByWeek.aspx) (each meeting's published XML) | Contact your representative and senators; some committees take written statements for the record |
 | 🗺️ | **Every other state, DC, Guam & the U.S. Virgin Islands** | Each legislature's own website, read by [Open States](https://github.com/openstates/openstates-scrapers)' open-source meeting scrapers, which we run ourselves twice a day | The state's own way to take part (on the map) |
 

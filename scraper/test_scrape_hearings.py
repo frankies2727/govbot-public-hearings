@@ -755,6 +755,30 @@ class MorePlaces(unittest.TestCase):
             self.assertEqual(main.write_place_data(doc, d), 2)
             self.assertEqual(sorted(p.name for p in Path(d).glob("*.json")), ["index.json", "oh.json", "us.json"])
 
+    def test_legistar_local_governments(self):
+        ev = (RAW / "cle_events.json").read_text()
+        rows = main.parse_legistar_events(ev, "cle", {3964: (RAW / "cle_eventitems.json").read_text()})
+        council = rows[0]
+        self.assertEqual((council["id"], council["scheduled_iso"], council["committee"]),
+                         ("cle-lg-3964", "2026-11-30T19:00:00", "City Council"))
+        self.assertEqual(council["location"], "Council Chambers, Cleveland City Hall, 601 Lakeside Ave E")
+        self.assertEqual(council["title"], "")                                  # only broadcast boilerplate
+        self.assertEqual(council["bills"][0]["id"], "1516-2026")
+        self.assertTrue(council["bills"][0]["title"].startswith("AN EMERGENCY ORDINANCE To amend Section 143.02"))
+        self.assertTrue(council["bills"][0]["url"].startswith("https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37929&GUID="))
+        self.assertTrue(council["details_url"].startswith("https://cityofcleveland.legistar.com/MeetingDetail.aspx"))
+        health = rows[1]
+        self.assertTrue(health["title"].startswith("The Health, Human Resources and the Arts Committee will have an Operational Review Hearing"))
+        self.assertNotIn("broadcast", health["title"])
+        self.assertEqual(main.legistar_subject("Issued on: 11/9/2026"), "")
+        notice = json.dumps([{"EventItemAgendaSequence": 1, "EventItemMatterFile": "Item-1310", "EventItemMatterType": "Item",
+                              "EventItemTitle": "Health Committee Notice 11/30/2026"}])
+        self.assertEqual(main.parse_legistar_items(notice, "cityofcleveland"), [])   # a meeting notice isn't a bill
+        cook = main.parse_legistar_events((RAW / "cook_events.json").read_text(), "cook")
+        self.assertEqual([(r["committee"], r["scheduled_iso"]) for r in cook],
+                         [("Zoning Board of Appeals", "2026-12-02T11:00:00"),
+                          ("Cook County Juvenile Temporary Detention Center Advisory Board", "2026-12-02T12:00:00")])
+
     def test_csv_export_is_a_feed(self):
         self.assertTrue(main.is_feed("https://www.ndlegis.gov/legend/committee/hearings/public-schedule/?export=csv"))
 
