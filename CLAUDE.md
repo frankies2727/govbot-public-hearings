@@ -420,9 +420,11 @@ servers), so its notices can't be read for full committee names — not worked a
 enrichment): every upcoming meeting with no subject whose own link is a document or page (never a feed, never federal)
 has it read once (`agenda_text`: PDFs through `pdf_text`/pdftotext, pages as visible text without scripts, menus,
 headers and footers), and `parse_agenda_subject` takes the topics after the agenda heading ("AGENDA", "Agenda:",
-"Scheduled Items"): numbered/Roman items first (lettered and bulleted sub-items only when there are fewer than two),
+"Scheduled Items"): the first item's style (number, Roman, letter, bullet) is the top level, so Arkansas's A. B. C.
+topics win over the 1. 2. 3. presenters under them (sub-items only when there are fewer than two top items),
 wrapped lines joined, dotted leaders and "[Exhibit …]" dropped, routine items (`AGENDA_ROUTINE`: call to order, roll
-call, minutes, adjournment, public comment …) left out, each topic ≤110 characters, at most 4 — plus Rhode Island's
+call, minutes, adjournment, public comment …) and lines that only name a presenter ("Jim Hudson, Secretary, …",
+`AGENDA_SPEAKER`) left out, each topic ≤110 characters, at most 4 — plus Rhode Island's
 "SCHEDULED FOR …" business and Colorado's "Hearing Item" labels. No agenda heading → nothing (a memo or a page's menus is
 never read as a subject). The row's subject becomes "On the agenda: …". Cached in `data/_agendas.json` (address →
 [subject, public-testimony flag], read date), re-read after `AGENDA_FRESH_DAYS` (3), at most `AGENDA_MAX_READS` (150) per
