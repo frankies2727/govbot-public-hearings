@@ -481,4 +481,9 @@ S.791, to …" (stopping at the next bill, "and the nominations" or a nominee's 
 on the bills below and the nominations of …") and Guam's "Resolution No. 238-38 (COR) – “Relative to …”" (subject
 "Presentation of Resolution No. 238-38"). DC and Michigan put each bill's own name/description on the bill (`title`),
 not the subject. The page already shows `govbot_title || title` beside each chip. A sentence that only mentions a bill
-("Hearing on SB 5 and broadband") is left alone. Tests `MorePlaces.test_each_bill_once_with_its_description`.
+("Hearing on SB 5 and broadband") is left alone. Tests `MorePlaces.test_each_bill_once_with_its_description`. **Each description
+said once (per request):** the page's `billList` puts bills with the same description in one row (New Jersey's
+matching A/S bills, Congress's "bills to improve … giant sequoias") and says an opening several share once, as a small
+heading over them (`.bill-group`: Michigan's "Financial institutions: credit unions", each bill keeping its own
+remainder); the data keeps every description whole. On Nov 29, 2026: 10 hearings with identical descriptions, 3 with a
+shared opening.

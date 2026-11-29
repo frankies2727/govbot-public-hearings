@@ -341,7 +341,9 @@
   .h-bills { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
   /* The bill number, and its description beside it (wrapping in its own column, never under the chip). */
   .bill-row { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: start; gap: 6px 12px; }
-  .bill-row > .bill-chip { grid-column: 1; }
+  .bill-row > .bill-chips { grid-column: 1; min-width: 6.4em; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+  .bill-group { display: flex; flex-direction: column; gap: 6px; padding-left: 10px; border-left: var(--z-line); }
+  .bill-group-h { font-size: 14px; font-weight: 500; color: var(--z-ink); }
   .bill-row > .bill-title, .bill-row > .bill-tags { grid-column: 2; }
   .bill-row > .bill-title { padding-top: 3px; line-height: 1.4; }
   .bill-chip { display: inline-flex; align-items: center; gap: 8px; padding: 2px 10px; border: var(--z-line); border-radius: 8px;
@@ -1466,27 +1468,7 @@
       main.append(eln("div", "h-loc h-subject", h.title));
     if (h.location) main.append(eln("div", "h-loc", h.location));
 
-    if (h.bills && h.bills.length) {
-      const list = eln("div", "h-bills");
-      h.bills.forEach((b) => {
-        const row = eln("div", "bill-row");
-        // A bill links its own official page; without one it's just its number (never a dead link).
-        const chip = eln(b.url ? "a" : "span", "bill-chip");
-        if (b.url) { chip.href = b.url; chip.target = "_blank"; chip.rel = "noopener"; }
-        chip.append(eln("span", "chip-id", b.id));
-        if (b.slips) chip.append(slipBar(b.slips));
-        row.append(chip);
-        const billTitle = b.govbot_title || b.title;   // b.title carries the federal docket title
-        if (billTitle) row.append(eln("span", "bill-title", billTitle));
-        if (b.govbot_tags && b.govbot_tags.length) {
-          const tags = eln("span", "bill-tags");
-          b.govbot_tags.forEach((t) => tags.append(eln("span", "bill-tag", t)));
-          row.append(tags);
-        }
-        list.append(row);
-      });
-      main.append(list);
-    }
+    if (h.bills && h.bills.length) main.append(billList(h.bills));
 
     // One link per hearing, to the hearing itself (its own page, or the rule on
     // Regulations.gov); the "Official: …" pill by the jurisdiction's name is where
@@ -1525,6 +1507,71 @@
   }
 
   // Every link is the hearing's own (scraper/main.py never links a calendar); say what it opens.
+  // A hearing's bills, each description said once: bills with the same description share one
+  // row (New Jersey's matching Assembly and Senate bills), and an opening several share
+  // ("Financial institutions: credit unions; …") is said once above them, each bill keeping
+  // only what's its own. The data keeps every description whole.
+  function billList(bills) {
+    const desc = (b) => (b.govbot_title || b.title || "").trim();
+    const rows = [];
+    const byText = new Map();
+    bills.forEach((b) => {
+      const d = desc(b);
+      if (d && byText.has(d)) { byText.get(d).bills.push(b); return; }
+      const r = { bills: [b], text: d };
+      rows.push(r);
+      if (d) byText.set(d, r);
+    });
+    // Runs of rows whose descriptions open with the same "; "-separated part(s).
+    const parts = (t) => t.split(/;\s+/);
+    const shared = (a, b) => { const x = parts(a), y = parts(b); let n = 0;
+      while (n < x.length - 1 && n < y.length - 1 && x[n] === y[n]) n++; return n; };
+    const list = eln("div", "h-bills");
+    for (let i = 0; i < rows.length;) {
+      let j = i + 1, n = 0;
+      if (rows[i].text) {
+        while (j < rows.length && rows[j].text) {
+          const k = shared(rows[i].text, rows[j].text);
+          if (!k || (n && k < n)) break;
+          n = n ? Math.min(n, k) : k; j++;
+        }
+      }
+      if (j - i > 1 && n) {
+        const group = eln("div", "bill-group");
+        group.append(eln("div", "bill-group-h", parts(rows[i].text).slice(0, n).join("; ")));
+        rows.slice(i, j).forEach((r) => group.append(billRow(r.bills, parts(r.text).slice(n).join("; "))));
+        list.append(group);
+      } else {
+        list.append(billRow(rows[i].bills, rows[i].text));
+        j = i + 1;
+      }
+      i = j;
+    }
+    return list;
+  }
+
+  function billRow(bills, text) {
+    const row = eln("div", "bill-row");
+    const chips = eln("div", "bill-chips");
+    bills.forEach((b) => {
+      // A bill links its own official page; without one it's just its number (never a dead link).
+      const chip = eln(b.url ? "a" : "span", "bill-chip");
+      if (b.url) { chip.href = b.url; chip.target = "_blank"; chip.rel = "noopener"; }
+      chip.append(eln("span", "chip-id", b.id));
+      if (b.slips) chip.append(slipBar(b.slips));
+      chips.append(chip);
+    });
+    row.append(chips);
+    if (text) row.append(eln("span", "bill-title", text));
+    const tags = [...new Set(bills.flatMap((b) => b.govbot_tags || []))];
+    if (tags.length) {
+      const t = eln("span", "bill-tags");
+      tags.forEach((x) => t.append(eln("span", "bill-tag", x)));
+      row.append(t);
+    }
+    return row;
+  }
+
   function linkLabel(h, href) {
     if (h.jurisdiction === "us") return "Read the rule ↗";
     if (/isvp|stream|live-proceedings|\/audio\//i.test(href)) return "Watch the hearing ↗";
