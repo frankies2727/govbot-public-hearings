@@ -611,7 +611,8 @@ class MorePlaces(unittest.TestCase):
         rows = main.parse_dc_hearings((RAW / "dc_hearings.json").read_text())
         self.assertEqual(len(rows), 15)
         health = next(r for r in rows if r["id"] == "dc-3466")
-        self.assertTrue(health["title"].startswith("Hearing: Personal Medical Record Fee Exemption Amendment Act of 2025"))
+        self.assertEqual(health["title"], "")                   # the bills carry their own names
+        self.assertEqual(health["bills"][0]["title"], "Personal Medical Record Fee Exemption Amendment Act of 2025")
         self.assertEqual(health["details_url"], "https://lims.dccouncil.gov/Hearings/hearings/3466")
         self.assertEqual(health["witness_slip_url"], "https://lims.dccouncil.gov/Hearings/register-to-testify/3466")
         cow = next(r for r in rows if r["id"] == "dc-3491")          # a business meeting: no testimony
@@ -628,8 +629,9 @@ class MorePlaces(unittest.TestCase):
                          ("Finance", "2026-12-01T10:30:00", "Room 521, House Office Building"))
         self.assertEqual([b["id"] for b in r["bills"]], ["HB6207", "SB1026", "SB1027", "SB1029", "SB1030"])
         self.assertEqual(r["bills"][0]["url"], "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6207")
-        self.assertTrue(r["title"].startswith("HB 6207: Businesses: charitable organizations"))
-        self.assertNotIn("any other business", r["title"])
+        self.assertEqual(r["title"], "")                        # each bill's description sits beside it
+        self.assertTrue(r["bills"][0]["title"].startswith("Businesses: charitable organizations; rebuttable"))
+        self.assertTrue(r["bills"][-1]["title"].endswith("notices to credit union members of certain mergers; modify requirements for"))
 
     def test_northern_marianas(self):
         self.assertEqual(main.parse_mp_upcoming((RAW / "mp_home.html").read_text()), ["9486"])
@@ -647,6 +649,64 @@ class MorePlaces(unittest.TestCase):
                          ("Blue Ribbon Commission on Public Education", "2026-12-14T10:00:00",
                           "Friday Institute for Educational Innovation"))
         self.assertEqual(rows[0]["details_url"], "https://www.ncleg.gov/LegislativeCalendarEvent/134383")
+
+    def test_each_bill_once_with_its_description(self):
+        h = main.tidy_bills({"title": "Senate amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026; "
+                                      "H.R. 11142 – Stop Insider Trading Act; Oversight of the FBI",
+                             "bills": [{"id": "HR2347"}, {"id": "HR11142"}, {"id": "HR11142", "url": "u"}]})
+        self.assertEqual(h["title"], "Oversight of the FBI")
+        self.assertEqual([(b["id"], b["title"]) for b in h["bills"]],
+                         [("HR2347", "Bipartisan American Affordability and Jobs Act of 2026 (Senate amendment)"),
+                          ("HR11142", "Stop Insider Trading Act")])
+        self.assertEqual(h["bills"][1]["url"], "u")                  # the repeat's link is kept
+        s = main.tidy_bills({"title": "Open Business Meeting: Business meeting to consider S.5289, to protect the right to the "
+                                      "free exercise of religion, Gregory Todd Butler, of Mississippi, to be United States "
+                                      "Circuit Judge for the Fifth Circuit, and S.4103, and H.R.2709, bills to improve the "
+                                      "health and resiliency of giant sequoias.",
+                             "bills": [{"id": "S5289"}, {"id": "S4103"}, {"id": "HR2709"}]})
+        self.assertEqual(s["bills"][0]["title"], "To protect the right to the free exercise of religion")
+        self.assertEqual(s["bills"][2]["title"], "Bills to improve the health and resiliency of giant sequoias")
+        self.assertNotIn("S.5289", s["title"])
+        self.assertIn("Gregory Todd Butler", s["title"])
+        g = main.tidy_bills({"title": "Please join me in presenting Resolution No. 238-38 (COR ) – “Relative to recognizing "
+                                      "Lucia Eustaquio Garcia McDonald on the celebration of one hundred (100) years.” "
+                                      "Please be advised …", "bills": [{"id": "R23838"}]})
+        self.assertEqual(g["title"], "Presentation of Resolution No. 238-38")
+        self.assertTrue(g["bills"][0]["title"].startswith("Relative to recognizing Lucia"))
+        self.assertEqual(main.tidy_bills({"title": "Hearing on SB 5 and broadband", "bills": [{"id": "SB5"}]})["title"],
+                         "Hearing on SB 5 and broadband")         # a sentence that only mentions a bill stays
+
+    def test_ohio(self):
+        mt = json.dumps(json.loads((RAW / "oh_meetings_house.json").read_text())
+                        + json.loads((RAW / "oh_meetings_senate.json").read_text()))
+        rows = main.parse_oh_meetings(mt, (RAW / "oh_committees.json").read_text(),
+                                      {"hb1018": "Designate Dolly Parton Imagination Library Reading Day"}, "2026-11-28")
+        self.assertEqual(len(rows), 40)
+        art = rows[0]
+        self.assertEqual((art["committee"], art["scheduled_iso"], art["location"]),
+                         ("Arts, Athletics, and Tourism", "2026-12-01T16:15:00", "Room 017, Ohio Statehouse, Columbus"))
+        self.assertEqual(art["details_url"], "https://www.ohiohouse.gov/committees/arts-athletics-and-tourism/meetings/"
+                                             "cmte_h_arts_athletics_tourism_1_2026-12-01-0415_1552")
+        self.assertEqual(art["bills"][0], {"id": "HB1018", "slips": None, "title": "Designate Dolly Parton Imagination Library Reading Day",
+                                           "url": "https://www.ohiohouse.gov/legislation/136/hb1018"})
+        ag = next(r for r in rows if r["committee"] == "Agriculture and Natural Resources")
+        self.assertEqual([b["id"] for b in ag["bills"]][:3], ["HCR40", "HB603", "HB733"])   # "Am." / "Sub." dropped
+        self.assertTrue(ag["title"].startswith("Confirmation hearings for "))         # appointees, not bills
+        self.assertTrue(all(r["details_url"].startswith(("https://www.ohiohouse.gov/committees/",
+                                                         "https://www.ohiosenate.gov/committees/")) for r in rows))
+        self.assertEqual(main.parse_oh_bill_titles('[{"number":"hb1","short_title":"Enact Ohio Property Protection Act"}]'),
+                         {"hb1": "Enact Ohio Property Protection Act"})
+
+    def test_puerto_rico_senate(self):
+        self.assertEqual(main.parse_pr_upcoming((RAW / "pr_senado_home.html").read_text()), ["733", "718", "734"])
+        r = main.parse_pr_event((RAW / "pr_senado_733.html").read_text(), "733")
+        self.assertEqual((r["scheduled_iso"], r["title"], r["timezone"]),
+                         ("2026-11-30T10:30:00", "Public hearing (Vista Pública)", "America/Puerto_Rico"))
+        self.assertEqual(r["location"], "Salón Leopoldo Figueroa Carreras, El Capitolio, San Juan")
+        self.assertEqual(r["bills"][0]["id"], "RS429")
+        self.assertTrue(r["bills"][0]["title"].startswith("Para ordenar a la Comisión de Relaciones Federales"))
+        self.assertLessEqual(len(r["bills"][0]["title"]), 221)
+        self.assertEqual(r["details_url"], "https://senado.pr.gov/calendariolegislativo?id=733")
 
     def test_csv_export_is_a_feed(self):
         self.assertTrue(main.is_feed("https://www.ndlegis.gov/legend/committee/hearings/public-schedule/?export=csv"))

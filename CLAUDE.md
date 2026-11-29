@@ -447,14 +447,38 @@ descriptions); plain HTML — house.mi.gov answers 403, this site doesn't. `pars
 `fetch_mp`: cnmileg.net's "Upcoming Events" and each event page (time, place, its Notice & Agenda PDF = `details_url`, so
 the agenda reader fills the subject); floor sessions skipped; Open States' mp scraper (cloudscraper) stays off.
 `parse_nc_calendar` / `fetch_nc`: ncleg.gov's Legislative Calendar; committee/commission meetings link their own
-`/LegislativeCalendarEvent/<id>`; floor sessions skipped. ids `dc-`, `mi-`, `mp-`, `nc-cal-`; all four are in `OS_SKIP`
+`/LegislativeCalendarEvent/<id>`; floor sessions skipped. ids `dc-`, `mi-`, `mp-`, `nc-cal-` (and `oh-`, `pr-senado-`, below); all are in `OS_SKIP`
 (nc left `OS_STATES`). Fixtures `raw/dc_hearings.json`, `mi_meetings.html`, `mi_meeting_6211.html`, `mp_home.html`,
 `mp_event_9486.html`, `nc_calendar.html`; tests `MorePlaces`. A CSV/JSON/XML export link (`?export=csv`, `.csv`) counts
 as a feed (North Dakota's saved meetings linked one).
 Still empty, checked Nov 29, 2026: out of session with nothing posted — tx ("No meetings have been scheduled"), de, mo, ks,
 md, nv, id, nd (no December events yet), ca (Senate feed `api/dailyfile/fullcalendar-events` has only deadlines until
-session); blocked — fl (House "Request Rejected" WAF, Senate times out, also from GitHub), vi (Cloudflare "verify you are
-human" challenge, also in a real browser), hi (Cloudflare block); down — nm (www.nmlegis.gov doesn't resolve, from here or
-GitHub), wv (times out from GitHub); not yet found — oh (its committee schedule pages error; the old
-search-prod.lis.state.oh.us schedule API is gone), in (iga.in.gov stays blank in a real browser), pr (SUTRA loads but has
-no hearing calendar; the House site answers 502).
+session), in (its site's own keyless service `iga.in.gov/api/getUpcomingMeetingsWithDetails?session_lpid=session_2027&
+interim_session_lpid=session_2026&filtered_date=<day>` answers with no meetings; session names from `/api/getSessionYears`;
+build a reader once it lists one); blocked — fl (House "Request Rejected" WAF, Senate times out, also from GitHub), vi
+(Cloudflare "verify you are human" challenge, also in a real browser), hi (Cloudflare block); down — nm (www.nmlegis.gov
+doesn't resolve, from here or GitHub), wv (times out from GitHub).
+
+**Ohio and the Puerto Rico Senate (Nov 29, 2026, second look).** `parse_oh_meetings` / `parse_oh_bill_titles` / `fetch_oh`:
+the Ohio House and Senate sites are built on the Legislature's keyless service (`OH_API`, search-prod.lis.state.oh.us/
+api/v2/general_assembly_136/): `committees/meetings/<house|senate>/<today>` = pending meetings (date, 24-hour time, room,
+canceled, `agenda_summary` of bills "Am. Sub. H. B. No. 603" → HB603 and appointees "Name - Board" → "Confirmation
+hearings for N appointees"), `committees/` for names, `legislation/` (one ~6 MB list) for each bill's short title. Each
+meeting links its chamber site's page `/committees/<slug of name>/meetings/<meeting_id>` (all 40 checked); bills link
+`/legislation/136/<id>`. (The service's notice PDFs sit under /api/, so they'd count as feeds; the meeting page is the link.)
+`parse_pr_upcoming` / `parse_pr_event` / `fetch_pr`: senado.pr.gov's home page "Calendario Legislativo" lists upcoming
+events (only upcoming ones); each `calendariolegislativo?id=N` page gives Categoría, Comisión, Lugar, Descripción. Spanish
+as published; the kind gets an English label first ("Public hearing (Vista Pública)"). Measures use Puerto Rico's own
+abbreviations (P. del S. 1525 → PS1525, R. del S. 429 → RS429, R. C. de la C. 428 → RCC428), no link (SUTRA's pages use
+internal ids), description = the quoted text, cut at 220 characters. The PR House site answers 502. Fixtures
+`raw/oh_meetings_house.json`, `oh_meetings_senate.json`, `oh_committees.json`, `pr_senado_home.html`, `pr_senado_733.html`.
+
+**Each bill once, its description beside its number (Nov 29, 2026, per request).** `tidy_bills` runs on every hearing
+before archiving: repeated bill ids merge (first kept, missing title/link filled in), a subject piece "<bill number> –
+<description>" (or "HB 6207: …") moves onto that bill and out of the subject (`_BILL_LEAD`; a lowercase piece after it
+continues that bill's description), and `_bills_from_prose` does the same for Congress's "S.462, to provide for …,
+S.791, to …" (stopping at the next bill, "and the nominations" or a nominee's name; the subject keeps "Business meeting
+on the bills below and the nominations of …") and Guam's "Resolution No. 238-38 (COR) – “Relative to …”" (subject
+"Presentation of Resolution No. 238-38"). DC and Michigan put each bill's own name/description on the bill (`title`),
+not the subject. The page already shows `govbot_title || title` beside each chip. A sentence that only mentions a bill
+("Hearing on SB 5 and broadband") is left alone. Tests `MorePlaces.test_each_bill_once_with_its_description`.

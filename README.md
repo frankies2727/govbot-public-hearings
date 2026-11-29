@@ -40,6 +40,8 @@ Free, open source, nonpartisan. Built on [Govbot](https://chihacknight.github.io
 | 🌊 | **Michigan** | The Legislature's own [Committee Meetings](https://www.legislature.mi.gov/Committees/Meetings) list | Testify in person or write to the committee clerk |
 | 🌴 | **Northern Mariana Islands** | The Commonwealth Legislature's own [upcoming events](https://www.cnmileg.net/) | Each meeting's notice and agenda |
 | 🌲 | **North Carolina** | The General Assembly's own [Legislative Calendar](https://www.ncleg.gov/LegislativeCalendar) | Each meeting's own page |
+| 🌰 | **Ohio** | The Legislature's own [data service](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/) behind ohiohouse.gov and ohiosenate.gov | Each meeting's page; the witness form on the committee notice |
+| 🌺 | **Puerto Rico** (Senate) | The Senate's own [legislative calendar](https://senado.pr.gov/) | Written testimony (a ponencia) to the committee |
 | 🏛️ | **U.S. Congress** (House + Senate committees) | The Senate's own [schedule file](https://www.senate.gov/general/committee_schedules/hearings.xml) and the House Clerk's [committee repository](https://docs.house.gov/Committee/Calendar/ByWeek.aspx) (each meeting's published XML) | Contact your representative and senators; some committees take written statements for the record |
 | 🗺️ | **Every other state, DC, Guam & the U.S. Virgin Islands** | Each legislature's own website, read by [Open States](https://github.com/openstates/openstates-scrapers)' open-source meeting scrapers, which we run ourselves twice a day | The state's own way to take part (on the map) |
 

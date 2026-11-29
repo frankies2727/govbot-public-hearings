@@ -1281,6 +1281,96 @@ def fetch_ny_hearings():
     return parse_ny_public_hearings(fetch_text(NY_HEARINGS) or "")
 
 
+_BILL_LEAD = re.compile(r"^(?:((?:senate|house) amendments? to)\s+)?((?:[A-Z]\.?\s?){1,6}\d+)\s*(?:\([^)]*\)\s*)?[:–—-]\s*(.+)$", re.I)
+
+
+def _bill_key(text):
+    return re.sub(r"[^A-Z0-9]", "", (text or "").upper())
+
+
+_PROSE_REF = r"(?:S|H\.\s?R|H\.\s?J\.\s?Res|S\.\s?J\.\s?Res|H\.\s?Res|S\.\s?Res|H\.\s?Con\.\s?Res|S\.\s?Con\.\s?Res)\.\s?\d+"
+
+
+def _bills_from_prose(h, merged):
+    """Descriptions written into a sentence: Congress's "S.462, to provide for …, S.791, to …"
+    and Guam's "Resolution No. 238-38 (COR) – “Relative to …”". Each goes beside its bill and
+    comes out of the subject. Pure."""
+    title = h.get("title") or ""
+    # Guam: one resolution presented, its words quoted or after "relative to".
+    g = re.search(r"Resolution No\.\s*(\d+)-(\d+)\s*(?:\([^)]*\))?\s*(?:(?:[–—-]|,)\s*[“\"]\s*([^”\"]+?),?\s*[”\"]|,\s*(relative to [^.]+?)(?:\.\s|\.?$))", title)
+    if g:
+        b = merged.get(_bill_key(f"R{g.group(1)}{g.group(2)}"))
+        if b is not None:
+            if not b.get("title"):
+                b["title"] = (g.group(3) or g.group(4)).strip().rstrip(".;")
+                b["title"] = b["title"][:1].upper() + b["title"][1:]
+            h["title"] = f"Presentation of Resolution No. {g.group(1)}-{g.group(2)}"
+        return
+    # Congress: "<ref>, to …" (or "<ref>, and <ref>, bills to …") up to the next bill or the nominations.
+    refs = list(re.finditer(rf"({_PROSE_REF})((?:,\s*and\s+{_PROSE_REF})?),\s+((?:bills\s+)?to\s.+?)(?=,\s+(?:and\s+)?{_PROSE_REF},|,\s+and\s+the\s+nominations?\b|,\s+[A-Z][a-z]+(?:\s(?:[A-Z]\.|[A-Z][a-z]+)){{1,3}},\s|\.?$)", title))
+    hit = False
+    for m in refs:
+        desc = m.group(3).strip().rstrip(".")
+        for ref in [m.group(1)] + re.findall(_PROSE_REF, m.group(2) or ""):
+            b = merged.get(_bill_key(ref))
+            if b is not None:
+                hit = True
+                if not b.get("title"):
+                    b["title"] = desc[:1].upper() + desc[1:]
+    if hit:
+        rest = re.sub(r"\s{2,}", " ", "".join(
+            title[a:b] for a, b in zip([0] + [m.end() for m in refs], [m.start() for m in refs] + [len(title)])))
+        rest = re.sub(r"(consider)\s*(?:,\s*)+", r"\1 ", rest)
+        rest = re.sub(r"(consider)\s*(?:and\s+)?(?=the nomination|$)", r"\1 ", rest)
+        rest = re.sub(r"(?:,\s*)+(,|\.|$)", r"\1", rest).strip(" ,.")
+        rest = re.sub(r"to consider\s*$", "on the bills below", rest)
+        rest = re.sub(r"to consider\s+(?=[A-Z])", "on the bills below and ", rest)
+        rest = re.sub(r"to consider\s+the nomination", "on the bills below and the nomination", rest)
+        h["title"] = rest
+
+
+def tidy_bills(h):
+    """Each bill once, with its description beside its number, not repeated in the subject.
+
+    Merges repeated bill ids (keeping the first, filling in a missing title or link), then
+    moves any "<bill number> – <description>" piece of the subject onto that bill."""
+    merged = {}
+    for b in h.get("bills") or []:
+        k = _bill_key(b.get("id"))
+        if k in merged:
+            for f in ("title", "url", "govbot_title", "govbot_tags", "slips"):
+                if not merged[k].get(f) and b.get(f):
+                    merged[k][f] = b[f]
+        else:
+            merged[k] = b
+    h["bills"] = list(merged.values())
+    if (h.get("title") or "") and merged:
+        _bills_from_prose(h, merged)
+    title = h.get("title") or ""
+    if not (title and merged):
+        return h
+    prefix = re.match(r"^(On the agenda:|[A-Z][a-z]+(?: [A-Z][a-z]+)?:)\s*", title)
+    head, body = (prefix.group(0), title[prefix.end():]) if prefix and not _BILL_LEAD.match(title) else ("", title)
+    keep, last = [], None
+    for part in [p.strip() for p in re.split(r";\s+", body) if p.strip()]:
+        m = _BILL_LEAD.match(part)
+        b = merged.get(_bill_key(m.group(2))) if m else None
+        if b:
+            desc = m.group(3).strip()
+            if m.group(1):
+                desc += f" ({m.group(1).split()[0].capitalize()} amendment)"
+            b["title"] = desc if not b.get("title") else b["title"]
+            last = b if b["title"] == desc else None
+        elif last is not None and part[:1].islower():   # "…; rebuttable presumption …" continues that bill
+            last["title"] += "; " + part
+        else:
+            keep.append(part)
+            last = None
+    rest = "; ".join(keep)
+    h["title"] = (head + rest).strip() if rest else ("" if head.strip() == "On the agenda:" or not head else head.rstrip(": "))
+    return h
+
+
 def _us_datetime(date_text, time_text=""):
     """"12/01/2026" + "10:30 AM" (or "9:00 a.m.") -> "2026-12-01T10:30:00"; no time -> midnight."""
     d = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", date_text or "")
@@ -1322,14 +1412,14 @@ def parse_dc_hearings(json_text):
         topics, bills = [], []
         for t in h.get("topics") or []:
             topic, num = _plain(t.get("topic") or ""), (t.get("legislationNumber") or "").strip()
-            if num:
-                bills.append({"id": num.replace("-", ""), "slips": None,
+            if num:                                   # a bill: its name goes beside its number, not in the subject
+                bills.append({"id": num.replace("-", ""), "slips": None, **({"title": topic} if topic else {}),
                               "url": "https://lims.dccouncil.gov/Legislation/" + num})
-            if topic and not re.fullmatch(r"(additional )?meeting|legislative meeting( breakfast)?", topic, re.I):
+            elif topic and not re.fullmatch(r"(additional )?meeting|legislative meeting( breakfast)?", topic, re.I):
                 topics.append(topic)
         subject = "; ".join(topics[:4]) + (" …" if len(topics) > 4 else "")
-        if kind.lower() != "meeting" and subject:
-            subject = f"{kind}: {subject}"
+        if kind.lower() not in ("meeting", "hearing"):   # say it's a roundtable / oversight hearing
+            subject = f"{kind}: {subject}" if subject else kind
         place = ", ".join(x for x in ((h.get("location") or "").replace("Other", "").strip(),
                                       (h.get("locationAddress") or h.get("address") or "").strip()) if x)
         out.append({
@@ -1396,10 +1486,10 @@ def parse_mi_meeting(html_text, mid, chamber):
         if b:
             code = {"Bill": "B", "Joint Resolution": "JR", "Resolution": "R", "Concurrent Resolution": "CR"}[b.group(2)]
             bid = b.group(1)[0] + code + b.group(4)
-            bills.append({"id": bid, "slips": None, "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName="
+            text = re.sub(r"^[A-Z]+ \d+\s*(\([^)]*\))?\s*", "", text).rstrip(" .")
+            bills.append({"id": bid, "slips": None, **({"title": text} if text else {}),   # its description, beside its number
+                          "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName="
                           + f"{b.group(3).split('-')[0]}-{b.group(1)[0]}{code}-{int(b.group(4)):04d}"})
-            text = re.sub(r"^[A-Z]+ \d+\s*(\([^)]*\))?\s*", "", text)
-            topics.append(f"{b.group(5).strip()}: {text}" if text else b.group(5).strip())
         elif text and not re.match(r"and any other business|^time notes?$", text, re.I):
             topics.append(text)
     topics = [t.rstrip(". ") for t in topics]
@@ -1523,6 +1613,171 @@ def parse_nc_calendar(html_text):
 
 def fetch_nc():
     return parse_nc_calendar(fetch_text(NC_CALENDAR) or "")
+
+
+# --------------------------------------------------------------------------- #
+# Ohio: the Legislature's own data service (search-prod.lis.state.oh.us, keyless)
+# --------------------------------------------------------------------------- #
+# The Ohio House and Senate sites are built on this service: "pending" committee meetings per
+# chamber (date, time, room, canceled flag and the agenda's bills and appointees), the
+# committee list, and every bill's short title. Each meeting has its own page on its chamber's
+# site (/committees/<committee>/meetings/<meeting id>).
+OH_API = "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/"
+OH_SITE = {"house": "https://www.ohiohouse.gov", "senate": "https://www.ohiosenate.gov"}
+_OH_BILL = re.compile(r"(?:(?:Am\.|Sub\.)\s*)*([HS])\.\s*(B|J\.\s*R|C\.\s*R|R)\.\s*No\.\s*(\d+)")
+
+
+def _oh_slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", (name or "").lower().replace("&", "and")).strip("-")
+
+
+def parse_oh_meetings(meetings_json, committees_json, bill_titles=None, today=""):
+    """Ohio's pending committee meetings -> hearing records. bill_titles: {"hb1018": short title}. Pure."""
+    try:
+        meetings = json.loads(meetings_json or "[]")
+        committees = {c["lpid"]: c for c in json.loads(committees_json or "[]")}
+    except (ValueError, KeyError, TypeError):
+        return []
+    titles, out = bill_titles or {}, []
+    for m in meetings if isinstance(meetings, list) else []:
+        date, tm, mid = m.get("meeting_date") or "", m.get("meeting_time") or "", m.get("meeting_id") or ""
+        if not (re.fullmatch(r"\d{4}-\d\d-\d\d", date) and mid) or date < today:
+            continue
+        c = committees.get(m.get("committee_lpid"), {})
+        chamber = (c.get("chamber") or ("House" if "_h_" in mid else "Senate")).lower()
+        name = c.get("name") or "Ohio General Assembly committee"
+        bills, people = [], []
+        for item in [x.strip() for x in re.split(r",\s*(?=(?:Am\.|Sub\.|[HS]\.\s*[BJCR]|[A-Z][a-zA-Z.'-]+\s))", m.get("agenda_summary") or "") if x.strip()]:
+            b = _OH_BILL.search(item)
+            if b:
+                bid = b.group(1) + re.sub(r"[^A-Z]", "", b.group(2)) + b.group(3)
+                num = bid.lower()
+                if bid not in [x["id"] for x in bills]:
+                    bills.append({"id": bid, "slips": None, **({"title": titles[num]} if titles.get(num) else {}),
+                                  "url": f"{OH_SITE['house' if bid[0] == 'H' else 'senate']}/legislation/136/{num}"})
+            elif " - " in item:                       # "William Alloway - Reclamation Commission": an appointee
+                people.append(item)
+        subject = (f"Confirmation hearings for {len(people)} appointee{'s' if len(people) > 1 else ''} to state boards"
+                   if people else "")
+        hh = re.match(r"(\d{1,2}):(\d\d)", tm)
+        iso = f"{date}T{int(hh.group(1)):02d}:{hh.group(2)}:00" if hh else f"{date}T00:00:00"
+        out.append({
+            "id": f"oh-{mid}", "jurisdiction": "oh", "chamber": chamber if chamber in ("house", "senate") else "joint",
+            "committee": name, "title": subject,
+            "scheduled_iso": iso, "scheduled_display": iso, "timezone": "America/New_York",
+            "location": ", ".join(x for x in ((m.get("location") or "").strip(), "Ohio Statehouse, Columbus") if x)
+                        + (" · after session" if m.get("after_session") else ""),
+            "status": "canceled" if m.get("canceled") else "scheduled",
+            "bills": bills,
+            "details_url": f"{OH_SITE.get(chamber, OH_SITE['house'])}/committees/{_oh_slug(name)}/meetings/{mid}",
+            "witness_slip_url": None, "source": "legislature.ohio.gov",
+        })
+    return out
+
+
+def parse_oh_bill_titles(json_text):
+    """Ohio's bill list -> {"hb1018": short title}. Pure."""
+    try:
+        rows = json.loads(json_text or "[]")
+    except ValueError:
+        return {}
+    out = {}
+    for r in rows if isinstance(rows, list) else []:
+        num, t = (r.get("number") or "").lower(), (r.get("short_title") or "").strip()
+        if num and t and num not in out:
+            out[num] = t
+    return out
+
+
+def fetch_oh(now):
+    day = now.strftime("%Y-%m-%d")
+    comm = fetch_text(OH_API + "committees/") or "[]"
+    meetings = []
+    for ch in ("house", "senate"):
+        try:
+            meetings += json.loads(fetch_text(f"{OH_API}committees/meetings/{ch}/{day}") or "[]")
+        except ValueError:
+            pass
+    if not meetings:
+        return []
+    titles = parse_oh_bill_titles(fetch_text(OH_API + "legislation/", timeout=120) or "[]")
+    return parse_oh_meetings(json.dumps(meetings), comm, titles, day)
+
+
+# --------------------------------------------------------------------------- #
+# Puerto Rico Senate: its own legislative calendar (senado.pr.gov)
+# --------------------------------------------------------------------------- #
+# The Senate's home page lists its upcoming public hearings ("Vista Pública") and other
+# committee activities; each opens its own page with the committee, room and a description
+# of the measure. Published in Spanish; shown as published. Measure numbers use Puerto
+# Rico's own abbreviations (P. del S. 1525 -> PS1525, R. del S. 429 -> RS429, R. C. de la C. -> RCC).
+PR_SENADO = "https://senado.pr.gov/"
+PR_EVENT = "https://senado.pr.gov/calendariolegislativo?id={}"
+_PR_MONTHS = {m: i + 1 for i, m in enumerate(["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
+                                              "agosto", "septiembre", "octubre", "noviembre", "diciembre"])}
+_PR_MEASURE = re.compile(r"(Proyecto|Resolución Conjunta|Resolución Concurrente|Resolución)\s+(?:de la|del)\s+(Senado|Cámara)\s+(\d+)")
+
+
+def _pr_bill_id(kind, body, num):
+    k = {"Proyecto": "P", "Resolución": "R", "Resolución Conjunta": "RC", "Resolución Concurrente": "RConc"}[kind]
+    return f"{k}{'S' if body == 'Senado' else 'C'}{num}"
+
+
+def parse_pr_upcoming(html_text):
+    """The Senate home page's Calendario Legislativo -> [event id]. Pure."""
+    box = re.search(r'class="module calendario_legislativo "(.*?)</div></div></div>', html_text or "", re.S)
+    return list(dict.fromkeys(re.findall(r"calendariolegislativo\?id=(\d+)", box.group(1) if box else html_text or "")))
+
+
+def parse_pr_event(html_text, eid):
+    """One Senate calendar event page -> a hearing record (None for floor sessions). Pure."""
+    t = html_text or ""
+    field = lambda name: _plain((re.search(rf'<div class="c-tit">{name}</div>\s*<div class="c-body">(.*?)</div>', t, re.S) or [None, ""])[1])
+    fecha = re.search(r'<div class="fecha">\s*\w+,\s*(\d{1,2}) de (\w+) de (\d{4})', t)
+    hora = _plain((re.search(r'<div class="hora">(.*?)</div>', t, re.S) or [None, ""])[1])
+    name = re.search(r'<div class="sesionName">(.*?)</div>', t, re.S)
+    if not (fecha and name):
+        return None
+    kind, committee = field("Categoría"), field("Comisión")
+    if not committee and not re.search(r"vista|inspecci|reuni|audiencia", kind, re.I):
+        return None                                   # floor sessions aren't hearings
+    mon = _PR_MONTHS.get(fecha.group(2).lower())
+    if not mon:
+        return None
+    hm = re.match(r"(\d{1,2}):(\d\d)\s*([AP])M", hora, re.I)
+    hh = (int(hm.group(1)) % 12 + (12 if hm.group(3).upper() == "P" else 0)) if hm else 0
+    iso = f"{fecha.group(3)}-{mon:02d}-{int(fecha.group(1)):02d}T{hh:02d}:{hm.group(2) if hm else '00'}:00"
+    desc = field("Descripción")
+    bills = []
+    for mm in _PR_MEASURE.finditer(desc + " " + _plain(name.group(1))):
+        bid = _pr_bill_id(*mm.groups())
+        if bid not in [b["id"] for b in bills]:
+            q = re.search(rf"{re.escape(mm.group(0))}\s*,?\s*[“\"]\s*(.+?)\s*[”\"]", desc)
+            d = q.group(1).rstrip(".") if q else ""
+            d = d[:219].rsplit(" ", 1)[0].rstrip(",;") + "…" if len(d) > 220 else d
+            bills.append({"id": bid, "slips": None, "url": None, **({"title": d} if d else {})})
+    english = {"vista pública": "Public hearing", "inspección ocular": "Site inspection", "reunión ejecutiva": "Executive meeting"}
+    subject = f"{english[kind.lower()]} ({kind})" if kind.lower() in english else kind
+    if desc and not bills:
+        subject = f"{subject}: {desc}" if subject else desc
+    return {
+        "id": f"pr-senado-{eid}", "jurisdiction": "pr", "chamber": "senate",
+        "committee": committee or "Senado de Puerto Rico", "title": subject,
+        "scheduled_iso": iso, "scheduled_display": iso, "timezone": "America/Puerto_Rico",
+        "location": ", ".join(x for x in (field("Lugar"), "El Capitolio, San Juan") if x),
+        "status": "canceled" if re.search(r"cancela|pospuest", desc + kind, re.I) else "scheduled",
+        "bills": bills, "details_url": PR_EVENT.format(eid), "witness_slip_url": None, "source": "senado.pr.gov",
+    }
+
+
+def fetch_pr():
+    out = []
+    for eid in parse_pr_upcoming(fetch_text(PR_SENADO) or "")[:40]:
+        rec = parse_pr_event(fetch_text(PR_EVENT.format(eid)) or "", eid)
+        if rec:
+            out.append(rec)
+        time.sleep(1)
+    return out
 
 
 # --------------------------------------------------------------------------- #
@@ -2337,7 +2592,7 @@ def participation_jurisdictions(path):
 ARCHIVE_SKIP = {"us"}
 # Places our own scrapers cover in full, so Open States' meetings for them are ignored. (Iowa is
 # not here: our scraper reads only its public hearings, Open States its committee meetings.)
-OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "mp", "nc", "chi", "us", "usa"}       # federal comment periods are archived by the Federal Register
+OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "mp", "nc", "oh", "pr", "chi", "us", "usa"}       # federal comment periods are archived by the Federal Register
 
 
 def _archive_record(h):
@@ -3261,7 +3516,7 @@ def write_place_pages(doc, participation_path, out_dir, sitemap_path, downloads_
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--jurisdictions", default="il,wa,ma,ak,or,ct,dc,mi,mp,nc,chi,ia,ny,usa,us",
+    ap.add_argument("--jurisdictions", default="il,wa,ma,ak,or,ct,dc,mi,mp,nc,oh,pr,chi,ia,ny,usa,us",
                     help="Comma-separated codes to scrape live (default: il,wa,ma,ak,chi,us; "
                          "'us' = federal comment periods from Regulations.gov)")
     ap.add_argument("--from-fixtures", default=None,
@@ -3343,13 +3598,17 @@ def main():
             hearings.extend(fetch_mp())
         if "nc" in codes:                    # North Carolina's Legislative Calendar
             hearings.extend(fetch_nc())
+        if "oh" in codes:                    # Ohio's committee meetings (the Legislature's own data service)
+            hearings.extend(fetch_oh(now))
+        if "pr" in codes:                    # Puerto Rico Senate's legislative calendar
+            hearings.extend(fetch_pr())
         if "usa" in codes:                   # Congress's committee hearings
             hearings.extend(fetch_usa(now))
         if "us" in codes:                    # federal rules open for comment
             hearings.extend(fetch_us(now.date()))
         source = ("ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + "
                   "chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + "
-                  "legislature.mi.gov + cnmileg.net + ncleg.gov + senate.gov + docs.house.gov + "
+                  "legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + senate.gov + docs.house.gov + "
                   "federalregister.gov (govbot scrape-hearings)")
         if args.os_events:
             # Places we scrape ourselves keep our own scraper; Open States fills the rest.
@@ -3401,6 +3660,9 @@ def main():
     if not args.from_fixtures:
         n = add_agenda_subjects(hearings, args.data_dir, now)
         print(f"agendas: {n} meetings got their topics from their own agenda", file=sys.stderr)
+
+    for h in hearings:                       # each bill once, its description beside it (not in the subject)
+        tidy_bills(h)
 
     if args.data_dir and not args.from_fixtures:
         # Our own scrapers can't tell "none posted" from "site down", so their places
