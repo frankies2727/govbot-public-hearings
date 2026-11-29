@@ -107,7 +107,10 @@ yellow marker swipe; **every moving piece is its own small HTML box holding a st
 moves (transform/opacity, so the compositor animates it with zero repaint — animating `<g>`s inside one
 SVG repainted the whole hero card every frame); the lettering "writes" by sliding a clip window over it
 (`.fw-reveal`, two opposite transforms); paused
-off screen (IntersectionObserver), a still composed frame under reduced motion — and a green pencil-shaded **"See our data on GitHub ↗"** pill (`.hh-gh`, the octocat inline, → this repo) under the tagline, and the live stats as **big
+off screen (IntersectionObserver), a still composed frame under reduced motion, and a **"Pause animation" / "Play
+animation" button** under it (`#fw-pause` in `.fw-box`, hidden under reduced motion; `.hh-art.is-paused` pauses the
+fireworks and the hearing-room drawing; remembered in `localStorage` `ph-motion-paused`, and a visit that starts
+paused shows the finished drawing, WCAG 2.2.2) — and a green pencil-shaded **"See our data on GitHub ↗"** pill (`.hh-gh`, the octocat inline, → this repo) under the tagline, and the live stats as **big
 light numerals with caps labels**: "N upcoming hearings and open to public comment" — upcoming and
 comment-open — and "N jurisdictions"); then **01 Pick a place**, the map (see "Map-first layout" below). The federal kinds' sections take the colours in turn too (`fedN`). Status chips are small
 all-caps ink-outlined pills; colour only where it means something: "Comment due" yellow, "Public

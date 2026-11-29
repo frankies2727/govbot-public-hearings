@@ -565,9 +565,16 @@
   .hh-art { flex: 0 1 620px; min-width: 0; display: flex; align-items: center; gap: 12px; margin: -6px -6px -6px 0; }
   .hr-art { position: relative; flex: 1 1 340px; min-width: 0; aspect-ratio: 3 / 2; margin: 0; overflow: hidden;
     border: var(--z-line); border-radius: var(--z-radius); background: #FBFAF5; box-shadow: 3px 4px 0 var(--z-press); }
-  .hh-art .fw-stage { flex: 0 1 250px; min-width: 0; }
+  .hh-art .fw-box { flex: 0 1 250px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .hh-art .fw-stage { width: 100%; }
+  /* Pause / play for the hero's moving pictures: the fireworks loop, so they need a stop (WCAG 2.2.2). */
+  .fw-pause { min-height: 32px; padding: 4px 14px; border: 2px solid var(--z-ink); border-radius: 999px; background: var(--z-card);
+    color: var(--z-ink); font: 500 14px/1.2 Roboto, system-ui, sans-serif; cursor: pointer; }
+  .fw-pause:hover { background: var(--z-paper); }
+  .fw-pause:focus-visible { outline: 3px solid var(--z-ink); outline-offset: 2px; }
+  .hh-art.is-paused * { animation-play-state: paused !important; }
   @media (max-width: 1000px) { .hh-hero-top { flex-direction: column; } .hh-art { flex: none; width: 100%; margin: 8px 0 0; } }
-  @media (max-width: 620px) { .hh-art { flex-direction: column; } .hr-art { flex: none; width: 100%; } .hh-art .fw-stage { flex: none; width: 100%; max-width: 220px; margin: -6px auto 0; } }
+  @media (max-width: 620px) { .hh-art { flex-direction: column; } .hr-art { flex: none; width: 100%; } .hh-art .fw-box { flex: none; width: 100%; max-width: 220px; margin: -6px auto 0; } }
   .hr-art img { display: block; width: 100%; height: auto; }
   .hr-color { position: absolute; inset: 0; height: 100%; object-fit: cover; }
   .hr-band { position: absolute; left: 0; right: 0; top: calc(var(--i) * 12.5%); height: 12.5%; overflow: hidden; }
@@ -988,7 +995,11 @@
         <figure class="hr-art" id="hr-art" aria-label="A coloured-pencil drawing of people at a public hearing; a banner reads Open government: in the room, for the people">
           <img class="hr-color" src="assets/hearing-room.webp" alt="" width="600" height="400" decoding="async" fetchpriority="low">
         </figure>
-        <div class="fw-stage" id="hh-fw" aria-hidden="true"></div>
+        <div class="fw-box">
+          <div class="fw-stage" id="hh-fw" aria-hidden="true"></div>
+          <!-- Shown by drawFireworks when motion is allowed; pauses the fireworks and the drawing. -->
+          <button class="fw-pause" id="fw-pause" type="button" hidden>Pause animation</button>
+        </div>
       </div>
     </div>
     <div class="hh-stats" id="hh-stats" role="group" aria-label="Live hearing activity"></div>
@@ -2280,19 +2291,38 @@
       mk("tspan", { "font-size": 36, dy: -30 }, t).append("th");
     });
     // Stop the animation while the hero is off screen.
-    const art = stage.parentNode;
+    const art = stage.closest(".hh-art");
     if ("IntersectionObserver" in window) {
       new IntersectionObserver(([e]) => art.classList.toggle("is-off", !e.isIntersecting)).observe(art);
     }
+    // A pause button, since the fireworks loop (the drawing beside them pauses too). Under reduced motion
+    // nothing moves, so it stays hidden. The choice is remembered on this device.
+    const btn = $("fw-pause");
+    if (!btn || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const setPaused = (on) => {
+      art.classList.toggle("is-paused", on);
+      btn.textContent = on ? "Play animation" : "Pause animation";
+    };
+    let saved = false;
+    try { saved = localStorage.getItem("ph-motion-paused") === "1"; } catch (e) {}
+    setPaused(saved);
+    btn.hidden = false;
+    btn.addEventListener("click", () => {
+      const on = !art.classList.contains("is-paused");
+      setPaused(on);
+      try { on ? localStorage.setItem("ph-motion-paused", "1") : localStorage.removeItem("ph-motion-paused"); } catch (e) {}
+    });
   })();
 
 
   // The hearing room in the hero, sketched while you watch (styles under .hr-art). Only when it can play
-  // (on screen, motion allowed) are the 8 strips of pencil lines and the pencil added and their picture
+  // (on screen, motion allowed, not paused) are the 8 strips of pencil lines and the pencil added and their picture
   // loaded; it plays once. Otherwise the finished colour drawing simply shows.
   (function drawHearingRoom() {
     const art = $("hr-art");
-    if (!art || !("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    // Paused on an earlier visit (drawFireworks' button): show the finished drawing, as under reduced motion.
+    if (!art || !("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches
+      || art.closest(".hh-art.is-paused")) return;
     art.classList.add("hr-anim");   // blank paper until the sketch starts (the colour waits, paused at its start)
     const io = new IntersectionObserver(([e]) => {
       if (!e.isIntersecting) return;
