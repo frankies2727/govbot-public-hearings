@@ -428,6 +428,9 @@ call, minutes, adjournment, public comment …) and lines that only name a prese
 "SCHEDULED FOR …" business and Colorado's "Hearing Item" labels. No agenda heading → nothing (a memo or a page's menus is
 never read as a subject). The row's subject becomes "On the agenda: …". Cached in `data/_agendas.json` (address →
 [subject, public-testimony flag], read date), re-read after `AGENDA_FRESH_DAYS` (3), at most `AGENDA_MAX_READS` (150) per
-refresh, 6 at a time; an unreadable document is retried next run. Hawaii refuses our requests, so its notices (e.g. the
-automated license plate readers briefing) can't be read — not worked around. A title that only repeats the committee
+refresh, 6 at a time; an unreadable document is retried next run. Hawaii's notices (e.g. the automated license plate
+readers briefing) can't be read: capitol.hawaii.gov's Cloudflare firewall answers "Sorry, you have been blocked" (403) to
+plain requests *and* to a real Chromium browser, from this sandbox and from GitHub's servers (tried Nov 29, 2026 under the
+loosened rule). That is an outright block, not a challenge, so Hawaii stays as it is; the way in is asking the
+Legislature's webmaster to allow the refresh. A title that only repeats the committee
 name counts as no subject (Minnesota). Fixtures `raw/agendas/*.txt` (AR AZ CO CT GA RI SC VA); tests `AgendaSubjects`.
