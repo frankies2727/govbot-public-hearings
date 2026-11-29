@@ -1740,6 +1740,53 @@ def _os_link_candidates(ev):
     return [u for u in pages + docs + media if (u or "").startswith(("http://", "https://")) and not is_feed(u)]
 
 
+# Readable names and places. Some calendars write everything in capitals ("INTERIM JOINT
+# COMMITTEE ON TRANSPORTATION"); those read better in title case, keeping real acronyms
+# (ALC, PEER, LOB, IOREBTA) and short connecting words lower-case.
+_SMALL_WORDS = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "or", "the", "to", "via", "with"}
+_SHORT_WORDS = {"room", "hall", "unit", "lane", "game", "fish", "west", "east", "main", "blvd", "ave", "st", "dr", "rd",
+                "new", "old", "law", "aid", "air", "art", "arts", "care", "farm", "food", "gun", "land", "life", "oil",
+                "pay", "rule", "rules", "tax", "work", "zoom", "only", "rd.", "st.", "ste", "fl", "bldg", "off", "sw",
+                "ne", "nw", "se"}
+
+
+def readable(text):
+    """Title-case text written all in capitals; leave mixed-case text alone."""
+    letters = [c for c in text or "" if c.isalpha()]
+    if len(letters) < 6 or sum(c.isupper() for c in letters) / len(letters) < 0.8:
+        return text or ""
+    out = []
+    for i, w in enumerate(re.split(r"(\s+|-|/|\()", text)):
+        core = re.sub(r"[^A-Za-z.]", "", w).lower()
+        if not core:
+            out.append(w)
+        elif i and core in _SMALL_WORDS:
+            out.append(w.lower())
+        elif len(core) <= 4 and core not in _SHORT_WORDS and core not in _SMALL_WORDS and not core.endswith("."):
+            out.append(w)                                # an acronym: ALC, PEER, LOB
+        elif len(core) > 4 and not re.search(r"[aeiouy]", core):
+            out.append(w)                                # IOREBTA-like codes without vowels stay
+        else:
+            out.append(w[:1].upper() + w[1:].lower() if w[:1].isalpha() else w[:2] + w[2:].lower())
+    return "".join(out)
+
+
+def tidy_place(loc, code):
+    """A room that says what it is: "329 VIA VIDEOCONFERENCE" (Hawaii) -> "Room 329, Hawaii State
+    Capitol · also by videoconference". Returns (location, canceled) — some calendars put
+    "Canceled!" in the room ("Annex Room 154 Canceled!", Kentucky)."""
+    canceled = bool(re.search(r"\bcancel+ed\b", loc or "", re.I))
+    loc = re.sub(r"\s*\bcancel+ed\b!?\s*", " ", loc or "", flags=re.I).strip(" ,-·")
+    video = bool(re.search(r"\bvia video ?conference\b", loc, re.I))
+    loc = re.sub(r"\s*\bvia video ?conference\b", "", loc, flags=re.I).strip(" ,-·")
+    if code == "hi" and re.fullmatch(r"\d{3}[A-Z]?", loc):
+        loc = f"Room {loc}, Hawaii State Capitol, Honolulu"
+    loc = readable(loc)
+    if video:
+        loc = (loc + " · also by videoconference") if loc else "By videoconference"
+    return loc, canceled
+
+
 def _os_junk_name(name):
     """A scraper that misread its source: a "meeting" named after a time of day or a
     table header (Mississippi's agenda PDF, Nov 2026). Such rows are dropped, never shown."""
@@ -1815,12 +1862,24 @@ def parse_os_event(json_text, code):
     loc = _plain((ev.get("location") or {}).get("name"))
     if title == loc:                              # Virginia repeats the place as its description
         title = ""
+    loc, loc_canceled = tidy_place(loc, code)
+    committee = readable(committee)
+    title = readable(title)
+    # Hawaii names a joint hearing by its committees' codes ("CPC-JUD-TRN"); say that it is one,
+    # and what kind of meeting its notice says it is ("HEARING_…_INFO" = an informational briefing).
+    # (Its site refuses our requests, so the notice itself can't be read for full names.)
+    if code == "hi" and re.fullmatch(r"[A-Z]{2,4}(-[A-Z]{2,4})*", committee):
+        codes = committee.split("-")
+        committee = ("Joint hearing of committees " + ", ".join(codes[:-1]) + " and " + codes[-1]) if len(codes) > 1 \
+            else f"Committee {codes[0]}"
+        if not title and any("_INFO" in (d.get("note") or "").upper() for d in ev.get("documents") or []):
+            title = "Informational briefing (the hearing notice has the agenda)"
     rec = {
         "id": hid, "jurisdiction": code, "chamber": _os_chamber(committee),
         "committee": committee, "title": title,
         "scheduled_iso": iso, "scheduled_display": display, "timezone": tz,
         "location": "" if loc.upper() in ("TBD", "TBA") else loc,
-        "status": "canceled" if (ev.get("status") or "").startswith("cancel") else "scheduled",
+        "status": "canceled" if (ev.get("status") or "").startswith("cancel") or loc_canceled else "scheduled",
         "bills": bills, "witness_slip_url": None,
         "source": urllib.parse.urlparse(details).hostname if details else "openstates-scrapers",
         "_links": cands,

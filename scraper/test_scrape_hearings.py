@@ -604,6 +604,33 @@ class ConnecticutCalendar(unittest.TestCase):
         self.assertEqual(main.parse_ct_events("<html>"), [])
 
 
+class ReadableHearings(unittest.TestCase):
+    """Names and rooms that say what they are."""
+
+    def test_shouting_names_read_normally_acronyms_kept(self):
+        self.assertEqual(main.readable("INTERIM JOINT COMMITTEE ON TRANSPORTATION"), "Interim Joint Committee on Transportation")
+        self.assertEqual(main.readable("ALC-GAME & FISH/STATE POLICE"), "ALC-Game & Fish/State Police")
+        self.assertEqual(main.readable("ARKANSAS LEGISLATIVE COUNCIL (ALC)"), "Arkansas Legislative Council (ALC)")
+        self.assertEqual(main.readable("Senate Law & Justice"), "Senate Law & Justice")      # mixed case untouched
+
+    def test_rooms(self):
+        self.assertEqual(main.tidy_place("329 VIA VIDEOCONFERENCE", "hi"),
+                         ("Room 329, Hawaii State Capitol, Honolulu · also by videoconference", False))
+        self.assertEqual(main.tidy_place("Annex Room 154 Canceled!", "ky"), ("Annex Room 154", True))
+
+    def test_hawaii_joint_hearing_says_what_it_is(self):
+        ev = {"name": "CPC-JUD-TRN", "start_date": "2026-12-02T20:00:00+00:00", "status": "confirmed",
+              "participants": [{"name": "CPC-JUD-TRN", "note": "host"}],
+              "location": {"name": "329 VIA VIDEOCONFERENCE"},
+              "documents": [{"note": "HEARING_CPC-JUD-TRN_12-02-26_INFO",
+                             "links": [{"url": "/sessions/session2026/hearingnotices/HEARING_CPC-JUD-TRN_12-02-26_INFO_.HTM"}]}],
+              "sources": [{"url": "https://www.capitol.hawaii.gov/session/upcominghearingsfiltered.aspx"}]}
+        h = main.parse_os_event(json.dumps(ev), "hi")
+        self.assertEqual(h["committee"], "Joint hearing of committees CPC, JUD and TRN")
+        self.assertTrue(h["title"].startswith("Informational briefing"))
+        self.assertEqual(h["scheduled_iso"], "2026-12-02T10:00:00")     # Honolulu time
+
+
 class CongressHearings(unittest.TestCase):
     """Real senate.gov and docs.house.gov files (Nov 2026)."""
 

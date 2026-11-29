@@ -399,3 +399,12 @@ agenda PDF once posted (`url` → `details_url`), else the public Calendar of Ev
 (`takePart`). id `ct-cal-<id>`. `ct` is in `OS_SKIP` and out of `OS_STATES`. Found with a temporary probe workflow run on
 GitHub (the sandbox can't reach cga.ct.gov), since removed. Fixture `raw/ct_calendar_events.json`; tests
 `ConnecticutCalendar`.
+
+**Hearings that say what they are (Nov 2026, per request: "CPC-JUD-TRN / 329 VIA VIDEOCONFERENCE doesn't say anything").**
+Open States records pass through `readable` (all-capitals names and rooms → title case; acronyms of ≤4 letters not in
+`_SHORT_WORDS`, and vowel-less codes like IOREBTA, stay; small words lower-case; mixed case untouched) and `tidy_place`
+("VIA VIDEOCONFERENCE" → "· also by videoconference"; a bare Hawaii room number → "Room 329, Hawaii State Capitol,
+Honolulu"; "Canceled!" in a room → status canceled, removed from the room). Hawaii names a joint hearing by committee
+codes: it reads "Joint hearing of committees CPC, JUD and TRN", and a notice named "…_INFO" gives the subject
+"Informational briefing (the hearing notice has the agenda)". Hawaii's site answers 403 to us (and to GitHub's
+servers), so its notices can't be read for full committee names — not worked around, not guessed. Tests `ReadableHearings`.
