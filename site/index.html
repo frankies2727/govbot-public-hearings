@@ -1378,7 +1378,9 @@
     if (h.status === "canceled") return null;
     const w = h.witness_slip_url || "";
     if (h.jurisdiction === "us") return /regulations\.gov\/commenton\//.test(w) ? { href: w, label: "Submit a comment ↗" } : null;
-    if (h.jurisdiction === "chi") return w ? { href: w, label: "How to comment: meeting notice ↗" } : null;
+    // Chicago: the Clerk's meeting page (the row's own link) shows the notice, with how and by when to
+    // comment; the notice file itself only downloads (sent as octet-stream), so it isn't linked.
+    if (h.jurisdiction === "chi") return null;
     // A hearing's own sign-up / comment form (Iowa's public hearings, while sign-up is open).
     if (h.jurisdiction === "ia" && w) return { href: w, label: "Sign up or comment ↗" };
     // DC: each hearing and roundtable has its own "Register to testify" form.
@@ -1574,6 +1576,7 @@
 
   function linkLabel(h, href) {
     if (h.jurisdiction === "us") return "Read the rule ↗";
+    if (h.jurisdiction === "chi") return "Hearing details & notice ↗";
     if (/isvp|stream|live-proceedings|\/audio\//i.test(href)) return "Watch the hearing ↗";
     if (/viewHearingPDF|notice|sec=story/i.test(href)) return "Hearing notice ↗";
     if (/\.pdf(\b|$)|agenda/i.test(href)) return "Hearing agenda ↗";

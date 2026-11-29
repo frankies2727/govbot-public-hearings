@@ -201,7 +201,7 @@ class ChicagoParser(unittest.TestCase):
         self.assertTrue(h["title"].startswith("IRC 147(f) required Public Hearing"))
         self.assertTrue(h["details_url"].startswith("https://chicityclerkelms.chicago.gov/Meeting/?meetingId="))
         # The Notice PDF says where to send written comments.
-        self.assertTrue(h["witness_slip_url"].endswith(".pdf"))
+        self.assertIsNone(h["witness_slip_url"])   # the notice file only downloads; the meeting page shows it
 
     def test_full_council_meeting_kept(self):
         h = next(h for h in self.hearings if h["committee"] == "City Council")

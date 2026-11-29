@@ -241,7 +241,9 @@ Illinois RSS feed. Inspired by Strong Towns Chicago's witness-slip page and trac
 state; the schema's code pattern is `^[a-z]{2,3}$`). `parse_chi_meetings` reads the City Clerk's keyless eLMS API
 (`api.chicityclerkelms.chicago.gov/meeting-agenda`, one request, fixture `raw/chi_meetings.json`): every council and
 committee meeting, its time converted from UTC to Chicago wall-clock, `details_url` = the Clerk's meeting page,
-`witness_slip_url` = the meeting's Notice PDF (it names where written comments go). `chi_comment_deadline` pulls
+`witness_slip_url` = the meeting's Notice PDF (it names where written comments go; the page doesn't link it — the
+Clerk's storage sends it as `application/octet-stream`, so it only downloads, which on a phone looked like nothing; the
+row's one link reads "Hearing details & notice ↗" to the Clerk's meeting page, which previews the notice). `chi_comment_deadline` pulls
 "Written Public Comment Deadline: …" out of the published comment into `comment_deadline`; the rest is `title` (the
 subject). The page shows Chicago's subject line and a "Comments due …" chip only while that deadline is ahead, never
 "Public comment open" without one; "See all" goes to the Clerk's meeting list (`full_list_url`), and the RSS button

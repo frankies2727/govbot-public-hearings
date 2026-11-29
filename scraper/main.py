@@ -899,9 +899,6 @@ def parse_chi_meetings(json_text):
         local = _chi_local(m.get("date"))
         if not local:
             continue
-        notice = next((f.get("path") for f in m.get("files") or []
-                       if isinstance(f, dict) and f.get("attachmentType") == "Notice"
-                       and str(f.get("path", "")).startswith("https://")), None)
         status = (m.get("status") or "").lower()
         deadline, subject = chi_comment_deadline(re.sub(r"\s+", " ", m.get("comment") or ""))
         rec = {
@@ -917,8 +914,9 @@ def parse_chi_meetings(json_text):
             "status": "canceled" if "cancel" in status else "scheduled",
             "bills": [],
             "details_url": CHI_MEETING_PAGE + urllib.parse.quote(m["meetingId"]),
-            # The meeting's Notice names the address for written comments.
-            "witness_slip_url": notice,
+            # The meeting's Notice (how and by when to comment) is shown on the Clerk's meeting page; the
+            # file itself is stored as application/octet-stream, so a link to it only downloads. Not linked.
+            "witness_slip_url": None,
             "source": "chicityclerkelms.chicago.gov",
         }
         if deadline:
