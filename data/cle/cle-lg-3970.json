@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "922-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE Authorizing the Directors of Parks and Recreation and/or Finance, as appropriate, to enter into one or more contracts with the Cleveland Metropolitan School District to conduct recreational…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37267&GUID=6EEC7201-FBC5-43AF-936D-1F771B4E6EE8"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Workforce, Education, Training and Youth Development Committee",
+  "details_url": "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3970&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD",
+  "first_seen": "2026-11-29T18:10:48Z",
+  "id": "cle-lg-3970",
+  "jurisdiction": "cle",
+  "location": "Mercedes Cotner Committee Room 217, Cleveland City Hall, 601 Lakeside Ave E",
+  "scheduled_display": "2026-12-01T13:30:00",
+  "scheduled_iso": "2026-12-01T13:30:00",
+  "source": "cityofcleveland.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "In addition to addition to legislation, The Cleveland Municipal School District (CMSD) will provide a presentation discussing the 2026 CMSD School Sites RFQ Process.",
+  "witness_slip_url": null
+}

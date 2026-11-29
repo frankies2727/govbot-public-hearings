@@ -1,0 +1,60 @@
+{
+  "bills": [
+    {
+      "id": "1231-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE Authorizing the Directors of Development and/or Public Safety, to enter into one or more agreements with the Board of Education of the Cleveland Municipal School District for the exchange of…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37598&GUID=DDB38495-6741-4DB1-8200-69A62967B5EB"
+    },
+    {
+      "id": "1242-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Public Safety to enter into an agreement with the Cleveland Municipal School district also known as Cleveland Metropolitan School District relating to the purchase…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37616&GUID=1A4361E7-CF0C-4B39-9C09-C0B8B93AAFAC"
+    },
+    {
+      "id": "1361-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE Authorizing the Executive Director of the Community Relations Board to apply for and accept a grant from the Cuyahoga County Court of Common Pleas, Juvenile Court Division, to conduct the…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37758&GUID=8CEA4B28-485D-46A0-A7E7-941112185692"
+    },
+    {
+      "id": "1363-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Public Safety to apply for and accept a grant from the Ohio Office of Criminal Justice Services for the FY 2026 State Byrne Memorial Justice Assistance Grant to…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37760&GUID=2A7D86D0-D1E8-4EEA-988E-F797C0AF0722"
+    },
+    {
+      "id": "1369-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE To amend Sections 405.02, 433.07 and 433.08 of the Codified Ordinances of Cleveland, Ohio, 1976, as amended by various ordinances; to supplement the codified ordinances by enacting new Section…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37766&GUID=7B4FF62C-553A-457E-8715-7A11879E7AA8"
+    },
+    {
+      "id": "1439-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Public Safety to enter into one or more contracts without competitive bidding with CompX Security Products and/or CompX Fort for the purchase of narcotics lock boxes…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37847&GUID=278FB4BB-9DED-474A-B210-1FBA5F58E615"
+    },
+    {
+      "id": "1444-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Public Safety to amend Contract No. CT-6002-PS2024-0393 with Axon Enterprise, Inc. to add two additional one-year options to renew exercisable by the Director of…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37852&GUID=870855F7-DD18-44EB-A291-32FF3A5E8B80"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Safety Committee",
+  "details_url": "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3971&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD",
+  "first_seen": "2026-11-29T18:10:48Z",
+  "id": "cle-lg-3971",
+  "jurisdiction": "cle",
+  "location": "Mercedes Cotner Committee Room 217, Cleveland City Hall, 601 Lakeside Ave E",
+  "scheduled_display": "2026-12-02T13:00:00",
+  "scheduled_iso": "2026-12-02T13:00:00",
+  "source": "cityofcleveland.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "On the agenda: Safety Comm Notice 12/2/2026 Not available Not available 1231-2026 1 Emergency Ordinance AN EMERGENCY…",
+  "witness_slip_url": null
+}

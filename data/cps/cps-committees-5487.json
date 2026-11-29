@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Board of Education: Finance and Audit Committee",
+  "details_url": "https://www.cpsboe.org/committees/details/5487",
+  "first_seen": "2026-11-29T18:10:48Z",
+  "id": "cps-committees-5487",
+  "jurisdiction": "cps",
+  "location": "CPS Loop Office, 42 W. Madison Street, Chicago, IL 60602",
+  "scheduled_display": "2026-12-03T12:30:00",
+  "scheduled_iso": "2026-12-03T12:30:00",
+  "source": "cpsboe.org",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "Sign up to speak from Tuesday, December 1 at 10:30 a.m. until Wednesday, December 2 at 10:30 a.m.; a lottery then picks the speakers",
+  "witness_slip_url": null
+}

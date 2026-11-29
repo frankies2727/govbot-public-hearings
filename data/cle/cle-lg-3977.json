@@ -1,0 +1,42 @@
+{
+  "bills": [
+    {
+      "id": "1434-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Finance, on behalf of the Cleveland Municipal Court, to apply for and accept a grant from the Alcohol, Drug Addiction and Mental Health Services Board of Cuyahoga…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37838&GUID=9B9DE550-E3CC-46EB-B198-5D441CD5B09A"
+    },
+    {
+      "id": "1480-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Finance, on behalf of Cleveland Municipal Court, Housing Court, and the Clerk of Courts, to employ one or more consultants, computer software developers, or vendors…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37888&GUID=33727155-7CBE-476B-9CC3-E4183C7CD328"
+    },
+    {
+      "id": "1492-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE To make temporary appropriations for the current payrolls and other ordinary expenses of the City of Cleveland from the period from January 1, 2027 until the earlier of April 1, 2027 or the…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37900&GUID=270A590E-3C17-450D-BD73-AC84D669AEE2"
+    },
+    {
+      "id": "1511-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Finance, on behalf of the Office of Prevention, Intervention and Opportunity, to apply for and accept a grant from The George Gund Foundation, for the purpose of…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37924&GUID=54C4FE90-E3FC-4AD4-9289-241408EFA63B"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Finance, Diversity, Equity and Inclusion Committee",
+  "details_url": "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3977&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD",
+  "first_seen": "2026-11-29T18:10:48Z",
+  "id": "cle-lg-3977",
+  "jurisdiction": "cle",
+  "location": "Mercedes Cotner Committee Room 217, Cleveland City Hall, 601 Lakeside Ave E",
+  "scheduled_display": "2026-11-30T14:00:00",
+  "scheduled_iso": "2026-11-30T14:00:00",
+  "source": "cityofcleveland.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "On the agenda: Finance, Diversity, Equity and Inclusion Comm Notice 11/30/2026 Not available Not available 1434-2026 1…",
+  "witness_slip_url": null
+}

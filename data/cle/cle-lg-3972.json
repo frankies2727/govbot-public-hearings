@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "1378-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Public Safety to enter into contract with Axon Enterprises, Inc. for professional services necessary to install, design, implement and test an automated license plate…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37775&GUID=63390C1D-1D47-4FE4-A1D4-9A6066BD9DAB"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Safety Committee",
+  "details_url": "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3972&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD",
+  "first_seen": "2026-11-29T18:10:48Z",
+  "id": "cle-lg-3972",
+  "jurisdiction": "cle",
+  "location": "Mercedes Cotner Committee Room 217, Cleveland City Hall, 601 Lakeside Ave E",
+  "scheduled_display": "2026-12-03T13:00:00",
+  "scheduled_iso": "2026-12-03T13:00:00",
+  "source": "cityofcleveland.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "On the agenda: Safety Comm Notice 12/3/2026 Not available Not available 1378-2026 1 Emergency Ordinance AN EMERGENCY…",
+  "witness_slip_url": null
+}

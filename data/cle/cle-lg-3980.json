@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Mayor's Appointments Committee",
+  "details_url": "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3980&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD",
+  "first_seen": "2026-11-29T18:10:48Z",
+  "id": "cle-lg-3980",
+  "jurisdiction": "cle",
+  "location": "Mercedes Cotner Committee Room 217, Cleveland City Hall, 601 Lakeside Ave E",
+  "scheduled_display": "2026-12-01T13:00:00",
+  "scheduled_iso": "2026-12-01T13:00:00",
+  "source": "cityofcleveland.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "On the agenda: Mayor's Appointment Comm Notice 12/1/2026 Not available Not available",
+  "witness_slip_url": null
+}

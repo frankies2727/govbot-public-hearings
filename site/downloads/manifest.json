@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (credit Govbot Public Hearings)",
-  "meetings": 4320,
+  "meetings": 4336,
   "places": [
     {
       "code": "ak",
@@ -43,6 +43,14 @@
       "upcoming": 13
     },
     {
+      "code": "cle",
+      "csv": "hearings-cle.csv",
+      "ics": "cle.ics",
+      "meetings": 9,
+      "name": "Cleveland City Council",
+      "upcoming": 9
+    },
+    {
       "code": "co",
       "csv": "hearings-co.csv",
       "ics": "co.ics",
@@ -51,12 +59,36 @@
       "upcoming": 22
     },
     {
+      "code": "cook",
+      "csv": "hearings-cook.csv",
+      "ics": "cook.ics",
+      "meetings": 2,
+      "name": "Cook County Board",
+      "upcoming": 2
+    },
+    {
+      "code": "cps",
+      "csv": "hearings-cps.csv",
+      "ics": "cps.ics",
+      "meetings": 4,
+      "name": "Chicago Board of Education",
+      "upcoming": 4
+    },
+    {
       "code": "ct",
       "csv": "hearings-ct.csv",
       "ics": "ct.ics",
       "meetings": 919,
       "name": "Connecticut",
       "upcoming": 20
+    },
+    {
+      "code": "cta",
+      "csv": "hearings-cta.csv",
+      "ics": "cta.ics",
+      "meetings": 1,
+      "name": "Chicago Transit Board",
+      "upcoming": 1
     },
     {
       "code": "dc",

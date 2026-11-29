@@ -1,0 +1,139 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Govbot//Public Hearings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cleveland City Council hearings · Govbot
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:cle-lg-3976@govbot-public-hearings
+DTSTAMP:20261129T181048Z
+DTSTART:20261130T143000Z
+SUMMARY:Health\, Human Services and the Arts Committee
+DESCRIPTION:The Health\, Human Resources and the Arts Committee will have a
+ n Operational Review Hearing on the Department of Aging and Department of 
+ Public Health.\nhttps://cityofcleveland.legistar.com/MeetingDetail.aspx?LE
+ GID=3976&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+LOCATION:Mercedes Cotner Committee Room 217\, Cleveland City Hall\, 601 Lak
+ eside Ave E
+URL:https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3976&GID=
+ 635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+END:VEVENT
+BEGIN:VEVENT
+UID:cle-lg-3977@govbot-public-hearings
+DTSTAMP:20261129T181048Z
+DTSTART:20261130T190000Z
+SUMMARY:Finance\, Diversity\, Equity and Inclusion Committee
+DESCRIPTION:On the agenda: Finance\, Diversity\, Equity and Inclusion Comm 
+ Notice 11/30/2026 Not available Not available 1434-2026 1…\nBills: 1434-
+ 2026\, 1480-2026\, 1492-2026\, 1511-2026\nhttps://cityofcleveland.legistar
+ .com/MeetingDetail.aspx?LEGID=3977&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B3810
+ 0AB8FFD
+LOCATION:Mercedes Cotner Committee Room 217\, Cleveland City Hall\, 601 Lak
+ eside Ave E
+URL:https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3977&GID=
+ 635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+END:VEVENT
+BEGIN:VEVENT
+UID:cle-lg-3964@govbot-public-hearings
+DTSTAMP:20261129T181048Z
+DTSTART:20261201T000000Z
+SUMMARY:City Council
+DESCRIPTION:Bills: 1516-2026\, 1517-2026\, 1518-2026\, 1519-2026\, 1520-202
+ 6\, 1521-2026\, 1523-2026\, 1524-2026\, 1525-2026\, 1526-2026\, 1527-2026\
+ , 1528-2026\, 1529-2026\, 1522-2026\, 1434-2026\, 1480-2026\, 1492-2026\, 
+ 1511-2026\nhttps://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3
+ 964&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+LOCATION:Council Chambers\, Cleveland City Hall\, 601 Lakeside Ave E
+URL:https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3964&GID=
+ 635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+END:VEVENT
+BEGIN:VEVENT
+UID:cle-lg-3979@govbot-public-hearings
+DTSTAMP:20261129T181048Z
+DTSTART:20261201T143000Z
+SUMMARY:Development\, Planning and Sustainability Committee
+DESCRIPTION:On the agenda: Development\, Planning and Sustainability Comm N
+ otice 12/1/2026 Not available Not available 1323-2026 1…\nBills: 1323-20
+ 26\, 1375-2026\, 1381-2026\, 1438-2026\, 1440-2026\nhttps://cityofclevelan
+ d.legistar.com/MeetingDetail.aspx?LEGID=3979&GID=635&G=2EB18EF1-2C21-4D1D-
+ 85C9-B38100AB8FFD
+LOCATION:Mercedes Cotner Committee Room 217\, Cleveland City Hall\, 601 Lak
+ eside Ave E
+URL:https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3979&GID=
+ 635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+END:VEVENT
+BEGIN:VEVENT
+UID:cle-lg-3980@govbot-public-hearings
+DTSTAMP:20261129T181048Z
+DTSTART:20261201T180000Z
+SUMMARY:Mayor's Appointments Committee
+DESCRIPTION:On the agenda: Mayor's Appointment Comm Notice 12/1/2026 Not av
+ ailable Not available\nhttps://cityofcleveland.legistar.com/MeetingDetail.
+ aspx?LEGID=3980&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+LOCATION:Mercedes Cotner Committee Room 217\, Cleveland City Hall\, 601 Lak
+ eside Ave E
+URL:https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3980&GID=
+ 635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+END:VEVENT
+BEGIN:VEVENT
+UID:cle-lg-3970@govbot-public-hearings
+DTSTAMP:20261129T181048Z
+DTSTART:20261201T183000Z
+SUMMARY:Workforce\, Education\, Training and Youth Development Committee
+DESCRIPTION:In addition to addition to legislation\, The Cleveland Municipa
+ l School District (CMSD) will provide a presentation discussing the 2026 C
+ MSD School Sites RFQ Process.\nBills: 922-2026\nhttps://cityofcleveland.le
+ gistar.com/MeetingDetail.aspx?LEGID=3970&GID=635&G=2EB18EF1-2C21-4D1D-85C9
+ -B38100AB8FFD
+LOCATION:Mercedes Cotner Committee Room 217\, Cleveland City Hall\, 601 Lak
+ eside Ave E
+URL:https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3970&GID=
+ 635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+END:VEVENT
+BEGIN:VEVENT
+UID:cle-lg-3978@govbot-public-hearings
+DTSTAMP:20261129T181048Z
+DTSTART:20261202T143000Z
+SUMMARY:Transportation and Mobility Committee
+DESCRIPTION:In addition to legislation\, The Port Control Dept will provide
+  an update on the Terminal Modernization Development Program at CHIA.\nBil
+ ls: 1318-2026\, 1366-2026\, 1367-2026\, 1368-2026\, 1370-2026\, 1372-2026\
+ , 1390-2026\, 1436-2026\nhttps://cityofcleveland.legistar.com/MeetingDetai
+ l.aspx?LEGID=3978&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+LOCATION:Mercedes Cotner Committee Room 217\, Cleveland City Hall\, 601 Lak
+ eside Ave E
+URL:https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3978&GID=
+ 635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+END:VEVENT
+BEGIN:VEVENT
+UID:cle-lg-3971@govbot-public-hearings
+DTSTAMP:20261129T181048Z
+DTSTART:20261202T180000Z
+SUMMARY:Safety Committee
+DESCRIPTION:On the agenda: Safety Comm Notice 12/2/2026 Not available Not a
+ vailable 1231-2026 1 Emergency Ordinance AN EMERGENCY…\nBills: 1231-2026
+ \, 1242-2026\, 1361-2026\, 1363-2026\, 1369-2026\, 1439-2026\, 1444-2026\n
+ https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3971&GID=635
+ &G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+LOCATION:Mercedes Cotner Committee Room 217\, Cleveland City Hall\, 601 Lak
+ eside Ave E
+URL:https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3971&GID=
+ 635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+END:VEVENT
+BEGIN:VEVENT
+UID:cle-lg-3972@govbot-public-hearings
+DTSTAMP:20261129T181048Z
+DTSTART:20261203T180000Z
+SUMMARY:Safety Committee
+DESCRIPTION:On the agenda: Safety Comm Notice 12/3/2026 Not available Not a
+ vailable 1378-2026 1 Emergency Ordinance AN EMERGENCY…\nBills: 1378-2026
+ \nhttps://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3972&GID=6
+ 35&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+LOCATION:Mercedes Cotner Committee Room 217\, Cleveland City Hall\, 601 Lak
+ eside Ave E
+URL:https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3972&GID=
+ 635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+END:VEVENT
+END:VCALENDAR
