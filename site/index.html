@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://chihacknight.github.io">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" href="hearings.json" as="fetch" crossorigin>
+<link rel="preload" href="hearings-data/index.json" as="fetch" crossorigin>
 <script defer src="https://chihacknight.github.io/govbot/dashboard/assets/govbot-utils.js"></script>
 <link rel="stylesheet" href="https://chihacknight.github.io/govbot/dashboard/assets/govbot.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Roboto:wght@300;400;500&display=swap" media="print" onload="this.media='all'">
@@ -1184,23 +1184,19 @@
 
   /* ---------- committee hearings & witness slips ---------- */
 
-  // hearings.json (built by scraper/main.py every 12 hours) and the 56-place participation directory load
-  // together; either can fail on its own. The map draws once both have settled.
+  // The index of every place's hearings (hearings-data/index.json, built by scraper/main.py every 12 hours)
+  // and the 56-place participation directory load together; either can fail on its own. A place's own
+  // hearings load only when it's opened (loadPlace).
   function start() {
     const get = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
-    Promise.allSettled([get("hearings.json"), get("participation.json"), get("assets/us-states.json")]).then(([h, p, m]) => {
+    Promise.allSettled([get("hearings-data/index.json"), get("participation.json"), get("assets/us-states.json")]).then(([h, p, m]) => {
       const data = h.status === "fulfilled" ? h.value : null;
-      // The file is rebuilt twice a day, so a meeting can end between refreshes: drop any whose day has
-      // passed in its own place's time zone (a federal comment period, once its deadline has).
-      if (data && data.hearings) {
-        data.hearings = data.hearings.filter((x) => !x.scheduled_iso
-          || x.scheduled_iso.slice(0, 10) >= localNow(x.timezone).slice(0, 10));
-      }
       participation = p.status === "fulfilled" ? (p.value.jurisdictions || []) : [];
       tips = p.status === "fulfilled" ? (p.value.tips || []) : [];
       const ld = $("hearings-loading"); if (ld) ld.remove();
       renderHearings(data);
-      renderSlips(data);
+      if (!data) renderSlips(null);
+      else if (!upcomingN.il) renderSlips({ hearings: [] });   // otherwise once Illinois's hearings load
       buildPlaces(data);
       buildMap(m.status === "fulfilled" ? m.value : null);
       buildPicker();
@@ -1224,14 +1220,38 @@
   const groups = {};    // code -> its built card
   const pending = {};   // code -> what it takes to build it
   const counts = {};
-  let allUpcoming = [];
+  let totalUpcoming = 0;   // hearings and comment deadlines still ahead, every place
+  const upcomingN = {};     // code -> its count of those
+  const gis = {};           // code -> its colour's place in the cycle
+  const placeData = {};     // code -> its hearings, once loaded
+  const placeLoads = {};    // code -> the fetch in flight or done
+  let pickToken = 0;        // the latest pick; a slower load for an older pick is ignored
   let portals = {};
 
-  function renderHearings(data) {
-    const hearings = (data && data.hearings) || [];
-    if (!data) return;
-    const openComment = hearings.filter((h) => h.status !== "canceled" && h.witness_slip_url).length;
-    const jurCount = new Set(hearings.map((h) => h.jurisdiction)).size;
+  // The data is rebuilt twice a day, so a meeting can end between refreshes: anything whose day has
+  // passed in its own place's time zone is left out (a federal comment period once its deadline has).
+  const today = (tz) => localNow(tz).slice(0, 10);
+  const notPast = (h) => !h.scheduled_iso || h.scheduled_iso.slice(0, 10) >= today(h.timezone);
+
+  // Counts, the stats and the map come from the index alone: each place's [date, flags] list
+  // (1 canceled, 2 open for comment, 4 a federal notice).
+  function renderHearings(idx) {
+    if (!idx) return;
+    portals = {};
+    (idx.jurisdictions || []).forEach((j) => { portals[j.code] = j; });
+    let openComment = 0;
+    Object.keys(idx.summary || {}).forEach((code, gi) => {
+      const s = idx.summary[code], day = today(s.tz);
+      const rows = (s.h || []).filter(([d]) => !d || d >= day);
+      const juris = portals[code] || {};
+      const listed = rows.filter(([, f]) => !(f & 4)).length, notices = rows.length - listed;
+      counts[code] = code === "us" ? (juris.open_total || listed) + (juris.notice_total || notices) : listed;
+      upcomingN[code] = rows.filter(([d, f]) => d && !(f & 1)).length;
+      openComment += rows.filter(([, f]) => f & 2).length;
+      gis[code] = gi;
+    });
+    totalUpcoming = Object.values(upcomingN).reduce((a, n) => a + n, 0);
+    const jurCount = Object.keys(idx.summary || {}).length;
     const stEl = $("hh-stats");
     if (stEl) {
       const stat = (num, label) => {
@@ -1246,26 +1266,27 @@
         stat(jurCount, "jurisdiction" + (jurCount === 1 ? "" : "s")),
       );
     }
-    const asof = formatAsOf(data.generated_at);
+    const asof = formatAsOf(idx.generated_at);
     if (asof) $("hearings-asof").textContent = "Data as of " + asof;
+  }
 
-    portals = {};
-    (data.jurisdictions || []).forEach((j) => { portals[j.code] = j; });
-    const byJur = {};
-    hearings.forEach((h) => { (byJur[h.jurisdiction] = byJur[h.jurisdiction] || []).push(h); });
-    // Every place's hearings and comment deadlines, soonest first (not the canceled), for "All upcoming hearings".
-    allUpcoming = hearings.filter((h) => h.status !== "canceled" && h.scheduled_iso)
-      .sort((a, b) => a.scheduled_iso.localeCompare(b.scheduled_iso));
-
-    // Count each place's hearings now; build its card only when it's first picked (groupFor).
-    Object.keys(byJur).forEach((code, gi) => {
-      const juris = portals[code] || { name: code.toUpperCase() };
-      const listed = byJur[code].filter((h) => !h.category);
-      const notices = noticePreview(byJur[code].filter((h) => h.category));
-      counts[code] = code === "us"
-        ? (juris.open_total || listed.length) + (juris.notice_total || notices.length) : listed.length;
-      pending[code] = { gi: gi, juris: juris, listed: listed, notices: notices };
-    });
+  // One place's hearings (hearings-data/<code>.json), fetched the first time it's opened and kept.
+  // A failed fetch is forgotten, so the next pick tries again.
+  function loadPlace(code) {
+    if (!placeLoads[code]) {
+      placeLoads[code] = fetch("hearings-data/" + code + ".json")
+        .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then((d) => {
+          const rows = (d.hearings || []).filter(notPast);
+          placeData[code] = rows;
+          pending[code] = { gi: gis[code] || 0, juris: portals[code] || { name: code.toUpperCase() },
+            listed: rows.filter((h) => !h.category), notices: noticePreview(rows.filter((h) => h.category)) };
+          if (code === "il") renderSlips({ hearings: rows });
+          return rows;
+        })
+        .catch(() => { delete placeLoads[code]; return null; });
+    }
+    return placeLoads[code];
   }
 
   // A place's hearings card, built the first time it's picked (and kept).
@@ -1785,8 +1806,8 @@
     const rb = $("mp-rainbow");
     if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => rb.classList.toggle("is-off", !e.isIntersecting)).observe(rb);
     const all = $("mp-all");
-    $("mp-all-n").textContent = fmt(allUpcoming.length);
-    all.hidden = !allUpcoming.length;
+    $("mp-all-n").textContent = fmt(totalUpcoming);
+    all.hidden = !totalUpcoming;
     all.addEventListener("click", () => pick("all", true));
     const sel = $("mp-pick");
     const codes = Object.keys(places).sort((a, b) => (places[b].count > 0) - (places[a].count > 0) || placeName(a).localeCompare(placeName(b)));
@@ -1812,7 +1833,7 @@
         row.append(b);
       });
       panel.append(row);
-      const all = eln("button", "clear-btn mp-more", "Or see all " + fmt(allUpcoming.length) + " upcoming hearings in one list");
+      const all = eln("button", "clear-btn mp-more", "Or see all " + fmt(totalUpcoming) + " upcoming hearings in one list");
       all.type = "button";
       all.addEventListener("click", () => pick("all", true));
       panel.append(all);
@@ -1825,18 +1846,15 @@
     return ({ us: "federal", usa: "congress", chi: "chicago" })[code] || name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   }
 
-  // Every place with something coming up, grouped, in the order the pills and the list use.
-  function upcomingByPlace() {
-    const byPlace = {};
-    allUpcoming.forEach((h) => { (byPlace[h.jurisdiction] = byPlace[h.jurisdiction] || []).push(h); });
-    const codes = Object.keys(byPlace).sort((a, b) => fedRank(a) - fedRank(b) || placeName(a).localeCompare(placeName(b)));
-    return { byPlace, codes };
+  // Every place with something coming up, in the order the pills and the list use.
+  function upcomingCodes() {
+    return Object.keys(upcomingN).filter((c) => upcomingN[c])
+      .sort((a, b) => fedRank(a) - fedRank(b) || placeName(a).localeCompare(placeName(b)));
   }
   // The row of place pills pinned at the top of the panel: in "All upcoming" they jump to a place's
   // group; with one place picked they switch places. Short, with its own scrollbar on wide screens;
   // one swipeable row (with a "more" cue) on phones. items: {code, gi (colour), href, name?, n?}.
   function placePills(label, items, onPick) {
-    const { byPlace } = upcomingByPlace();
     const jump = eln("nav", "mp-jump");
     jump.setAttribute("aria-label", label === "Jump to" ? "Jump to a place" : "Pick another place");
     jump.append(eln("span", "mp-jump-lbl", label));
@@ -1844,7 +1862,7 @@
       const a = eln("a", "mp-chip mp-jumpchip");
       a.href = it.href;
       if (it.gi != null) a.style.setProperty("--jc", zc(it.gi));
-      const n = it.n != null ? it.n : (byPlace[it.code] || []).length;
+      const n = it.n != null ? it.n : upcomingN[it.code] || 0;
       a.append(eln("span", null, it.name || (it.code === "chi" ? "Chicago" : placeName(it.code))), eln("span", "mp-chip-n", fmt(n)));
       a.addEventListener("click", (e) => { e.preventDefault(); onPick(it.code); });
       jump.append(a);
@@ -1873,9 +1891,10 @@
     panel.textContent = "";
     panel.scrollTop = 0;
     // The place pills stay on top: one tap to another place, or back to everything.
-    const { codes: live } = upcomingByPlace();
+    const token = ++pickToken;
+    const live = upcomingCodes();
     if (live.length) {
-      const nav = placePills("Places", [{ code: "all", name: "All upcoming", n: allUpcoming.length, href: "#hg-all" }]
+      const nav = placePills("Places", [{ code: "all", name: "All upcoming", n: totalUpcoming, href: "#hg-all" }]
         .concat(live.map((c, gi) => ({ code: c, gi, href: "#hg-" + c }))), (c) => (c === "all" ? pickAll(true) : pick(c, true)));
       const cur = nav.pills.find((a) => a.getAttribute("href") === "#hg-" + code);
       if (cur) {
@@ -1946,8 +1965,22 @@
       panel.append(eln("p", "mp-stale", "We couldn't read " + p.name + "'s legislature site on the latest refreshes, so these meetings were last confirmed " +
         when + ". Check the official site before you go."));
     }
-    if (groupFor(code)) panel.append(groupFor(code));
-    else panel.append(eln("p", "mp-p", "None posted for the next few weeks. Follow " + p.name + " to hear when one is."));
+    // The place's hearings: fetched the first time it's opened (a moment), then kept.
+    const slot = eln("div", "mp-hslot");
+    panel.append(slot);
+    const show = () => {
+      const g = groupFor(code);
+      slot.replaceChildren(g || eln("p", "mp-p", "None posted for the next few weeks. Follow " + p.name + " to hear when one is."));
+    };
+    if (!counts[code] || placeData[code]) show();
+    else {
+      slot.append(eln("p", "mp-p mp-loading", "Loading " + p.name + "\u2019s hearings\u2026"));
+      loadPlace(code).then((rows) => {
+        if (token !== pickToken) return;
+        if (rows) show();
+        else slot.replaceChildren(eln("p", "mp-p", "The hearings didn\u2019t load right now. Please try again shortly."));
+      });
+    }
 
     $("witness-slips").hidden = code !== "il";
     if (byUser) settle(panel, code);
@@ -1956,13 +1989,29 @@
   // Every place's hearings in one list, grouped by place (USA (Federal) first, then A-Z), soonest first within
   // each, under sticky "Jump to" pills that carry each place's count.
   function pickAll(byUser) {
+    const token = ++pickToken;
     markPicked("all");
     $("mp-pick").value = "";
     const panel = $("mp-panel");
     panel.textContent = "";
     panel.append(eln("h3", "mp-h", "All upcoming hearings"));
-    panel.append(eln("p", "mp-p", fmt(allUpcoming.length) + " hearings and comment deadlines from every place Govbot follows. Pick a place on the map for how to take part there."));
-    const { byPlace, codes } = upcomingByPlace();
+    panel.append(eln("p", "mp-p", fmt(totalUpcoming) + " hearings and comment deadlines from every place Govbot follows. Pick a place on the map for how to take part there."));
+    const codes = upcomingCodes();
+    $("witness-slips").hidden = true;
+    if (byUser) settle(panel, "all");
+    // Every place's own file, fetched together (most are already here from earlier picks).
+    const wait = eln("p", "mp-p mp-loading", "Loading every place\u2019s hearings\u2026");
+    panel.append(wait);
+    Promise.all(codes.map(loadPlace)).then(() => {
+      if (token !== pickToken) return;
+      wait.remove();
+      drawAll(panel, codes.filter((c) => placeData[c]));
+    });
+  }
+  function drawAll(panel, codes) {
+    const byPlace = {};
+    codes.forEach((c) => { byPlace[c] = placeData[c].filter((h) => h.status !== "canceled" && h.scheduled_iso)
+      .sort((a, b) => a.scheduled_iso.localeCompare(b.scheduled_iso)); });
     const list = eln("div", "mp-allgroups");
     const nav = placePills("Jump to", codes.map((code, gi) => ({ code, gi, href: "#all-" + code })), (code) => {
       // Land the group's heading just below the pinned pills, whatever height they wrap to: inside the panel
@@ -2014,8 +2063,6 @@
     panel.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("scroll", onScroll, { passive: true });
     spy();
-    $("witness-slips").hidden = true;
-    if (byUser) settle(panel, "all");
   }
   // Mark the picked place on the map, its chip and the "All" button.
   function markPicked(code) {

@@ -266,12 +266,25 @@ Council agendas (~650 items) are skipped. The refresh downloads Govbot's `bills/
 `enrich_from_govbot` adds each item's title and topics (~95% matched). Agendas post a few days before a meeting, so
 items appear on a later refresh. (The "via govbot ↗" links were removed, per request.)
 
-**Past meetings drop off between refreshes (Nov 2026).** The data is rebuilt twice a day, so `start()` drops any
-hearing whose day has passed in its own place's time zone (`localNow(tz)`; a federal comment period once its deadline
-has) before anything is drawn. (Prompted by a Chicago Finance meeting on Nov 30 that looked past; the Clerk's final
-agenda confirmed the date: SO2026-0027231 is item 8, substituted earlier on Nov 16.)
+**Past meetings drop off between refreshes (Nov 2026).** The data is rebuilt twice a day, so the page leaves out any
+hearing whose day has passed in its own place's time zone (`notPast`, and the index counts by each place's `tz`; a
+federal comment period once its deadline has). (Prompted by a Chicago Finance meeting on Nov 30 that looked past; the
+Clerk's final agenda confirmed the date: SO2026-0027231 is item 8, substituted earlier on Nov 16.)
 
-**Speed (Nov 2026).** The `<head>` preconnects to Govbot's site and Google Fonts first, preloads `hearings.json`,
+**The page's data, split by place (Nov 2026, ahead of the January sessions).** The page no longer downloads
+`hearings.json` (517 KB for 568 hearings; ~5 MB expected in session). `write_place_data` / `place_data`
+(`--place-data-dir`, the refresh writes `site/hearings-data/`) splits it into `index.json` (the jurisdictions entries +
+`summary`: each place's `tz` and its hearings as `[date, flags]`, flags 1 canceled / 2 open for comment / 4 federal
+notice; 17 KB, 2.6 KB gzipped) and `<code>.json` (that place's hearings). The page loads the index first (preloaded) for
+the map, counts, stats and picker (`renderHearings` → `counts`, `upcomingN`, `totalUpcoming`, `gis`), fetches a place's
+file the first time it's opened (`loadPlace`, cached; a failed fetch is retried on the next pick; `pickToken` ignores a
+slower load for an older pick), and "All upcoming" fetches every place with something ahead (`pickAll` → `drawAll`).
+Illinois's file also feeds the witness-slip tracker (`renderSlips` runs when it loads). Past-day rows are left out in
+both the counts (`summary` dates vs the place's `tz`) and the loaded rows (`notPast`). `hearings.json` is still written in
+full and unchanged: Govbot's homepage, search and elections pages, and anyone reusing the data, read it. Test
+`MorePlaces.test_page_data_split_by_place`.
+
+**Speed (Nov 2026).** The `<head>` preconnects to Govbot's site and Google Fonts first, preloads `hearings-data/index.json`,
 and fetches all three font families in one stylesheet, loaded without blocking the first paint (`media="print"` swapped
 to `all` on load, with a `<noscript>` copy). Each place's hearings card is built the first time it's picked
 (`groupFor`, from `pending`), not all at load; the map is its own layer with `contain: layout paint`, and hover and the

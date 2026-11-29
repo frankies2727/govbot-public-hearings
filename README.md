@@ -106,7 +106,7 @@ flowchart LR
 
 | Folder | What's in it |
 | --- | --- |
-| `site/` | The published site: `index.html`, `hearings.json`, `participation.json` (how each of 56 jurisdictions takes public input), the RSS feeds and `feed.xsl` (shows a feed as a readable page). Vercel serves it as is, no build step. |
+| `site/` | The published site: `index.html`, `hearings.json` (every hearing; the page itself loads `hearings-data/index.json` and one place's `hearings-data/<code>.json` at a time), `participation.json` (how each of 56 jurisdictions takes public input), the RSS feeds and `feed.xsl` (shows a feed as a readable page). Vercel serves it as is, no build step. |
 | `scraper/` | `main.py` (standard-library Python only) plus offline tests and real saved responses. See [`scraper/README.md`](scraper/README.md) for each source. |
 | `schemas/` | JSON Schemas for `hearings.json` and `participation.json`. |
 | `scripts/sync_shell.py` | Copies Govbot's shared header, menu and footer into the page. |

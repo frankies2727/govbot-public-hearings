@@ -112,6 +112,7 @@ jobs:
             --data-dir data \
             --downloads-dir site/downloads \
             --places-dir "$out/places" \
+            --place-data-dir "$out/hearings-data" \
             || echo "::warning::scrape reported errors"
           n=$(python3 -c 'import json,sys; print(len(json.load(open(sys.argv[1]))["hearings"]))' "$out/hearings.json" 2>/dev/null || echo 0)
           if [ "$n" -gt 0 ]; then
@@ -121,6 +122,8 @@ jobs:
             [ -d "$out/hearings" ] && { rm -rf site/hearings; mv "$out/hearings" site/hearings; }
             # One plain answer page per place + the sitemap (for search and AI answer engines).
             [ -d "$out/places" ] && { rm -rf site/places; mv "$out/places" site/places; mv "$out/sitemap.xml" site/sitemap.xml; }
+            # The page's data split by place (an index + one file per place, loaded when opened).
+            [ -d "$out/hearings-data" ] && { rm -rf site/hearings-data; mv "$out/hearings-data" site/hearings-data; }
             echo "refreshed: $n hearings"
           else
             echo "::warning::no hearings scraped; keeping the committed files"
@@ -130,7 +133,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/hearings.json site/hearings.xml site/hearings site/places site/sitemap.xml data site/downloads
+          git add site/hearings.json site/hearings.xml site/hearings site/hearings-data site/places site/sitemap.xml data site/downloads
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -q -m "Refresh hearings $(date -u +%Y-%m-%dT%H:%MZ)"
           # Another refresh may have pushed while this one ran; its generated files are older than

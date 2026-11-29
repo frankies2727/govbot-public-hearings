@@ -2837,6 +2837,50 @@ def hearings_ics(rows, cal_name):
     return "\r\n".join(_ics_fold(x) for x in lines) + "\r\n"
 
 
+# --------------------------------------------------------------------------- #
+# The page's data, split by place (hearings-data/)
+# --------------------------------------------------------------------------- #
+# The page used to download every hearing (hearings.json) before drawing anything; in session that
+# is thousands of rows. Now it downloads a small index (every place's dates and a few flags, enough
+# for the map, counts and stats) and one place's file only when that place is opened. hearings.json
+# is still written in full: Govbot's pages and anyone reusing the data read it.
+PD_CANCELED, PD_OPEN, PD_NOTICE = 1, 2, 4
+
+
+def place_data(doc):
+    """hearings.json -> (index, {code: place file}). Pure. The index's `summary` gives each place's
+    time zone and its hearings as [date, flags] (1 canceled, 2 open for comment, 4 a federal notice)."""
+    by = {}
+    for h in doc.get("hearings") or []:
+        by.setdefault(h["jurisdiction"], []).append(h)
+    summary = {}
+    for code, rows in by.items():
+        summary[code] = {"tz": next((h["timezone"] for h in rows if h.get("timezone")), None),
+                         "h": [[(h.get("scheduled_iso") or "")[:10],
+                                (PD_CANCELED if h.get("status") == "canceled" else 0)
+                                | (PD_OPEN if h.get("status") != "canceled" and h.get("witness_slip_url") else 0)
+                                | (PD_NOTICE if h.get("category") else 0)] for h in rows]}
+    index = {"generated_at": doc.get("generated_at"), "source": doc.get("source"),
+             "jurisdictions": doc.get("jurisdictions") or [], "summary": summary}
+    files = {code: {"generated_at": doc.get("generated_at"), "jurisdiction": code, "hearings": rows}
+             for code, rows in by.items()}
+    return index, files
+
+
+def write_place_data(doc, out_dir):
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    index, files = place_data(doc)
+    for old in out.glob("*.json"):              # a place with nothing left loses its file
+        if old.stem != "index" and old.stem not in files:
+            old.unlink()
+    dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")) + "\n"
+    (out / "index.json").write_text(dump(index))
+    for code, f in files.items():
+        (out / f"{code}.json").write_text(dump(f))
+    return len(files)
+
+
 def write_downloads(data_dir, out_dir, names, now):
     """site/downloads/: hearings-<code>.csv (every meeting on file, past included),
     hearings-all.csv, <code>.ics (upcoming), manifest.json. Returns the manifest."""
@@ -3607,6 +3651,8 @@ def main():
                          "upcoming meetings instead of none")
     ap.add_argument("--downloads-dir", default=None,
                     help="Write CSV + iCalendar downloads of --data-dir into this folder")
+    ap.add_argument("--place-data-dir", default=None,
+                    help="Also write the page's data split by place here (index.json + <code>.json)")
     ap.add_argument("--places-dir", default=None,
                     help="Write one plain-HTML answer page per place here (site/places) and "
                          "a sitemap beside it, for search and AI answer engines")
@@ -3747,6 +3793,10 @@ def main():
         print(f"wrote {len(doc['hearings'])} hearings "
               f"({', '.join(f'{k}:{v}' for k, v in doc['counts'].items()) or 'none'}) "
               f"to {args.output}", file=sys.stderr)
+
+    if args.place_data_dir:
+        n = write_place_data(doc, args.place_data_dir)
+        print(f"wrote the page's data for {n} places to {args.place_data_dir}", file=sys.stderr)
 
     if args.rss:
         Path(args.rss).write_text(to_rss(doc))

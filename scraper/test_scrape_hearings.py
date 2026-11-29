@@ -735,6 +735,26 @@ class MorePlaces(unittest.TestCase):
         self.assertEqual(rec["calendar_url"], "https://www.njleg.state.nj.us/legislative-calendar")
         self.assertEqual(main.calendar_for("va", "https://lis.virginia.gov/schedule"), "https://lis.virginia.gov/schedule")
 
+    def test_page_data_split_by_place(self):
+        import tempfile
+        doc = {"generated_at": "2026-11-29T02:40:00Z", "source": "x", "jurisdictions": [{"code": "oh"}],
+               "hearings": [
+                   {"id": "oh-1", "jurisdiction": "oh", "scheduled_iso": "2026-12-01T10:30:00", "timezone": "America/New_York",
+                    "status": "scheduled", "witness_slip_url": None},
+                   {"id": "oh-2", "jurisdiction": "oh", "scheduled_iso": "2026-12-02T09:00:00", "timezone": "America/New_York",
+                    "status": "canceled", "witness_slip_url": "https://x"},
+                   {"id": "us-1", "jurisdiction": "us", "scheduled_iso": "2026-12-05T00:00:00", "timezone": None,
+                    "status": "open", "witness_slip_url": "https://r", "category": "paperwork"}]}
+        index, files = main.place_data(doc)
+        self.assertEqual(index["summary"]["oh"], {"tz": "America/New_York", "h": [["2026-12-01", 0], ["2026-12-02", 1]]})
+        self.assertEqual(index["summary"]["us"]["h"], [["2026-12-05", 2 | 4]])      # open for comment, a notice
+        self.assertEqual([h["id"] for h in files["oh"]["hearings"]], ["oh-1", "oh-2"])
+        self.assertEqual(index["jurisdictions"], [{"code": "oh"}])
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "tx.json").write_text("{}")                                   # a place with nothing left
+            self.assertEqual(main.write_place_data(doc, d), 2)
+            self.assertEqual(sorted(p.name for p in Path(d).glob("*.json")), ["index.json", "oh.json", "us.json"])
+
     def test_csv_export_is_a_feed(self):
         self.assertTrue(main.is_feed("https://www.ndlegis.gov/legend/committee/hearings/public-schedule/?export=csv"))
 
