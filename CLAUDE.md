@@ -266,6 +266,11 @@ Council agendas (~650 items) are skipped. The refresh downloads Govbot's `bills/
 `enrich_from_govbot` adds each item's title and topics (~95% matched). Agendas post a few days before a meeting, so
 items appear on a later refresh. (The "via govbot ↗" links were removed, per request.)
 
+**Past meetings drop off between refreshes (Nov 2026).** The data is rebuilt twice a day, so `start()` drops any
+hearing whose day has passed in its own place's time zone (`localNow(tz)`; a federal comment period once its deadline
+has) before anything is drawn. (Prompted by a Chicago Finance meeting on Nov 30 that looked past; the Clerk's final
+agenda confirmed the date: SO2026-0027231 is item 8, substituted earlier on Nov 16.)
+
 **Speed (Nov 2026).** The `<head>` preconnects to Govbot's site and Google Fonts first, preloads `hearings.json`,
 and fetches all three font families in one stylesheet, loaded without blocking the first paint (`media="print"` swapped
 to `all` on load, with a `<noscript>` copy). Each place's hearings card is built the first time it's picked

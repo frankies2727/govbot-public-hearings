@@ -1190,6 +1190,12 @@
     const get = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
     Promise.allSettled([get("hearings.json"), get("participation.json"), get("assets/us-states.json")]).then(([h, p, m]) => {
       const data = h.status === "fulfilled" ? h.value : null;
+      // The file is rebuilt twice a day, so a meeting can end between refreshes: drop any whose day has
+      // passed in its own place's time zone (a federal comment period, once its deadline has).
+      if (data && data.hearings) {
+        data.hearings = data.hearings.filter((x) => !x.scheduled_iso
+          || x.scheduled_iso.slice(0, 10) >= localNow(x.timezone).slice(0, 10));
+      }
       participation = p.status === "fulfilled" ? (p.value.jurisdictions || []) : [];
       tips = p.status === "fulfilled" ? (p.value.tips || []) : [];
       const ld = $("hearings-loading"); if (ld) ld.remove();
