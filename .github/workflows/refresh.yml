@@ -133,5 +133,7 @@ jobs:
           git add site/hearings.json site/hearings.xml site/hearings site/places site/sitemap.xml data site/downloads
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -q -m "Refresh hearings $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && exit 0; sleep 5; done
+          # Another refresh may have pushed while this one ran; its generated files are older than
+          # ours, so on a conflict this run's copy wins (-X theirs = the commit being replayed).
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
           exit 1
