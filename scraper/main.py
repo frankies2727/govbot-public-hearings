@@ -1430,6 +1430,121 @@ def fetch_ct():
 
 
 # --------------------------------------------------------------------------- #
+# What a meeting is about, read from its own agenda or notice
+# --------------------------------------------------------------------------- #
+# Many calendars post only a committee name and a room; the agenda says what the meeting is
+# about. For an upcoming meeting with no subject whose own link is a document (PDF) or page,
+# the refresh reads it once (`agenda_text`) and `parse_agenda_subject` pulls the real topics
+# from its agenda: the items after the "AGENDA" heading (numbered, lettered, Roman or bulleted;
+# wrapped lines joined), minus routine ones (call to order, roll call, minutes, adjournment …),
+# or the business "SCHEDULED FOR …" (Rhode Island). No agenda heading → nothing (never a
+# guess from a memo or a page's menus). Read subjects are cached in data/_agendas.json by
+# address and re-read after AGENDA_FRESH_DAYS (agendas get revised). Sites that refuse us
+# (Hawaii) simply stay without one.
+AGENDA_ITEM = re.compile(r"^\(?((?:\d{1,2}|[IVX]{1,5}))[.)]\s+(.+)$|^\(?([A-Ha-h])[.)]\s+(.+)$|^[•▪◦●·-]\s+(.+)$")
+AGENDA_ROUTINE = re.compile(
+    r"call to order|roll call|^welcome|introductions?\b|\bminutes\b|adjourn|announcement|other business|"
+    r"remarks|recess|^opening|^closing|next meeting|pledge|invocation|prayer|convene|committee discussion|"
+    r"public (comment|testimony)|^discussion$|^review$|old business|new business|^break\b|lunch|^members?\b", re.I)
+AGENDA_FRESH_DAYS = 3
+AGENDA_MAX_READS = 150          # documents read per refresh, at most
+
+
+def parse_agenda_subject(text, n=4):
+    """An agenda's text -> (its main topics joined, whether it lists public testimony). Pure."""
+    lines = [re.sub(r"\s+", " ", l).strip() for l in (text or "").splitlines()]
+    lines = [l for l in lines if l]
+    start = next((i + 1 for i, l in enumerate(lines)
+                  if re.fullmatch(r"(meeting |revised |amended |tentative )?agenda:?|scheduled items", l, re.I)
+                  or re.match(r"agenda:\s", l, re.I)), None)
+    if start is None:
+        return "", False
+    top, sub, public, cur = [], [], False, None
+    scheduled = False
+    for l in lines[start:start + 160]:
+        if re.match(r"(senate |house )?(members|staff|non-legislative)\b|testimony submittal|important notice", l, re.I) and (top or sub):
+            break
+        if re.match(r"scheduled for\b", l, re.I):
+            scheduled = True
+            continue
+        if re.fullmatch(r"hearing item|bill item|item", l, re.I):     # Colorado: the label, then the item
+            cur = [top, ""]
+            top.append(cur)
+            continue
+        if cur and cur[1] == "":
+            cur[1] = re.sub(r"^\d{1,2}:\d\d\s*[–-]\s*\d{1,2}:\d\d\s*", "", l)
+            continue
+        m = AGENDA_ITEM.match(l)
+        if m:
+            level = top if (m.group(1) or (scheduled and False)) else sub
+            cur = [level, (m.group(2) or m.group(4) or m.group(5)).strip()]
+            level.append(cur)
+        elif scheduled and not cur and len(l) > 20:
+            cur = [top, l]
+            top.append(cur)
+            cur = None
+        elif cur and len(cur[1]) < 200 and not re.match(r"(sen|rep|senator|representative)\.?\s", l, re.I) \
+                and not re.search(r"\s{3,}", l) and (l[:1].islower() or not cur[1].rstrip().endswith((".", ")", "]"))):
+            cur[1] += " " + l                         # a wrapped line of the same item
+    def clean(t):
+        nonlocal public
+        t = re.sub(r"\s*\.{3,}.*$", "", t)              # dotted leaders and the presenter after them
+        t = re.sub(r"\s*\[(exhibit|tab|attachment)[^\]]*\]", "", t, flags=re.I)
+        t = t.strip(" .:;")
+        if re.search(r"public (comment|testimony)", t, re.I):
+            public = True
+        if len(t) > 110:                              # one topic, not a paragraph
+            t = t[:109].rsplit(" ", 1)[0] + "…"
+        return "" if (len(t) < 4 or AGENDA_ROUTINE.search(t)) else readable(t)
+    topics = []
+    for group in (top, sub) if len([1 for _, t in top if clean(t)]) < 2 else (top,):
+        for _, t in group:
+            t = clean(t)
+            if t and t not in topics:
+                topics.append(t)
+    return "; ".join(topics[:n]) + (" …" if len(topics) > n else ""), public
+
+
+def agenda_text(url):
+    """Live: a PDF through pdftotext, or a page's visible text. '' on any failure."""
+    if re.search(r"\.pdf(\?|$)|FTPDocument|/files/\d+\.PDF|/pdf/", url, re.I):
+        return pdf_text(url)
+    raw = fetch_text(url)
+    if not raw:
+        return ""
+    raw = re.sub(r"(?is)<(script|style|nav|header|footer)\b.*?</\1>", " ", raw)
+    return html.unescape(re.sub(r"<[^>]+>", "\n", raw))
+
+
+def add_agenda_subjects(hearings, data_dir, now, read=agenda_text):
+    """Give upcoming meetings without a subject the topics from their own agenda. Cached."""
+    p = Path(data_dir) / "_agendas.json" if data_dir else None
+    try:
+        cache = json.loads(p.read_text()) if p else {}
+    except (OSError, ValueError):
+        cache = {}
+    today = now.strftime("%Y-%m-%d")
+    want = [h for h in hearings if not h.get("title") and h.get("details_url") and h["jurisdiction"] not in ("us",)
+            and (h.get("scheduled_iso") or "")[:10] >= today and not is_feed(h["details_url"])]
+    stale = lambda u: u not in cache or cache[u][1] < (now - timedelta(days=AGENDA_FRESH_DAYS)).strftime("%Y-%m-%d")
+    todo = list(dict.fromkeys(h["details_url"] for h in want if stale(h["details_url"])))[:AGENDA_MAX_READS]
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for url, text in zip(todo, pool.map(read, todo)):
+            if text:                                       # an unreadable document is retried next time
+                cache[url] = [list(parse_agenda_subject(text)), today]
+    n = 0
+    for h in want:
+        got = cache.get(h["details_url"])
+        if got and got[0][0]:
+            h["title"] = "On the agenda: " + got[0][0]
+            n += 1
+    if p:
+        live = {h["details_url"] for h in want}
+        p.write_text(_dump({u: v for u, v in sorted(cache.items()) if u in live}))
+    return n
+
+
+# --------------------------------------------------------------------------- #
 # U.S. Congress committee hearings (code "usa", Govbot's code for federal bills)
 # --------------------------------------------------------------------------- #
 # Read straight from each chamber's own published schedule, no key and no API:
@@ -1850,6 +1965,8 @@ def parse_os_event(json_text, code):
     title = desc or (name if name != committee else "")
     # "Meeting of the Assembly Health Committee" says nothing the committee name doesn't.
     if committee.lower() in title.lower() and len(title) < len(committee) + 25:
+        title = ""
+    if title and title.lower() in committee.lower():   # "Legislative Audit Commission" under "Senate Legislative Audit Commission"
         title = ""
     if len(title) > OS_TITLE_MAX:
         title = title[:OS_TITLE_MAX - 1].rstrip() + "…"
@@ -3014,6 +3131,10 @@ def main():
         n = enrich_from_govbot(hearings, args.dashboard_data)
         if n:
             print(f"enriched {n} hearing bills from govbot data", file=sys.stderr)
+
+    if not args.from_fixtures:
+        n = add_agenda_subjects(hearings, args.data_dir, now)
+        print(f"agendas: {n} meetings got their topics from their own agenda", file=sys.stderr)
 
     if args.data_dir and not args.from_fixtures:
         # Our own scrapers can't tell "none posted" from "site down", so their places

@@ -408,3 +408,17 @@ Honolulu"; "Canceled!" in a room → status canceled, removed from the room). Ha
 codes: it reads "Joint hearing of committees CPC, JUD and TRN", and a notice named "…_INFO" gives the subject
 "Informational briefing (the hearing notice has the agenda)". Hawaii's site answers 403 to us (and to GitHub's
 servers), so its notices can't be read for full committee names — not worked around, not guessed. Tests `ReadableHearings`.
+
+**What a meeting is about, from its own agenda (Nov 2026, per request).** `add_agenda_subjects` (each refresh, after
+enrichment): every upcoming meeting with no subject whose own link is a document or page (never a feed, never federal)
+has it read once (`agenda_text`: PDFs through `pdf_text`/pdftotext, pages as visible text without scripts, menus,
+headers and footers), and `parse_agenda_subject` takes the topics after the agenda heading ("AGENDA", "Agenda:",
+"Scheduled Items"): numbered/Roman items first (lettered and bulleted sub-items only when there are fewer than two),
+wrapped lines joined, dotted leaders and "[Exhibit …]" dropped, routine items (`AGENDA_ROUTINE`: call to order, roll
+call, minutes, adjournment, public comment …) left out, each topic ≤110 characters, at most 4 — plus Rhode Island's
+"SCHEDULED FOR …" business and Colorado's "Hearing Item" labels. No agenda heading → nothing (a memo or a page's menus is
+never read as a subject). The row's subject becomes "On the agenda: …". Cached in `data/_agendas.json` (address →
+[subject, public-testimony flag], read date), re-read after `AGENDA_FRESH_DAYS` (3), at most `AGENDA_MAX_READS` (150) per
+refresh, 6 at a time; an unreadable document is retried next run. Hawaii refuses our requests, so its notices (e.g. the
+automated license plate readers briefing) can't be read — not worked around. A title that only repeats the committee
+name counts as no subject (Minnesota). Fixtures `raw/agendas/*.txt` (AR AZ CO CT GA RI SC VA); tests `AgendaSubjects`.

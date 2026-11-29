@@ -631,6 +631,56 @@ class ReadableHearings(unittest.TestCase):
         self.assertEqual(h["scheduled_iso"], "2026-12-02T10:00:00")     # Honolulu time
 
 
+class AgendaSubjects(unittest.TestCase):
+    """What a meeting is about, read from its own agenda (real agendas, Nov 2026)."""
+    A = RAW / "agendas"
+
+    def subj(self, name):
+        return main.parse_agenda_subject((self.A / f"{name}.txt").read_text())
+
+    def test_topics_not_routine(self):
+        va, _ = self.subj("va")
+        self.assertIn("Shared Energy Managers Program for Public Schools", va)
+        self.assertNotIn("Roll Call", va)
+        ar, _ = self.subj("ar")
+        self.assertTrue(ar.startswith("ISP 2025-113 by Representative Schulz"))
+        self.assertNotIn("Minutes", ar)
+        self.assertNotIn("[Exhibit", ar)
+        sc, _ = self.subj("sc")
+        self.assertIn("EIA Reports", sc)                       # acronyms kept
+        self.assertNotIn("Approval", sc)
+
+    def test_other_layouts(self):
+        ri, _ = self.subj("ri")                                  # "SCHEDULED FOR ADVICE AND CONSENT"
+        self.assertTrue(ri.startswith("Nomination of The Honorable Luis M. Matos"))
+        co, _ = self.subj("co")                                  # Colorado's "Hearing Item" labels
+        self.assertTrue(co.startswith("Briefing for the Department of Natural Resources"))
+        self.assertEqual(self.subj("az"), ("Review and Adoption of Committee Recommendations", True))
+
+    def test_no_agenda_heading_means_nothing(self):
+        self.assertEqual(self.subj("ga"), ("", False))           # a memo, not an agenda
+
+    def test_cached_and_only_for_meetings_without_a_subject(self):
+        import tempfile, shutil
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            now = main.datetime(2026, 11, 28, tzinfo=main.timezone.utc)
+            hs = [{"id": "a", "jurisdiction": "va", "title": "", "scheduled_iso": "2026-11-30T12:00:00",
+                   "details_url": "https://x.gov/a.pdf"},
+                  {"id": "b", "jurisdiction": "va", "title": "Has one", "scheduled_iso": "2026-11-30T12:00:00",
+                   "details_url": "https://x.gov/b.pdf"}]
+            reads = []
+            read = lambda u: reads.append(u) or (self.A / "va.txt").read_text()
+            self.assertEqual(main.add_agenda_subjects(hs, tmp, now, read), 1)
+            self.assertTrue(hs[0]["title"].startswith("On the agenda: Policy Considerations"))
+            self.assertEqual(hs[1]["title"], "Has one")
+            hs[0]["title"] = ""
+            main.add_agenda_subjects(hs, tmp, now, read)          # the second run uses the cache
+            self.assertEqual(reads, ["https://x.gov/a.pdf"])
+        finally:
+            shutil.rmtree(tmp)
+
+
 class CongressHearings(unittest.TestCase):
     """Real senate.gov and docs.house.gov files (Nov 2026)."""
 
