@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "SB317",
+      "slips": null,
+      "title": "Create the Pediatric Cancer Research Fund",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb317"
+    },
+    {
+      "id": "HB645",
+      "slips": null,
+      "title": "Require the use of zero-based budgeting every ten years",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb645"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Finance",
+  "details_url": "https://www.ohiosenate.gov/committees/finance/meetings/cmte_s_finance_1_2026-12-01-0200_1551",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_s_finance_1_2026-12-01-0200_1551",
+  "jurisdiction": "oh",
+  "location": "Finance Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T14:00:00",
+  "scheduled_iso": "2026-12-01T14:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Confirmation hearings for 13 appointees to state boards",
+  "witness_slip_url": null
+}

@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "HJR2",
+      "slips": null,
+      "title": "Applies to Congress for a Convention of the States",
+      "url": "https://www.ohiohouse.gov/legislation/136/hjr2"
+    },
+    {
+      "id": "HJR3",
+      "slips": null,
+      "title": "Apply for Convention of the States re: term limits",
+      "url": "https://www.ohiohouse.gov/legislation/136/hjr3"
+    },
+    {
+      "id": "HB315",
+      "slips": null,
+      "title": "Designate Sojourner Truth Day",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb315"
+    },
+    {
+      "id": "HR349",
+      "slips": null,
+      "title": "Clarify elected official right to inspect detention facilities",
+      "url": "https://www.ohiohouse.gov/legislation/136/hr349"
+    },
+    {
+      "id": "HB807",
+      "slips": null,
+      "title": "Prohibit selling sensitive personal data for profit",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb807"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Government Oversight",
+  "details_url": "https://www.ohiohouse.gov/committees/government-oversight/meetings/cmte_h_govt_1_2026-12-01-0245_1545",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_govt_1_2026-12-01-0245_1545",
+  "jurisdiction": "oh",
+  "location": "Room 114, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T15:15:00",
+  "scheduled_iso": "2026-12-01T15:15:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

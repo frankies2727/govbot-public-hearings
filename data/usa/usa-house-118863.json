@@ -3,21 +3,25 @@
     {
       "id": "HR2347",
       "slips": null,
+      "title": "Bipartisan American Affordability and Jobs Act of 2026 (Senate amendment)",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347"
     },
     {
       "id": "HR11142",
       "slips": null,
+      "title": "Stop Insider Trading Act",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11142"
     },
     {
       "id": "HR3495",
       "slips": null,
+      "title": "Direct Seller and Real Estate Agent Harmonization Act",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/3495"
     },
     {
       "id": "HR5267",
       "slips": null,
+      "title": "American Franchise Act",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/5267"
     }
   ],
@@ -33,6 +37,6 @@
   "source": "docs.house.gov",
   "status": "scheduled",
   "timezone": "America/New_York",
-  "title": "Senate amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026; H.R. 11142 – Stop Insider Trading Act; H.R. 3495 – Direct Seller and Real Estate Agent Harmonization Act; H.R. 5267 – American Franchise Act",
+  "title": "",
   "witness_slip_url": null
 }

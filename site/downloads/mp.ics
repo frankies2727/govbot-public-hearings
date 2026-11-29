@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Govbot//Public Hearings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Northern Mariana Islands hearings · Govbot
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mp-9486@govbot-public-hearings
+DTSTAMP:20261129T024038Z
+DTSTART:20261129T230000Z
+SUMMARY:House Standing Committee on Judiciary & Governmental Operations
+DESCRIPTION:https://www.cnmileg.net/resources/files/24th%20House/JGO%20Comm
+ ittee%2011302026.pdf
+LOCATION:House Chamber at the Vice Speaker Jesus P. Mafnas Memorial Buildin
+ g\, Capitol Hill\, Saipan
+URL:https://www.cnmileg.net/resources/files/24th%20House/JGO%20Committee%20
+ 11302026.pdf
+END:VEVENT
+END:VCALENDAR

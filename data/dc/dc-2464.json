@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "B260448",
+      "slips": null,
+      "title": "Uniform Mortgage Modification Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0448"
+    },
+    {
+      "id": "B260606",
+      "slips": null,
+      "title": "Vaccine Administration Protection Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0606"
+    },
+    {
+      "id": "B260725",
+      "slips": null,
+      "title": "School Health Certificate Modernization Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0725"
+    },
+    {
+      "id": "B260799",
+      "slips": null,
+      "title": "HealthCare Facilities Regulation Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0799"
+    },
+    {
+      "id": "B260809",
+      "slips": null,
+      "title": "Health Benefit Exchange Authority Technical Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0809"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Health",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/2464",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-2464",
+  "jurisdiction": "dc",
+  "location": "Room 123 (Track C), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-11-16T14:30:00",
+  "scheduled_iso": "2026-11-16T14:30:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

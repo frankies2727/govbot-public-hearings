@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "HB852",
+      "slips": null,
+      "title": "Require appointed police chief to complete officer basic training",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb852"
+    },
+    {
+      "id": "HB630",
+      "slips": null,
+      "title": "Regards police escorts for farm equipment, agricultural vehicles",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb630"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Armed Services, Veterans Affairs and Public Safety",
+  "details_url": "https://www.ohiosenate.gov/committees/armed-services-veterans-affairs-and-public-safety/meetings/cmte_s_armed_services_1_2026-12-02-0930_1564",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_s_armed_services_1_2026-12-02-0930_1564",
+  "jurisdiction": "oh",
+  "location": "South Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-02T09:30:00",
+  "scheduled_iso": "2026-12-02T09:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Confirmation hearings for 10 appointees to state boards",
+  "witness_slip_url": null
+}

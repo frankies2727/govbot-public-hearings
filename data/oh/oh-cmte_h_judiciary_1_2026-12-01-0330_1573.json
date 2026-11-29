@@ -1,0 +1,66 @@
+{
+  "bills": [
+    {
+      "id": "SB61",
+      "slips": null,
+      "title": "Regards courts and court procedures",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb61"
+    },
+    {
+      "id": "SB422",
+      "slips": null,
+      "title": "Prohibit certain offenders from school or child care premises",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb422"
+    },
+    {
+      "id": "HB435",
+      "slips": null,
+      "title": "Enact the Right to Know Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb435"
+    },
+    {
+      "id": "HB902",
+      "slips": null,
+      "title": "Enact the Fostering Sibling Success Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb902"
+    },
+    {
+      "id": "HB908",
+      "slips": null,
+      "title": "Enact Cassidy's Law",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb908"
+    },
+    {
+      "id": "HB933",
+      "slips": null,
+      "title": "Enact the Fair Trial Protection Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb933"
+    },
+    {
+      "id": "HCR43",
+      "slips": null,
+      "title": "Urge Supreme Court uphold rule prohibiting judicial endorsements",
+      "url": "https://www.ohiohouse.gov/legislation/136/hcr43"
+    },
+    {
+      "id": "HB693",
+      "slips": null,
+      "title": "Enact the Affirming Families First Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb693"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Judiciary",
+  "details_url": "https://www.ohiohouse.gov/committees/judiciary/meetings/cmte_h_judiciary_1_2026-12-01-0330_1573",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_judiciary_1_2026-12-01-0330_1573",
+  "jurisdiction": "oh",
+  "location": "Room 018, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T15:30:00",
+  "scheduled_iso": "2026-12-01T15:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

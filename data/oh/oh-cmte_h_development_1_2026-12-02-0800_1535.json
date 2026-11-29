@@ -1,0 +1,60 @@
+{
+  "bills": [
+    {
+      "id": "HB765",
+      "slips": null,
+      "title": "Modify the affordable single-family home credit",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb765"
+    },
+    {
+      "id": "SB102",
+      "slips": null,
+      "title": "Enact the Gus Frangos Act",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb102"
+    },
+    {
+      "id": "HB313",
+      "slips": null,
+      "title": "Create a grant program for pro-housing political subdivisions",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb313"
+    },
+    {
+      "id": "HB979",
+      "slips": null,
+      "title": "Regards broadband service infrastructure in a public right-of-way",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb979"
+    },
+    {
+      "id": "HB981",
+      "slips": null,
+      "title": "Regards income tax levied in joint economic development district",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb981"
+    },
+    {
+      "id": "HB982",
+      "slips": null,
+      "title": "Enact the Ohio Business Investment Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb982"
+    },
+    {
+      "id": "SB135",
+      "slips": null,
+      "title": "Regards real property foreclosures and estate sales",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb135"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Development",
+  "details_url": "https://www.ohiohouse.gov/committees/development/meetings/cmte_h_development_1_2026-12-02-0800_1535",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_development_1_2026-12-02-0800_1535",
+  "jurisdiction": "oh",
+  "location": "Room 122, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-02T09:45:00",
+  "scheduled_iso": "2026-12-02T09:45:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

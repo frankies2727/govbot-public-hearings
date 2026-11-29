@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "HB945",
+      "slips": null,
+      "title": "Regards regulation of hospice care programs",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb945"
+    },
+    {
+      "id": "SB354",
+      "slips": null,
+      "title": "Enact the Interstate Podiatric Medical Licensure Compact",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb354"
+    },
+    {
+      "id": "SB324",
+      "slips": null,
+      "title": "Revise X-ray machine operator and radiation technician law",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb324"
+    },
+    {
+      "id": "SB149",
+      "slips": null,
+      "title": "Enter into the Respiratory Care Interstate Compact",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb149"
+    },
+    {
+      "id": "SB230",
+      "slips": null,
+      "title": "Authorize pharmacists to test, treat certain health conditions",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb230"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Health",
+  "details_url": "https://www.ohiohouse.gov/committees/health/meetings/cmte_h_health_1_2026-12-02-1000_1541",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_health_1_2026-12-02-1000_1541",
+  "jurisdiction": "oh",
+  "location": "Room 121, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-02T10:00:00",
+  "scheduled_iso": "2026-12-02T10:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

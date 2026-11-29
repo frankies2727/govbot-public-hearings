@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "B260861",
+      "slips": null,
+      "title": "Dupont Underground and Anacostia Boathouse Lease Extension Authority Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0861"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Human Services",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/2460",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-2460",
+  "jurisdiction": "dc",
+  "location": "Room 500 (Track A), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-11-13T10:00:00",
+  "scheduled_iso": "2026-11-13T10:00:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/2460"
+}

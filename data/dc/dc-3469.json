@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Committee of the Whole (joint with Joint with Facilities)",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3469",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-3469",
+  "jurisdiction": "dc",
+  "location": "Room 412 (Track B), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-11-18T14:30:00",
+  "scheduled_iso": "2026-11-18T14:30:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Oversight Hearing: Out-of-Service Elevators in DC Public Schools Resumed Hearing",
+  "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/3469"
+}

@@ -1,0 +1,36 @@
+{
+  "bills": [
+    {
+      "id": "SB366",
+      "slips": null,
+      "title": "Require some delinquent property tax payments upon lot transfer",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb366"
+    },
+    {
+      "id": "HB92",
+      "slips": null,
+      "title": "Regards unpaid water, sewer, and trash charges at rented property",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb92"
+    },
+    {
+      "id": "HB428",
+      "slips": null,
+      "title": "Remove residency requirements for certain city director positions",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb428"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Local Government",
+  "details_url": "https://www.ohiosenate.gov/committees/local-government/meetings/cmte_s_local_govt_1_2026-12-01-0245_1567",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_s_local_govt_1_2026-12-01-0245_1567",
+  "jurisdiction": "oh",
+  "location": "Grant Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T15:45:00",
+  "scheduled_iso": "2026-12-01T15:45:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

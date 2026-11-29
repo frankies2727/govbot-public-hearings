@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "HB771",
+      "slips": null,
+      "title": "Modify Governor's authority re: Ohio National Guard; deployments",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb771"
+    },
+    {
+      "id": "SB253",
+      "slips": null,
+      "title": "Designate Black Ohioan Civil War Medal of Honor Recipient Day",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb253"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Veterans and Military Development",
+  "details_url": "https://www.ohiohouse.gov/committees/veterans-and-military-development/meetings/cmte_h_vets_military_dev_1_2026-12-02-1030_1569",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_vets_military_dev_1_2026-12-02-1030_1569",
+  "jurisdiction": "oh",
+  "location": "Room 115, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-02T10:30:00",
+  "scheduled_iso": "2026-12-02T10:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

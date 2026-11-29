@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "HB503",
+      "slips": null,
+      "title": "Regards voter approval of municipal income tax reciprocity credit",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb503"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Ways and Means",
+  "details_url": "https://www.ohiosenate.gov/committees/ways-and-means/meetings/cmte_s_wm_1_2026-12-01-1100_1547",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_s_wm_1_2026-12-01-1100_1547",
+  "jurisdiction": "oh",
+  "location": "South Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T11:00:00",
+  "scheduled_iso": "2026-12-01T11:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

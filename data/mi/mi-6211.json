@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "HB6207",
+      "slips": null,
+      "title": "Businesses: charitable organizations; rebuttable presumption of imprudence for certain expenditures from an endowment fund; provide for",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6207"
+    },
+    {
+      "id": "SB1026",
+      "slips": null,
+      "title": "Financial institutions: credit unions; requirements for use of assumed names by credit unions; modify",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-1026"
+    },
+    {
+      "id": "SB1027",
+      "slips": null,
+      "title": "Financial institutions: credit unions; requirements for amending the bylaws of credit unions; modify",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-1027"
+    },
+    {
+      "id": "SB1029",
+      "slips": null,
+      "title": "Financial institutions: credit unions; notice requirements for certain closures by credit unions; modify",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-1029"
+    },
+    {
+      "id": "SB1030",
+      "slips": null,
+      "title": "Financial institutions: credit unions; notices to credit union members of certain mergers; modify requirements for",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-1030"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Finance",
+  "details_url": "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6211",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "mi-6211",
+  "jurisdiction": "mi",
+  "location": "Room 521, House Office Building",
+  "scheduled_display": "2026-12-01T10:30:00",
+  "scheduled_iso": "2026-12-01T10:30:00",
+  "source": "legislature.mi.gov",
+  "status": "scheduled",
+  "timezone": "America/Detroit",
+  "title": "",
+  "witness_slip_url": null
+}

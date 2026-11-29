@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "HB180",
+      "slips": null,
+      "title": "Bar adverse employment action against precinct election officials",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb180"
+    },
+    {
+      "id": "HCR41",
+      "slips": null,
+      "title": "Encourage Governor, others to recognize Workers Memorial Day",
+      "url": "https://www.ohiohouse.gov/legislation/136/hcr41"
+    },
+    {
+      "id": "HB34",
+      "slips": null,
+      "title": "Increase the state minimum wage",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb34"
+    },
+    {
+      "id": "HB828",
+      "slips": null,
+      "title": "Regards use of automated employment decision tools",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb828"
+    },
+    {
+      "id": "HB840",
+      "slips": null,
+      "title": "Regards pay, workers' comp for transportation network drivers",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb840"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Commerce and Labor",
+  "details_url": "https://www.ohiohouse.gov/committees/commerce-and-labor/meetings/cmte_h_commerce_labor_1_2026-12-02-1100_1554",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_commerce_labor_1_2026-12-02-1100_1554",
+  "jurisdiction": "oh",
+  "location": "Room 113, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-02T11:00:00",
+  "scheduled_iso": "2026-12-02T11:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

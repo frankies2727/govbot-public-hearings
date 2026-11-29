@@ -1,0 +1,36 @@
+{
+  "bills": [
+    {
+      "id": "B260753",
+      "slips": null,
+      "title": "Health and Human Service Programs and Benefits Eligibility and Delivery Data-Sharing Clarifications Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0753"
+    },
+    {
+      "id": "B260816",
+      "slips": null,
+      "title": "Board of Library Trustees Technical Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0816"
+    },
+    {
+      "id": "B260656",
+      "slips": null,
+      "title": "Internet Gaming and Consumer Protection Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0656"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Human Services",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3482",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-3482",
+  "jurisdiction": "dc",
+  "location": "Room 123 (Track C), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-11-18T15:00:00",
+  "scheduled_iso": "2026-11-18T15:00:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "RCC428",
+      "slips": null,
+      "title": "Para ordenar a la Autoridad de Energía Eléctrica de Puerto Rico (AEE), la Autoridad para las Alianzas Público-Privadas de Puerto Rico (AAPP), la Autoridad de los Puertos de Puerto Rico (AP) y cualquier otra entidad o…",
+      "url": null
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Comisión de Gobierno",
+  "details_url": "https://senado.pr.gov/calendariolegislativo?id=734",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "pr-senado-734",
+  "jurisdiction": "pr",
+  "location": "Salón María Martínez de Pérez Almiroty, El Capitolio, San Juan",
+  "scheduled_display": "2026-12-02T09:00:00",
+  "scheduled_iso": "2026-12-02T09:00:00",
+  "source": "senado.pr.gov",
+  "status": "canceled",
+  "timezone": "America/Puerto_Rico",
+  "title": "Public hearing (Vista Pública)",
+  "witness_slip_url": null
+}

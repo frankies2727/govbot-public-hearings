@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "PS1525",
+      "slips": null,
+      "title": "Para enmendar la Ley Núm. 45 de 18 de abril de 1935, según enmendada, conocida como la “Ley del Sistema de Compensaciones por Accidentes del Trabajo",
+      "url": null
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Comisión de Salud",
+  "details_url": "https://senado.pr.gov/calendariolegislativo?id=718",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "pr-senado-718",
+  "jurisdiction": "pr",
+  "location": "Salón María Martínez de Pérez Almiroty, El Capitolio, San Juan",
+  "scheduled_display": "2026-12-01T10:00:00",
+  "scheduled_iso": "2026-12-01T10:00:00",
+  "source": "senado.pr.gov",
+  "status": "scheduled",
+  "timezone": "America/Puerto_Rico",
+  "title": "Public hearing (Vista Pública)",
+  "witness_slip_url": null
+}

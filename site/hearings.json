@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T01:18:00Z",
-  "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
+  "generated_at": "2026-11-29T02:40:38Z",
+  "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
       "code": "us",
@@ -101,6 +101,12 @@
       "portal_url": "https://www.cga.ct.gov/asp/Content/YourVoice.asp"
     },
     {
+      "code": "dc",
+      "name": "District of Columbia",
+      "participation": "written_testimony",
+      "portal_url": "https://lims.dccouncil.gov/Hearings/"
+    },
+    {
       "code": "ga",
       "name": "Georgia",
       "participation": "contact_only",
@@ -155,10 +161,22 @@
       "portal_url": "https://www.mainelegislature.org/testimony/"
     },
     {
+      "code": "mi",
+      "name": "Michigan",
+      "participation": "contact_only",
+      "portal_url": "https://www.legislature.mi.gov/"
+    },
+    {
       "code": "mn",
       "name": "Minnesota",
       "participation": "written_testimony",
       "portal_url": "https://www.leg.mn.gov/"
+    },
+    {
+      "code": "mp",
+      "name": "Northern Mariana Islands",
+      "participation": "contact_only",
+      "portal_url": "https://cnmileg.net/"
     },
     {
       "code": "ms",
@@ -173,6 +191,12 @@
       "portal_url": "https://participate.legmt.gov/"
     },
     {
+      "code": "nc",
+      "name": "North Carolina",
+      "participation": "public_comment",
+      "portal_url": "https://www.ncleg.gov/"
+    },
+    {
       "code": "ne",
       "name": "Nebraska",
       "participation": "written_testimony",
@@ -182,8 +206,7 @@
       "code": "nh",
       "name": "New Hampshire",
       "participation": "written_testimony",
-      "portal_url": "https://www.gencourt.state.nh.us/",
-      "last_confirmed": "2026-11-29T00:42:44Z"
+      "portal_url": "https://www.gencourt.state.nh.us/"
     },
     {
       "code": "nj",
@@ -196,6 +219,12 @@
       "name": "New York",
       "participation": "written_testimony",
       "portal_url": "https://www.nysenate.gov/legislation"
+    },
+    {
+      "code": "oh",
+      "name": "Ohio",
+      "participation": "witness_slip",
+      "portal_url": "https://www.legislature.ohio.gov/"
     },
     {
       "code": "ok",
@@ -214,6 +243,12 @@
       "name": "Pennsylvania",
       "participation": "written_testimony",
       "portal_url": "https://www.legis.state.pa.us/"
+    },
+    {
+      "code": "pr",
+      "name": "Puerto Rico",
+      "participation": "written_testimony",
+      "portal_url": "https://www.oslpr.org/"
     },
     {
       "code": "ri",
@@ -280,6 +315,7 @@
     "chi": 13,
     "co": 22,
     "ct": 20,
+    "dc": 15,
     "ga": 2,
     "gu": 5,
     "hi": 1,
@@ -289,16 +325,21 @@
     "la": 3,
     "ma": 9,
     "me": 1,
+    "mi": 2,
     "mn": 16,
+    "mp": 1,
     "ms": 1,
     "mt": 19,
+    "nc": 3,
     "ne": 4,
     "nh": 42,
     "nj": 20,
     "ny": 5,
+    "oh": 40,
     "ok": 2,
     "or": 42,
     "pa": 6,
+    "pr": 3,
     "ri": 3,
     "sc": 8,
     "sd": 2,
@@ -812,7 +853,7 @@
       "jurisdiction": "usa",
       "chamber": "house",
       "committee": "House Committee on Rules",
-      "title": "Senate amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026; H.R. 11142 – Stop Insider Trading Act; H.R. 3495 – Direct Seller and Real Estate Agent Harmonization Act; H.R. 5267 – American Franchise Act",
+      "title": "",
       "scheduled_iso": "2026-11-30T16:00:00",
       "scheduled_display": "2026-11-30T16:00:00",
       "timezone": "America/New_York",
@@ -822,22 +863,26 @@
         {
           "id": "HR2347",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347"
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
+          "title": "Bipartisan American Affordability and Jobs Act of 2026 (Senate amendment)"
         },
         {
           "id": "HR11142",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11142"
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11142",
+          "title": "Stop Insider Trading Act"
         },
         {
           "id": "HR3495",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/house-bill/3495"
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/3495",
+          "title": "Direct Seller and Real Estate Agent Harmonization Act"
         },
         {
           "id": "HR5267",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/house-bill/5267"
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/5267",
+          "title": "American Franchise Act"
         }
       ],
       "details_url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118863",
@@ -913,7 +958,7 @@
       "jurisdiction": "usa",
       "chamber": "senate",
       "committee": "Senate Judiciary",
-      "title": "Open Business Meeting: Business meeting to consider S.5289, to protect the right to the free exercise of religion, Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, Samuel D. Adkisson, to be United States District Judge for the Eastern District of Tennessee, Zachary Paul West, to be United States District Judge for the Eastern District of Oklahoma, Philip Axt, to be United States District Judge for the District of North Dakota, Bradford J. Kelley, to be United States District Judge for the Eastern District of Louisiana, Trevor Scott Pemberton, to be United States District Judge for the Northern District of Oklahoma, Scott Krueger, to be United States Marshal for the Northern District of Indiana, and Arthur Kleinschmidt, of Virginia, to be an Assistant Attorney General, Department of Justice.",
+      "title": "Open Business Meeting: Business meeting on the bills below and Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, Samuel D. Adkisson, to be United States District Judge for the Eastern District of Tennessee, Zachary Paul West, to be United States District Judge for the Eastern District of Oklahoma, Philip Axt, to be United States District Judge for the District of North Dakota, Bradford J. Kelley, to be United States District Judge for the Eastern District of Louisiana, Trevor Scott Pemberton, to be United States District Judge for the Northern District of Oklahoma, Scott Krueger, to be United States Marshal for the Northern District of Indiana, and Arthur Kleinschmidt, of Virginia, to be an Assistant Attorney General, Department of Justice",
       "scheduled_iso": "2026-12-01T10:15:00",
       "scheduled_display": "2026-12-01T10:15:00",
       "timezone": "America/New_York",
@@ -923,7 +968,8 @@
         {
           "id": "S5289",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5289"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5289",
+          "title": "To protect the right to the free exercise of religion"
         }
       ],
       "witness_slip_url": null,
@@ -935,7 +981,7 @@
       "jurisdiction": "usa",
       "chamber": "senate",
       "committee": "Senate Homeland Security and Governmental Affairs",
-      "title": "Open Business Meeting: Business meeting to consider S.5239, to ensure that nitrile glove procurements comply with the requirements of the Make PPE in America Act, and the nominations of Eric Matthew Ueland, of Virginia, to be Comptroller General of the United States, Michael Chamberlain, of Virginia, to be Director of the Office of Government Ethics, Robert Steffens, of Texas, to be a Governor of the United States Postal Service, Jeffrey Zisk, of Texas, to be a Commissioner of the Postal Regulatory Commission, Mark Priebe, of Virginia, to be Inspector General, Department of Education, Dennis Kirk, of Virginia, to be Inspector General, Department of the Interior, Maria D' Avanzo, of New York, to be Inspector General, General Services Administration, Robert Steinau, of Maryland, to be Inspector General, National Aeronautics and Space Administration, and Eric Sebastian Glover, Fernando Campoamor-Sanchez, Roman Marian Chaban, and Bernard Michael Desrosiers, each to be an Associate Judge of the Superior Court of the District of Columbia.",
+      "title": "Open Business Meeting: Business meeting on the bills below and the nominations of Eric Matthew Ueland, of Virginia, to be Comptroller General of the United States, Michael Chamberlain, of Virginia, to be Director of the Office of Government Ethics, Robert Steffens, of Texas, to be a Governor of the United States Postal Service, Jeffrey Zisk, of Texas, to be a Commissioner of the Postal Regulatory Commission, Mark Priebe, of Virginia, to be Inspector General, Department of Education, Dennis Kirk, of Virginia, to be Inspector General, Department of the Interior, Maria D' Avanzo, of New York, to be Inspector General, General Services Administration, Robert Steinau, of Maryland, to be Inspector General, National Aeronautics and Space Administration, and Eric Sebastian Glover, Fernando Campoamor-Sanchez, Roman Marian Chaban, and Bernard Michael Desrosiers, each to be an Associate Judge of the Superior Court of the District of Columbia",
       "scheduled_iso": "2026-12-01T10:30:00",
       "scheduled_display": "2026-12-01T10:30:00",
       "timezone": "America/New_York",
@@ -945,7 +991,8 @@
         {
           "id": "S5239",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5239"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5239",
+          "title": "To ensure that nitrile glove procurements comply with the requirements of the Make PPE in America Act"
         }
       ],
       "witness_slip_url": null,
@@ -957,7 +1004,7 @@
       "jurisdiction": "usa",
       "chamber": "senate",
       "committee": "Senate Energy and Natural Resources",
-      "title": "Open Business Meeting: Business meeting to consider S.462, to provide for economic development and conservation in Washoe County, Nevada, S.791, to establish the Justice Thurgood Marshall National Historic Site in the State of Maryland as an affiliated area of the National Park System, S.1005, to provide for conservation and economic development in the State of Nevada, S.1195, to promote conservation, improve public land management, and provide for sensible development in Pershing County, Nevada, S.2644, to require the Secretary of the Interior to conduct a special resource study to assess the suitability and feasibility of establishing the Camden Battlefield area in the State of South Carolina as a unit of the National Park System, S.2968, to ensure access to certain public land, S.3409, to reaffirm that the Bureau of Reclamation retains exclusive ownership, operational control, and financial responsibility for the Lower Yellowstone Fish Bypass Channel, ensuring long-term conservation of the endangered pallid sturgeon and other native aquatic species in the Yellowstone River while protecting the Lower Yellowstone Irrigation Project and District from undue financial and operational burdens, S.3501, to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to designate as a component of the National Heritage Area System the Calumet National Heritage Area in the States of Indiana and Illinois, S.3542, to amend the Wild and Scenic Rivers Act to designate the Upper Raritan River Watershed in the State of New Jersey for study for potential addition to the National Wild and Scenic Rivers System, S.4103, and H.R.2709, bills to improve the health and resiliency of giant sequoias, S.4200, to promote conservation, improve public land, and provide for sensible development in Douglas County, Nevada, S.4489, to authorize the Dry-Redwater Regional Water Authority System in the State of Montana, S.4561, to modernize and streamline the permitting process for broadband infrastructure on Federal land, S.4595, to amend the Wild and Scenic Rivers Act to designate the Mullica River watershed in New Jersey for study for potential designation as a wild and scenic river, S.4767, to extend the authorization of the African American Civil Rights Network, S.5608, to extend the Secure Rural Schools and Community Self-Determination Act of 2000, H.R.900, to direct the Director of the United States Geological Survey to establish a program to map zones that are at greater risk of sinkhole formation, H.R.1682, to amend the Federal Lands Recreation Enhancement Act to provide for lifetime National Parks and Federal Recreational Lands Passes for family members of members of the Armed Forces who lost their lives while serving their country, H.R.2317, to provide for transfer of ownership of certain Federal lands in northern Nevada, to authorize the disposal of certain Federal lands in northern Nevada for economic development, to promote conservation in northern Nevada, and the nominations of Dennis Kirk, of Virginia, to be Inspector General, Department of the Interior, and Toby Deen, of Colorado, to be an Assistant Secretary of Energy (Hydrocarbons and Geothermal Energy).",
+      "title": "Open Business Meeting: Business meeting on the bills below and the nominations of Dennis Kirk, of Virginia, to be Inspector General, Department of the Interior, and Toby Deen, of Colorado, to be an Assistant Secretary of Energy (Hydrocarbons and Geothermal Energy)",
       "scheduled_iso": "2026-12-01T11:00:00",
       "scheduled_display": "2026-12-01T11:00:00",
       "timezone": "America/New_York",
@@ -967,102 +1014,122 @@
         {
           "id": "HR1682",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/house-bill/1682"
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/1682",
+          "title": "To amend the Federal Lands Recreation Enhancement Act to provide for lifetime National Parks and Federal Recreational Lands Passes for family members of members of the Armed Forces who lost their lives while serving their country"
         },
         {
           "id": "HR2317",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2317"
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2317",
+          "title": "To provide for transfer of ownership of certain Federal lands in northern Nevada, to authorize the disposal of certain Federal lands in northern Nevada for economic development, to promote conservation in northern Nevada"
         },
         {
           "id": "HR2709",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2709"
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2709",
+          "title": "Bills to improve the health and resiliency of giant sequoias"
         },
         {
           "id": "HR900",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/house-bill/900"
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/900",
+          "title": "To direct the Director of the United States Geological Survey to establish a program to map zones that are at greater risk of sinkhole formation"
         },
         {
           "id": "S462",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/462"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/462",
+          "title": "To provide for economic development and conservation in Washoe County, Nevada"
         },
         {
           "id": "S791",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/791"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/791",
+          "title": "To establish the Justice Thurgood Marshall National Historic Site in the State of Maryland as an affiliated area of the National Park System"
         },
         {
           "id": "S1005",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1005"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1005",
+          "title": "To provide for conservation and economic development in the State of Nevada"
         },
         {
           "id": "S1195",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1195"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1195",
+          "title": "To promote conservation, improve public land management, and provide for sensible development in Pershing County, Nevada"
         },
         {
           "id": "S2644",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2644"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2644",
+          "title": "To require the Secretary of the Interior to conduct a special resource study to assess the suitability and feasibility of establishing the Camden Battlefield area in the State of South Carolina as a unit of the National Park System"
         },
         {
           "id": "S2968",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2968"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2968",
+          "title": "To ensure access to certain public land"
         },
         {
           "id": "S3409",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3409"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3409",
+          "title": "To reaffirm that the Bureau of Reclamation retains exclusive ownership, operational control, and financial responsibility for the Lower Yellowstone Fish Bypass Channel, ensuring long-term conservation of the endangered pallid sturgeon and other native aquatic species in the Yellowstone River while protecting the Lower Yellowstone Irrigation Project and District from undue financial and operational burdens"
         },
         {
           "id": "S3501",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3501"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3501",
+          "title": "To amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to designate as a component of the National Heritage Area System the Calumet National Heritage Area in the States of Indiana and Illinois"
         },
         {
           "id": "S3542",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3542"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3542",
+          "title": "To amend the Wild and Scenic Rivers Act to designate the Upper Raritan River Watershed in the State of New Jersey for study for potential addition to the National Wild and Scenic Rivers System"
         },
         {
           "id": "S4103",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4103"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4103",
+          "title": "Bills to improve the health and resiliency of giant sequoias"
         },
         {
           "id": "S4200",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4200"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4200",
+          "title": "To promote conservation, improve public land, and provide for sensible development in Douglas County, Nevada"
         },
         {
           "id": "S4489",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4489"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4489",
+          "title": "To authorize the Dry-Redwater Regional Water Authority System in the State of Montana"
         },
         {
           "id": "S4561",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4561"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4561",
+          "title": "To modernize and streamline the permitting process for broadband infrastructure on Federal land"
         },
         {
           "id": "S4595",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4595"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4595",
+          "title": "To amend the Wild and Scenic Rivers Act to designate the Mullica River watershed in New Jersey for study for potential designation as a wild and scenic river"
         },
         {
           "id": "S4767",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4767"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4767",
+          "title": "To extend the authorization of the African American Civil Rights Network"
         },
         {
           "id": "S5608",
           "slips": null,
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5608"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5608",
+          "title": "To extend the Secure Rural Schools and Community Self-Determination Act of 2000"
         }
       ],
       "witness_slip_url": null,
@@ -1442,7 +1509,7 @@
       "jurisdiction": "ar",
       "chamber": "senate",
       "committee": "Public Health, Welfare and Labor Committee - Senate and House",
-      "title": "On the agenda: ISP 2025-113 by Representative Schulz – To Remove the Age and Setting Limitations Within the Dental…; ISP 2025-114 by Representative Lee Johnson – To Establish the Arkansas Anesthesiologist Assistant Act; And…; House Health Services Subcommittee Review of Mental Health Providers; Joint Human Services Subcommittee …",
+      "title": "On the agenda: Consideration for Adoption of Interim Study Proposals (ISP); Update on Public Health Subcommittees; Discussion and Overview of ARHome; Update on Maternal Health in Arkansas …",
       "scheduled_iso": "2026-11-30T13:30:00",
       "scheduled_display": "2026-11-30T13:30:00",
       "timezone": "America/Chicago",
@@ -1458,7 +1525,7 @@
       "jurisdiction": "ar",
       "chamber": "joint",
       "committee": "Joint House Public Transportation & Senate Transportation, Technology, & Legislative Affairs",
-      "title": "On the agenda: Jim Hudson, Secretary, Arkansas Department of Finance and Administration (DFA); Wayne Hamric, Director, Office of Driver Services and Motor Vehicles (DSMV), DFA; Jyothi Prasad, State System Expert, DFA; Jim Hudson, Secretary, DFA …",
+      "title": "On the agenda: Presentation on the Arkansas Electronic Vehicle Registration (EVR) Project; Discussion of Use of Dyed Diesel Fuel; Discussion of Terminal Expansion and Modernization Project; Overview of Public Transit in the State",
       "scheduled_iso": "2026-12-01T10:00:00",
       "scheduled_display": "2026-12-01T10:00:00",
       "timezone": "America/Chicago",
@@ -1474,7 +1541,7 @@
       "jurisdiction": "ar",
       "chamber": "senate",
       "committee": "Agriculture, Forestry & Economic Development-Senate & House",
-      "title": "On the agenda: Presentation by Arkansas Farm Bureau; Mark Lambert, Director of State Affairs, Arkansas Farm Bureau",
+      "title": "On the agenda: Presentation by Arkansas Farm Bureau",
       "scheduled_iso": "2026-12-03T10:30:00",
       "scheduled_display": "2026-12-03T10:30:00",
       "timezone": "America/Chicago",
@@ -1554,7 +1621,7 @@
       "jurisdiction": "ar",
       "chamber": "joint",
       "committee": "Legislative Joint Auditing",
-      "title": "On the agenda: Executive Committee; Counties and Municipalities; Educational Institutions; State Agencies …",
+      "title": "On the agenda: Reports of Executive and Standing Committees; Review of Reports",
       "scheduled_iso": "2026-12-04T09:00:00",
       "scheduled_display": "2026-12-04T09:00:00",
       "timezone": "America/Chicago",
@@ -1570,7 +1637,7 @@
       "jurisdiction": "ar",
       "chamber": "senate",
       "committee": "Children and Youth Committee - Senate & Aging, Children and Youth, & Legislative Affairs - House",
-      "title": "On the agenda: Quarterly Performance Report, April 1 – June 30, 2026; Annual Report SFY 2026; Garrett’s Law Referral Data July 1, 2025 – June 30, 2026; Garrett’s Law Summary July 1, 2025 - June 30, 2026",
+      "title": "On the agenda: Department of Human Services – Division of Provider Services and Quality Assurance (DPSQA); Department of Human Services, Division of Children and Family Services (DCFS) – Tiffany Wright, Director, DCFS",
       "scheduled_iso": "2026-12-04T13:00:00",
       "scheduled_display": "2026-12-04T13:00:00",
       "timezone": "America/Chicago",
@@ -1618,7 +1685,7 @@
       "jurisdiction": "ar",
       "chamber": "other",
       "committee": "ALC - Claims Review/Litigation Reports Oversight",
-      "title": "On the agenda: Department of Labor and Licensing; University of Arkansas System; #260496 Jemeca D. Edwards v. Department of Finance and Administration; #261372 Nickel Opportunities BL LLC v. Department of Finance and Administration – Corporate Income Tax …",
+      "title": "On the agenda: Litigation Reports; Department of Labor and Licensing v. Larry Cotton and Equipsource LLC; Bradley Braziel v. Board of Trustees of the University of Arkansas; Reissuance of Warrants/Unpaid Bills …",
       "scheduled_iso": "2026-12-14T13:30:00",
       "scheduled_display": "2026-12-14T13:30:00",
       "timezone": "America/Chicago",
@@ -1634,7 +1701,7 @@
       "jurisdiction": "ar",
       "chamber": "other",
       "committee": "ALC-Game & Fish/State Police",
-      "title": "On the agenda: Discussion of Recommendations for Emergency Systems Report to ALC; Thanking Director of Arkansas Game and Fish, Doug Shoanrock for His Services to the State; Presentation by Arkansas State Police Thanking Arkansas State Legislators; Colonel Mike Hagar, Secretary, Department of Public Safety",
+      "title": "On the agenda: Discussion of Recommendations for Emergency Systems Report to ALC; Thanking Director of Arkansas Game and Fish, Doug Shoanrock for His Services to the State; Presentation by Arkansas State Police Thanking Arkansas State Legislators",
       "scheduled_iso": "2026-12-14T15:00:00",
       "scheduled_display": "2026-12-14T15:00:00",
       "timezone": "America/Chicago",
@@ -3975,6 +4042,377 @@
       "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
     },
     {
+      "id": "dc-3481",
+      "jurisdiction": "dc",
+      "chamber": "other",
+      "committee": "Legislative Meeting",
+      "title": "",
+      "scheduled_iso": "2026-12-01T09:00:00",
+      "scheduled_display": "2026-12-01T09:00:00",
+      "timezone": "America/New_York",
+      "location": "1350 Pennsylvania Ave NW, Washington DC 20004",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3481",
+      "witness_slip_url": null,
+      "source": "lims.dccouncil.gov"
+    },
+    {
+      "id": "dc-3491",
+      "jurisdiction": "dc",
+      "chamber": "other",
+      "committee": "Committee of the Whole",
+      "title": "",
+      "scheduled_iso": "2026-12-01T11:00:00",
+      "scheduled_display": "2026-12-01T11:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 500 (Track A), 1350 Pennsylvania Ave NW, Washington DC 20004",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "B260259",
+          "slips": null,
+          "title": "Medical Cannabis Retailer Craft Preparation Endorsement Act of 2025 (\"now known as \"Medical Cannabis Omnibus Amendment Act of 2026\")",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0259"
+        },
+        {
+          "id": "B260324",
+          "slips": null,
+          "title": "Pass-Through Entities Income Tax and Tax Credit on Certain S Corporations and Partnerships Amendment Act of 2025",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0324"
+        },
+        {
+          "id": "B260325",
+          "slips": null,
+          "title": "Board of Ethics and Government Accountability Authority Clarification Amendment Act of 2025",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0325"
+        },
+        {
+          "id": "B260403",
+          "slips": null,
+          "title": "Education Continuity for Students in the Care of D.C. Amendment Act of 2025",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0403"
+        },
+        {
+          "id": "B260484",
+          "slips": null,
+          "title": "Fairness and Accuracy in Real Property Tax Assessments Amendment Act of 2025",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0484"
+        },
+        {
+          "id": "B260495",
+          "slips": null,
+          "title": "Condominium Insurance Amendment Act of 2025",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0495"
+        },
+        {
+          "id": "B260771",
+          "slips": null,
+          "title": "Tax Sale Equity Amendment Act of 2026",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0771"
+        },
+        {
+          "id": "B260814",
+          "slips": null,
+          "title": "Dolores Tucker Way Designation Act of 2026",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0814"
+        },
+        {
+          "id": "B260820",
+          "slips": null,
+          "title": "Affordable Housing Tax Assessment Alignment Act of 2026",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0820"
+        },
+        {
+          "id": "B260332",
+          "slips": null,
+          "title": "Vending Modernization Amendment Act of 2025",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0332"
+        },
+        {
+          "id": "B260844",
+          "slips": null,
+          "title": "Nationals Park Financing Act of 2026",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0844"
+        }
+      ],
+      "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3491",
+      "witness_slip_url": null,
+      "source": "lims.dccouncil.gov"
+    },
+    {
+      "id": "dc-2047",
+      "jurisdiction": "dc",
+      "chamber": "other",
+      "committee": "Legislative Meeting",
+      "title": "Forty-First Legislative Meeting",
+      "scheduled_iso": "2026-12-01T12:00:00",
+      "scheduled_display": "2026-12-01T12:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 500 (Track A), 1350 Pennsylvania Ave NW, Washington DC 20004",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://lims.dccouncil.gov/Hearings/hearings/2047",
+      "witness_slip_url": null,
+      "source": "lims.dccouncil.gov"
+    },
+    {
+      "id": "dc-3490",
+      "jurisdiction": "dc",
+      "chamber": "other",
+      "committee": "Committee of the Whole",
+      "title": "Roundtable",
+      "scheduled_iso": "2026-12-02T14:00:00",
+      "scheduled_display": "2026-12-02T14:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 412 (Track B), 1350 Pennsylvania Ave NW, Washington DC 20004",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "PR260707",
+          "slips": null,
+          "title": "District of Columbia Commemorative Works Committee Joe Coleman Confirmation Resolution of 2026",
+          "url": "https://lims.dccouncil.gov/Legislation/PR26-0707"
+        },
+        {
+          "id": "PR260709",
+          "slips": null,
+          "title": "District of Columbia Commemorative Works Committee Otto Condon Confirmation Resolution of 2026",
+          "url": "https://lims.dccouncil.gov/Legislation/PR26-0709"
+        },
+        {
+          "id": "PR260806",
+          "slips": null,
+          "title": "Historic Preservation Review Board Marnique Heath Confirmation Resolution of 2026",
+          "url": "https://lims.dccouncil.gov/Legislation/PR26-0806"
+        },
+        {
+          "id": "PR260807",
+          "slips": null,
+          "title": "Historic Preservation Review Board Gabrielle Miller Confirmation Resolution of 2026",
+          "url": "https://lims.dccouncil.gov/Legislation/PR26-0807"
+        }
+      ],
+      "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3490",
+      "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/3490",
+      "source": "lims.dccouncil.gov"
+    },
+    {
+      "id": "dc-3466",
+      "jurisdiction": "dc",
+      "chamber": "other",
+      "committee": "Health",
+      "title": "",
+      "scheduled_iso": "2026-12-03T13:00:00",
+      "scheduled_display": "2026-12-03T13:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 500 (Track A), 1350 Pennsylvania Ave NW, Washington DC 20004",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "B260167",
+          "slips": null,
+          "title": "Personal Medical Record Fee Exemption Amendment Act of 2025",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0167"
+        },
+        {
+          "id": "B260798",
+          "slips": null,
+          "title": "Health-Care Decisions Amendment Act of 2026",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0798"
+        }
+      ],
+      "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3466",
+      "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/3466",
+      "source": "lims.dccouncil.gov"
+    },
+    {
+      "id": "dc-3483",
+      "jurisdiction": "dc",
+      "chamber": "other",
+      "committee": "Judiciary and Public Safety",
+      "title": "Roundtable: Prearrest Diversion Task Force Recommendations; Public Illegal Drug Sales and Use",
+      "scheduled_iso": "2026-12-07T10:00:00",
+      "scheduled_display": "2026-12-07T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 500 (Track A), 1350 Pennsylvania Ave NW, Washington DC 20004",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3483",
+      "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/3483",
+      "source": "lims.dccouncil.gov"
+    },
+    {
+      "id": "dc-3487",
+      "jurisdiction": "dc",
+      "chamber": "other",
+      "committee": "Youth Affairs",
+      "title": "CP26 Committee Activity Report for the Committee on Youth Affairs",
+      "scheduled_iso": "2026-12-07T15:00:00",
+      "scheduled_display": "2026-12-07T15:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 123 (Track C), 1350 Pennsylvania Ave NW, Washington DC 20004",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3487",
+      "witness_slip_url": null,
+      "source": "lims.dccouncil.gov"
+    },
+    {
+      "id": "dc-3489",
+      "jurisdiction": "dc",
+      "chamber": "other",
+      "committee": "Committee of the Whole, Subcommittee on Local Business Development",
+      "title": "Subcommittee on Local Business Development Council Period 26 Activity Report",
+      "scheduled_iso": "2026-12-08T15:30:00",
+      "scheduled_display": "2026-12-08T15:30:00",
+      "timezone": "America/New_York",
+      "location": "Room 123 (Track C), 1350 Pennsylvania Ave NW, Washington DC 20004",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3489",
+      "witness_slip_url": null,
+      "source": "lims.dccouncil.gov"
+    },
+    {
+      "id": "dc-2435",
+      "jurisdiction": "dc",
+      "chamber": "other",
+      "committee": "Human Services",
+      "title": "Roundtable: Overcoming Barriers to Economic Mobility: Strengthening TANF’s Employment and Education Program and Bridging Benefits Cliffs",
+      "scheduled_iso": "2026-12-09T10:00:00",
+      "scheduled_display": "2026-12-09T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 412 (Track B), 1350 Pennsylvania Ave NW, Washington DC 20004",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://lims.dccouncil.gov/Hearings/hearings/2435",
+      "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/2435",
+      "source": "lims.dccouncil.gov"
+    },
+    {
+      "id": "dc-3463",
+      "jurisdiction": "dc",
+      "chamber": "other",
+      "committee": "Committee of the Whole",
+      "title": "Oversight Hearing: Academic Achievement in the District of Columbia",
+      "scheduled_iso": "2026-12-09T10:00:00",
+      "scheduled_display": "2026-12-09T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 500 (Track A), 1350 Pennsylvania Ave NW, Washington DC 20004",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3463",
+      "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/3463",
+      "source": "lims.dccouncil.gov"
+    },
+    {
+      "id": "dc-3475",
+      "jurisdiction": "dc",
+      "chamber": "other",
+      "committee": "Human Services",
+      "title": "",
+      "scheduled_iso": "2026-12-10T10:00:00",
+      "scheduled_display": "2026-12-10T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 500 (Track A), 1350 Pennsylvania Ave NW, Washington DC 20004",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "B260090",
+          "slips": null,
+          "title": "Neighborhood Management Authority Act of 2025",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0090"
+        },
+        {
+          "id": "B260471",
+          "slips": null,
+          "title": "Special Events Permit Process Simplification Act of 2025",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0471"
+        }
+      ],
+      "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3475",
+      "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/3475",
+      "source": "lims.dccouncil.gov"
+    },
+    {
+      "id": "dc-3488",
+      "jurisdiction": "dc",
+      "chamber": "other",
+      "committee": "Committee of the Whole, Subcommittee on Local Business Development",
+      "title": "Oversight Hearing: The Status of the Certified Business Enterprise Program",
+      "scheduled_iso": "2026-12-10T13:00:00",
+      "scheduled_display": "2026-12-10T13:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 123 (Track C), 1350 Pennsylvania Ave NW, Washington DC 20004",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3488",
+      "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/3488",
+      "source": "lims.dccouncil.gov"
+    },
+    {
+      "id": "dc-3461",
+      "jurisdiction": "dc",
+      "chamber": "other",
+      "committee": "Committee of the Whole",
+      "title": "",
+      "scheduled_iso": "2026-12-11T10:00:00",
+      "scheduled_display": "2026-12-11T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 412 (Track B), 1350 Pennsylvania Ave NW, Washington DC 20004",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "B260420",
+          "slips": null,
+          "title": "Student Identification Card Act of 2025",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0420"
+        },
+        {
+          "id": "B260856",
+          "slips": null,
+          "title": "Expanding Access for Student Identification Empowers Readers (EASIER) Act of 2026",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0856"
+        }
+      ],
+      "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3461",
+      "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/3461",
+      "source": "lims.dccouncil.gov"
+    },
+    {
+      "id": "dc-3471",
+      "jurisdiction": "dc",
+      "chamber": "other",
+      "committee": "Health",
+      "title": "Committee on Health Council Period 26 Activity Report",
+      "scheduled_iso": "2026-12-14T15:00:00",
+      "scheduled_display": "2026-12-14T15:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 120 (Track D), 1350 Pennsylvania Ave NW, Washington DC 20004",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3471",
+      "witness_slip_url": null,
+      "source": "lims.dccouncil.gov"
+    },
+    {
+      "id": "dc-2048",
+      "jurisdiction": "dc",
+      "chamber": "other",
+      "committee": "Legislative Meeting",
+      "title": "",
+      "scheduled_iso": "2026-12-15T12:00:00",
+      "scheduled_display": "2026-12-15T12:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 500 (Track A), 1350 Pennsylvania Ave NW, Washington DC 20004",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://lims.dccouncil.gov/Hearings/hearings/2048",
+      "witness_slip_url": null,
+      "source": "lims.dccouncil.gov"
+    },
+    {
       "id": "ga-os-57bcf90e308f",
       "jurisdiction": "ga",
       "chamber": "joint",
@@ -4011,7 +4449,7 @@
       "jurisdiction": "gu",
       "chamber": "other",
       "committee": "* Presentation for Resolution No. 238-38 (COR) - Senator Chris Duenas",
-      "title": "Buenas yan Håfa Adai! Please join me in presenting Resolution No. 238-38 (COR ) – “Relative to recognizing Lucia Eustaquio Garcia McDonald on the celebration of one hundred (100) years of longevity; and commending her as a Centenarian.” Please be advised that the presentation will take place on Sunday, November 29, 2026, at 11:00 a.m. at Government House. We look forward to your presence and participation. Si Yu’os Ma’åse’! 11/24/26 4:00 PM (FN)",
+      "title": "Presentation of Resolution No. 238-38",
       "scheduled_iso": "2026-11-29T11:00:00",
       "scheduled_display": "2026-11-29T11:00:00",
       "timezone": "Pacific/Guam",
@@ -4021,7 +4459,8 @@
         {
           "id": "R23838",
           "url": null,
-          "slips": null
+          "slips": null,
+          "title": "Relative to recognizing Lucia Eustaquio Garcia McDonald on the celebration of one hundred (100) years of longevity; and commending her as a Centenarian"
         }
       ],
       "witness_slip_url": null,
@@ -4033,7 +4472,7 @@
       "jurisdiction": "gu",
       "chamber": "other",
       "committee": "* Resolution Presentation - Vice Speaker V. Anthony Ada",
-      "title": "The Presentation of Resolution No. 237-38 (COR), “ Relative to recognizing the Guam Harmony Lions Club for their service and contributions to our island community and commemorating the celebration of its Twenty-eighth (28th) Anniversary,” will be held at the Dusit Thani Guam Resort at 6:00 pm on Sunday, November 29, 2026 . We look forward to your attendance and participation. Si Yu’os Ma’åse’. 11/25/26 9:00 AM (FN)",
+      "title": "Presentation of Resolution No. 237-38",
       "scheduled_iso": "2026-11-29T18:00:00",
       "scheduled_display": "2026-11-29T18:00:00",
       "timezone": "Pacific/Guam",
@@ -4043,7 +4482,8 @@
         {
           "id": "R23738",
           "url": null,
-          "slips": null
+          "slips": null,
+          "title": "Relative to recognizing the Guam Harmony Lions Club for their service and contributions to our island community and commemorating the celebration of its Twenty-eighth (28th) Anniversary"
         }
       ],
       "witness_slip_url": null,
@@ -4071,7 +4511,7 @@
       "jurisdiction": "gu",
       "chamber": "other",
       "committee": "Presentation Resolution No. 235-38 (COR) - Office of Senator Sabrina Salas Matanane",
-      "title": "Please join me in presenting Legislative Resolution No. 235-38 (COR), relative to recognizing December 1, 2026, as “GivingTuesday Guam”; and commending KUAM CareForce, its Spark Ambassadors, and the island’s nonprofit organizations, businesses, community partners, and volunteers for their continued commitment to generosity, philanthrophy, and community service throughout Guam. The presentation is scheduled for Tuesday, December 1, 2026, at 8:30 a.m. in the Public Hearing Room at the Guam Legislature Building. For more information about the presentation, contact the Office of Legislative Secre…",
+      "title": "Presentation of Resolution No. 235-38",
       "scheduled_iso": "2026-12-01T08:30:00",
       "scheduled_display": "2026-12-01T08:30:00",
       "timezone": "Pacific/Guam",
@@ -4081,7 +4521,8 @@
         {
           "id": "R23538",
           "url": null,
-          "slips": null
+          "slips": null,
+          "title": "Relative to recognizing December 1, 2026, as “GivingTuesday Guam”; and commending KUAM CareForce, its Spark Ambassadors, and the island’s nonprofit organizations, businesses, community partners, and volunteers for their continued commitment to generosity, philanthrophy, and community service throughout Guam"
         }
       ],
       "witness_slip_url": null,
@@ -4584,6 +5025,76 @@
       "details_url": "https://legislature.maine.gov/audio/#334?event=97904&startDate=2026-12-03T13:30:00-05:00"
     },
     {
+      "id": "mi-6211",
+      "jurisdiction": "mi",
+      "chamber": "house",
+      "committee": "Finance",
+      "title": "",
+      "scheduled_iso": "2026-12-01T10:30:00",
+      "scheduled_display": "2026-12-01T10:30:00",
+      "timezone": "America/Detroit",
+      "location": "Room 521, House Office Building",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB6207",
+          "slips": null,
+          "title": "Businesses: charitable organizations; rebuttable presumption of imprudence for certain expenditures from an endowment fund; provide for",
+          "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6207"
+        },
+        {
+          "id": "SB1026",
+          "slips": null,
+          "title": "Financial institutions: credit unions; requirements for use of assumed names by credit unions; modify",
+          "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-1026"
+        },
+        {
+          "id": "SB1027",
+          "slips": null,
+          "title": "Financial institutions: credit unions; requirements for amending the bylaws of credit unions; modify",
+          "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-1027"
+        },
+        {
+          "id": "SB1029",
+          "slips": null,
+          "title": "Financial institutions: credit unions; notice requirements for certain closures by credit unions; modify",
+          "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-1029"
+        },
+        {
+          "id": "SB1030",
+          "slips": null,
+          "title": "Financial institutions: credit unions; notices to credit union members of certain mergers; modify requirements for",
+          "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-1030"
+        }
+      ],
+      "details_url": "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6211",
+      "witness_slip_url": null,
+      "source": "legislature.mi.gov"
+    },
+    {
+      "id": "mi-6213",
+      "jurisdiction": "mi",
+      "chamber": "house",
+      "committee": "Government Operations",
+      "title": "",
+      "scheduled_iso": "2026-12-03T09:00:00",
+      "scheduled_display": "2026-12-03T09:00:00",
+      "timezone": "America/Detroit",
+      "location": "Room 307, House Office Building",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "SB839",
+          "slips": null,
+          "title": "Property: recording; recording requirements; modify",
+          "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0839"
+        }
+      ],
+      "details_url": "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6213",
+      "witness_slip_url": null,
+      "source": "legislature.mi.gov"
+    },
+    {
       "id": "mn-os-7f79159bea39",
       "jurisdiction": "mn",
       "chamber": "senate",
@@ -4838,6 +5349,22 @@
       "witness_slip_url": null,
       "source": "www.senate.mn",
       "calendar_url": "https://www.senate.mn/committees/committee_bio.php?ls=94&cmte_id=1"
+    },
+    {
+      "id": "mp-9486",
+      "jurisdiction": "mp",
+      "chamber": "house",
+      "committee": "House Standing Committee on Judiciary & Governmental Operations",
+      "title": "",
+      "scheduled_iso": "2026-11-30T09:00:00",
+      "scheduled_display": "2026-11-30T09:00:00",
+      "timezone": "Pacific/Saipan",
+      "location": "House Chamber at the Vice Speaker Jesus P. Mafnas Memorial Building, Capitol Hill, Saipan",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://www.cnmileg.net/resources/files/24th%20House/JGO%20Committee%2011302026.pdf",
+      "witness_slip_url": null,
+      "source": "cnmileg.net"
     },
     {
       "id": "ms-os-02f7412d4afa",
@@ -5160,6 +5687,54 @@
       "details_url": "https://www.legmt.gov/event/legislative-audit-committee-12/"
     },
     {
+      "id": "nc-cal-134383",
+      "jurisdiction": "nc",
+      "chamber": "other",
+      "committee": "Blue Ribbon Commission on Public Education",
+      "title": "",
+      "scheduled_iso": "2026-12-14T10:00:00",
+      "scheduled_display": "2026-12-14T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Friday Institute for Educational Innovation",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://www.ncleg.gov/LegislativeCalendarEvent/134383",
+      "witness_slip_url": null,
+      "source": "ncleg.gov"
+    },
+    {
+      "id": "nc-cal-134384",
+      "jurisdiction": "nc",
+      "chamber": "other",
+      "committee": "Blue Ribbon Commission on Public Education",
+      "title": "",
+      "scheduled_iso": "2027-01-25T10:00:00",
+      "scheduled_display": "2027-01-25T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Friday Institute for Educational Innovation",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://www.ncleg.gov/LegislativeCalendarEvent/134384",
+      "witness_slip_url": null,
+      "source": "ncleg.gov"
+    },
+    {
+      "id": "nc-cal-134385",
+      "jurisdiction": "nc",
+      "chamber": "other",
+      "committee": "Blue Ribbon Commission on Public Education",
+      "title": "",
+      "scheduled_iso": "2027-02-22T10:00:00",
+      "scheduled_display": "2027-02-22T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Friday Institute for Educational Innovation",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://www.ncleg.gov/LegislativeCalendarEvent/134385",
+      "witness_slip_url": null,
+      "source": "ncleg.gov"
+    },
+    {
       "id": "ne-os-a3c56b48ff95",
       "jurisdiction": "ne",
       "chamber": "other",
@@ -5224,676 +5799,676 @@
       "calendar_url": "https://nebraskalegislature.gov/calendar/calendar.php"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Commission to Study the USE and Regulation of the Supplemental Nutrition Assistance Program (SNAP) in New Hampshire",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3216&et=2",
       "id": "nh-os-7eda095b5106",
       "jurisdiction": "nh",
-      "location": "New Hampshire State House, 107 North Main Street, Concord, NH 03301, Room 100",
-      "scheduled_display": "2026-11-30T09:30:00",
-      "scheduled_iso": "2026-11-30T09:30:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "Commission to Study the USE and Regulation of the Supplemental Nutrition Assistance Program (SNAP) in New Hampshire",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3216&et=2",
+      "title": "",
+      "scheduled_iso": "2026-11-30T09:30:00",
+      "scheduled_display": "2026-11-30T09:30:00",
+      "timezone": "America/New_York",
+      "location": "New Hampshire State House, 107 North Main Street, Concord, NH 03301, Room 100",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3216&et=2"
+    },
+    {
       "id": "nh-os-fa4bb4907228",
       "jurisdiction": "nh",
-      "location": "New Hampshire State House, 107 North Main Street, Concord, NH 03301, Room 100",
-      "scheduled_display": "2026-11-30T09:30:00",
-      "scheduled_iso": "2026-11-30T09:30:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "Commission to Study the USE and Regulation of the Supplemental Nutrition Assistance Program (SNAP) in New Hampshire",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-11-30T09:30:00",
+      "scheduled_display": "2026-11-30T09:30:00",
+      "timezone": "America/New_York",
+      "location": "New Hampshire State House, 107 North Main Street, Concord, NH 03301, Room 100",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3216&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Legislative Ethics Committee",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3244&et=2",
       "id": "nh-os-55d1e074e69e",
       "jurisdiction": "nh",
-      "location": "Legislative Office Building, 33 North State Street, Concord, NH 03301, Room 101",
-      "scheduled_display": "2026-11-30T13:00:00",
-      "scheduled_iso": "2026-11-30T13:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "Legislative Ethics Committee",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3244&et=2",
+      "title": "",
+      "scheduled_iso": "2026-11-30T13:00:00",
+      "scheduled_display": "2026-11-30T13:00:00",
+      "timezone": "America/New_York",
+      "location": "Legislative Office Building, 33 North State Street, Concord, NH 03301, Room 101",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3244&et=2"
+    },
+    {
       "id": "nh-os-d6bb363e2ef5",
       "jurisdiction": "nh",
-      "location": "Legislative Office Building, 33 North State Street, Concord, NH 03301, Room 101",
-      "scheduled_display": "2026-11-30T13:00:00",
-      "scheduled_iso": "2026-11-30T13:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "Legislative Ethics Committee",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-11-30T13:00:00",
+      "scheduled_display": "2026-11-30T13:00:00",
+      "timezone": "America/New_York",
+      "location": "Legislative Office Building, 33 North State Street, Concord, NH 03301, Room 101",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3244&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Connecticut Lakes Headwaters Citizens Committee ==NON-LEGISLATIVE==",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3248&et=2",
       "id": "nh-os-502ce61915f2",
       "jurisdiction": "nh",
-      "location": "Pittsburg Ridge Runners Clubhouse 17 Dickson Lane, Pittsburg NH",
-      "scheduled_display": "2026-12-01T10:30:00",
-      "scheduled_iso": "2026-12-01T10:30:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "Connecticut Lakes Headwaters Citizens Committee ==NON-LEGISLATIVE==",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3248&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-01T10:30:00",
+      "scheduled_display": "2026-12-01T10:30:00",
+      "timezone": "America/New_York",
+      "location": "Pittsburg Ridge Runners Clubhouse 17 Dickson Lane, Pittsburg NH",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3248&et=2"
+    },
+    {
       "id": "nh-os-cd53d9f7b94a",
       "jurisdiction": "nh",
-      "location": "Pittsburg Ridge Runners Clubhouse 17 Dickson Lane, Pittsburg NH",
-      "scheduled_display": "2026-12-01T10:30:00",
-      "scheduled_iso": "2026-12-01T10:30:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "Connecticut Lakes Headwaters Citizens Committee ==NON-LEGISLATIVE==",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-01T10:30:00",
+      "scheduled_display": "2026-12-01T10:30:00",
+      "timezone": "America/New_York",
+      "location": "Pittsburg Ridge Runners Clubhouse 17 Dickson Lane, Pittsburg NH",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3248&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "State Veterans Advisory Committee",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3122&et=2",
       "id": "nh-os-1524872f6989",
       "jurisdiction": "nh",
-      "location": "Edward Cross Training Complex 722 Riverwood Dr., Pembroke, NH",
-      "scheduled_display": "2026-12-01T17:00:00",
-      "scheduled_iso": "2026-12-01T17:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "State Veterans Advisory Committee",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3122&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-01T17:00:00",
+      "scheduled_display": "2026-12-01T17:00:00",
+      "timezone": "America/New_York",
+      "location": "Edward Cross Training Complex 722 Riverwood Dr., Pembroke, NH",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3122&et=2"
+    },
+    {
       "id": "nh-os-d89d375a7ce4",
       "jurisdiction": "nh",
-      "location": "Edward Cross Training Complex 722 Riverwood Dr., Pembroke, NH",
-      "scheduled_display": "2026-12-01T17:00:00",
-      "scheduled_iso": "2026-12-01T17:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "State Veterans Advisory Committee",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-01T17:00:00",
+      "scheduled_display": "2026-12-01T17:00:00",
+      "timezone": "America/New_York",
+      "location": "Edward Cross Training Complex 722 Riverwood Dr., Pembroke, NH",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3122&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Commission on the Interdisciplinary Primary Care Workforce",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3246&et=2",
       "id": "nh-os-33baa440774b",
       "jurisdiction": "nh",
-      "location": "NH Hospital Association, 125 Airport Road, Concord, NH 03301",
-      "scheduled_display": "2026-12-03T14:00:00",
-      "scheduled_iso": "2026-12-03T14:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "Commission on the Interdisciplinary Primary Care Workforce",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3246&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-03T14:00:00",
+      "scheduled_display": "2026-12-03T14:00:00",
+      "timezone": "America/New_York",
+      "location": "NH Hospital Association, 125 Airport Road, Concord, NH 03301",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3246&et=2"
+    },
+    {
       "id": "nh-os-7c7f9d675324",
       "jurisdiction": "nh",
-      "location": "NH Hospital Association, 125 Airport Road, Concord, NH 03301",
-      "scheduled_display": "2026-12-03T14:00:00",
-      "scheduled_iso": "2026-12-03T14:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "Commission on the Interdisciplinary Primary Care Workforce",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-03T14:00:00",
+      "scheduled_display": "2026-12-03T14:00:00",
+      "timezone": "America/New_York",
+      "location": "NH Hospital Association, 125 Airport Road, Concord, NH 03301",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3246&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "NH College Tuition Savings PLAN Advisory Commission",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3153&et=2",
       "id": "nh-os-2747aa3d812d",
       "jurisdiction": "nh",
-      "location": "Granite Edvance 3 Barrell Court Concord, NH",
-      "scheduled_display": "2026-12-07T09:00:00",
-      "scheduled_iso": "2026-12-07T09:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Advisory Council on Career and Technical Education",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3239&et=2",
-      "id": "nh-os-27e710183134",
-      "jurisdiction": "nh",
-      "location": "25 Hall Street, Concord",
-      "scheduled_display": "2026-12-07T09:00:00",
-      "scheduled_iso": "2026-12-07T09:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Advisory Council on Career and Technical Education",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3239&et=2",
-      "id": "nh-os-82459cb64d54",
-      "jurisdiction": "nh",
-      "location": "25 Hall Street, Concord",
-      "scheduled_display": "2026-12-07T09:00:00",
-      "scheduled_iso": "2026-12-07T09:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "NH College Tuition Savings PLAN Advisory Commission",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3153&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-07T09:00:00",
+      "scheduled_display": "2026-12-07T09:00:00",
+      "timezone": "America/New_York",
+      "location": "Granite Edvance 3 Barrell Court Concord, NH",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3153&et=2"
+    },
+    {
+      "id": "nh-os-27e710183134",
+      "jurisdiction": "nh",
+      "chamber": "other",
+      "committee": "Advisory Council on Career and Technical Education",
+      "title": "",
+      "scheduled_iso": "2026-12-07T09:00:00",
+      "scheduled_display": "2026-12-07T09:00:00",
+      "timezone": "America/New_York",
+      "location": "25 Hall Street, Concord",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3239&et=2"
+    },
+    {
+      "id": "nh-os-82459cb64d54",
+      "jurisdiction": "nh",
+      "chamber": "other",
+      "committee": "Advisory Council on Career and Technical Education",
+      "title": "",
+      "scheduled_iso": "2026-12-07T09:00:00",
+      "scheduled_display": "2026-12-07T09:00:00",
+      "timezone": "America/New_York",
+      "location": "25 Hall Street, Concord",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3239&et=2"
+    },
+    {
       "id": "nh-os-f6456863899c",
       "jurisdiction": "nh",
-      "location": "Granite Edvance 3 Barrell Court Concord, NH",
-      "scheduled_display": "2026-12-07T09:00:00",
-      "scheduled_iso": "2026-12-07T09:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "NH College Tuition Savings PLAN Advisory Commission",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-07T09:00:00",
+      "scheduled_display": "2026-12-07T09:00:00",
+      "timezone": "America/New_York",
+      "location": "Granite Edvance 3 Barrell Court Concord, NH",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3153&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Current USE Board",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3231&et=2",
       "id": "nh-os-6cd741925d7b",
       "jurisdiction": "nh",
-      "location": "Training Room, 109 Pleasant Street, Concord",
-      "scheduled_display": "2026-12-10T09:00:00",
-      "scheduled_iso": "2026-12-10T09:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "Current USE Board",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3159&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-10T09:00:00",
+      "scheduled_display": "2026-12-10T09:00:00",
+      "timezone": "America/New_York",
+      "location": "Training Room, 109 Pleasant Street, Concord",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3231&et=2"
+    },
+    {
       "id": "nh-os-8c1eb438b115",
       "jurisdiction": "nh",
-      "location": "Department of Revenue Administration- Training Room 109 Pleasant Street Concord NH",
-      "scheduled_display": "2026-12-10T09:00:00",
-      "scheduled_iso": "2026-12-10T09:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "Current USE Board",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3231&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-10T09:00:00",
+      "scheduled_display": "2026-12-10T09:00:00",
+      "timezone": "America/New_York",
+      "location": "Department of Revenue Administration- Training Room 109 Pleasant Street Concord NH",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3159&et=2"
+    },
+    {
       "id": "nh-os-95f59b22c0ea",
       "jurisdiction": "nh",
-      "location": "Training Room, 109 Pleasant Street, Concord",
-      "scheduled_display": "2026-12-10T09:00:00",
-      "scheduled_iso": "2026-12-10T09:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "Current USE Board",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3159&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-10T09:00:00",
+      "scheduled_display": "2026-12-10T09:00:00",
+      "timezone": "America/New_York",
+      "location": "Training Room, 109 Pleasant Street, Concord",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3231&et=2"
+    },
+    {
       "id": "nh-os-bd3e1d5725c7",
       "jurisdiction": "nh",
-      "location": "Department of Revenue Administration- Training Room 109 Pleasant Street Concord NH",
-      "scheduled_display": "2026-12-10T09:00:00",
-      "scheduled_iso": "2026-12-10T09:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "Current USE Board",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-10T09:00:00",
+      "scheduled_display": "2026-12-10T09:00:00",
+      "timezone": "America/New_York",
+      "location": "Department of Revenue Administration- Training Room 109 Pleasant Street Concord NH",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3159&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "The Governor's Commission on Addiction, Treatment and Prevention",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2086&et=2",
       "id": "nh-os-979bd7d8c327",
       "jurisdiction": "nh",
-      "location": "NH State House, 107 N Main St., Concord, NH Executive Council Chambers – Room 208",
-      "scheduled_display": "2026-12-11T09:30:00",
-      "scheduled_iso": "2026-12-11T09:30:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "The Governor's Commission on Addiction, Treatment and Prevention",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2086&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-11T09:30:00",
+      "scheduled_display": "2026-12-11T09:30:00",
+      "timezone": "America/New_York",
+      "location": "NH State House, 107 N Main St., Concord, NH Executive Council Chambers – Room 208",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2086&et=2"
+    },
+    {
       "id": "nh-os-ea12522aff1f",
       "jurisdiction": "nh",
-      "location": "NH State House, 107 N Main St., Concord, NH Executive Council Chambers – Room 208",
-      "scheduled_display": "2026-12-11T09:30:00",
-      "scheduled_iso": "2026-12-11T09:30:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "The Governor's Commission on Addiction, Treatment and Prevention",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-11T09:30:00",
+      "scheduled_display": "2026-12-11T09:30:00",
+      "timezone": "America/New_York",
+      "location": "NH State House, 107 N Main St., Concord, NH Executive Council Chambers – Room 208",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2086&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Commission to Study the Incidence of POST-Traumatic Stress Disorder in First Responders",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3232&et=2",
       "id": "nh-os-29b00bf449bb",
       "jurisdiction": "nh",
-      "location": "NH Fire Academy 98 Smokey Bear Blvd., Classroom 2 Concord, NH 03301",
-      "scheduled_display": "2026-12-11T10:00:00",
-      "scheduled_iso": "2026-12-11T10:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "Commission to Study the Incidence of POST-Traumatic Stress Disorder in First Responders",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3232&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-11T10:00:00",
+      "scheduled_display": "2026-12-11T10:00:00",
+      "timezone": "America/New_York",
+      "location": "NH Fire Academy 98 Smokey Bear Blvd., Classroom 2 Concord, NH 03301",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3232&et=2"
+    },
+    {
       "id": "nh-os-e2b6efe9bfe4",
       "jurisdiction": "nh",
-      "location": "NH Fire Academy 98 Smokey Bear Blvd., Classroom 2 Concord, NH 03301",
-      "scheduled_display": "2026-12-11T10:00:00",
-      "scheduled_iso": "2026-12-11T10:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "Commission to Study the Incidence of POST-Traumatic Stress Disorder in First Responders",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-11T10:00:00",
+      "scheduled_display": "2026-12-11T10:00:00",
+      "timezone": "America/New_York",
+      "location": "NH Fire Academy 98 Smokey Bear Blvd., Classroom 2 Concord, NH 03301",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3232&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "New Hampshire Council on Suicide Prevention",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3213&et=2",
       "id": "nh-os-6bfaef148bcb",
       "jurisdiction": "nh",
-      "location": "National Guard Edward Cross Training Center 722 Riverwood Drive Pembroke, NH",
-      "scheduled_display": "2026-12-14T10:00:00",
-      "scheduled_iso": "2026-12-14T10:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "New Hampshire Council on Suicide Prevention",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3213&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-14T10:00:00",
+      "scheduled_display": "2026-12-14T10:00:00",
+      "timezone": "America/New_York",
+      "location": "National Guard Edward Cross Training Center 722 Riverwood Drive Pembroke, NH",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3213&et=2"
+    },
+    {
       "id": "nh-os-8707645e2b2d",
       "jurisdiction": "nh",
-      "location": "National Guard Edward Cross Training Center 722 Riverwood Drive Pembroke, NH",
-      "scheduled_display": "2026-12-14T10:00:00",
-      "scheduled_iso": "2026-12-14T10:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "New Hampshire Council on Suicide Prevention",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-14T10:00:00",
+      "scheduled_display": "2026-12-14T10:00:00",
+      "timezone": "America/New_York",
+      "location": "National Guard Edward Cross Training Center 722 Riverwood Drive Pembroke, NH",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3213&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "New Hampshire DRUG Overdose Fatality Review Commission",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3234&et=2",
       "id": "nh-os-08cb8f1178e5",
       "jurisdiction": "nh",
-      "location": "New Hampshire State House, 107 North Main Street, Concord, NH 03301, Room 100",
-      "scheduled_display": "2026-12-14T14:00:00",
-      "scheduled_iso": "2026-12-14T14:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "New Hampshire DRUG Overdose Fatality Review Commission",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3234&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-14T14:00:00",
+      "scheduled_display": "2026-12-14T14:00:00",
+      "timezone": "America/New_York",
+      "location": "New Hampshire State House, 107 North Main Street, Concord, NH 03301, Room 100",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3234&et=2"
+    },
+    {
       "id": "nh-os-a15e7447aceb",
       "jurisdiction": "nh",
-      "location": "New Hampshire State House, 107 North Main Street, Concord, NH 03301, Room 100",
-      "scheduled_display": "2026-12-14T14:00:00",
-      "scheduled_iso": "2026-12-14T14:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "New Hampshire DRUG Overdose Fatality Review Commission",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-14T14:00:00",
+      "scheduled_display": "2026-12-14T14:00:00",
+      "timezone": "America/New_York",
+      "location": "New Hampshire State House, 107 North Main Street, Concord, NH 03301, Room 100",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3234&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Administrative Rules",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3245&et=2",
       "id": "nh-os-903f8b2f2d1e",
       "jurisdiction": "nh",
-      "location": "New Hampshire State House, 107 North Main Street, Concord, NH 03301, Room 100",
-      "scheduled_display": "2026-12-17T09:00:00",
-      "scheduled_iso": "2026-12-17T09:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "Administrative Rules",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3245&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-17T09:00:00",
+      "scheduled_display": "2026-12-17T09:00:00",
+      "timezone": "America/New_York",
+      "location": "New Hampshire State House, 107 North Main Street, Concord, NH 03301, Room 100",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3245&et=2"
+    },
+    {
       "id": "nh-os-935d3a347ffe",
       "jurisdiction": "nh",
-      "location": "New Hampshire State House, 107 North Main Street, Concord, NH 03301, Room 100",
-      "scheduled_display": "2026-12-17T09:00:00",
-      "scheduled_iso": "2026-12-17T09:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "Administrative Rules",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-17T09:00:00",
+      "scheduled_display": "2026-12-17T09:00:00",
+      "timezone": "America/New_York",
+      "location": "New Hampshire State House, 107 North Main Street, Concord, NH 03301, Room 100",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3245&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "County-State Finance Commission",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3208&et=2",
       "id": "nh-os-81dbdff6d8c9",
       "jurisdiction": "nh",
-      "location": "Brown Building 129 Pleasant St Concord, NH 03301",
-      "scheduled_display": "2026-12-17T10:00:00",
-      "scheduled_iso": "2026-12-17T10:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "County-State Finance Commission",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3208&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-17T10:00:00",
+      "scheduled_display": "2026-12-17T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Brown Building 129 Pleasant St Concord, NH 03301",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3208&et=2"
+    },
+    {
       "id": "nh-os-8da8eac61551",
       "jurisdiction": "nh",
-      "location": "Brown Building 129 Pleasant St Concord, NH 03301",
-      "scheduled_display": "2026-12-17T10:00:00",
-      "scheduled_iso": "2026-12-17T10:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "County-State Finance Commission",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-17T10:00:00",
+      "scheduled_display": "2026-12-17T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Brown Building 129 Pleasant St Concord, NH 03301",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3208&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "New Hampshire-Ireland Trade Council",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3243&et=2",
       "id": "nh-os-c2075f7b6f0f",
       "jurisdiction": "nh",
-      "location": "Department of Business and Economic Affairs, 100 North Main Street, Suite 100, Concord, NH 03301",
-      "scheduled_display": "2026-12-18T09:00:00",
-      "scheduled_iso": "2026-12-18T09:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "New Hampshire-Ireland Trade Council",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3243&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-18T09:00:00",
+      "scheduled_display": "2026-12-18T09:00:00",
+      "timezone": "America/New_York",
+      "location": "Department of Business and Economic Affairs, 100 North Main Street, Suite 100, Concord, NH 03301",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3243&et=2"
+    },
+    {
       "id": "nh-os-f5952ebe3f42",
       "jurisdiction": "nh",
-      "location": "Department of Business and Economic Affairs, 100 North Main Street, Suite 100, Concord, NH 03301",
-      "scheduled_display": "2026-12-18T09:00:00",
-      "scheduled_iso": "2026-12-18T09:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "New Hampshire-Ireland Trade Council",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-18T09:00:00",
+      "scheduled_display": "2026-12-18T09:00:00",
+      "timezone": "America/New_York",
+      "location": "Department of Business and Economic Affairs, 100 North Main Street, Suite 100, Concord, NH 03301",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3243&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Working Group for the Study of Nursing HOME RATE Medicaid Methodology",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3222&et=2",
       "id": "nh-os-3064af106ee3",
       "jurisdiction": "nh",
-      "location": "DHHS Brown Building, Conference Room 468, 129 Pleasant Street, Concord, NH 03301",
-      "scheduled_display": "2026-12-18T13:00:00",
-      "scheduled_iso": "2026-12-18T13:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "Working Group for the Study of Nursing HOME RATE Medicaid Methodology",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3222&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-18T13:00:00",
+      "scheduled_display": "2026-12-18T13:00:00",
+      "timezone": "America/New_York",
+      "location": "DHHS Brown Building, Conference Room 468, 129 Pleasant Street, Concord, NH 03301",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3222&et=2"
+    },
+    {
       "id": "nh-os-d4238e29a23a",
       "jurisdiction": "nh",
-      "location": "DHHS Brown Building, Conference Room 468, 129 Pleasant Street, Concord, NH 03301",
-      "scheduled_display": "2026-12-18T13:00:00",
-      "scheduled_iso": "2026-12-18T13:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "Working Group for the Study of Nursing HOME RATE Medicaid Methodology",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-18T13:00:00",
+      "scheduled_display": "2026-12-18T13:00:00",
+      "timezone": "America/New_York",
+      "location": "DHHS Brown Building, Conference Room 468, 129 Pleasant Street, Concord, NH 03301",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3222&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "State Commission on Aging",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3020&et=2",
       "id": "nh-os-4793d7cb574b",
       "jurisdiction": "nh",
-      "location": "NH Hospital Association 125 Airport Rd Concord, NH",
-      "scheduled_display": "2026-12-21T10:00:00",
-      "scheduled_iso": "2026-12-21T10:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "State Commission on Aging",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3020&et=2",
+      "title": "",
+      "scheduled_iso": "2026-12-21T10:00:00",
+      "scheduled_display": "2026-12-21T10:00:00",
+      "timezone": "America/New_York",
+      "location": "NH Hospital Association 125 Airport Rd Concord, NH",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3020&et=2"
+    },
+    {
       "id": "nh-os-5cb3fb3578f6",
       "jurisdiction": "nh",
-      "location": "NH Hospital Association 125 Airport Rd Concord, NH",
-      "scheduled_display": "2026-12-21T10:00:00",
-      "scheduled_iso": "2026-12-21T10:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "State Commission on Aging",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-21T10:00:00",
+      "scheduled_display": "2026-12-21T10:00:00",
+      "timezone": "America/New_York",
+      "location": "NH Hospital Association 125 Airport Rd Concord, NH",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3020&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Commission to Study the USE of Ohrvs in New Hampshire",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3229&et=2",
       "id": "nh-os-8b5bed3e0e2e",
       "jurisdiction": "nh",
-      "location": "Remote",
-      "scheduled_display": "2027-01-08T10:00:00",
-      "scheduled_iso": "2027-01-08T10:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "Commission to Study the USE of Ohrvs in New Hampshire",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3229&et=2",
+      "title": "",
+      "scheduled_iso": "2027-01-08T10:00:00",
+      "scheduled_display": "2027-01-08T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Remote",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3229&et=2"
+    },
+    {
       "id": "nh-os-f4e9dd3dae2c",
       "jurisdiction": "nh",
-      "location": "Remote",
-      "scheduled_display": "2027-01-08T10:00:00",
-      "scheduled_iso": "2027-01-08T10:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "Commission to Study the USE of Ohrvs in New Hampshire",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2027-01-08T10:00:00",
+      "scheduled_display": "2027-01-08T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Remote",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3229&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Advisory Council on Career and Technical Education",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3240&et=2",
       "id": "nh-os-6e89a7627e8f",
       "jurisdiction": "nh",
-      "location": "25 Hall Street, Concord",
-      "scheduled_display": "2027-01-11T09:00:00",
-      "scheduled_iso": "2027-01-11T09:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "Advisory Council on Career and Technical Education",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3240&et=2",
+      "title": "",
+      "scheduled_iso": "2027-01-11T09:00:00",
+      "scheduled_display": "2027-01-11T09:00:00",
+      "timezone": "America/New_York",
+      "location": "25 Hall Street, Concord",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3240&et=2"
+    },
+    {
       "id": "nh-os-7145eb9aa0ed",
       "jurisdiction": "nh",
-      "location": "25 Hall Street, Concord",
-      "scheduled_display": "2027-01-11T09:00:00",
-      "scheduled_iso": "2027-01-11T09:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "Advisory Council on Career and Technical Education",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2027-01-11T09:00:00",
+      "scheduled_display": "2027-01-11T09:00:00",
+      "timezone": "America/New_York",
+      "location": "25 Hall Street, Concord",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3240&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Commission to Study the USE of Ohrvs in New Hampshire",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3228&et=2",
       "id": "nh-os-bfb00a5021fb",
       "jurisdiction": "nh",
-      "location": "Remote",
-      "scheduled_display": "2027-03-12T10:00:00",
-      "scheduled_iso": "2027-03-12T10:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "Commission to Study the USE of Ohrvs in New Hampshire",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3228&et=2",
+      "title": "",
+      "scheduled_iso": "2027-03-12T10:00:00",
+      "scheduled_display": "2027-03-12T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Remote",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3228&et=2"
+    },
+    {
       "id": "nh-os-d580d6b5bd58",
       "jurisdiction": "nh",
-      "location": "Remote",
-      "scheduled_display": "2027-03-12T10:00:00",
-      "scheduled_iso": "2027-03-12T10:00:00",
-      "source": "gencourt.state.nh.us",
-      "status": "scheduled",
-      "timezone": "America/New_York",
+      "chamber": "other",
+      "committee": "Commission to Study the USE of Ohrvs in New Hampshire",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2027-03-12T10:00:00",
+      "scheduled_display": "2027-03-12T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Remote",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3228&et=2"
     },
     {
       "id": "nj-os-52de8625e811",
@@ -7371,6 +7946,1788 @@
       "source": "nyassembly.gov"
     },
     {
+      "id": "oh-cmte_h_education_1_2026-11-30-0330_1571",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Education",
+      "title": "",
+      "scheduled_iso": "2026-11-30T15:30:00",
+      "scheduled_display": "2026-11-30T15:30:00",
+      "timezone": "America/New_York",
+      "location": "Room 121, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "SB34",
+          "slips": null,
+          "title": "Enact the Historical Educational Displays Act",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb34"
+        },
+        {
+          "id": "SB311",
+          "slips": null,
+          "title": "Regards the operation of public and chartered nonpublic schools",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb311"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/education/meetings/cmte_h_education_1_2026-11-30-0330_1571",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_insurance_1_2026-12-01-0930_1565",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Insurance",
+      "title": "",
+      "scheduled_iso": "2026-12-01T09:30:00",
+      "scheduled_display": "2026-12-01T09:30:00",
+      "timezone": "America/New_York",
+      "location": "Room 122, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "SB306",
+          "slips": null,
+          "title": "Regards insurance transactions, plans, and policies",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb306"
+        },
+        {
+          "id": "HB652",
+          "slips": null,
+          "title": "Regards time frames for insurance policy nonrenewal notifications",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb652"
+        },
+        {
+          "id": "SB160",
+          "slips": null,
+          "title": "Regards prescription drugs and medication switching",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb160"
+        },
+        {
+          "id": "HB682",
+          "slips": null,
+          "title": "Prohibit certain insurance practices",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb682"
+        },
+        {
+          "id": "HB192",
+          "slips": null,
+          "title": "Enact the Community Pharmacy Protection Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb192"
+        },
+        {
+          "id": "HB861",
+          "slips": null,
+          "title": "Prohibit health plan, Medicaid denying dental claim based on age",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb861"
+        },
+        {
+          "id": "HB869",
+          "slips": null,
+          "title": "Establish family and medical leave insurance benefits",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb869"
+        },
+        {
+          "id": "HB888",
+          "slips": null,
+          "title": "Regards insurance, Medicaid coverage for infertility services",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb888"
+        },
+        {
+          "id": "HB890",
+          "slips": null,
+          "title": "Enact Prescription Relief, Inflation Cost Elimination (PRICE) Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb890"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/insurance/meetings/cmte_h_insurance_1_2026-12-01-0930_1565",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_pub_safety_1_2026-12-01-0930_1555",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Public Safety",
+      "title": "",
+      "scheduled_iso": "2026-12-01T09:30:00",
+      "scheduled_display": "2026-12-01T09:30:00",
+      "timezone": "America/New_York",
+      "location": "Room 114, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB725",
+          "slips": null,
+          "title": "Restrict commercial use of license plate recognition data",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb725"
+        },
+        {
+          "id": "HB849",
+          "slips": null,
+          "title": "Regards electronic smoking, tobacco, nicotine, vapor products",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb849"
+        },
+        {
+          "id": "SB321",
+          "slips": null,
+          "title": "Regards carrying of firearms by certain special police officers",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb321"
+        },
+        {
+          "id": "HB337",
+          "slips": null,
+          "title": "Require firearm sale by federal dealer to include trigger lock",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb337"
+        },
+        {
+          "id": "HB348",
+          "slips": null,
+          "title": "Regards duty to carry a concealed handgun license, notify police",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb348"
+        },
+        {
+          "id": "HB351",
+          "slips": null,
+          "title": "Establish the Ohio Task Force on Gun Violence",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb351"
+        },
+        {
+          "id": "HB460",
+          "slips": null,
+          "title": "Allow specified officials to carry a handgun in a govt facility",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb460"
+        },
+        {
+          "id": "HB548",
+          "slips": null,
+          "title": "Require alcohol, drug testing after officer use of force incident",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb548"
+        },
+        {
+          "id": "HB691",
+          "slips": null,
+          "title": "Enact the Community and Police Protection Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb691"
+        },
+        {
+          "id": "HB859",
+          "slips": null,
+          "title": "Prohibit civil immigration-related arrests in certain locations",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb859"
+        },
+        {
+          "id": "HB872",
+          "slips": null,
+          "title": "Establish Economic Task Force on Gun Violence and Violent Crimes",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb872"
+        },
+        {
+          "id": "HR266",
+          "slips": null,
+          "title": "Recognize National Day Against Police Brutality in Ohio.",
+          "url": "https://www.ohiohouse.gov/legislation/136/hr266"
+        },
+        {
+          "id": "HR407",
+          "slips": null,
+          "title": "Encourage Ohio law enforcement inclusion in fed. investigations",
+          "url": "https://www.ohiohouse.gov/legislation/136/hr407"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/public-safety/meetings/cmte_h_pub_safety_1_2026-12-01-0930_1555",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_finance_1_2026-12-01-1000_1457",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Finance",
+      "title": "",
+      "scheduled_iso": "2026-12-01T10:00:00",
+      "scheduled_display": "2026-12-01T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 313, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB484",
+          "slips": null,
+          "title": "Create Workforce Investment Now (WIN) Child Care pilot program",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb484"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/finance/meetings/cmte_h_finance_1_2026-12-01-1000_1457",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_energy_1_2026-12-01-1000_1542",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Energy",
+      "title": "Confirmation hearings for 5 appointees to state boards",
+      "scheduled_iso": "2026-12-01T10:00:00",
+      "scheduled_display": "2026-12-01T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Finance Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "SB383",
+          "slips": null,
+          "title": "Regards portable solar generation devices",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb383"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/energy/meetings/cmte_s_energy_1_2026-12-01-1000_1542",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_medicaid_1_2026-12-01-1000_1548",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Medicaid",
+      "title": "",
+      "scheduled_iso": "2026-12-01T10:00:00",
+      "scheduled_display": "2026-12-01T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Grant Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB130",
+          "slips": null,
+          "title": "Regards Medicaid Estate Recovery Program notification requirement",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb130"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/medicaid/meetings/cmte_s_medicaid_1_2026-12-01-1000_1548",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_workforce_dev_1_2026-12-01-1015_1557",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Workforce Development",
+      "title": "",
+      "scheduled_iso": "2026-12-01T10:15:00",
+      "scheduled_display": "2026-12-01T10:15:00",
+      "timezone": "America/New_York",
+      "location": "Grant Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB530",
+          "slips": null,
+          "title": "Establish the Long-term Care Workforce Study Commission",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb530"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/workforce-development/meetings/cmte_s_workforce_dev_1_2026-12-01-1015_1557",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_children_human_services_1_2026-12-01-1030_1550",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Children and Human Services",
+      "title": "",
+      "scheduled_iso": "2026-12-01T10:30:00",
+      "scheduled_display": "2026-12-01T10:30:00",
+      "timezone": "America/New_York",
+      "location": "Room 121, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB496",
+          "slips": null,
+          "title": "Designate Fathers Walk Week",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb496"
+        },
+        {
+          "id": "HB1043",
+          "slips": null,
+          "title": "Measure the performance of public children services agencies",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb1043"
+        },
+        {
+          "id": "HB885",
+          "slips": null,
+          "title": "Enact the Family Home Visits Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb885"
+        },
+        {
+          "id": "HB768",
+          "slips": null,
+          "title": "Provide publicly funded child care to certain child care staff",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb768"
+        },
+        {
+          "id": "HB781",
+          "slips": null,
+          "title": "Regards procedures for inspecting child care providers",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb781"
+        },
+        {
+          "id": "HB782",
+          "slips": null,
+          "title": "Enact the At-Home Infant Care Program Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb782"
+        },
+        {
+          "id": "HB712",
+          "slips": null,
+          "title": "Revise the laws governing accessible parking",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb712"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/children-and-human-services/meetings/cmte_h_children_human_services_1_2026-12-01-1030_1550",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_gen_govt_1_2026-12-01-1030_1562",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "General Government",
+      "title": "",
+      "scheduled_iso": "2026-12-01T10:30:00",
+      "scheduled_display": "2026-12-01T10:30:00",
+      "timezone": "America/New_York",
+      "location": "Room 017, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "SB225",
+          "slips": null,
+          "title": "Expand the Address Confidentiality Program",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb225"
+        },
+        {
+          "id": "HCR19",
+          "slips": null,
+          "title": "Urge congressional delegation to uphold federalism re: elections",
+          "url": "https://www.ohiohouse.gov/legislation/136/hcr19"
+        },
+        {
+          "id": "HB860",
+          "slips": null,
+          "title": "Adopt the Zebra Swallowtail as the state butterfly",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb860"
+        },
+        {
+          "id": "SB111",
+          "slips": null,
+          "title": "Designate Henrietta Lacks Day",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb111"
+        },
+        {
+          "id": "SB320",
+          "slips": null,
+          "title": "Enter into the Athletic Trainer Compact",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb320"
+        },
+        {
+          "id": "SB331",
+          "slips": null,
+          "title": "Allow certain public hospitality employees to accept gratuities",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb331"
+        },
+        {
+          "id": "HCR45",
+          "slips": null,
+          "title": "Recognizing the National Black Caucus of State Legislators",
+          "url": "https://www.ohiohouse.gov/legislation/136/hcr45"
+        },
+        {
+          "id": "HB558",
+          "slips": null,
+          "title": "Designate Henrietta Lacks Day",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb558"
+        },
+        {
+          "id": "HB700",
+          "slips": null,
+          "title": "Regards Ohio Access to Justice Foundation, use of state funds",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb700"
+        },
+        {
+          "id": "HB752",
+          "slips": null,
+          "title": "Prohibit board of elections member from state central comm.",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb752"
+        },
+        {
+          "id": "HB834",
+          "slips": null,
+          "title": "Require state agencies to improve delivery of government services",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb834"
+        },
+        {
+          "id": "HB887",
+          "slips": null,
+          "title": "Prohibit public official, employee use of prediction markets",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb887"
+        },
+        {
+          "id": "HB893",
+          "slips": null,
+          "title": "Minimize wait standing time for voters with difficulty standing",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb893"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/general-government/meetings/cmte_h_gen_govt_1_2026-12-01-1030_1562",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_judiciary_1_2026-12-01-1100_1537",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Judiciary",
+      "title": "",
+      "scheduled_iso": "2026-12-01T10:30:00",
+      "scheduled_display": "2026-12-01T10:30:00",
+      "timezone": "America/New_York",
+      "location": "North Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB260",
+          "slips": null,
+          "title": "Regards courts and court procedures",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb260"
+        },
+        {
+          "id": "HB252",
+          "slips": null,
+          "title": "Modify offenses of burglary, breaking and entering, and trespass",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb252"
+        },
+        {
+          "id": "HB132",
+          "slips": null,
+          "title": "Enact Philip Wigal's Law",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb132"
+        },
+        {
+          "id": "HB532",
+          "slips": null,
+          "title": "Regards custody of children who cannot be released to a parent",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb532"
+        },
+        {
+          "id": "HB372",
+          "slips": null,
+          "title": "Enact the Larry Henderson Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb372"
+        },
+        {
+          "id": "SB360",
+          "slips": null,
+          "title": "Allow treble damages for theft, fraud victims in an emergency",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb360"
+        },
+        {
+          "id": "HB639",
+          "slips": null,
+          "title": "Create defense to nuisance claims re: racing facilities",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb639"
+        },
+        {
+          "id": "HB654",
+          "slips": null,
+          "title": "Enact Amanda Dean's Law",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb654"
+        },
+        {
+          "id": "HB249",
+          "slips": null,
+          "title": "Enact the Indecent Exposure Modernization Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb249"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/judiciary/meetings/cmte_s_judiciary_1_2026-12-01-1100_1537",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_wm_1_2026-12-01-1100_1547",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Ways and Means",
+      "title": "",
+      "scheduled_iso": "2026-12-01T11:00:00",
+      "scheduled_display": "2026-12-01T11:00:00",
+      "timezone": "America/New_York",
+      "location": "South Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB503",
+          "slips": null,
+          "title": "Regards voter approval of municipal income tax reciprocity credit",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb503"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/ways-and-means/meetings/cmte_s_wm_1_2026-12-01-1100_1547",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_finance_1_2026-12-01-0200_1551",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Finance",
+      "title": "Confirmation hearings for 13 appointees to state boards",
+      "scheduled_iso": "2026-12-01T14:00:00",
+      "scheduled_display": "2026-12-01T14:00:00",
+      "timezone": "America/New_York",
+      "location": "Finance Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "SB317",
+          "slips": null,
+          "title": "Create the Pediatric Cancer Research Fund",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb317"
+        },
+        {
+          "id": "HB645",
+          "slips": null,
+          "title": "Require the use of zero-based budgeting every ten years",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb645"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/finance/meetings/cmte_s_finance_1_2026-12-01-0200_1551",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_ag_nat_res_1_2026-11-24-0300_1556",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Agriculture and Natural Resources",
+      "title": "Confirmation hearings for 33 appointees to state boards",
+      "scheduled_iso": "2026-12-01T15:00:00",
+      "scheduled_display": "2026-12-01T15:00:00",
+      "timezone": "America/New_York",
+      "location": "North Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HCR40",
+          "slips": null,
+          "title": "Urge Congress to enact the Ohio River Restoration Program Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hcr40"
+        },
+        {
+          "id": "HB603",
+          "slips": null,
+          "title": "Prohibit certain clauses from conservancy district contracts",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb603"
+        },
+        {
+          "id": "HB733",
+          "slips": null,
+          "title": "Include maple syrup, maple product production to agriculture law",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb733"
+        },
+        {
+          "id": "HB134",
+          "slips": null,
+          "title": "Authorize home kitchen registration for sale of certain foods",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb134"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/agriculture-and-natural-resources/meetings/cmte_s_ag_nat_res_1_2026-11-24-0300_1556",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_education_1_2026-12-01-0300_1575",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Education",
+      "title": "Confirmation hearings for 5 appointees to state boards",
+      "scheduled_iso": "2026-12-01T15:00:00",
+      "scheduled_display": "2026-12-01T15:00:00",
+      "timezone": "America/New_York",
+      "location": "South Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB485",
+          "slips": null,
+          "title": "Enact the Baby Olivia Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb485"
+        },
+        {
+          "id": "HB125",
+          "slips": null,
+          "title": "Regards excused school absences for 4-H and FFA programs",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb125"
+        },
+        {
+          "id": "HB486",
+          "slips": null,
+          "title": "Enact the Charlie Kirk American Heritage Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb486"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/education/meetings/cmte_s_education_1_2026-12-01-0300_1575",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_community_revitalization_1_2026-12-01-0315_1561",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Community Revitalization",
+      "title": "",
+      "scheduled_iso": "2026-12-01T15:15:00",
+      "scheduled_display": "2026-12-01T15:15:00",
+      "timezone": "America/New_York",
+      "location": "Rm 113, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB1035",
+          "slips": null,
+          "title": "Support medical residents in family medicine or psychiatry slots",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb1035"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/community-revitalization/meetings/cmte_h_community_revitalization_1_2026-12-01-0315_1561",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_govt_1_2026-12-01-0245_1545",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Government Oversight",
+      "title": "",
+      "scheduled_iso": "2026-12-01T15:15:00",
+      "scheduled_display": "2026-12-01T15:15:00",
+      "timezone": "America/New_York",
+      "location": "Room 114, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HJR2",
+          "slips": null,
+          "title": "Applies to Congress for a Convention of the States",
+          "url": "https://www.ohiohouse.gov/legislation/136/hjr2"
+        },
+        {
+          "id": "HJR3",
+          "slips": null,
+          "title": "Apply for Convention of the States re: term limits",
+          "url": "https://www.ohiohouse.gov/legislation/136/hjr3"
+        },
+        {
+          "id": "HB315",
+          "slips": null,
+          "title": "Designate Sojourner Truth Day",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb315"
+        },
+        {
+          "id": "HR349",
+          "slips": null,
+          "title": "Clarify elected official right to inspect detention facilities",
+          "url": "https://www.ohiohouse.gov/legislation/136/hr349"
+        },
+        {
+          "id": "HB807",
+          "slips": null,
+          "title": "Prohibit selling sensitive personal data for profit",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb807"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/government-oversight/meetings/cmte_h_govt_1_2026-12-01-0245_1545",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_education_1_2026-12-01-0330_1572",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Education",
+      "title": "",
+      "scheduled_iso": "2026-12-01T15:30:00",
+      "scheduled_display": "2026-12-01T15:30:00",
+      "timezone": "America/New_York",
+      "location": "Room 121, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB117",
+          "slips": null,
+          "title": "Enact The Pledge of Allegiance Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb117"
+        },
+        {
+          "id": "SB328",
+          "slips": null,
+          "title": "Regards Education and Workforce Return on Investment Initiative",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb328"
+        },
+        {
+          "id": "SB34",
+          "slips": null,
+          "title": "Enact the Historical Educational Displays Act",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb34"
+        },
+        {
+          "id": "SB311",
+          "slips": null,
+          "title": "Regards the operation of public and chartered nonpublic schools",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb311"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/education/meetings/cmte_h_education_1_2026-12-01-0330_1572",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_judiciary_1_2026-12-01-0330_1573",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Judiciary",
+      "title": "",
+      "scheduled_iso": "2026-12-01T15:30:00",
+      "scheduled_display": "2026-12-01T15:30:00",
+      "timezone": "America/New_York",
+      "location": "Room 018, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "SB61",
+          "slips": null,
+          "title": "Regards courts and court procedures",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb61"
+        },
+        {
+          "id": "SB422",
+          "slips": null,
+          "title": "Prohibit certain offenders from school or child care premises",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb422"
+        },
+        {
+          "id": "HB435",
+          "slips": null,
+          "title": "Enact the Right to Know Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb435"
+        },
+        {
+          "id": "HB902",
+          "slips": null,
+          "title": "Enact the Fostering Sibling Success Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb902"
+        },
+        {
+          "id": "HB908",
+          "slips": null,
+          "title": "Enact Cassidy's Law",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb908"
+        },
+        {
+          "id": "HB933",
+          "slips": null,
+          "title": "Enact the Fair Trial Protection Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb933"
+        },
+        {
+          "id": "HCR43",
+          "slips": null,
+          "title": "Urge Supreme Court uphold rule prohibiting judicial endorsements",
+          "url": "https://www.ohiohouse.gov/legislation/136/hcr43"
+        },
+        {
+          "id": "HB693",
+          "slips": null,
+          "title": "Enact the Affirming Families First Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb693"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/judiciary/meetings/cmte_h_judiciary_1_2026-12-01-0330_1573",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_trans_1_2026-12-01-0330_1549",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Transportation",
+      "title": "",
+      "scheduled_iso": "2026-12-01T15:30:00",
+      "scheduled_display": "2026-12-01T15:30:00",
+      "timezone": "America/New_York",
+      "location": "Room 122, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB948",
+          "slips": null,
+          "title": "Regards electric bicycle operation, education, and traffic safety",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb948"
+        },
+        {
+          "id": "HB753",
+          "slips": null,
+          "title": "Require all drivers exams to be administered in English",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb753"
+        },
+        {
+          "id": "SB280",
+          "slips": null,
+          "title": "Allow registration of a humvee as a historical motor vehicle",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb280"
+        },
+        {
+          "id": "SB419",
+          "slips": null,
+          "title": "Revise temporary instruction permit eligibility, requirements",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb419"
+        },
+        {
+          "id": "HB760",
+          "slips": null,
+          "title": "Create the Dr. Martin Luther King, Jr. license plate.",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb760"
+        },
+        {
+          "id": "HB607",
+          "slips": null,
+          "title": "Name Spc. 4th Class Frank A. Herda, Medal of Honor Rec. Mem Hwy",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb607"
+        },
+        {
+          "id": "HB735",
+          "slips": null,
+          "title": "Designate William 'Bill' Burgett Memorial Highway",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb735"
+        },
+        {
+          "id": "HB851",
+          "slips": null,
+          "title": "Enact the Paul Payne Safe Zone Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb851"
+        },
+        {
+          "id": "HB494",
+          "slips": null,
+          "title": "Designate Road Traffic Victims Day of Remembrance",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb494"
+        },
+        {
+          "id": "HB616",
+          "slips": null,
+          "title": "Require BMV translate the Digest of Motor Vehicle Laws",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb616"
+        },
+        {
+          "id": "HB658",
+          "slips": null,
+          "title": "Create the \"SHELTER\" license plate",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb658"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/transportation/meetings/cmte_h_trans_1_2026-12-01-0330_1549",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_financial_institutions_1_2026-12-01-0330_1563",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Financial Institutions, Insurance and Technology",
+      "title": "Confirmation hearings for 8 appointees to state boards",
+      "scheduled_iso": "2026-12-01T15:30:00",
+      "scheduled_display": "2026-12-01T15:30:00",
+      "timezone": "America/New_York",
+      "location": "Finance Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "SCR15",
+          "slips": null,
+          "title": "Urge Congress to review and evaluate credit reporting agencies",
+          "url": "https://www.ohiosenate.gov/legislation/136/scr15"
+        },
+        {
+          "id": "HB563",
+          "slips": null,
+          "title": "Regulate ticket sales",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb563"
+        },
+        {
+          "id": "HB757",
+          "slips": null,
+          "title": "Enact the Rental Home Marketplace Guarantees Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb757"
+        },
+        {
+          "id": "HB220",
+          "slips": null,
+          "title": "Regards health insurance, Medicaid prior authorization",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb220"
+        },
+        {
+          "id": "HB21",
+          "slips": null,
+          "title": "Enact the Health Care Sharing Ministries Freedom to Share Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb21"
+        },
+        {
+          "id": "HB332",
+          "slips": null,
+          "title": "Create the small defense business linked deposit program",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb332"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/financial-institutions-insurance-and-technology/meetings/cmte_s_financial_institutions_1_2026-12-01-0330_1563",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_local_govt_1_2026-12-01-0245_1567",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Local Government",
+      "title": "",
+      "scheduled_iso": "2026-12-01T15:45:00",
+      "scheduled_display": "2026-12-01T15:45:00",
+      "timezone": "America/New_York",
+      "location": "Grant Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "SB366",
+          "slips": null,
+          "title": "Require some delinquent property tax payments upon lot transfer",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb366"
+        },
+        {
+          "id": "HB92",
+          "slips": null,
+          "title": "Regards unpaid water, sewer, and trash charges at rented property",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb92"
+        },
+        {
+          "id": "HB428",
+          "slips": null,
+          "title": "Remove residency requirements for certain city director positions",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb428"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/local-government/meetings/cmte_s_local_govt_1_2026-12-01-0245_1567",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_arts_athletics_tourism_1_2026-12-01-0415_1552",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Arts, Athletics, and Tourism",
+      "title": "",
+      "scheduled_iso": "2026-12-01T16:15:00",
+      "scheduled_display": "2026-12-01T16:15:00",
+      "timezone": "America/New_York",
+      "location": "Room 017, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB1018",
+          "slips": null,
+          "title": "Designate Dolly Parton Imagination Library Reading Day",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb1018"
+        },
+        {
+          "id": "HB839",
+          "slips": null,
+          "title": "Expand youth access to soccer",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb839"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/arts-athletics-and-tourism/meetings/cmte_h_arts_athletics_tourism_1_2026-12-01-0415_1552",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_local_govt_1_2026-12-02-0900_1544",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Local Government",
+      "title": "",
+      "scheduled_iso": "2026-12-02T09:00:00",
+      "scheduled_display": "2026-12-02T09:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 018, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB1042",
+          "slips": null,
+          "title": "Enact Withholding Illegal Revenue Entering Drug Markets Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb1042"
+        },
+        {
+          "id": "HB969",
+          "slips": null,
+          "title": "Revise the composition of some local boards of health",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb969"
+        },
+        {
+          "id": "HB843",
+          "slips": null,
+          "title": "Require elector approval for a municipal traffic camera program",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb843"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/local-government/meetings/cmte_h_local_govt_1_2026-12-02-0900_1544",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_natural_resources_1_2026-12-02-0900_1539",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Natural Resources",
+      "title": "",
+      "scheduled_iso": "2026-12-02T09:00:00",
+      "scheduled_display": "2026-12-02T09:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 116, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB815",
+          "slips": null,
+          "title": "Require rules on drinking water contaminants, water quality",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb815"
+        },
+        {
+          "id": "SB181",
+          "slips": null,
+          "title": "Regards limestone, dolomite mining; increase severance taxes",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb181"
+        },
+        {
+          "id": "SB398",
+          "slips": null,
+          "title": "Create the Adopt a Trail Program",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb398"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/natural-resources/meetings/cmte_h_natural_resources_1_2026-12-02-0900_1539",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_gaming_1_2026-12-02-0900_1566",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Select Committee on Gaming",
+      "title": "",
+      "scheduled_iso": "2026-12-02T09:00:00",
+      "scheduled_display": "2026-12-02T09:00:00",
+      "timezone": "America/New_York",
+      "location": "Finance Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB476",
+          "slips": null,
+          "title": "Authorize online raffles under the Charitable Gaming Law",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb476"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/select-committee-on-gaming/meetings/cmte_s_gaming_1_2026-12-02-0900_1566",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_govt_reform_1_2026-12-02-0945_1553",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Government Oversight and Reform",
+      "title": "",
+      "scheduled_iso": "2026-12-02T09:00:00",
+      "scheduled_display": "2026-12-02T09:00:00",
+      "timezone": "America/New_York",
+      "location": "Grant Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "SCR18",
+          "slips": null,
+          "title": "Urge Congress to grant statehood to Washington, D.C.",
+          "url": "https://www.ohiosenate.gov/legislation/136/scr18"
+        },
+        {
+          "id": "SB73",
+          "slips": null,
+          "title": "Enact Creating a Respectful and Open World for Natural Hair Act",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb73"
+        },
+        {
+          "id": "SR93",
+          "slips": null,
+          "title": "Support amendment: abolish corporate personhood, money as speech",
+          "url": "https://www.ohiosenate.gov/legislation/136/sr93"
+        },
+        {
+          "id": "SB130",
+          "slips": null,
+          "title": "Designate Arab American Heritage Month",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb130"
+        },
+        {
+          "id": "SB70",
+          "slips": null,
+          "title": "Enact the Ohio Fairness Act",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb70"
+        },
+        {
+          "id": "SB211",
+          "slips": null,
+          "title": "Designate Love Makes a Family Week",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb211"
+        },
+        {
+          "id": "SB196",
+          "slips": null,
+          "title": "Limit the amount of fees charged in connection with ticket sales",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb196"
+        },
+        {
+          "id": "SB397",
+          "slips": null,
+          "title": "Enact the JobsOhio Transparency Act",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb397"
+        },
+        {
+          "id": "SB41",
+          "slips": null,
+          "title": "Designate Day of Tears",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb41"
+        },
+        {
+          "id": "SB264",
+          "slips": null,
+          "title": "Enact Megan's Way Out Act",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb264"
+        },
+        {
+          "id": "HB582",
+          "slips": null,
+          "title": "Regards embalmers, funeral directors, and crematories",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb582"
+        },
+        {
+          "id": "SB488",
+          "slips": null,
+          "title": "Revise the law governing regulation of cosmetologists, barbers",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb488"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/government-oversight-and-reform/meetings/cmte_s_govt_reform_1_2026-12-02-0945_1553",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_armed_services_1_2026-12-02-0930_1564",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Armed Services, Veterans Affairs and Public Safety",
+      "title": "Confirmation hearings for 10 appointees to state boards",
+      "scheduled_iso": "2026-12-02T09:30:00",
+      "scheduled_display": "2026-12-02T09:30:00",
+      "timezone": "America/New_York",
+      "location": "South Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB852",
+          "slips": null,
+          "title": "Require appointed police chief to complete officer basic training",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb852"
+        },
+        {
+          "id": "HB630",
+          "slips": null,
+          "title": "Regards police escorts for farm equipment, agricultural vehicles",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb630"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/armed-services-veterans-affairs-and-public-safety/meetings/cmte_s_armed_services_1_2026-12-02-0930_1564",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_development_1_2026-12-02-0800_1535",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Development",
+      "title": "",
+      "scheduled_iso": "2026-12-02T09:45:00",
+      "scheduled_display": "2026-12-02T09:45:00",
+      "timezone": "America/New_York",
+      "location": "Room 122, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB765",
+          "slips": null,
+          "title": "Modify the affordable single-family home credit",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb765"
+        },
+        {
+          "id": "SB102",
+          "slips": null,
+          "title": "Enact the Gus Frangos Act",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb102"
+        },
+        {
+          "id": "HB313",
+          "slips": null,
+          "title": "Create a grant program for pro-housing political subdivisions",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb313"
+        },
+        {
+          "id": "HB979",
+          "slips": null,
+          "title": "Regards broadband service infrastructure in a public right-of-way",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb979"
+        },
+        {
+          "id": "HB981",
+          "slips": null,
+          "title": "Regards income tax levied in joint economic development district",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb981"
+        },
+        {
+          "id": "HB982",
+          "slips": null,
+          "title": "Enact the Ohio Business Investment Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb982"
+        },
+        {
+          "id": "SB135",
+          "slips": null,
+          "title": "Regards real property foreclosures and estate sales",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb135"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/development/meetings/cmte_h_development_1_2026-12-02-0800_1535",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_judiciary_1_2026-12-02-0945_1538",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Judiciary",
+      "title": "",
+      "scheduled_iso": "2026-12-02T09:45:00",
+      "scheduled_display": "2026-12-02T09:45:00",
+      "timezone": "America/New_York",
+      "location": "North Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB249",
+          "slips": null,
+          "title": "Enact the Indecent Exposure Modernization Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb249"
+        },
+        {
+          "id": "HB478",
+          "slips": null,
+          "title": "Create jury tampering offense; revise court intimidation offenses",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb478"
+        },
+        {
+          "id": "HB252",
+          "slips": null,
+          "title": "Modify offenses of burglary, breaking and entering, and trespass",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb252"
+        },
+        {
+          "id": "HB260",
+          "slips": null,
+          "title": "Regards courts and court procedures",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb260"
+        },
+        {
+          "id": "HB372",
+          "slips": null,
+          "title": "Enact the Larry Henderson Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb372"
+        },
+        {
+          "id": "HB532",
+          "slips": null,
+          "title": "Regards custody of children who cannot be released to a parent",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb532"
+        },
+        {
+          "id": "HB507",
+          "slips": null,
+          "title": "Prohibit a person from receiving proceeds of prostitution",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb507"
+        },
+        {
+          "id": "HB446",
+          "slips": null,
+          "title": "Modify trust and probate laws",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb446"
+        },
+        {
+          "id": "HB203",
+          "slips": null,
+          "title": "Enact Aspen Runnels' Law",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb203"
+        },
+        {
+          "id": "HB47",
+          "slips": null,
+          "title": "Enact the Human Trafficking Prevention Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb47"
+        },
+        {
+          "id": "HB639",
+          "slips": null,
+          "title": "Create defense to nuisance claims re: racing facilities",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb639"
+        },
+        {
+          "id": "HB441",
+          "slips": null,
+          "title": "Regards the one-year limitations period for libel or slander",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb441"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/judiciary/meetings/cmte_s_judiciary_1_2026-12-02-0945_1538",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_health_1_2026-12-02-1000_1541",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Health",
+      "title": "",
+      "scheduled_iso": "2026-12-02T10:00:00",
+      "scheduled_display": "2026-12-02T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 121, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB945",
+          "slips": null,
+          "title": "Regards regulation of hospice care programs",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb945"
+        },
+        {
+          "id": "SB354",
+          "slips": null,
+          "title": "Enact the Interstate Podiatric Medical Licensure Compact",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb354"
+        },
+        {
+          "id": "SB324",
+          "slips": null,
+          "title": "Revise X-ray machine operator and radiation technician law",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb324"
+        },
+        {
+          "id": "SB149",
+          "slips": null,
+          "title": "Enter into the Respiratory Care Interstate Compact",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb149"
+        },
+        {
+          "id": "SB230",
+          "slips": null,
+          "title": "Authorize pharmacists to test, treat certain health conditions",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb230"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/health/meetings/cmte_h_health_1_2026-12-02-1000_1541",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_rules_ref_1_2026-12-02-0800_1540",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Rules and Reference",
+      "title": "",
+      "scheduled_iso": "2026-12-02T10:30:00",
+      "scheduled_display": "2026-12-02T10:30:00",
+      "timezone": "America/New_York",
+      "location": "House Chamber, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://www.ohiohouse.gov/committees/rules-and-reference/meetings/cmte_h_rules_ref_1_2026-12-02-0800_1540",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_vets_military_dev_1_2026-12-02-1030_1569",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Veterans and Military Development",
+      "title": "",
+      "scheduled_iso": "2026-12-02T10:30:00",
+      "scheduled_display": "2026-12-02T10:30:00",
+      "timezone": "America/New_York",
+      "location": "Room 115, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB771",
+          "slips": null,
+          "title": "Modify Governor's authority re: Ohio National Guard; deployments",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb771"
+        },
+        {
+          "id": "SB253",
+          "slips": null,
+          "title": "Designate Black Ohioan Civil War Medal of Honor Recipient Day",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb253"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/veterans-and-military-development/meetings/cmte_h_vets_military_dev_1_2026-12-02-1030_1569",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_health_1_2026-12-02-1030_1560",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Health",
+      "title": "Confirmation hearings for 38 appointees to state boards",
+      "scheduled_iso": "2026-12-02T10:30:00",
+      "scheduled_display": "2026-12-02T10:30:00",
+      "timezone": "America/New_York",
+      "location": "South Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB162",
+          "slips": null,
+          "title": "Enact the My Child-My Chart Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb162"
+        },
+        {
+          "id": "HB141",
+          "slips": null,
+          "title": "Regards prescribed pediatric extended care centers",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb141"
+        },
+        {
+          "id": "HB437",
+          "slips": null,
+          "title": "Enact the Healthy Cardiac Monitoring Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb437"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/health/meetings/cmte_s_health_1_2026-12-02-1030_1560",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_trans_1_2026-12-02-1030_1533",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Transportation",
+      "title": "Confirmation hearings for 4 appointees to state boards",
+      "scheduled_iso": "2026-12-02T10:30:00",
+      "scheduled_display": "2026-12-02T10:30:00",
+      "timezone": "America/New_York",
+      "location": "Finance Hearing Room, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "SB483",
+          "slips": null,
+          "title": "Designate the Captain Curtis Angst Memorial Highway",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb483"
+        },
+        {
+          "id": "SB486",
+          "slips": null,
+          "title": "Designate Captain Seth R. Koval Memorial Highway",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb486"
+        },
+        {
+          "id": "SB458",
+          "slips": null,
+          "title": "Regards watercraft dealers and warranty service repair work",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb458"
+        },
+        {
+          "id": "HB258",
+          "slips": null,
+          "title": "Require notice before driver's license expires, instead of after",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb258"
+        }
+      ],
+      "details_url": "https://www.ohiosenate.gov/committees/transportation/meetings/cmte_s_trans_1_2026-12-02-1030_1533",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_commerce_labor_1_2026-12-02-1100_1554",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Commerce and Labor",
+      "title": "",
+      "scheduled_iso": "2026-12-02T11:00:00",
+      "scheduled_display": "2026-12-02T11:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 113, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB180",
+          "slips": null,
+          "title": "Bar adverse employment action against precinct election officials",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb180"
+        },
+        {
+          "id": "HCR41",
+          "slips": null,
+          "title": "Encourage Governor, others to recognize Workers Memorial Day",
+          "url": "https://www.ohiohouse.gov/legislation/136/hcr41"
+        },
+        {
+          "id": "HB34",
+          "slips": null,
+          "title": "Increase the state minimum wage",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb34"
+        },
+        {
+          "id": "HB828",
+          "slips": null,
+          "title": "Regards use of automated employment decision tools",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb828"
+        },
+        {
+          "id": "HB840",
+          "slips": null,
+          "title": "Regards pay, workers' comp for transportation network drivers",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb840"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/commerce-and-labor/meetings/cmte_h_commerce_labor_1_2026-12-02-1100_1554",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_judiciary_1_2026-12-02-1100_1574",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Judiciary",
+      "title": "",
+      "scheduled_iso": "2026-12-02T11:00:00",
+      "scheduled_display": "2026-12-02T11:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 122, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "SB61",
+          "slips": null,
+          "title": "Regards courts and court procedures",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb61"
+        },
+        {
+          "id": "SB55",
+          "slips": null,
+          "title": "Regards operating under the influence of marihuana, OVI evidence",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb55"
+        },
+        {
+          "id": "SB174",
+          "slips": null,
+          "title": "Regards allocation of parenting responsibilities",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb174"
+        },
+        {
+          "id": "HB686",
+          "slips": null,
+          "title": "Enact the Parker Kahle Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb686"
+        },
+        {
+          "id": "SB421",
+          "slips": null,
+          "title": "Increase time period to bring civil action for sex offense victim",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb421"
+        },
+        {
+          "id": "HB571",
+          "slips": null,
+          "title": "Eliminate certain juvenile court transfer proceeding",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb571"
+        },
+        {
+          "id": "SB224",
+          "slips": null,
+          "title": "Make changes to the telemarketing law",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb224"
+        },
+        {
+          "id": "SB277",
+          "slips": null,
+          "title": "Clarify that child independent activity is not abuse or neglect",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb277"
+        },
+        {
+          "id": "SB393",
+          "slips": null,
+          "title": "Regards sexually oriented offenses involving juveniles, animals",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb393"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/judiciary/meetings/cmte_h_judiciary_1_2026-12-02-1100_1574",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_wm_1_2026-12-02-1130_1543",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Ways and Means",
+      "title": "",
+      "scheduled_iso": "2026-12-02T11:30:00",
+      "scheduled_display": "2026-12-02T11:30:00",
+      "timezone": "America/New_York",
+      "location": "Room 116, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB756",
+          "slips": null,
+          "title": "Expand research, development tax credit to apply to income tax",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb756"
+        },
+        {
+          "id": "HB844",
+          "slips": null,
+          "title": "Authorize tax credit for qualifying technology investments",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb844"
+        },
+        {
+          "id": "HB881",
+          "slips": null,
+          "title": "Enact the Ohio Homeowner Relief Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb881"
+        },
+        {
+          "id": "HB882",
+          "slips": null,
+          "title": "Allow unclaimed funds to temp. cover delinquent property taxes",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb882"
+        },
+        {
+          "id": "HB901",
+          "slips": null,
+          "title": "Enact Amya's Law for Child Access Prevention",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb901"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/ways-and-means/meetings/cmte_h_wm_1_2026-12-02-1130_1543",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_s_rules_ref_1_2026-12-02-1130_1558",
+      "jurisdiction": "oh",
+      "chamber": "senate",
+      "committee": "Rules and Reference",
+      "title": "",
+      "scheduled_iso": "2026-12-02T11:30:00",
+      "scheduled_display": "2026-12-02T11:30:00",
+      "timezone": "America/New_York",
+      "location": "Senate Chamber, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://www.ohiosenate.gov/committees/rules-and-reference/meetings/cmte_s_rules_ref_1_2026-12-02-1130_1558",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_energy_1_2026-12-02-1200_1570",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Energy",
+      "title": "",
+      "scheduled_iso": "2026-12-02T12:00:00",
+      "scheduled_display": "2026-12-02T12:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 313, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB1041",
+          "slips": null,
+          "title": "Regards settlements to close electric generating facilities",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb1041"
+        },
+        {
+          "id": "SB151",
+          "slips": null,
+          "title": "Allow certain natural gas suppliers to offer carbon offsets",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb151"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/energy/meetings/cmte_h_energy_1_2026-12-02-1200_1570",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
+      "id": "oh-cmte_h_financial_institutions_1_2026-12-02-1200_1568",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Financial Institutions",
+      "title": "",
+      "scheduled_iso": "2026-12-02T12:00:00",
+      "scheduled_display": "2026-12-02T12:00:00",
+      "timezone": "America/New_York",
+      "location": "Room 114, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB560",
+          "slips": null,
+          "title": "Enact the Protect Our Parents Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb560"
+        },
+        {
+          "id": "HB648",
+          "slips": null,
+          "title": "Regulate digital asset kiosks; register as money transmitters",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb648"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/financial-institutions/meetings/cmte_h_financial_institutions_1_2026-12-02-1200_1568",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
       "id": "ok-os-6e6e5e4fed7a",
       "jurisdiction": "ok",
       "chamber": "other",
@@ -8169,6 +10526,75 @@
       "witness_slip_url": null,
       "source": "www.palegis.us",
       "calendar_url": "https://www.palegis.us/senate/committees/meeting-schedule"
+    },
+    {
+      "id": "pr-senado-733",
+      "jurisdiction": "pr",
+      "chamber": "senate",
+      "committee": "Comisión de Relaciones Federales y Viabilización del Mandato del Pueblo para la Solución del Estatus",
+      "title": "Public hearing (Vista Pública)",
+      "scheduled_iso": "2026-11-30T10:30:00",
+      "scheduled_display": "2026-11-30T10:30:00",
+      "timezone": "America/Puerto_Rico",
+      "location": "Salón Leopoldo Figueroa Carreras, El Capitolio, San Juan",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "RS429",
+          "slips": null,
+          "url": null,
+          "title": "Para ordenar a la Comisión de Relaciones Federales y Viabilización del Mandato del Pueblo para la Solución del Estatus del Senado de Puerto Rico, realizar una investigación sobre la capacidad administrativa, técnica y…"
+        }
+      ],
+      "details_url": "https://senado.pr.gov/calendariolegislativo?id=733",
+      "witness_slip_url": null,
+      "source": "senado.pr.gov"
+    },
+    {
+      "id": "pr-senado-718",
+      "jurisdiction": "pr",
+      "chamber": "senate",
+      "committee": "Comisión de Salud",
+      "title": "Public hearing (Vista Pública)",
+      "scheduled_iso": "2026-12-01T10:00:00",
+      "scheduled_display": "2026-12-01T10:00:00",
+      "timezone": "America/Puerto_Rico",
+      "location": "Salón María Martínez de Pérez Almiroty, El Capitolio, San Juan",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "PS1525",
+          "slips": null,
+          "url": null,
+          "title": "Para enmendar la Ley Núm. 45 de 18 de abril de 1935, según enmendada, conocida como la “Ley del Sistema de Compensaciones por Accidentes del Trabajo"
+        }
+      ],
+      "details_url": "https://senado.pr.gov/calendariolegislativo?id=718",
+      "witness_slip_url": null,
+      "source": "senado.pr.gov"
+    },
+    {
+      "id": "pr-senado-734",
+      "jurisdiction": "pr",
+      "chamber": "senate",
+      "committee": "Comisión de Gobierno",
+      "title": "Public hearing (Vista Pública)",
+      "scheduled_iso": "2026-12-02T09:00:00",
+      "scheduled_display": "2026-12-02T09:00:00",
+      "timezone": "America/Puerto_Rico",
+      "location": "Salón María Martínez de Pérez Almiroty, El Capitolio, San Juan",
+      "status": "canceled",
+      "bills": [
+        {
+          "id": "RCC428",
+          "slips": null,
+          "url": null,
+          "title": "Para ordenar a la Autoridad de Energía Eléctrica de Puerto Rico (AEE), la Autoridad para las Alianzas Público-Privadas de Puerto Rico (AAPP), la Autoridad de los Puertos de Puerto Rico (AP) y cualquier otra entidad o…"
+        }
+      ],
+      "details_url": "https://senado.pr.gov/calendariolegislativo?id=734",
+      "witness_slip_url": null,
+      "source": "senado.pr.gov"
     },
     {
       "id": "ri-os-43f0bdde517b",

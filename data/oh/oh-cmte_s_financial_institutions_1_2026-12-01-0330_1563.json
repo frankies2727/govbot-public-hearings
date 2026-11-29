@@ -1,0 +1,54 @@
+{
+  "bills": [
+    {
+      "id": "SCR15",
+      "slips": null,
+      "title": "Urge Congress to review and evaluate credit reporting agencies",
+      "url": "https://www.ohiosenate.gov/legislation/136/scr15"
+    },
+    {
+      "id": "HB563",
+      "slips": null,
+      "title": "Regulate ticket sales",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb563"
+    },
+    {
+      "id": "HB757",
+      "slips": null,
+      "title": "Enact the Rental Home Marketplace Guarantees Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb757"
+    },
+    {
+      "id": "HB220",
+      "slips": null,
+      "title": "Regards health insurance, Medicaid prior authorization",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb220"
+    },
+    {
+      "id": "HB21",
+      "slips": null,
+      "title": "Enact the Health Care Sharing Ministries Freedom to Share Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb21"
+    },
+    {
+      "id": "HB332",
+      "slips": null,
+      "title": "Create the small defense business linked deposit program",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb332"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Financial Institutions, Insurance and Technology",
+  "details_url": "https://www.ohiosenate.gov/committees/financial-institutions-insurance-and-technology/meetings/cmte_s_financial_institutions_1_2026-12-01-0330_1563",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_s_financial_institutions_1_2026-12-01-0330_1563",
+  "jurisdiction": "oh",
+  "location": "Finance Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T15:30:00",
+  "scheduled_iso": "2026-12-01T15:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Confirmation hearings for 8 appointees to state boards",
+  "witness_slip_url": null
+}

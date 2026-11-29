@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "HB1041",
+      "slips": null,
+      "title": "Regards settlements to close electric generating facilities",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb1041"
+    },
+    {
+      "id": "SB151",
+      "slips": null,
+      "title": "Allow certain natural gas suppliers to offer carbon offsets",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb151"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Energy",
+  "details_url": "https://www.ohiohouse.gov/committees/energy/meetings/cmte_h_energy_1_2026-12-02-1200_1570",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_energy_1_2026-12-02-1200_1570",
+  "jurisdiction": "oh",
+  "location": "Room 313, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-02T12:00:00",
+  "scheduled_iso": "2026-12-02T12:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

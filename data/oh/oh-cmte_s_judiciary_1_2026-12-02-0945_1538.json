@@ -1,0 +1,90 @@
+{
+  "bills": [
+    {
+      "id": "HB249",
+      "slips": null,
+      "title": "Enact the Indecent Exposure Modernization Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb249"
+    },
+    {
+      "id": "HB478",
+      "slips": null,
+      "title": "Create jury tampering offense; revise court intimidation offenses",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb478"
+    },
+    {
+      "id": "HB252",
+      "slips": null,
+      "title": "Modify offenses of burglary, breaking and entering, and trespass",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb252"
+    },
+    {
+      "id": "HB260",
+      "slips": null,
+      "title": "Regards courts and court procedures",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb260"
+    },
+    {
+      "id": "HB372",
+      "slips": null,
+      "title": "Enact the Larry Henderson Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb372"
+    },
+    {
+      "id": "HB532",
+      "slips": null,
+      "title": "Regards custody of children who cannot be released to a parent",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb532"
+    },
+    {
+      "id": "HB507",
+      "slips": null,
+      "title": "Prohibit a person from receiving proceeds of prostitution",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb507"
+    },
+    {
+      "id": "HB446",
+      "slips": null,
+      "title": "Modify trust and probate laws",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb446"
+    },
+    {
+      "id": "HB203",
+      "slips": null,
+      "title": "Enact Aspen Runnels' Law",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb203"
+    },
+    {
+      "id": "HB47",
+      "slips": null,
+      "title": "Enact the Human Trafficking Prevention Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb47"
+    },
+    {
+      "id": "HB639",
+      "slips": null,
+      "title": "Create defense to nuisance claims re: racing facilities",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb639"
+    },
+    {
+      "id": "HB441",
+      "slips": null,
+      "title": "Regards the one-year limitations period for libel or slander",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb441"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Judiciary",
+  "details_url": "https://www.ohiosenate.gov/committees/judiciary/meetings/cmte_s_judiciary_1_2026-12-02-0945_1538",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_s_judiciary_1_2026-12-02-0945_1538",
+  "jurisdiction": "oh",
+  "location": "North Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-02T09:45:00",
+  "scheduled_iso": "2026-12-02T09:45:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

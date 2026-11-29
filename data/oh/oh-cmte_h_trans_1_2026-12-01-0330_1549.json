@@ -1,0 +1,84 @@
+{
+  "bills": [
+    {
+      "id": "HB948",
+      "slips": null,
+      "title": "Regards electric bicycle operation, education, and traffic safety",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb948"
+    },
+    {
+      "id": "HB753",
+      "slips": null,
+      "title": "Require all drivers exams to be administered in English",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb753"
+    },
+    {
+      "id": "SB280",
+      "slips": null,
+      "title": "Allow registration of a humvee as a historical motor vehicle",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb280"
+    },
+    {
+      "id": "SB419",
+      "slips": null,
+      "title": "Revise temporary instruction permit eligibility, requirements",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb419"
+    },
+    {
+      "id": "HB760",
+      "slips": null,
+      "title": "Create the Dr. Martin Luther King, Jr. license plate.",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb760"
+    },
+    {
+      "id": "HB607",
+      "slips": null,
+      "title": "Name Spc. 4th Class Frank A. Herda, Medal of Honor Rec. Mem Hwy",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb607"
+    },
+    {
+      "id": "HB735",
+      "slips": null,
+      "title": "Designate William 'Bill' Burgett Memorial Highway",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb735"
+    },
+    {
+      "id": "HB851",
+      "slips": null,
+      "title": "Enact the Paul Payne Safe Zone Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb851"
+    },
+    {
+      "id": "HB494",
+      "slips": null,
+      "title": "Designate Road Traffic Victims Day of Remembrance",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb494"
+    },
+    {
+      "id": "HB616",
+      "slips": null,
+      "title": "Require BMV translate the Digest of Motor Vehicle Laws",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb616"
+    },
+    {
+      "id": "HB658",
+      "slips": null,
+      "title": "Create the \"SHELTER\" license plate",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb658"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Transportation",
+  "details_url": "https://www.ohiohouse.gov/committees/transportation/meetings/cmte_h_trans_1_2026-12-01-0330_1549",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_trans_1_2026-12-01-0330_1549",
+  "jurisdiction": "oh",
+  "location": "Room 122, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T15:30:00",
+  "scheduled_iso": "2026-12-01T15:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

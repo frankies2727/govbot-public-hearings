@@ -1,0 +1,96 @@
+{
+  "bills": [
+    {
+      "id": "HB725",
+      "slips": null,
+      "title": "Restrict commercial use of license plate recognition data",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb725"
+    },
+    {
+      "id": "HB849",
+      "slips": null,
+      "title": "Regards electronic smoking, tobacco, nicotine, vapor products",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb849"
+    },
+    {
+      "id": "SB321",
+      "slips": null,
+      "title": "Regards carrying of firearms by certain special police officers",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb321"
+    },
+    {
+      "id": "HB337",
+      "slips": null,
+      "title": "Require firearm sale by federal dealer to include trigger lock",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb337"
+    },
+    {
+      "id": "HB348",
+      "slips": null,
+      "title": "Regards duty to carry a concealed handgun license, notify police",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb348"
+    },
+    {
+      "id": "HB351",
+      "slips": null,
+      "title": "Establish the Ohio Task Force on Gun Violence",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb351"
+    },
+    {
+      "id": "HB460",
+      "slips": null,
+      "title": "Allow specified officials to carry a handgun in a govt facility",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb460"
+    },
+    {
+      "id": "HB548",
+      "slips": null,
+      "title": "Require alcohol, drug testing after officer use of force incident",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb548"
+    },
+    {
+      "id": "HB691",
+      "slips": null,
+      "title": "Enact the Community and Police Protection Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb691"
+    },
+    {
+      "id": "HB859",
+      "slips": null,
+      "title": "Prohibit civil immigration-related arrests in certain locations",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb859"
+    },
+    {
+      "id": "HB872",
+      "slips": null,
+      "title": "Establish Economic Task Force on Gun Violence and Violent Crimes",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb872"
+    },
+    {
+      "id": "HR266",
+      "slips": null,
+      "title": "Recognize National Day Against Police Brutality in Ohio.",
+      "url": "https://www.ohiohouse.gov/legislation/136/hr266"
+    },
+    {
+      "id": "HR407",
+      "slips": null,
+      "title": "Encourage Ohio law enforcement inclusion in fed. investigations",
+      "url": "https://www.ohiohouse.gov/legislation/136/hr407"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Public Safety",
+  "details_url": "https://www.ohiohouse.gov/committees/public-safety/meetings/cmte_h_pub_safety_1_2026-12-01-0930_1555",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_pub_safety_1_2026-12-01-0930_1555",
+  "jurisdiction": "oh",
+  "location": "Room 114, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T09:30:00",
+  "scheduled_iso": "2026-12-01T09:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

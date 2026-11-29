@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "B260090",
+      "slips": null,
+      "title": "Neighborhood Management Authority Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0090"
+    },
+    {
+      "id": "B260471",
+      "slips": null,
+      "title": "Special Events Permit Process Simplification Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0471"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Human Services",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3475",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-3475",
+  "jurisdiction": "dc",
+  "location": "Room 500 (Track A), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-12-10T10:00:00",
+  "scheduled_iso": "2026-12-10T10:00:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/3475"
+}

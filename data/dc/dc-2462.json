@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "B260855",
+      "slips": null,
+      "title": "Duke District BID Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0855"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Committee of the Whole, Subcommittee on Local Business Development",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/2462",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-2462",
+  "jurisdiction": "dc",
+  "location": "Room 120 (Track D), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-11-12T14:30:00",
+  "scheduled_iso": "2026-11-12T14:30:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/2462"
+}

@@ -1,0 +1,72 @@
+{
+  "bills": [
+    {
+      "id": "HB260",
+      "slips": null,
+      "title": "Regards courts and court procedures",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb260"
+    },
+    {
+      "id": "HB252",
+      "slips": null,
+      "title": "Modify offenses of burglary, breaking and entering, and trespass",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb252"
+    },
+    {
+      "id": "HB132",
+      "slips": null,
+      "title": "Enact Philip Wigal's Law",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb132"
+    },
+    {
+      "id": "HB532",
+      "slips": null,
+      "title": "Regards custody of children who cannot be released to a parent",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb532"
+    },
+    {
+      "id": "HB372",
+      "slips": null,
+      "title": "Enact the Larry Henderson Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb372"
+    },
+    {
+      "id": "SB360",
+      "slips": null,
+      "title": "Allow treble damages for theft, fraud victims in an emergency",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb360"
+    },
+    {
+      "id": "HB639",
+      "slips": null,
+      "title": "Create defense to nuisance claims re: racing facilities",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb639"
+    },
+    {
+      "id": "HB654",
+      "slips": null,
+      "title": "Enact Amanda Dean's Law",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb654"
+    },
+    {
+      "id": "HB249",
+      "slips": null,
+      "title": "Enact the Indecent Exposure Modernization Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb249"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Judiciary",
+  "details_url": "https://www.ohiosenate.gov/committees/judiciary/meetings/cmte_s_judiciary_1_2026-12-01-1100_1537",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_s_judiciary_1_2026-12-01-1100_1537",
+  "jurisdiction": "oh",
+  "location": "North Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T10:30:00",
+  "scheduled_iso": "2026-12-01T10:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

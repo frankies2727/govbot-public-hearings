@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Youth Affairs",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3487",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-3487",
+  "jurisdiction": "dc",
+  "location": "Room 123 (Track C), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-12-07T15:00:00",
+  "scheduled_iso": "2026-12-07T15:00:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "CP26 Committee Activity Report for the Committee on Youth Affairs",
+  "witness_slip_url": null
+}

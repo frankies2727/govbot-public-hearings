@@ -1,0 +1,42 @@
+{
+  "bills": [
+    {
+      "id": "HB117",
+      "slips": null,
+      "title": "Enact The Pledge of Allegiance Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb117"
+    },
+    {
+      "id": "SB328",
+      "slips": null,
+      "title": "Regards Education and Workforce Return on Investment Initiative",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb328"
+    },
+    {
+      "id": "SB34",
+      "slips": null,
+      "title": "Enact the Historical Educational Displays Act",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb34"
+    },
+    {
+      "id": "SB311",
+      "slips": null,
+      "title": "Regards the operation of public and chartered nonpublic schools",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb311"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Education",
+  "details_url": "https://www.ohiohouse.gov/committees/education/meetings/cmte_h_education_1_2026-12-01-0330_1572",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_education_1_2026-12-01-0330_1572",
+  "jurisdiction": "oh",
+  "location": "Room 121, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T15:30:00",
+  "scheduled_iso": "2026-12-01T15:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "B260844",
+      "slips": null,
+      "title": "Nationals Park Financing Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0844"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Committee of the Whole",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/2459",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-2459",
+  "jurisdiction": "dc",
+  "location": "Room 412 (Track B), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-11-13T14:30:00",
+  "scheduled_iso": "2026-11-13T14:30:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/2459"
+}

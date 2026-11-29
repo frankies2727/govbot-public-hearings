@@ -11,11 +11,8 @@ UID:usa-house-118863@govbot-public-hearings
 DTSTAMP:20261128T055020Z
 DTSTART:20261130T210000Z
 SUMMARY:House Committee on Rules
-DESCRIPTION:Senate amendment to H.R. 2347 – Bipartisan American Affordabi
- lity and Jobs Act of 2026\; H.R. 11142 – Stop Insider Trading Act\; H.R.
-  3495 – Direct Seller and Real Estate Agent Harmonization Act\; H.R. 526
- 7 – American Franchise Act\nBills: HR2347\, HR11142\, HR3495\, HR5267\nh
- ttps://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118863
+DESCRIPTION:Bills: HR2347\, HR11142\, HR3495\, HR5267\nhttps://docs.house.g
+ ov/Committee/Calendar/ByEvent.aspx?EventID=118863
 LOCATION:H-313 · U.S. Capitol · Washington\, DC
 URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118863
 END:VEVENT
@@ -69,19 +66,18 @@ UID:usa-senate-338905@govbot-public-hearings
 DTSTAMP:20261128T055020Z
 DTSTART:20261201T151500Z
 SUMMARY:Senate Judiciary
-DESCRIPTION:Open Business Meeting: Business meeting to consider S.5289\, to
-  protect the right to the free exercise of religion\, Gregory Todd Butler\
- , of Mississippi\, to be United States Circuit Judge for the Fifth Circuit
- \, Samuel D. Adkisson\, to be United States District Judge for the Eastern
-  District of Tennessee\, Zachary Paul West\, to be United States District 
- Judge for the Eastern District of Oklahoma\, Philip Axt\, to be United Sta
- tes District Judge for the District of North Dakota\, Bradford J. Kelley\,
-  to be United States District Judge for the Eastern District of Louisiana\
- , Trevor Scott Pemberton\, to be United States District Judge for the Nort
- hern District of Oklahoma\, Scott Krueger\, to be United States Marshal fo
- r the Northern District of Indiana\, and Arthur Kleinschmidt\, of Virginia
- \, to be an Assistant Attorney General\, Department of Justice.\nBills: S5
- 289
+DESCRIPTION:Open Business Meeting: Business meeting on the bills below and 
+ Gregory Todd Butler\, of Mississippi\, to be United States Circuit Judge f
+ or the Fifth Circuit\, Samuel D. Adkisson\, to be United States District J
+ udge for the Eastern District of Tennessee\, Zachary Paul West\, to be Uni
+ ted States District Judge for the Eastern District of Oklahoma\, Philip Ax
+ t\, to be United States District Judge for the District of North Dakota\, 
+ Bradford J. Kelley\, to be United States District Judge for the Eastern Di
+ strict of Louisiana\, Trevor Scott Pemberton\, to be United States Distric
+ t Judge for the Northern District of Oklahoma\, Scott Krueger\, to be Unit
+ ed States Marshal for the Northern District of Indiana\, and Arthur Kleins
+ chmidt\, of Virginia\, to be an Assistant Attorney General\, Department of
+  Justice\nBills: S5289
 LOCATION:SH-216 · U.S. Capitol complex\, Washington\, DC
 END:VEVENT
 BEGIN:VEVENT
@@ -89,22 +85,21 @@ UID:usa-senate-338902@govbot-public-hearings
 DTSTAMP:20261128T055020Z
 DTSTART:20261201T153000Z
 SUMMARY:Senate Homeland Security and Governmental Affairs
-DESCRIPTION:Open Business Meeting: Business meeting to consider S.5239\, to
-  ensure that nitrile glove procurements comply with the requirements of th
- e Make PPE in America Act\, and the nominations of Eric Matthew Ueland\, o
- f Virginia\, to be Comptroller General of the United States\, Michael Cham
- berlain\, of Virginia\, to be Director of the Office of Government Ethics\
- , Robert Steffens\, of Texas\, to be a Governor of the United States Posta
- l Service\, Jeffrey Zisk\, of Texas\, to be a Commissioner of the Postal R
- egulatory Commission\, Mark Priebe\, of Virginia\, to be Inspector General
- \, Department of Education\, Dennis Kirk\, of Virginia\, to be Inspector G
- eneral\, Department of the Interior\, Maria D' Avanzo\, of New York\, to b
- e Inspector General\, General Services Administration\, Robert Steinau\, o
- f Maryland\, to be Inspector General\, National Aeronautics and Space Admi
- nistration\, and Eric Sebastian Glover\, Fernando Campoamor-Sanchez\, Roma
- n Marian Chaban\, and Bernard Michael Desrosiers\, each to be an Associate
-  Judge of the Superior Court of the District of Columbia.\nBills: S5239\nh
- ttps://www.senate.gov/isvp/?comm=govtaff&filename=govtaff120126
+DESCRIPTION:Open Business Meeting: Business meeting on the bills below and 
+ the nominations of Eric Matthew Ueland\, of Virginia\, to be Comptroller G
+ eneral of the United States\, Michael Chamberlain\, of Virginia\, to be Di
+ rector of the Office of Government Ethics\, Robert Steffens\, of Texas\, t
+ o be a Governor of the United States Postal Service\, Jeffrey Zisk\, of Te
+ xas\, to be a Commissioner of the Postal Regulatory Commission\, Mark Prie
+ be\, of Virginia\, to be Inspector General\, Department of Education\, Den
+ nis Kirk\, of Virginia\, to be Inspector General\, Department of the Inter
+ ior\, Maria D' Avanzo\, of New York\, to be Inspector General\, General Se
+ rvices Administration\, Robert Steinau\, of Maryland\, to be Inspector Gen
+ eral\, National Aeronautics and Space Administration\, and Eric Sebastian 
+ Glover\, Fernando Campoamor-Sanchez\, Roman Marian Chaban\, and Bernard Mi
+ chael Desrosiers\, each to be an Associate Judge of the Superior Court of 
+ the District of Columbia\nBills: S5239\nhttps://www.senate.gov/isvp/?comm=
+ govtaff&filename=govtaff120126
 LOCATION:SD-342 · U.S. Capitol complex\, Washington\, DC
 URL:https://www.senate.gov/isvp/?comm=govtaff&filename=govtaff120126
 END:VEVENT
@@ -113,54 +108,13 @@ UID:usa-senate-338909@govbot-public-hearings
 DTSTAMP:20261128T055020Z
 DTSTART:20261201T160000Z
 SUMMARY:Senate Energy and Natural Resources
-DESCRIPTION:Open Business Meeting: Business meeting to consider S.462\, to 
- provide for economic development and conservation in Washoe County\, Nevad
- a\, S.791\, to establish the Justice Thurgood Marshall National Historic S
- ite in the State of Maryland as an affiliated area of the National Park Sy
- stem\, S.1005\, to provide for conservation and economic development in th
- e State of Nevada\, S.1195\, to promote conservation\, improve public land
-  management\, and provide for sensible development in Pershing County\, Ne
- vada\, S.2644\, to require the Secretary of the Interior to conduct a spec
- ial resource study to assess the suitability and feasibility of establishi
- ng the Camden Battlefield area in the State of South Carolina as a unit of
-  the National Park System\, S.2968\, to ensure access to certain public la
- nd\, S.3409\, to reaffirm that the Bureau of Reclamation retains exclusive
-  ownership\, operational control\, and financial responsibility for the Lo
- wer Yellowstone Fish Bypass Channel\, ensuring long-term conservation of t
- he endangered pallid sturgeon and other native aquatic species in the Yell
- owstone River while protecting the Lower Yellowstone Irrigation Project an
- d District from undue financial and operational burdens\, S.3501\, to amen
- d the John D. Dingell\, Jr. Conservation\, Management\, and Recreation Act
-  to designate as a component of the National Heritage Area System the Calu
- met National Heritage Area in the States of Indiana and Illinois\, S.3542\
- , to amend the Wild and Scenic Rivers Act to designate the Upper Raritan R
- iver Watershed in the State of New Jersey for study for potential addition
-  to the National Wild and Scenic Rivers System\, S.4103\, and H.R.2709\, b
- ills to improve the health and resiliency of giant sequoias\, S.4200\, to 
- promote conservation\, improve public land\, and provide for sensible deve
- lopment in Douglas County\, Nevada\, S.4489\, to authorize the Dry-Redwate
- r Regional Water Authority System in the State of Montana\, S.4561\, to mo
- dernize and streamline the permitting process for broadband infrastructure
-  on Federal land\, S.4595\, to amend the Wild and Scenic Rivers Act to des
- ignate the Mullica River watershed in New Jersey for study for potential d
- esignation as a wild and scenic river\, S.4767\, to extend the authorizati
- on of the African American Civil Rights Network\, S.5608\, to extend the S
- ecure Rural Schools and Community Self-Determination Act of 2000\, H.R.900
- \, to direct the Director of the United States Geological Survey to establ
- ish a program to map zones that are at greater risk of sinkhole formation\
- , H.R.1682\, to amend the Federal Lands Recreation Enhancement Act to prov
- ide for lifetime National Parks and Federal Recreational Lands Passes for 
- family members of members of the Armed Forces who lost their lives while s
- erving their country\, H.R.2317\, to provide for transfer of ownership of 
- certain Federal lands in northern Nevada\, to authorize the disposal of ce
- rtain Federal lands in northern Nevada for economic development\, to promo
- te conservation in northern Nevada\, and the nominations of Dennis Kirk\, 
- of Virginia\, to be Inspector General\, Department of the Interior\, and T
- oby Deen\, of Colorado\, to be an Assistant Secretary of Energy (Hydrocarb
- ons and Geothermal Energy).\nBills: HR1682\, HR2317\, HR2709\, HR900\, S46
- 2\, S791\, S1005\, S1195\, S2644\, S2968\, S3409\, S3501\, S3542\, S4103\,
-  S4200\, S4489\, S4561\, S4595\, S4767\, S5608\nhttps://www.senate.gov/isv
- p/?comm=energy&filename=energy120126
+DESCRIPTION:Open Business Meeting: Business meeting on the bills below and 
+ the nominations of Dennis Kirk\, of Virginia\, to be Inspector General\, D
+ epartment of the Interior\, and Toby Deen\, of Colorado\, to be an Assista
+ nt Secretary of Energy (Hydrocarbons and Geothermal Energy)\nBills: HR1682
+ \, HR2317\, HR2709\, HR900\, S462\, S791\, S1005\, S1195\, S2644\, S2968\,
+  S3409\, S3501\, S3542\, S4103\, S4200\, S4489\, S4561\, S4595\, S4767\, S
+ 5608\nhttps://www.senate.gov/isvp/?comm=energy&filename=energy120126
 LOCATION:SD-366 · U.S. Capitol complex\, Washington\, DC
 URL:https://www.senate.gov/isvp/?comm=energy&filename=energy120126
 END:VEVENT

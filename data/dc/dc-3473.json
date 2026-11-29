@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "B260026",
+      "slips": null,
+      "title": "Theatrical Wrestling Regulation Amendment Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0026"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Youth Affairs",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3473",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-3473",
+  "jurisdiction": "dc",
+  "location": "Room 123 (Track C), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-11-13T10:00:00",
+  "scheduled_iso": "2026-11-13T10:00:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

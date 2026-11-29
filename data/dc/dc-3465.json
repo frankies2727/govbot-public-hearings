@@ -1,0 +1,54 @@
+{
+  "bills": [
+    {
+      "id": "B260038",
+      "slips": null,
+      "title": "Clemency Board Waiver Authority Amendment Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0038"
+    },
+    {
+      "id": "B260093",
+      "slips": null,
+      "title": "Smoke Detector Safety Amendment Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0093"
+    },
+    {
+      "id": "B260441",
+      "slips": null,
+      "title": "Let Our Vows Endure Amendment Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0441"
+    },
+    {
+      "id": "B260599",
+      "slips": null,
+      "title": "Emergency Medical Services Clarification Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0599"
+    },
+    {
+      "id": "B260651",
+      "slips": null,
+      "title": "Arena Safety Conformity Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0651"
+    },
+    {
+      "id": "PR260743",
+      "slips": null,
+      "title": "Police Complaints Board Mikyala Moore Confirmation Resolution of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/PR26-0743"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Judiciary and Public Safety",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3465",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-3465",
+  "jurisdiction": "dc",
+  "location": "Room 120 (Track D), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-11-02T13:00:00",
+  "scheduled_iso": "2026-11-02T13:00:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

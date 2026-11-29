@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "HB560",
+      "slips": null,
+      "title": "Enact the Protect Our Parents Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb560"
+    },
+    {
+      "id": "HB648",
+      "slips": null,
+      "title": "Regulate digital asset kiosks; register as money transmitters",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb648"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Financial Institutions",
+  "details_url": "https://www.ohiohouse.gov/committees/financial-institutions/meetings/cmte_h_financial_institutions_1_2026-12-02-1200_1568",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_financial_institutions_1_2026-12-02-1200_1568",
+  "jurisdiction": "oh",
+  "location": "Room 114, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-02T12:00:00",
+  "scheduled_iso": "2026-12-02T12:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

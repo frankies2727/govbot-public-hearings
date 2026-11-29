@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "HB1018",
+      "slips": null,
+      "title": "Designate Dolly Parton Imagination Library Reading Day",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb1018"
+    },
+    {
+      "id": "HB839",
+      "slips": null,
+      "title": "Expand youth access to soccer",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb839"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Arts, Athletics, and Tourism",
+  "details_url": "https://www.ohiohouse.gov/committees/arts-athletics-and-tourism/meetings/cmte_h_arts_athletics_tourism_1_2026-12-01-0415_1552",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_arts_athletics_tourism_1_2026-12-01-0415_1552",
+  "jurisdiction": "oh",
+  "location": "Room 017, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T16:15:00",
+  "scheduled_iso": "2026-12-01T16:15:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

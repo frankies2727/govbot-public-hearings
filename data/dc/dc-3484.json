@@ -1,0 +1,72 @@
+{
+  "bills": [
+    {
+      "id": "B260425",
+      "slips": null,
+      "title": "St. Elizabeths East Parcels 7, 8, and 9 Surplus Declaration and Disposition Approval Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0425"
+    },
+    {
+      "id": "B260530",
+      "slips": null,
+      "title": "St. Elizabeths East Parcel 6 Surplus Declaration and Disposition Approval Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0530"
+    },
+    {
+      "id": "B260740",
+      "slips": null,
+      "title": "Georgetown Boathouse Surplus Declaration and Disposition Approval Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0740"
+    },
+    {
+      "id": "B260845",
+      "slips": null,
+      "title": "Poplar Point Acquisition and Disposition Approval Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0845"
+    },
+    {
+      "id": "B260861",
+      "slips": null,
+      "title": "Dupont Underground and Anacostia Boathouse Lease Extension Authority Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0861"
+    },
+    {
+      "id": "B260829",
+      "slips": null,
+      "title": "Shared Housing Agreements and Resolution Effort Pilot Program Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0829"
+    },
+    {
+      "id": "B260819",
+      "slips": null,
+      "title": "Ownership and Wealth-building for our Neighbors (OWN) Omnibus Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0819"
+    },
+    {
+      "id": "B260822",
+      "slips": null,
+      "title": "Understanding the Cost of Housing Regulations Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0822"
+    },
+    {
+      "id": "B260834",
+      "slips": null,
+      "title": "Reeves Center Surplus Declaration and Disposition Approval Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0834"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Human Services",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3484",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-3484",
+  "jurisdiction": "dc",
+  "location": "Room 123 (Track C), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-11-23T12:00:00",
+  "scheduled_iso": "2026-11-23T12:00:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Council Period 26 Activity Report",
+  "witness_slip_url": null
+}

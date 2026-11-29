@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "SB383",
+      "slips": null,
+      "title": "Regards portable solar generation devices",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb383"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Energy",
+  "details_url": "https://www.ohiosenate.gov/committees/energy/meetings/cmte_s_energy_1_2026-12-01-1000_1542",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_s_energy_1_2026-12-01-1000_1542",
+  "jurisdiction": "oh",
+  "location": "Finance Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T10:00:00",
+  "scheduled_iso": "2026-12-01T10:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Confirmation hearings for 5 appointees to state boards",
+  "witness_slip_url": null
+}

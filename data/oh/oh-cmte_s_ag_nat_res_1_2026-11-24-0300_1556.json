@@ -1,0 +1,42 @@
+{
+  "bills": [
+    {
+      "id": "HCR40",
+      "slips": null,
+      "title": "Urge Congress to enact the Ohio River Restoration Program Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hcr40"
+    },
+    {
+      "id": "HB603",
+      "slips": null,
+      "title": "Prohibit certain clauses from conservancy district contracts",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb603"
+    },
+    {
+      "id": "HB733",
+      "slips": null,
+      "title": "Include maple syrup, maple product production to agriculture law",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb733"
+    },
+    {
+      "id": "HB134",
+      "slips": null,
+      "title": "Authorize home kitchen registration for sale of certain foods",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb134"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Agriculture and Natural Resources",
+  "details_url": "https://www.ohiosenate.gov/committees/agriculture-and-natural-resources/meetings/cmte_s_ag_nat_res_1_2026-11-24-0300_1556",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_s_ag_nat_res_1_2026-11-24-0300_1556",
+  "jurisdiction": "oh",
+  "location": "North Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T15:00:00",
+  "scheduled_iso": "2026-12-01T15:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Confirmation hearings for 33 appointees to state boards",
+  "witness_slip_url": null
+}

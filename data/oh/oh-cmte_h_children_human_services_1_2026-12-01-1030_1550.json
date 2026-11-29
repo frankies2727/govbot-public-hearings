@@ -1,0 +1,60 @@
+{
+  "bills": [
+    {
+      "id": "HB496",
+      "slips": null,
+      "title": "Designate Fathers Walk Week",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb496"
+    },
+    {
+      "id": "HB1043",
+      "slips": null,
+      "title": "Measure the performance of public children services agencies",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb1043"
+    },
+    {
+      "id": "HB885",
+      "slips": null,
+      "title": "Enact the Family Home Visits Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb885"
+    },
+    {
+      "id": "HB768",
+      "slips": null,
+      "title": "Provide publicly funded child care to certain child care staff",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb768"
+    },
+    {
+      "id": "HB781",
+      "slips": null,
+      "title": "Regards procedures for inspecting child care providers",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb781"
+    },
+    {
+      "id": "HB782",
+      "slips": null,
+      "title": "Enact the At-Home Infant Care Program Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb782"
+    },
+    {
+      "id": "HB712",
+      "slips": null,
+      "title": "Revise the laws governing accessible parking",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb712"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Children and Human Services",
+  "details_url": "https://www.ohiohouse.gov/committees/children-and-human-services/meetings/cmte_h_children_human_services_1_2026-12-01-1030_1550",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_children_human_services_1_2026-12-01-1030_1550",
+  "jurisdiction": "oh",
+  "location": "Room 121, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T10:30:00",
+  "scheduled_iso": "2026-12-01T10:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

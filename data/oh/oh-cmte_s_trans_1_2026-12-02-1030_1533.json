@@ -1,0 +1,42 @@
+{
+  "bills": [
+    {
+      "id": "SB483",
+      "slips": null,
+      "title": "Designate the Captain Curtis Angst Memorial Highway",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb483"
+    },
+    {
+      "id": "SB486",
+      "slips": null,
+      "title": "Designate Captain Seth R. Koval Memorial Highway",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb486"
+    },
+    {
+      "id": "SB458",
+      "slips": null,
+      "title": "Regards watercraft dealers and warranty service repair work",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb458"
+    },
+    {
+      "id": "HB258",
+      "slips": null,
+      "title": "Require notice before driver's license expires, instead of after",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb258"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Transportation",
+  "details_url": "https://www.ohiosenate.gov/committees/transportation/meetings/cmte_s_trans_1_2026-12-02-1030_1533",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_s_trans_1_2026-12-02-1030_1533",
+  "jurisdiction": "oh",
+  "location": "Finance Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-02T10:30:00",
+  "scheduled_iso": "2026-12-02T10:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Confirmation hearings for 4 appointees to state boards",
+  "witness_slip_url": null
+}

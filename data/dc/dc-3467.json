@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "B260428",
+      "slips": null,
+      "title": "Youth Work Permit and Employment Protection Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0428"
+    },
+    {
+      "id": "B260843",
+      "slips": null,
+      "title": "Events DC Excess Cash Calculation Clarification Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0843"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Executive Administration and Labor",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3467",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-3467",
+  "jurisdiction": "dc",
+  "location": "Room 120 (Track D), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-11-05T10:00:00",
+  "scheduled_iso": "2026-11-05T10:00:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

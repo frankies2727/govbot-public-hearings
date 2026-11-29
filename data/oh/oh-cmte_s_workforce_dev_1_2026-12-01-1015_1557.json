@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "HB530",
+      "slips": null,
+      "title": "Establish the Long-term Care Workforce Study Commission",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb530"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Workforce Development",
+  "details_url": "https://www.ohiosenate.gov/committees/workforce-development/meetings/cmte_s_workforce_dev_1_2026-12-01-1015_1557",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_s_workforce_dev_1_2026-12-01-1015_1557",
+  "jurisdiction": "oh",
+  "location": "Grant Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T10:15:00",
+  "scheduled_iso": "2026-12-01T10:15:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "HB756",
+      "slips": null,
+      "title": "Expand research, development tax credit to apply to income tax",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb756"
+    },
+    {
+      "id": "HB844",
+      "slips": null,
+      "title": "Authorize tax credit for qualifying technology investments",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb844"
+    },
+    {
+      "id": "HB881",
+      "slips": null,
+      "title": "Enact the Ohio Homeowner Relief Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb881"
+    },
+    {
+      "id": "HB882",
+      "slips": null,
+      "title": "Allow unclaimed funds to temp. cover delinquent property taxes",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb882"
+    },
+    {
+      "id": "HB901",
+      "slips": null,
+      "title": "Enact Amya's Law for Child Access Prevention",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb901"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Ways and Means",
+  "details_url": "https://www.ohiohouse.gov/committees/ways-and-means/meetings/cmte_h_wm_1_2026-12-02-1130_1543",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_wm_1_2026-12-02-1130_1543",
+  "jurisdiction": "oh",
+  "location": "Room 116, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-02T11:30:00",
+  "scheduled_iso": "2026-12-02T11:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

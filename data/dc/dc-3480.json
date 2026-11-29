@@ -1,0 +1,54 @@
+{
+  "bills": [
+    {
+      "id": "B260332",
+      "slips": null,
+      "title": "Vending Modernization Amendment Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0332"
+    },
+    {
+      "id": "B260368",
+      "slips": null,
+      "title": "Tenant and Rowhouse Short-Term Rental Clarification Amendment Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0368"
+    },
+    {
+      "id": "B260570",
+      "slips": null,
+      "title": "Office of Human Rights Rulemaking Authority Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0570"
+    },
+    {
+      "id": "B260648",
+      "slips": null,
+      "title": "DC Hospitality Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0648"
+    },
+    {
+      "id": "B260670",
+      "slips": null,
+      "title": "District of Columbia Government Data Privacy and Protection Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0670"
+    },
+    {
+      "id": "B260818",
+      "slips": null,
+      "title": "For-Hire Passenger Service Reform Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0818"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Public Works and Operations",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3480",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-3480",
+  "jurisdiction": "dc",
+  "location": "Room 120 (Track D), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-11-19T10:00:00",
+  "scheduled_iso": "2026-11-19T10:00:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Committee Activity Report of the D.C. Council Committee on Public Works & Operations for Council Period 26",
+  "witness_slip_url": null
+}

@@ -1,0 +1,72 @@
+{
+  "bills": [
+    {
+      "id": "SB306",
+      "slips": null,
+      "title": "Regards insurance transactions, plans, and policies",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb306"
+    },
+    {
+      "id": "HB652",
+      "slips": null,
+      "title": "Regards time frames for insurance policy nonrenewal notifications",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb652"
+    },
+    {
+      "id": "SB160",
+      "slips": null,
+      "title": "Regards prescription drugs and medication switching",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb160"
+    },
+    {
+      "id": "HB682",
+      "slips": null,
+      "title": "Prohibit certain insurance practices",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb682"
+    },
+    {
+      "id": "HB192",
+      "slips": null,
+      "title": "Enact the Community Pharmacy Protection Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb192"
+    },
+    {
+      "id": "HB861",
+      "slips": null,
+      "title": "Prohibit health plan, Medicaid denying dental claim based on age",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb861"
+    },
+    {
+      "id": "HB869",
+      "slips": null,
+      "title": "Establish family and medical leave insurance benefits",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb869"
+    },
+    {
+      "id": "HB888",
+      "slips": null,
+      "title": "Regards insurance, Medicaid coverage for infertility services",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb888"
+    },
+    {
+      "id": "HB890",
+      "slips": null,
+      "title": "Enact Prescription Relief, Inflation Cost Elimination (PRICE) Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb890"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Insurance",
+  "details_url": "https://www.ohiohouse.gov/committees/insurance/meetings/cmte_h_insurance_1_2026-12-01-0930_1565",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_insurance_1_2026-12-01-0930_1565",
+  "jurisdiction": "oh",
+  "location": "Room 122, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T09:30:00",
+  "scheduled_iso": "2026-12-01T09:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

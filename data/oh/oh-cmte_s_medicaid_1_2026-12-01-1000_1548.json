@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "HB130",
+      "slips": null,
+      "title": "Regards Medicaid Estate Recovery Program notification requirement",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb130"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Medicaid",
+  "details_url": "https://www.ohiosenate.gov/committees/medicaid/meetings/cmte_s_medicaid_1_2026-12-01-1000_1548",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_s_medicaid_1_2026-12-01-1000_1548",
+  "jurisdiction": "oh",
+  "location": "Grant Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T10:00:00",
+  "scheduled_iso": "2026-12-01T10:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

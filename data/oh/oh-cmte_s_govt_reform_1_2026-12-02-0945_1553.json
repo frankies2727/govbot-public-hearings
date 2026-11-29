@@ -1,0 +1,90 @@
+{
+  "bills": [
+    {
+      "id": "SCR18",
+      "slips": null,
+      "title": "Urge Congress to grant statehood to Washington, D.C.",
+      "url": "https://www.ohiosenate.gov/legislation/136/scr18"
+    },
+    {
+      "id": "SB73",
+      "slips": null,
+      "title": "Enact Creating a Respectful and Open World for Natural Hair Act",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb73"
+    },
+    {
+      "id": "SR93",
+      "slips": null,
+      "title": "Support amendment: abolish corporate personhood, money as speech",
+      "url": "https://www.ohiosenate.gov/legislation/136/sr93"
+    },
+    {
+      "id": "SB130",
+      "slips": null,
+      "title": "Designate Arab American Heritage Month",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb130"
+    },
+    {
+      "id": "SB70",
+      "slips": null,
+      "title": "Enact the Ohio Fairness Act",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb70"
+    },
+    {
+      "id": "SB211",
+      "slips": null,
+      "title": "Designate Love Makes a Family Week",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb211"
+    },
+    {
+      "id": "SB196",
+      "slips": null,
+      "title": "Limit the amount of fees charged in connection with ticket sales",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb196"
+    },
+    {
+      "id": "SB397",
+      "slips": null,
+      "title": "Enact the JobsOhio Transparency Act",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb397"
+    },
+    {
+      "id": "SB41",
+      "slips": null,
+      "title": "Designate Day of Tears",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb41"
+    },
+    {
+      "id": "SB264",
+      "slips": null,
+      "title": "Enact Megan's Way Out Act",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb264"
+    },
+    {
+      "id": "HB582",
+      "slips": null,
+      "title": "Regards embalmers, funeral directors, and crematories",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb582"
+    },
+    {
+      "id": "SB488",
+      "slips": null,
+      "title": "Revise the law governing regulation of cosmetologists, barbers",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb488"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Government Oversight and Reform",
+  "details_url": "https://www.ohiosenate.gov/committees/government-oversight-and-reform/meetings/cmte_s_govt_reform_1_2026-12-02-0945_1553",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_s_govt_reform_1_2026-12-02-0945_1553",
+  "jurisdiction": "oh",
+  "location": "Grant Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-02T09:00:00",
+  "scheduled_iso": "2026-12-02T09:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,0 +1,36 @@
+{
+  "bills": [
+    {
+      "id": "HB485",
+      "slips": null,
+      "title": "Enact the Baby Olivia Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb485"
+    },
+    {
+      "id": "HB125",
+      "slips": null,
+      "title": "Regards excused school absences for 4-H and FFA programs",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb125"
+    },
+    {
+      "id": "HB486",
+      "slips": null,
+      "title": "Enact the Charlie Kirk American Heritage Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb486"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Education",
+  "details_url": "https://www.ohiosenate.gov/committees/education/meetings/cmte_s_education_1_2026-12-01-0300_1575",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_s_education_1_2026-12-01-0300_1575",
+  "jurisdiction": "oh",
+  "location": "South Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-01T15:00:00",
+  "scheduled_iso": "2026-12-01T15:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Confirmation hearings for 5 appointees to state boards",
+  "witness_slip_url": null
+}

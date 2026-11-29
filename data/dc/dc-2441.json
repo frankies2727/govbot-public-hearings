@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "B260801",
+      "slips": null,
+      "title": "Chevy Chase Civic Site Surplus Declaration and Disposition Approval Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0801"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Human Services",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/2441",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-2441",
+  "jurisdiction": "dc",
+  "location": "Room 412 (Track B), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-11-12T10:00:00",
+  "scheduled_iso": "2026-11-12T10:00:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/2441"
+}

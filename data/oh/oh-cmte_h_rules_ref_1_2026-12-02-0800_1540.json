@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "house",
+  "committee": "Rules and Reference",
+  "details_url": "https://www.ohiohouse.gov/committees/rules-and-reference/meetings/cmte_h_rules_ref_1_2026-12-02-0800_1540",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_rules_ref_1_2026-12-02-0800_1540",
+  "jurisdiction": "oh",
+  "location": "House Chamber, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-02T10:30:00",
+  "scheduled_iso": "2026-12-02T10:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

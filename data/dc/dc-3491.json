@@ -1,0 +1,84 @@
+{
+  "bills": [
+    {
+      "id": "B260259",
+      "slips": null,
+      "title": "Medical Cannabis Retailer Craft Preparation Endorsement Act of 2025 (\"now known as \"Medical Cannabis Omnibus Amendment Act of 2026\")",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0259"
+    },
+    {
+      "id": "B260324",
+      "slips": null,
+      "title": "Pass-Through Entities Income Tax and Tax Credit on Certain S Corporations and Partnerships Amendment Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0324"
+    },
+    {
+      "id": "B260325",
+      "slips": null,
+      "title": "Board of Ethics and Government Accountability Authority Clarification Amendment Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0325"
+    },
+    {
+      "id": "B260403",
+      "slips": null,
+      "title": "Education Continuity for Students in the Care of D.C. Amendment Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0403"
+    },
+    {
+      "id": "B260484",
+      "slips": null,
+      "title": "Fairness and Accuracy in Real Property Tax Assessments Amendment Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0484"
+    },
+    {
+      "id": "B260495",
+      "slips": null,
+      "title": "Condominium Insurance Amendment Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0495"
+    },
+    {
+      "id": "B260771",
+      "slips": null,
+      "title": "Tax Sale Equity Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0771"
+    },
+    {
+      "id": "B260814",
+      "slips": null,
+      "title": "Dolores Tucker Way Designation Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0814"
+    },
+    {
+      "id": "B260820",
+      "slips": null,
+      "title": "Affordable Housing Tax Assessment Alignment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0820"
+    },
+    {
+      "id": "B260332",
+      "slips": null,
+      "title": "Vending Modernization Amendment Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0332"
+    },
+    {
+      "id": "B260844",
+      "slips": null,
+      "title": "Nationals Park Financing Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0844"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Committee of the Whole",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3491",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-3491",
+  "jurisdiction": "dc",
+  "location": "Room 500 (Track A), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-12-01T11:00:00",
+  "scheduled_iso": "2026-12-01T11:00:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

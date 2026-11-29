@@ -1,0 +1,72 @@
+{
+  "bills": [
+    {
+      "id": "SB61",
+      "slips": null,
+      "title": "Regards courts and court procedures",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb61"
+    },
+    {
+      "id": "SB55",
+      "slips": null,
+      "title": "Regards operating under the influence of marihuana, OVI evidence",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb55"
+    },
+    {
+      "id": "SB174",
+      "slips": null,
+      "title": "Regards allocation of parenting responsibilities",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb174"
+    },
+    {
+      "id": "HB686",
+      "slips": null,
+      "title": "Enact the Parker Kahle Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb686"
+    },
+    {
+      "id": "SB421",
+      "slips": null,
+      "title": "Increase time period to bring civil action for sex offense victim",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb421"
+    },
+    {
+      "id": "HB571",
+      "slips": null,
+      "title": "Eliminate certain juvenile court transfer proceeding",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb571"
+    },
+    {
+      "id": "SB224",
+      "slips": null,
+      "title": "Make changes to the telemarketing law",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb224"
+    },
+    {
+      "id": "SB277",
+      "slips": null,
+      "title": "Clarify that child independent activity is not abuse or neglect",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb277"
+    },
+    {
+      "id": "SB393",
+      "slips": null,
+      "title": "Regards sexually oriented offenses involving juveniles, animals",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb393"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Judiciary",
+  "details_url": "https://www.ohiohouse.gov/committees/judiciary/meetings/cmte_h_judiciary_1_2026-12-02-1100_1574",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_judiciary_1_2026-12-02-1100_1574",
+  "jurisdiction": "oh",
+  "location": "Room 122, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-02T11:00:00",
+  "scheduled_iso": "2026-12-02T11:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

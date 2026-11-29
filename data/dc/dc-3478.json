@@ -1,0 +1,72 @@
+{
+  "bills": [
+    {
+      "id": "B260806",
+      "slips": null,
+      "title": "Mary Cuthbert Way Designation Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0806"
+    },
+    {
+      "id": "B260807",
+      "slips": null,
+      "title": "Constance “Connie” Mobley Way Designation Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0807"
+    },
+    {
+      "id": "B260810",
+      "slips": null,
+      "title": "Veola Jackson Way Designation Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0810"
+    },
+    {
+      "id": "B260811",
+      "slips": null,
+      "title": "Opening of Streets, Designation of Opened Streets, and Closing of a Portion of a Street in Square 1112-E Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0811"
+    },
+    {
+      "id": "B260812",
+      "slips": null,
+      "title": "Elimination and Establishment of the Highway Plan in Square 5963, Lots 801, 802, and 803, S.R. 26-00076, Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0812"
+    },
+    {
+      "id": "B260814",
+      "slips": null,
+      "title": "Dolores Tucker Way Designation Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0814"
+    },
+    {
+      "id": "B260817",
+      "slips": null,
+      "title": "Electric Way Designation Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0817"
+    },
+    {
+      "id": "B260838",
+      "slips": null,
+      "title": "Kentrell Devaughn Way Designation Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0838"
+    },
+    {
+      "id": "B260839",
+      "slips": null,
+      "title": "Johnny Gant Way Designation Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0839"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Committee of the Whole",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3478",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-3478",
+  "jurisdiction": "dc",
+  "location": "Room 412 (Track B), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-11-19T14:30:00",
+  "scheduled_iso": "2026-11-19T14:30:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/3478"
+}

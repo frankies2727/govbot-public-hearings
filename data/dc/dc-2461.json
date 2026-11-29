@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "B260056",
+      "slips": null,
+      "title": "Settlement of Actions Involving Minor Children Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0056"
+    },
+    {
+      "id": "B260524",
+      "slips": null,
+      "title": "Distribution of False Sexual Imagery Prohibition Amendment Act of 2025",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0524"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Judiciary and Public Safety",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/2461",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "dc-2461",
+  "jurisdiction": "dc",
+  "location": "Room 123 (Track C), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-11-09T10:30:00",
+  "scheduled_iso": "2026-11-09T10:30:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": "https://lims.dccouncil.gov/Hearings/register-to-testify/2461"
+}

@@ -1,0 +1,36 @@
+{
+  "bills": [
+    {
+      "id": "HB1042",
+      "slips": null,
+      "title": "Enact Withholding Illegal Revenue Entering Drug Markets Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb1042"
+    },
+    {
+      "id": "HB969",
+      "slips": null,
+      "title": "Revise the composition of some local boards of health",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb969"
+    },
+    {
+      "id": "HB843",
+      "slips": null,
+      "title": "Require elector approval for a municipal traffic camera program",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb843"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Local Government",
+  "details_url": "https://www.ohiohouse.gov/committees/local-government/meetings/cmte_h_local_govt_1_2026-12-02-0900_1544",
+  "first_seen": "2026-11-29T02:40:38Z",
+  "id": "oh-cmte_h_local_govt_1_2026-12-02-0900_1544",
+  "jurisdiction": "oh",
+  "location": "Room 018, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-02T09:00:00",
+  "scheduled_iso": "2026-12-02T09:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}
