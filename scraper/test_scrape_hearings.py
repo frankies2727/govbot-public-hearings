@@ -779,6 +779,28 @@ class MorePlaces(unittest.TestCase):
                          [("Zoning Board of Appeals", "2026-12-02T11:00:00"),
                           ("Cook County Juvenile Temporary Detention Center Advisory Board", "2026-12-02T12:00:00")])
 
+    def test_chicago_school_and_transit_boards(self):
+        self.assertEqual(main.parse_cps_list((RAW / "cps_committees.html").read_text()),
+                         ["/committees/details/5486", "/committees/details/5487", "/committees/details/5488"])
+        c = main.parse_cps_meeting((RAW / "cps_committee_5486.html").read_text(), "/committees/details/5486")
+        self.assertEqual((c["committee"], c["scheduled_iso"], c["location"]),
+                         ("Board of Education: Student Success Committee", "2026-12-03T10:30:00",
+                          "CPS Loop Office, 42 W. Madison Street, Chicago, IL 60602"))
+        self.assertEqual(c["title"], "Sign up to speak from Tuesday, December 1 at 10:30 a.m. until Wednesday, "
+                                     "December 2 at 10:30 a.m.; a lottery then picks the speakers")
+        self.assertEqual(c["details_url"], "https://www.cpsboe.org/committees/details/5486")
+        b = main.parse_cps_meeting((RAW / "cps_meeting_4463.html").read_text(), "/meetings/details/4463")
+        self.assertEqual((b["committee"], b["scheduled_iso"]), ("Chicago Board of Education", "2026-12-17T10:30:00"))
+        rows = main.parse_cta_notices((RAW / "cta_notices.html").read_text(), "2026-11-01")
+        board = [r for r in rows if r["committee"] == "Chicago Transit Board"]
+        self.assertEqual(len(board), 1)                                   # the reschedule notice folds into it
+        self.assertEqual(board[0]["scheduled_iso"], "2026-11-16T08:30:00")
+        self.assertTrue(board[0]["details_url"].endswith("November_2026-_Regular_Board_-_Final.pdf?44665"))
+        self.assertEqual(main.parse_cta_notices((RAW / "cta_notices.html").read_text(), "2026-12-01"), [])
+        dates = main.parse_cta_board_dates((RAW / "cta_board.html").read_text(), "2026-11-20")
+        self.assertEqual([(d["scheduled_iso"], d["calendar_url"]) for d in dates],
+                         [("2026-12-09T00:00:00", "https://www.transitchicago.com/board/")])   # no time posted yet
+
     def test_csv_export_is_a_feed(self):
         self.assertTrue(main.is_feed("https://www.ndlegis.gov/legend/committee/hearings/public-schedule/?export=csv"))
 

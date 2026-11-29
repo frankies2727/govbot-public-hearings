@@ -524,6 +524,20 @@ nashville, lacounty, kingcounty, alameda, santaclara; nyc and phila need a token
 stlouis, tucson, albuquerque, cityofmadison answer errors; Detroit isn't on Legistar. Fixtures `raw/cle_events.json`,
 `cle_eventitems.json`, `cook_events.json`; test `MorePlaces.test_legistar_local_governments`.
 
+**Chicago Board of Education, Chicago Transit Board, Chicago Park District (Nov 29, 2026).** `parse_cps_list` /
+`parse_cps_meeting` / `fetch_cps`: cpsboe.org's /meetings and /committees upcoming lists (`dl.calendar`) and each meeting's
+own page (h1 name, `h2.datetime` with the year, the address, and the 24-hour speaker sign-up window → subject "Sign up to
+speak from … until …; a lottery then picks the speakers"); ids `cps-meetings-N` / `cps-committees-N`. `parse_cta_notices`
+/ `parse_cta_board_dates` / `fetch_cta`: transitchicago.com's notices table (date/time incl. "8:30 A.M.", name, place,
+each meeting's own Meeting Notice / Agenda PDF; a "(Rescheduled …)" row folds into its meeting, whose own notice wins) plus
+the board page's regular board dates not yet in the table (no time until posted; `calendar_url` = the board page). The CTA
+takes public comment only at the full Board meeting, so "How to sign up to speak ↗" shows only on "Chicago Transit Board"
+rows. The Park District is one `LEGISTAR` line (`cpd`, chicagoparkdistrict; nothing upcoming posted on Nov 29). how_to for
+all three from their own rules pages (CPS participation guidelines; CTA public comment process; Park District "Speaking at
+Board Meetings"). Page `LOCAL`: "CPS Board", "CTA Board", "Chicago Park District", kind "board" ("Follow this board").
+Fixtures `raw/cps_meetings.html`, `cps_meeting_4463.html`, `cps_committees.html`, `cps_committee_5486.html`,
+`cta_notices.html`, `cta_board.html`; test `MorePlaces.test_chicago_school_and_transit_boards`.
+
 **Each bill once, its description beside its number (Nov 29, 2026, per request).** `tidy_bills` runs on every hearing
 before archiving: repeated bill ids merge (first kept, missing title/link filled in), a subject piece "<bill number> –
 <description>" (or "HB 6207: …") moves onto that bill and out of the subject (`_BILL_LEAD`; a lowercase piece after it

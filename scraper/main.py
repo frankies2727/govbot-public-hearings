@@ -143,6 +143,43 @@ JURISDICTIONS = {
                    "and comments are public records."),
         "full_list_url": "https://cityofcleveland.legistar.com/Calendar.aspx",
     },
+    "cps": {
+        "code": "cps", "name": "Chicago Board of Education", "participation": "public_comment",
+        "portal_url": "https://www.cpsboe.org/meetings",
+        "participate_url": "https://www.cpsboe.org/meetings/participation-guidelines",
+        "participate_label": "How to sign up to speak",
+        "how_to": ("To speak at a Chicago Board of Education meeting or committee meeting, register on cpsboe.org or by "
+                   "phone at (773) 553-1600 during its 24-hour sign-up window (each meeting's page gives the exact "
+                   "times, usually from 10:30 a.m. two days before to 10:30 a.m. the day before); a lottery then picks "
+                   "the speakers, up to 30 at a Board meeting and 5 at a committee. You can speak in person or online. "
+                   "Or send a written comment with the Board's Written Comments Form, from when the agenda is posted "
+                   "until 5 p.m. the day after the meeting."),
+        "full_list_url": "https://www.cpsboe.org/meetings",
+    },
+    "cta": {
+        "code": "cta", "name": "Chicago Transit Board", "participation": "public_comment",
+        "portal_url": "https://www.transitchicago.com/board/",
+        "participate_url": "https://www.transitchicago.com/board/publiccommentprocess/",
+        "participate_label": "How to sign up to speak",
+        "how_to": ("To speak at a Chicago Transit Board meeting, send the Board Office the short speaker request form "
+                   "before the meeting; you're confirmed once the office acknowledges it. Up to five people speak each "
+                   "month, three minutes each, at the regular Board meeting (public comment for the Board's committees "
+                   "is taken there too). Sign in at the second-floor Customer Service Desk, 567 W. Lake St., by 9:55 "
+                   "a.m. that day."),
+        "full_list_url": "https://www.transitchicago.com/board/notices-agendas-minutes/",
+    },
+    "cpd": {
+        "code": "cpd", "name": "Chicago Park District Board", "participation": "public_comment",
+        "portal_url": "https://chicagoparkdistrict.legistar.com/Calendar.aspx",
+        "participate_url": "https://www.chicagoparkdistrict.com/speaking-board-meetings",
+        "participate_label": "How to sign up to speak",
+        "how_to": ("To speak at a Chicago Park District Board of Commissioners meeting, register in advance: sign-up "
+                   "opens at noon the Friday before the meeting and closes at noon Monday, online or in person at the "
+                   "Park District's headquarters, 4830 S. Western Ave. Each speaker has two minutes, within a 30-minute "
+                   "public comment period. If you can't speak, write to the Board at commissioners@chicagoparkdistrict.com. "
+                   "Public hearings and committee meetings follow the same rules, with their own sign-up days."),
+        "full_list_url": "https://chicagoparkdistrict.legistar.com/Calendar.aspx",
+    },
 }
 
 BILL_RE = re.compile(r"\b(HJR|SJR|HB|SB|HR|SR)\s*-?\s*(\d{1,5})\b", re.IGNORECASE)
@@ -1815,6 +1852,7 @@ LEGISTAR_API = "https://webapi.legistar.com/v1/{}/"
 LEGISTAR = {
     "cook": ("cook-county", "Cook County Board", "America/Chicago", ""),
     "cle": ("cityofcleveland", "Cleveland City Council", "America/New_York", "Cleveland City Hall, 601 Lakeside Ave E"),
+    "cpd": ("chicagoparkdistrict", "Chicago Park District Board", "America/Chicago", ""),
 }
 LEGISTAR_DAYS = 45            # meetings this far ahead
 LEGISTAR_MAX = 60             # meetings read per place per refresh (each costs one agenda request)
@@ -1895,6 +1933,148 @@ def fetch_legistar(code, now):
         items[eid] = fetch_text(f"{api}events/{eid}/eventitems?AgendaNote=1&MinutesNote=0&Attachments=0") or "[]"
         time.sleep(0.3)
     return parse_legistar_events(events_json, code, items)
+
+
+# --------------------------------------------------------------------------- #
+# Chicago Board of Education (CPS): its own meetings and committees pages (cpsboe.org)
+# --------------------------------------------------------------------------- #
+# cpsboe.org lists upcoming Board meetings (/meetings) and committee meetings (/committees); each has
+# its own page with the full date and time, the place, and when speaker sign-up opens and closes
+# (a lottery then picks the speakers). Plain HTML.
+CPS_BASE = "https://www.cpsboe.org"
+CPS_LISTS = ("/meetings", "/committees")
+_MONTH_FULL = ["january", "february", "march", "april", "may", "june", "july", "august", "september",
+               "october", "november", "december"]
+
+
+def parse_cps_list(html_text):
+    """An upcoming-meetings list -> [meeting page path]. Pure."""
+    box = re.search(r'<dl class="calendar">(.*?)</dl>', html_text or "", re.S)
+    return list(dict.fromkeys(re.findall(r'href="(/(?:meetings|committees)/details/\d+)"', box.group(1) if box else "")))
+
+
+def parse_cps_meeting(html_text, path):
+    """One meeting page -> a hearing record. Pure."""
+    t = html_text or ""
+    name = re.search(r"<h1>(.*?)</h1>", t, re.S)
+    when = re.search(r'<h2 class="datetime">\s*\w+,\s+(\w+)\s+(\d{1,2}),\s+(\d{4})(?:\s+at\s+(\d{1,2}):(\d\d)\s*([AP])M)?', t, re.I)
+    if not (name and when) or when.group(1).lower() not in _MONTH_FULL:
+        return None
+    mon = _MONTH_FULL.index(when.group(1).lower()) + 1
+    hh = (int(when.group(4)) % 12 + (12 if when.group(6).upper() == "P" else 0)) if when.group(4) else 0
+    iso = f"{when.group(3)}-{mon:02d}-{int(when.group(2)):02d}T{hh:02d}:{when.group(5) or '00'}:00"
+    place = re.search(r'</h2>\s*<p>(.*?)<a ', t, re.S)
+    location = ", ".join(x.strip() for x in re.split(r"<br\s*/?>", place.group(1)) if x.strip()) if place else ""
+    reg = re.search(r"registration to speak will be available beginning (\w+), (\w+ \d{1,2})\w*,? at ([\d:]+ [ap]\.m\.) "
+                    r"and will close on (\w+), (\w+ \d{1,2})\w*,? at ([\d:]+ [ap]\.m\.)", _plain(t), re.I)
+    subject = (f"Sign up to speak from {reg.group(1)}, {reg.group(2)} at {reg.group(3)} until {reg.group(4)}, "
+               f"{reg.group(5)} at {reg.group(6)}; a lottery then picks the speakers" if reg else "")
+    committee = re.sub(r"\s+meeting$", "", _plain(name.group(1)), flags=re.I)
+    return {
+        "id": "cps-" + path.strip("/").replace("/details/", "-"), "jurisdiction": "cps", "chamber": "other",
+        "committee": "Chicago Board of Education" if committee.lower() == "board"
+                     else f"Board of Education: {committee}",
+        "title": subject, "scheduled_iso": iso, "scheduled_display": iso, "timezone": "America/Chicago",
+        "location": _plain(location), "status": "canceled" if re.search(r"\bcancel", committee, re.I) else "scheduled",
+        "bills": [], "details_url": CPS_BASE + path, "witness_slip_url": None, "source": "cpsboe.org",
+    }
+
+
+def fetch_cps():
+    out = []
+    for lst in CPS_LISTS:
+        for path in parse_cps_list(fetch_text(CPS_BASE + lst) or "")[:30]:
+            rec = parse_cps_meeting(fetch_text(CPS_BASE + path) or "", path)
+            if rec:
+                out.append(rec)
+            time.sleep(0.5)
+    return out
+
+
+# --------------------------------------------------------------------------- #
+# Chicago Transit Board (CTA): its notices table and its board meeting dates (transitchicago.com)
+# --------------------------------------------------------------------------- #
+# The notices page is a table of meetings (date/time, name, place) with each one's own notice and
+# agenda PDFs, posted as a meeting nears. The board page lists the year's regular board meeting
+# dates (with a time only when it changed); a date not yet in the table links the board page as its
+# source, with no time until one is posted.
+CTA_BASE = "https://www.transitchicago.com"
+CTA_NOTICES = CTA_BASE + "/board/notices-agendas-minutes/"
+CTA_BOARD = CTA_BASE + "/board/"
+
+
+def parse_cta_notices(html_text, today):
+    """The notices table -> hearing records dated today or later. Pure."""
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html_text or "", re.S):
+        cells = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)
+        if len(cells) < 5:
+            continue
+        m = re.search(r"(\d{2})/(\d{2})/(\d{4})(?:\s*(?:<br\s*/?>)?\s*(\d{1,2}):(\d\d)\s*([AP])\.?M\.?)?", cells[0], re.I)
+        if not m:
+            continue
+        day = f"{m.group(3)}-{m.group(1)}-{m.group(2)}"
+        if day < today:
+            continue
+        hh = (int(m.group(4)) % 12 + (12 if m.group(6).upper() == "P" else 0)) if m.group(4) else 0
+        iso = f"{day}T{hh:02d}:{m.group(5) or '00'}:00"
+        docs = {_plain(label).lower(): urllib.parse.urljoin(CTA_BASE, html.unescape(href))
+                for href, label in re.findall(r'<a href="([^"]+)"[^>]*>(.*?)</a>', cells[4])}
+        link = docs.get("meeting notice") or docs.get("agenda") or next(iter(docs.values()), None)
+        full = _plain(cells[2])
+        name = re.sub(r"\s*\((rescheduled|change|revised|amended)[^)]*\)\s*$", "", full, flags=re.I)
+        regular = re.match(r"regular board meeting of the chicago transit board", name, re.I)
+        committee = "Chicago Transit Board" if regular else re.sub(r"^Meeting of the\s+", "", name)
+        key = f"cta-{day.replace('-', '')}-{re.sub(r'[^a-z0-9]+', '-', committee.lower()).strip('-')[:40]}"
+        prior = next((h for h in out if h["id"] == key), None)
+        if prior:                               # a reschedule notice for a meeting already listed: one row
+            if full == name and link:           # the meeting's own notice wins over the change notice
+                prior["details_url"] = link
+            if m.group(4) and prior["scheduled_iso"].endswith("T00:00:00"):
+                prior["scheduled_iso"] = prior["scheduled_display"] = iso
+            continue
+        out.append({
+            "id": key, "jurisdiction": "cta", "chamber": "other", "committee": committee,
+            "title": "Regular board meeting" if regular else "", "scheduled_iso": iso, "scheduled_display": iso, "timezone": "America/Chicago",
+            "location": _plain(re.sub(r"<br\s*/?>", ", ", cells[3])).strip(" ,"),
+            "status": "canceled" if re.search(r"cancel", name, re.I) else "scheduled", "bills": [],
+            "details_url": link, "witness_slip_url": None, "source": "transitchicago.com",
+            **({} if link else {"calendar_url": CTA_NOTICES}),
+        })
+    return out
+
+
+def parse_cta_board_dates(html_text, today):
+    """The board page's regular meeting dates -> hearing records dated today or later. Pure."""
+    t = _plain(html_text or "")
+    out = []
+    for wd, mon, d, y, tm in re.findall(r"(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY),\s+([A-Z]+)\s+(\d{1,2}),\s+(\d{4})"
+                                        r"(?:,\s*(\d{1,2}(?::\d\d)?\s*[ap]m))?", t):
+        if mon.lower() not in _MONTH_FULL:
+            continue
+        day = f"{y}-{_MONTH_FULL.index(mon.lower()) + 1:02d}-{int(d):02d}"
+        if day < today:
+            continue
+        hm = re.match(r"(\d{1,2})(?::(\d\d))?\s*([ap])m", tm or "", re.I)
+        hh = (int(hm.group(1)) % 12 + (12 if hm.group(3).lower() == "p" else 0)) if hm else 0
+        iso = f"{day}T{hh:02d}:{(hm.group(2) or '00') if hm else '00'}:00"
+        out.append({
+            "id": f"cta-{day.replace('-', '')}-board", "jurisdiction": "cta", "chamber": "other",
+            "committee": "Chicago Transit Board", "title": "Regular board meeting", "scheduled_iso": iso,
+            "scheduled_display": iso, "timezone": "America/Chicago",
+            "location": "CTA headquarters, 567 W. Lake St., 2nd floor Board Room", "status": "scheduled", "bills": [],
+            "details_url": None, "calendar_url": CTA_BOARD, "witness_slip_url": None, "source": "transitchicago.com",
+        })
+    return out
+
+
+def fetch_cta(now):
+    today = now.strftime("%Y-%m-%d")
+    notices = parse_cta_notices(fetch_text(CTA_NOTICES) or "", today)
+    board = parse_cta_board_dates(fetch_text(CTA_BOARD) or "", today)
+    # A regular board date the notices table already lists (as a Board meeting that day) isn't repeated.
+    posted = {(h["scheduled_iso"][:10]) for h in notices if re.search(r"\bboard\b", h["committee"], re.I)}
+    return notices + [h for h in board if h["scheduled_iso"][:10] not in posted]
 
 
 # --------------------------------------------------------------------------- #
@@ -2768,7 +2948,7 @@ def participation_jurisdictions(path):
 ARCHIVE_SKIP = {"us"}
 # Places our own scrapers cover in full, so Open States' meetings for them are ignored. (Iowa is
 # not here: our scraper reads only its public hearings, Open States its committee meetings.)
-OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "mp", "nc", "oh", "pr", "chi", "cook", "cle", "us", "usa"}       # federal comment periods are archived by the Federal Register
+OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "mp", "nc", "oh", "pr", "chi", "cook", "cle", "cpd", "cps", "cta", "us", "usa"}       # federal comment periods are archived by the Federal Register
 
 
 def _archive_record(h):
@@ -3490,6 +3670,9 @@ LOCAL_ACTION = {
     "chi": "send a written comment by the deadline in the meeting's notice",
     "cook": "register with the Board Secretary at least 24 hours before the meeting, or email a written comment",
     "cle": "register to speak between noon the Wednesday before and 2 p.m. on the meeting day",
+    "cps": "register to speak during the meeting's 24-hour sign-up window, or send a written comment",
+    "cta": "send the speaker request form to the Board Office before the meeting",
+    "cpd": "register to speak between noon the Friday before and noon Monday, or write to the Board",
 }
 PAGES_MAX = 40          # hearings listed (and labelled as Events) per place page
 
@@ -3747,7 +3930,7 @@ def write_place_pages(doc, participation_path, out_dir, sitemap_path, downloads_
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--jurisdictions", default="il,wa,ma,ak,or,ct,dc,mi,mp,nc,oh,pr,chi,cook,cle,ia,ny,usa,us",
+    ap.add_argument("--jurisdictions", default="il,wa,ma,ak,or,ct,dc,mi,mp,nc,oh,pr,chi,cook,cle,cpd,cps,cta,ia,ny,usa,us",
                     help="Comma-separated codes to scrape live (default: il,wa,ma,ak,chi,us; "
                          "'us' = federal comment periods from Regulations.gov)")
     ap.add_argument("--from-fixtures", default=None,
@@ -3831,6 +4014,10 @@ def main():
             hearings.extend(fetch_mp())
         if "nc" in codes:                    # North Carolina's Legislative Calendar
             hearings.extend(fetch_nc())
+        if "cps" in codes:                   # Chicago Board of Education (CPS): board + committee meetings
+            hearings.extend(fetch_cps())
+        if "cta" in codes:                   # Chicago Transit Board
+            hearings.extend(fetch_cta(now))
         for code in LEGISTAR:                # local governments on Legistar (Cook County, Cleveland, …)
             if code in codes:
                 hearings.extend(fetch_legistar(code, now))
@@ -3844,7 +4031,7 @@ def main():
             hearings.extend(fetch_us(now.date()))
         source = ("ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + "
                   "chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + "
-                  "legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + senate.gov + docs.house.gov + "
+                  "legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + "
                   "federalregister.gov (govbot scrape-hearings)")
         if args.os_events:
             # Places we scrape ourselves keep our own scraper; Open States fills the rest.

@@ -1092,7 +1092,10 @@
       <a href="places/arizona.html">Arizona</a>
       <a href="places/arkansas.html">Arkansas</a>
       <a href="places/california.html">California</a>
+      <a href="places/chicago-board-of-education.html">Chicago Board of Education</a>
       <a href="places/chicago.html">Chicago City Council</a>
+      <a href="places/chicago-park-district-board.html">Chicago Park District Board</a>
+      <a href="places/chicago-transit-board.html">Chicago Transit Board</a>
       <a href="places/cleveland-city-council.html">Cleveland City Council</a>
       <a href="places/colorado.html">Colorado</a>
       <a href="places/connecticut.html">Connecticut</a>
@@ -1416,8 +1419,9 @@
     if (h.jurisdiction === "dc") return w ? { href: w, label: "Register to testify ↗" } : null;
     if (!partBy) { partBy = {}; participation.concat(Object.values(portals)).forEach((j) => { partBy[j.code] = Object.assign({}, partBy[j.code], j); }); }
     const p = partBy[h.jurisdiction];
-    // Cleveland takes public comment at its regular City Council meetings, not at committees.
+    // Cleveland and the CTA take public comment at their full Council / Board meetings, not at committees.
     if (h.jurisdiction === "cle" && h.committee !== "City Council") return null;
+    if (h.jurisdiction === "cta" && h.committee !== "Chicago Transit Board") return null;
     if (!(p && p.participate_url && ACT_LABEL[p.participation])) return null;
     // A bill-based form (Request to Speak, witness slip, appearance form, position letter) only
     // fits a hearing on bills; sign-in and comment forms work for any committee meeting.
@@ -1497,7 +1501,7 @@
     main.append(eln("div", "h-committee", h.committee || "Committee"));
     // The published subject says what a meeting is about. Shown where the source gives a real one
     // (Chicago, Congress, and Open States' cleaned descriptions), at most three lines.
-    if (h.title && (h.jurisdiction === "chi" || h.jurisdiction === "usa" || h.id.includes("-os-") || /^(ia|ny)-hearing-|^(or|dc|mi|mp|oh)-|^(ct|nc)-cal-|^pr-senado-|-lg-/.test(h.id)))
+    if (h.title && (h.jurisdiction === "chi" || h.jurisdiction === "usa" || h.id.includes("-os-") || /^(ia|ny)-hearing-|^(or|dc|mi|mp|oh|cps|cta)-|^(ct|nc)-cal-|^pr-senado-|-lg-/.test(h.id)))
       main.append(eln("div", "h-loc h-subject", h.title));
     if (h.location) main.append(eln("div", "h-loc", h.location));
 
@@ -1710,10 +1714,11 @@
   // Every place: the 56 jurisdictions of the participation directory plus any the feed adds
   // (Chicago), each with how to take part and how many hearings are coming up.
   const places = {};
-  const OFF_MAP = ["us", "usa", "chi", "cook", "cle", "dc", "pr", "gu", "vi", "mp"];   // chips under the map
+  const OFF_MAP = ["us", "usa", "chi", "cook", "cps", "cta", "cpd", "cle", "dc", "pr", "gu", "vi", "mp"];   // chips under the map
   // Local governments: a city or county, named short on chips and pills, flagged with their state's flag.
   const LOCAL = { chi: { short: "Chicago", kind: "city", state: "il" }, cook: { short: "Cook County", kind: "county", state: "il" },
-    cle: { short: "Cleveland", kind: "city", state: "oh" } };
+    cps: { short: "CPS Board", kind: "board", state: "il" }, cta: { short: "CTA Board", kind: "board", state: "il" },
+    cpd: { short: "Chicago Park District", kind: "board", state: "il" }, cle: { short: "Cleveland", kind: "city", state: "oh" } };
   const shortName = (c) => c === "us" ? "USA (Federal)" : c === "usa" ? "Congress" : LOCAL[c] ? LOCAL[c].short : placeName(c);
   // Federal comment periods first, then Congress, then everyone else (A-Z).
   const fedRank = (c) => (c === "us" ? 0 : c === "usa" ? 1 : 2);
