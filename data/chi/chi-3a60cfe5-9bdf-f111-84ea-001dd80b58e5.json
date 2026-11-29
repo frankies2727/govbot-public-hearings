@@ -175,5 +175,5 @@
   "status": "scheduled",
   "timezone": "America/Chicago",
   "title": "Votes may be taken.",
-  "witness_slip_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/cef1f82f-9cdf-f111-84ea-001dd80efcf5.pdf"
+  "witness_slip_url": null
 }

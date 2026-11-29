@@ -11,11 +11,8 @@ UID:ky-os-1e3b287e9468@govbot-public-hearings
 DTSTAMP:20261128T055020Z
 DTSTART:20261201T160000Z
 SUMMARY:Interim Joint Committee on Transportation
-DESCRIPTION:https://apps.legislature.ky.gov/CommitteeDocuments/45764/12-1-2
- 6%20Agenda.pdf
+DESCRIPTION:
 LOCATION:Annex Room 154
-URL:https://apps.legislature.ky.gov/CommitteeDocuments/45764/12-1-26%20Agen
- da.pdf
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
@@ -23,11 +20,8 @@ UID:ky-os-e252042a83f4@govbot-public-hearings
 DTSTAMP:20261128T055020Z
 DTSTART:20261201T180000Z
 SUMMARY:Interim Joint Committee on Transportation
-DESCRIPTION:https://apps.legislature.ky.gov/CommitteeDocuments/45764/12-1-2
- 6%20Agenda.pdf
+DESCRIPTION:
 LOCATION:Annex Room 149
-URL:https://apps.legislature.ky.gov/CommitteeDocuments/45764/12-1-26%20Agen
- da.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ky-os-503bd664f621@govbot-public-hearings

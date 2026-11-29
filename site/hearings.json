@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:40:38Z",
+  "generated_at": "2026-11-29T16:27:04Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -2765,7 +2765,7 @@
       "status": "scheduled",
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=482A33D0-AADE-F111-84EA-001DD80B58E5",
-      "witness_slip_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/f7d6a52d-749a-417d-a592-fdc74fd84eb5.pdf",
+      "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
       "comment_deadline": "2026-11-27T10:30:00"
     },
@@ -2830,7 +2830,7 @@
         }
       ],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=5C971227-8CD4-F111-A05C-001DD80FDA55",
-      "witness_slip_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/160c4b5b-8cd4-f111-a05c-001dd803894a.pdf",
+      "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
       "comment_deadline": "2026-11-27T10:30:00"
     },
@@ -2847,7 +2847,7 @@
       "status": "scheduled",
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9D3B8797-CFE2-F111-84EA-001DD80AA3CC",
-      "witness_slip_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/7f8e03ea-0c66-459e-98e8-8c3cbbd486ca.pdf",
+      "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
       "comment_deadline": "2026-11-30T17:00:00"
     },
@@ -2904,7 +2904,7 @@
         }
       ],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=08A631B6-4FE7-F111-84E9-001DD80AA3CC",
-      "witness_slip_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/d3faeb5e-50e7-f111-84e9-001dd80fda55.pdf",
+      "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov"
     },
     {
@@ -2920,7 +2920,7 @@
       "status": "scheduled",
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=110E3CF4-D3E8-F111-84E9-001DD80EFCF5",
-      "witness_slip_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/8fb7da51-2539-439d-8f65-573c84495d2b.pdf",
+      "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov"
     },
     {
@@ -2936,7 +2936,7 @@
       "status": "scheduled",
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=CADC36CE-69E7-F111-84E9-001DD80AA3CC",
-      "witness_slip_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/9732ae18-2390-40a9-931e-2b05db87f848.pdf",
+      "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
       "comment_deadline": "2026-12-02T17:00:00"
     },
@@ -3265,7 +3265,7 @@
         }
       ],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=3A60CFE5-9BDF-F111-84EA-001DD80B58E5",
-      "witness_slip_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/cef1f82f-9cdf-f111-84ea-001dd80efcf5.pdf",
+      "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
       "comment_deadline": "2026-12-02T12:30:00"
     },
@@ -3282,7 +3282,7 @@
       "status": "scheduled",
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=F8691F79-75DF-F111-84EA-001DD80EFCF5",
-      "witness_slip_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/75f451c0-75df-f111-84ea-001dd803894a.pdf",
+      "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
       "comment_deadline": "2026-12-04T10:00:00"
     },
@@ -3299,7 +3299,7 @@
       "status": "scheduled",
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=898BAF5A-97C8-F111-AAAE-001DD803847B",
-      "witness_slip_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/3941d1cb-97c8-f111-aaae-001dd803894a.pdf",
+      "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov"
     },
     {
@@ -3315,7 +3315,7 @@
       "status": "scheduled",
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=93D04C47-98C8-F111-AAAE-001DD803847B",
-      "witness_slip_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/1a871c8e-98c8-f111-aaae-001dd80fdad3.pdf",
+      "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov"
     },
     {
@@ -3331,7 +3331,7 @@
       "status": "scheduled",
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=0220DEF4-DDE1-F111-84EA-001DD80AA3CC",
-      "witness_slip_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/929ef164-f717-49dc-b887-fca3a7219b65.pdf",
+      "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
       "comment_deadline": "2026-12-09T10:00:00"
     },
@@ -3348,7 +3348,7 @@
       "status": "scheduled",
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=DE8DE804-76DF-F111-84EA-001DD80EFCF5",
-      "witness_slip_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/c360ea18-76df-f111-84ea-001dd80fdad3.pdf",
+      "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
       "comment_deadline": "2026-12-11T10:00:00"
     },
@@ -3365,7 +3365,7 @@
       "status": "scheduled",
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=E47D115D-3DE4-F111-84EA-001DD80AA3CC",
-      "witness_slip_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/09fa7693-da96-444e-8a4a-9fb6d4ce2dcc.pdf",
+      "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
       "comment_deadline": "2026-12-14T08:00:00"
     },
@@ -3726,7 +3726,7 @@
       "jurisdiction": "ct",
       "chamber": "joint",
       "committee": "Veterinary Telemedicine Working Group Meeting",
-      "title": "",
+      "title": "On the agenda: Subject Matter Expert Guest Speaker(S) Presentations; Question and Answer with Guest Speakers; DATA and Research Collected; Outstanding Questions and NEXT Steps",
       "scheduled_iso": "2026-11-30T19:00:00",
       "scheduled_display": "2026-11-30T19:00:00",
       "timezone": "America/New_York",
@@ -3735,7 +3735,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "details_url": "https://www.cga.ct.gov/2026/PHdata/oa/pdf/2026oa-01130-R001900PH-oa.pdf"
     },
     {
       "id": "ct-cal-83331",
@@ -4735,7 +4735,8 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "apps.legislature.ky.gov",
-      "details_url": "https://apps.legislature.ky.gov/CommitteeDocuments/45764/12-1-26%20Agenda.pdf"
+      "details_url": null,
+      "calendar_url": "https://apps.legislature.ky.gov/legislativecalendar"
     },
     {
       "id": "ky-os-e252042a83f4",
@@ -4751,7 +4752,8 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "apps.legislature.ky.gov",
-      "details_url": "https://apps.legislature.ky.gov/CommitteeDocuments/45764/12-1-26%20Agenda.pdf"
+      "details_url": null,
+      "calendar_url": "https://apps.legislature.ky.gov/legislativecalendar"
     },
     {
       "id": "ky-os-503bd664f621",
@@ -6484,7 +6486,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.njleg.state.nj.us",
-      "calendar_url": "http://www.njleg.state.nj.us/downloads.asp"
+      "calendar_url": "https://www.njleg.state.nj.us/legislative-calendar"
     },
     {
       "id": "nj-os-61859f8867b8",
@@ -6926,7 +6928,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.njleg.state.nj.us",
-      "calendar_url": "http://www.njleg.state.nj.us/downloads.asp"
+      "calendar_url": "https://www.njleg.state.nj.us/legislative-calendar"
     },
     {
       "id": "nj-os-1f15a42e0f43",
@@ -6942,7 +6944,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.njleg.state.nj.us",
-      "calendar_url": "http://www.njleg.state.nj.us/downloads.asp"
+      "calendar_url": "https://www.njleg.state.nj.us/legislative-calendar"
     },
     {
       "id": "nj-os-2ce65ce0f88b",
@@ -6958,7 +6960,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.njleg.state.nj.us",
-      "calendar_url": "http://www.njleg.state.nj.us/downloads.asp"
+      "calendar_url": "https://www.njleg.state.nj.us/legislative-calendar"
     },
     {
       "id": "nj-os-82254a570bc1",
@@ -6974,7 +6976,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.njleg.state.nj.us",
-      "calendar_url": "http://www.njleg.state.nj.us/downloads.asp"
+      "calendar_url": "https://www.njleg.state.nj.us/legislative-calendar"
     },
     {
       "id": "nj-os-900db00347bb",
@@ -6990,7 +6992,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.njleg.state.nj.us",
-      "calendar_url": "http://www.njleg.state.nj.us/downloads.asp"
+      "calendar_url": "https://www.njleg.state.nj.us/legislative-calendar"
     },
     {
       "id": "nj-os-f382c992164f",
@@ -7006,7 +7008,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.njleg.state.nj.us",
-      "calendar_url": "http://www.njleg.state.nj.us/downloads.asp"
+      "calendar_url": "https://www.njleg.state.nj.us/legislative-calendar"
     },
     {
       "id": "nj-os-2d48f64e2c74",

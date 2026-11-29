@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
   "chamber": "joint",
   "committee": "Veterinary Telemedicine Working Group Meeting",
+  "details_url": "https://www.cga.ct.gov/2026/PHdata/oa/pdf/2026oa-01130-R001900PH-oa.pdf",
   "first_seen": "2026-11-28T23:57:35Z",
   "id": "ct-cal-83332",
   "jurisdiction": "ct",
@@ -12,6 +12,6 @@
   "source": "cga.ct.gov",
   "status": "scheduled",
   "timezone": "America/New_York",
-  "title": "",
+  "title": "On the agenda: Subject Matter Expert Guest Speaker(S) Presentations; Question and Answer with Guest Speakers; DATA and Research Collected; Outstanding Questions and NEXT Steps",
   "witness_slip_url": null
 }
