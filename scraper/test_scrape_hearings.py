@@ -643,12 +643,29 @@ class AgendaSubjects(unittest.TestCase):
         self.assertIn("Shared Energy Managers Program for Public Schools", va)
         self.assertNotIn("Roll Call", va)
         ar, _ = self.subj("ar")
-        self.assertTrue(ar.startswith("ISP 2025-113 by Representative Schulz"))
+        self.assertTrue(ar.startswith("Consideration for Adoption of Interim Study Proposals (ISP)"))
         self.assertNotIn("Minutes", ar)
         self.assertNotIn("[Exhibit", ar)
         sc, _ = self.subj("sc")
         self.assertIn("EIA Reports", sc)                       # acronyms kept
         self.assertNotIn("Approval", sc)
+
+    def test_lettered_topics_numbered_speakers(self):
+        # Arkansas: A. B. C. are the topics, 1. 2. 3. under them are who presents.
+        t, _ = self.subj("ar_transport")
+        self.assertTrue(t.startswith("Presentation on the Arkansas Electronic Vehicle Registration (EVR) Project"))
+        self.assertIn("Discussion of Use of Dyed Diesel Fuel", t)
+        self.assertNotIn("Hudson", t)
+
+    def test_speaker_lines_are_not_topics(self):
+        for t in ("Jim Hudson, Secretary, Arkansas Department of Finance and Administration (DFA)",
+                  "Mark Lambert, Director of State Affairs, Arkansas Farm Bureau",
+                  "Dr. Jane Q. Roe, Deputy Commissioner, Health"):
+            self.assertTrue(main.AGENDA_SPEAKER.match(t), t)
+        for t in ("Presentation by Arkansas Farm Bureau", "Briefing for the Department of Natural Resources",
+                  "Nomination of The Honorable Luis M. Matos, Associate Justice"):
+            self.assertFalse(main.AGENDA_SPEAKER.match(t), t)
+        self.assertEqual(self.subj("ar_agri")[0], "Presentation by Arkansas Farm Bureau")
 
     def test_other_layouts(self):
         ri, _ = self.subj("ri")                                  # "SCHEDULED FOR ADVICE AND CONSENT"

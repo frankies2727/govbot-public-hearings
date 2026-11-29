@@ -1446,6 +1446,15 @@ AGENDA_ROUTINE = re.compile(
     r"call to order|roll call|^welcome|introductions?\b|\bminutes\b|adjourn|announcement|other business|"
     r"remarks|recess|^opening|^closing|next meeting|pledge|invocation|prayer|convene|committee discussion|"
     r"public (comment|testimony)|^discussion$|^review$|old business|new business|^break\b|lunch|^members?\b", re.I)
+# A line that only names a presenter ("Jim Hudson, Secretary, Arkansas Department of Finance",
+# "Dr. Jane Roe, Director of …") says who speaks, not what about, so it isn't a topic.
+AGENDA_SPEAKER = re.compile(
+    r"^(?:(?:Dr|Mr|Mrs|Ms|Hon|Rep|Sen)\.?\s+)?(?:[A-Z][a-zA-Z'’-]+\.?\s+|[A-Z]\.\s*){1,3}[A-Z][a-zA-Z'’-]+"
+    r"(?:,?\s+(?:Jr|Sr|II|III|IV)\.?)?,\s+(?:the\s+)?(?:(?:Deputy|Assistant|Associate|Acting|Interim|Executive|Senior|"
+    r"Chief|State|General)\s+)*(?:Secretary|Director|Commissioner|Administrator|President|Vice President|Chair|"
+    r"Chairman|Chairwoman|Manager|Superintendent|Officer|Counsel|Attorney|Auditor|Treasurer|Coordinator|Analyst|"
+    r"Specialist|Supervisor|Chancellor|Dean|Professor|Principal|Partner|Founder|CEO|CFO|COO|CIO|Engineer|Economist|"
+    r"Lobbyist|Consultant|Representative|Senator|Member|Staff|Head|Lead|Liaison|Advisor|Adviser)\b")
 AGENDA_FRESH_DAYS = 3
 AGENDA_MAX_READS = 150          # documents read per refresh, at most
 
@@ -1460,7 +1469,7 @@ def parse_agenda_subject(text, n=4):
     if start is None:
         return "", False
     top, sub, public, cur = [], [], False, None
-    scheduled = False
+    scheduled, top_style = False, None
     for l in lines[start:start + 160]:
         if re.match(r"(senate |house )?(members|staff|non-legislative)\b|testimony submittal|important notice", l, re.I) and (top or sub):
             break
@@ -1476,7 +1485,10 @@ def parse_agenda_subject(text, n=4):
             continue
         m = AGENDA_ITEM.match(l)
         if m:
-            level = top if (m.group(1) or (scheduled and False)) else sub
+            style = ("roman" if re.fullmatch(r"[IVX]+", m.group(1)) else "num") if m.group(1) \
+                else "letter" if m.group(3) else "bullet"
+            top_style = top_style or style        # the first item's style is the top level (A. … then 1. …)
+            level = top if style == top_style else sub
             cur = [level, (m.group(2) or m.group(4) or m.group(5)).strip()]
             level.append(cur)
         elif scheduled and not cur and len(l) > 20:
@@ -1495,7 +1507,7 @@ def parse_agenda_subject(text, n=4):
             public = True
         if len(t) > 110:                              # one topic, not a paragraph
             t = t[:109].rsplit(" ", 1)[0] + "…"
-        return "" if (len(t) < 4 or AGENDA_ROUTINE.search(t)) else readable(t)
+        return "" if (len(t) < 4 or AGENDA_ROUTINE.search(t) or AGENDA_SPEAKER.match(t)) else readable(t)
     topics = []
     for group in (top, sub) if len([1 for _, t in top if clean(t)]) < 2 else (top,):
         for _, t in group:
