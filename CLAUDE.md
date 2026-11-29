@@ -24,6 +24,9 @@ you found when you report back:
 
 ## Rules
 
+- **Scraping:** follow `.claude/skills/web-scraping/SKILL.md` for all scraping work (CLAUDE.md's rules win where they differ).
+- **Don't run "Refresh hearings" by hand after a change (per request).** The 12-hour schedule picks it up.
+
 - **Scraper:** Python standard library only. Pure `parse_*` functions are tested offline
   against `scraper/__snapshots__/raw/`; only `fetch_*` touches the network. Fail-soft: a
   source outage gives zero hearings for that source, never a crash. After an intended
