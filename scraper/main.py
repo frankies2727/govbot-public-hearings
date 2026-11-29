@@ -46,6 +46,7 @@ Usage:
 """
 
 import argparse
+import collections
 import html
 import http.client
 import json
@@ -2026,6 +2027,51 @@ def agenda_text(url):
     return html.unescape(re.sub(r"<[^>]+>", "\n", raw))
 
 
+GONE_STATUS = (404, 410)
+# Where to send a reader when a meeting's own page or file is gone and the place's records carry
+# no calendar of their own: each place's official meeting calendar.
+PLACE_CALENDARS = {"ky": "https://apps.legislature.ky.gov/legislativecalendar"}
+
+
+def link_gone(url, timeout=20):
+    """True only when the server says the page is gone (404/410), asked twice (HEAD, then GET).
+    Timeouts, blocks and errors count as fine: a link is never dropped on a guess."""
+    for method in ("HEAD", "GET"):
+        req = urllib.request.Request(url, method=method, headers={"user-agent": UA, "accept": "*/*"})
+        try:
+            with _open(req, timeout):
+                return False
+        except urllib.error.HTTPError as e:
+            if e.code not in GONE_STATUS:
+                return False
+        except Exception:  # noqa: BLE001 - network trouble isn't "gone"
+            return False
+    return True
+
+
+def drop_dead_links(hearings, now, gone=link_gone):
+    """An upcoming meeting whose own link is gone (its agenda renamed after a reschedule) links its
+    place's official calendar instead, labelled as the source, so no row offers a dead link."""
+    today = now.strftime("%Y-%m-%d")
+    cals = collections.defaultdict(collections.Counter)
+    for h in hearings:
+        if h.get("calendar_url") and not is_feed(h["calendar_url"]):
+            cals[h["jurisdiction"]][h["calendar_url"]] += 1
+    rows = [h for h in hearings if h.get("details_url") and h["jurisdiction"] != "us"
+            and (h.get("scheduled_iso") or "")[:10] >= today]
+    urls = list(dict.fromkeys(h["details_url"] for h in rows))
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        dead = {u for u, g in zip(urls, pool.map(gone, urls)) if g}
+    for h in rows:
+        if h["details_url"] in dead:
+            print(f"link gone, using the calendar: {h['details_url']}", file=sys.stderr)
+            h["details_url"] = None
+            cal = (cals[h["jurisdiction"]].most_common(1) or [(PLACE_CALENDARS.get(h["jurisdiction"]), 0)])[0][0]
+            if cal:
+                h["calendar_url"] = cal
+    return len(dead)
+
+
 def add_agenda_subjects(hearings, data_dir, now, read=agenda_text):
     """Give upcoming meetings without a subject the topics from their own agenda. Cached."""
     p = Path(data_dir) / "_agendas.json" if data_dir else None
@@ -3658,6 +3704,10 @@ def main():
     if not args.from_fixtures:
         n = add_agenda_subjects(hearings, args.data_dir, now)
         print(f"agendas: {n} meetings got their topics from their own agenda", file=sys.stderr)
+
+    if not args.from_fixtures:
+        n = drop_dead_links(hearings, now)
+        print(f"links: {n} meeting links gone (their rows link the official calendar)", file=sys.stderr)
 
     for h in hearings:                       # each bill once, its description beside it (not in the subject)
         tidy_bills(h)

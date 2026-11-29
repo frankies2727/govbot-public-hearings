@@ -55,6 +55,13 @@ you found when you report back:
   (`_date_tokens`, Kentucky's "12-1-26 Agenda.pdf"). Senate rows link their senate.gov video page or nothing.
   The page labels the link by what it opens (`linkLabel`: "Hearing details / Hearing agenda / Watch the hearing ↗").
   "See all N ↗" lists are the only links to a list. Tests: `HearingLinks`.
+- **No dead links (per request, Nov 2026).** Each refresh asks every upcoming meeting's own link whether it's still
+  there (`drop_dead_links` / `link_gone`: HEAD then GET, only a 404/410 counts; timeouts and blocks never do). A gone
+  link (Kentucky renamed an agenda after moving a meeting) is replaced by the place's official calendar as
+  `calendar_url` ("Source: …"), from its other records or `PLACE_CALENDARS`. Checked Nov 29, 2026 across all 894
+  links: Kentucky's agenda and Idaho's moved testimony page (now `/resources/leg-accessibility-pub-testimony/`) were
+  the only dead ones; Chicago's notices only downloaded (fixed); congress.gov, the NY Senate and legvi.org show a
+  bot check to automated browsers but open for people. Test `MorePlaces.test_dead_link_falls_back_to_the_calendar`.
 - **Never link a data feed (per request, Nov 2026).** `is_feed` (`_FEED_LINK`: /api/, commevents.php, calendar-events,
   .json, odataservice, $format=) — unless it's a document (`_DOCUMENT`: .pdf/.doc/.htm or /document/, e.g. Georgia's
   agenda PDFs under /api/document/). Feeds are screened out of link candidates, `_set_os_link`, `has_official_link`

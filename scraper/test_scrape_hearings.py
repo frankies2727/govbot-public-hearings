@@ -708,6 +708,22 @@ class MorePlaces(unittest.TestCase):
         self.assertLessEqual(len(r["bills"][0]["title"]), 221)
         self.assertEqual(r["details_url"], "https://senado.pr.gov/calendariolegislativo?id=733")
 
+    def test_dead_link_falls_back_to_the_calendar(self):
+        from datetime import datetime, timezone
+        dead = "https://apps.legislature.ky.gov/CommitteeDocuments/45764/12-1-26%20Agenda.pdf"
+        rows = [{"jurisdiction": "ky", "scheduled_iso": "2026-12-01T13:00:00", "details_url": dead},
+                {"jurisdiction": "ky", "scheduled_iso": "2026-12-02T10:00:00", "details_url": "https://ok.example/a.pdf"},
+                {"jurisdiction": "ar", "scheduled_iso": "2026-12-01T10:00:00", "details_url": "https://gone.example/b.pdf"},
+                {"jurisdiction": "ar", "scheduled_iso": "2026-12-03T10:00:00", "details_url": None,
+                 "calendar_url": "https://www.arkleg.state.ar.us/Calendars/Meetings"}]
+        n = main.drop_dead_links(rows, datetime(2026, 11, 29, tzinfo=timezone.utc),
+                                 gone=lambda u: u in (dead, "https://gone.example/b.pdf"))
+        self.assertEqual(n, 2)
+        self.assertIsNone(rows[0]["details_url"])
+        self.assertEqual(rows[0]["calendar_url"], "https://apps.legislature.ky.gov/legislativecalendar")   # PLACE_CALENDARS
+        self.assertEqual(rows[1]["details_url"], "https://ok.example/a.pdf")
+        self.assertEqual(rows[2]["calendar_url"], "https://www.arkleg.state.ar.us/Calendars/Meetings")     # its place's own
+
     def test_csv_export_is_a_feed(self):
         self.assertTrue(main.is_feed("https://www.ndlegis.gov/legend/committee/hearings/public-schedule/?export=csv"))
 
