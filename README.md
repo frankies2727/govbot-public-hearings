@@ -151,6 +151,7 @@ Vercel deploys only `main`, no preview deployments, to save Vercel storage (the 
 ## 🤝 Contributing
 
 - 🐛 **Something wrong or missing?** [Open an issue](https://github.com/frankies2727/govbot-public-hearings/issues/new) with a link to the official page.
+- ♿ **Something hard to use?** [ACCESSIBILITY.md](ACCESSIBILITY.md) says what the site does for accessibility, what it doesn't yet, and how to report a barrier: email chn.govbot@gmail.com or use the "Accessibility barrier" issue form.
 - 🧪 **Changing the scraper?** Run `python3 scraper/test_scrape_hearings.py` first; it needs no network.
 - 📖 **Working with an AI assistant?** [`CLAUDE.md`](CLAUDE.md) has the rules and the design notes.
 

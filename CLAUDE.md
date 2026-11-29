@@ -16,7 +16,8 @@ you found when you report back:
 2. **Is it built in the most efficient way?** The page downloads only what it shows;
    animations stop when unseen and animate only `transform`/`opacity`; no live SVG filters.
 3. **What regressions could it introduce?** Check both themes, phone + desktop, reduced
-   motion, the RSS popover, `#hg-<code>` links, and the feeds. Prove it: run
+   motion, the RSS popover, `#hg-<code>` links, and the feeds, and accessibility: keyboard
+   alone, names a screen reader can read, 4.5:1 text contrast (ACCESSIBILITY.md). Prove it: run
    `python3 scraper/test_scrape_hearings.py`, and click through with
    `python3 -m http.server -d site`.
 4. **Is there dead code, duplicate logic or an unused component?** Delete leftovers.
