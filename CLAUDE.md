@@ -60,8 +60,13 @@ you found when you report back:
   agenda PDFs under /api/document/). Feeds are screened out of link candidates, `_set_os_link`, `has_official_link`
   and saved copies on restore. Connecticut's Open States scraper kept only its JSON feed as a source, so Connecticut now has its own
   reader (below); tests `HearingLinks`.
-- **Never get around a block.** A scraper that uses a bot-protection bypass (`cloudscraper`:
-  oh, mp) or a site that answers 403 (mi) is left out of `OS_STATES`, not worked around.
+- **A blocked site gets one polite try with a real browser (per request, Nov 2026; loosened
+  from "never get around a block").** When a public government page answers 403 or shows a
+  bot check to simple requests (hi, mi, oh, mp, the NY Senate), it may be read with a real
+  browser (Playwright, normal headers, realistic timing, a few requests per run) in its own
+  workflow step. Still never: CAPTCHA solving, fingerprint spoofing, proxy rotation, logins,
+  paywalls, or a browser running on through repeated blocks. If the browser is blocked too, the
+  place stays out and the README says which protection stopped it.
 
 ## Page and scraper notes (carried over from Govbot's CLAUDE.md, Nov 2026)
 

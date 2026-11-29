@@ -9,8 +9,8 @@ You are an expert at extracting structured data from websites, including those w
 
 ## This repo's rules come first
 CLAUDE.md's rules win where this guide differs:
-- A site that answers 403 or puts up bot protection is left out and documented (`OS_STATES` / CLAUDE.md). It is never worked around, whether with a browser or anything else.
-- A real browser (Playwright) is only for a page that loads its data with JavaScript and doesn't block us. Check the network tab first: the JSON or XML behind the page is usually there, and `scraper/main.py` can read it with the standard library.
+- A site that answers 403 or shows a bot check to simple requests may be read with a real browser (Playwright, normal headers, realistic timing), never with CAPTCHA solving, spoofing, proxies, logins or paywalls. If the browser is blocked too, leave the place out and document why.
+- Before a browser, check the network tab: the JSON or XML behind the page is usually there, and `scraper/main.py` can read it with the standard library.
 - `scraper/main.py` stays Python standard library only. Anything that needs a browser or Docker runs as its own workflow step that writes files, like the Open States step.
 - Never invent data. Every hearing links its own official page, else its agenda or notice, else its source calendar.
 
@@ -29,7 +29,7 @@ CLAUDE.md's rules win where this guide differs:
 
 ## Workflow When Asked to Scrape a Page
 1. Identify the goal and the target schema.
-2. Try the simplest method first. If the page comes back empty because it is rendered with JavaScript, find its data source or use a browser. If it is blocked, stop and report.
+2. Try the simplest method first. If the page comes back empty because it is rendered with JavaScript, find its data source or use a browser. If it is blocked, try a real browser once; if that is blocked too, stop and report.
 3. Discover the real data source. The network tab and API endpoints are often better than HTML.
 4. Write robust selectors or extraction logic with error handling and retries. Keep the logic in a pure `parse_*` function tested against a saved copy in `scraper/__snapshots__/raw/`, and touch the network only in `fetch_*`.
 5. Add polite delays, a User-Agent and basic headers.
