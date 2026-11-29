@@ -724,6 +724,17 @@ class MorePlaces(unittest.TestCase):
         self.assertEqual(rows[1]["details_url"], "https://ok.example/a.pdf")
         self.assertEqual(rows[2]["calendar_url"], "https://www.arkleg.state.ar.us/Calendars/Meetings")     # its place's own
 
+    def test_a_downloads_page_is_not_a_calendar(self):
+        from datetime import datetime, timezone
+        rows = [{"jurisdiction": "nj", "scheduled_iso": "2026-12-01T10:00:00", "details_url": None,
+                 "calendar_url": "http://www.njleg.state.nj.us/downloads.asp"}]
+        main.drop_dead_links(rows, datetime(2026, 11, 29, tzinfo=timezone.utc), gone=lambda u: False)
+        self.assertEqual(rows[0]["calendar_url"], "https://www.njleg.state.nj.us/legislative-calendar")
+        rec = {"jurisdiction": "nj", "scheduled_iso": "2026-12-01T10:00:00", "_links": ["http://www.njleg.state.nj.us/downloads.asp"]}
+        main._set_os_link(rec)
+        self.assertEqual(rec["calendar_url"], "https://www.njleg.state.nj.us/legislative-calendar")
+        self.assertEqual(main.calendar_for("va", "https://lis.virginia.gov/schedule"), "https://lis.virginia.gov/schedule")
+
     def test_csv_export_is_a_feed(self):
         self.assertTrue(main.is_feed("https://www.ndlegis.gov/legend/committee/hearings/public-schedule/?export=csv"))
 

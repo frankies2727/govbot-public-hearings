@@ -62,6 +62,10 @@ you found when you report back:
   links: Kentucky's agenda and Idaho's moved testimony page (now `/resources/leg-accessibility-pub-testimony/`) were
   the only dead ones; Chicago's notices only downloaded (fixed); congress.gov, the NY Senate and legvi.org show a
   bot check to automated browsers but open for people. Test `MorePlaces.test_dead_link_falls_back_to_the_calendar`.
+  A data-download page is never shown as a "calendar" (`_NOT_CALENDAR`, `calendar_for`): New Jersey's Open States source
+  was `downloads.asp` (an old address that times out), now its `/legislative-calendar`. Illinois, Connecticut, the Ohio
+  Legislature and Pennsylvania only look broken to curl (incomplete certificate chains / bot pages); they open for people.
+  New Jersey also has a `/public-hearings` list, a candidate for its own reader.
 - **Never link a data feed (per request, Nov 2026).** `is_feed` (`_FEED_LINK`: /api/, commevents.php, calendar-events,
   .json, odataservice, $format=) — unless it's a document (`_DOCUMENT`: .pdf/.doc/.htm or /document/, e.g. Georgia's
   agenda PDFs under /api/document/). Feeds are screened out of link candidates, `_set_os_link`, `has_official_link`

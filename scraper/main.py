@@ -2030,7 +2030,16 @@ def agenda_text(url):
 GONE_STATUS = (404, 410)
 # Where to send a reader when a meeting's own page or file is gone and the place's records carry
 # no calendar of their own: each place's official meeting calendar.
-PLACE_CALENDARS = {"ky": "https://apps.legislature.ky.gov/legislativecalendar"}
+PLACE_CALENDARS = {"ky": "https://apps.legislature.ky.gov/legislativecalendar",
+                   "nj": "https://www.njleg.state.nj.us/legislative-calendar"}
+# A data-download page is a scraper's source, not a calendar a reader can use (New Jersey's
+# Open States source was its "downloads.asp" file list).
+_NOT_CALENDAR = re.compile(r"/downloads?(\.aspx?)?(\?|#|$)|^ftp://", re.I)
+
+
+def calendar_for(code, url):
+    """The calendar link to show: the source's own, unless it's a data-download page."""
+    return PLACE_CALENDARS.get(code) if (not url or _NOT_CALENDAR.search(url)) else url
 
 
 def link_gone(url, timeout=20):
@@ -2053,6 +2062,9 @@ def drop_dead_links(hearings, now, gone=link_gone):
     """An upcoming meeting whose own link is gone (its agenda renamed after a reschedule) links its
     place's official calendar instead, labelled as the source, so no row offers a dead link."""
     today = now.strftime("%Y-%m-%d")
+    for h in hearings:                       # saved copies may carry a download page as their "calendar"
+        if h.get("calendar_url") and _NOT_CALENDAR.search(h["calendar_url"]):
+            h["calendar_url"] = calendar_for(h["jurisdiction"], h["calendar_url"])
     cals = collections.defaultdict(collections.Counter)
     for h in hearings:
         if h.get("calendar_url") and not is_feed(h["calendar_url"]):
@@ -2579,7 +2591,9 @@ def _set_os_link(rec, shared=()):
         rec["details_url"] = own
     elif links:
         # No page of its own: keep the official listing it came from, shown as its source.
-        rec["calendar_url"] = links[0]
+        cal = calendar_for(rec.get("jurisdiction"), links[0])
+        if cal:
+            rec["calendar_url"] = cal
 
 
 def load_os_events(os_dir, codes):
