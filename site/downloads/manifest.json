@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (credit Govbot Public Hearings)",
-  "meetings": 4336,
+  "meetings": 4337,
   "places": [
     {
       "code": "ak",
@@ -112,7 +112,7 @@
       "ics": "gu.ics",
       "meetings": 576,
       "name": "Guam",
-      "upcoming": 5
+      "upcoming": 3
     },
     {
       "code": "hi",
@@ -190,9 +190,9 @@
       "code": "mp",
       "csv": "hearings-mp.csv",
       "ics": "mp.ics",
-      "meetings": 1,
+      "meetings": 2,
       "name": "Northern Mariana Islands",
-      "upcoming": 1
+      "upcoming": 2
     },
     {
       "code": "ms",

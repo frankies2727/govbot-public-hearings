@@ -7,36 +7,19 @@ X-WR-CALNAME:Guam hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:gu-os-dd0ae10bfc80@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261129T010000Z
-SUMMARY:* Presentation for Resolution No. 238-38 (COR) - Senator Chris Duen
- as
-DESCRIPTION:Presentation of Resolution No. 238-38\nBills: R23838
-LOCATION:Government House.
-END:VEVENT
-BEGIN:VEVENT
-UID:gu-os-c4b6ef52453f@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261129T080000Z
-SUMMARY:* Resolution Presentation - Vice Speaker V. Anthony Ada
-DESCRIPTION:Presentation of Resolution No. 237-38\nBills: R23738
-LOCATION:Dusit Thani Guam Resort
-END:VEVENT
-BEGIN:VEVENT
-UID:gu-os-f4e208802acb@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:gu-os-2b51402c1903@govbot-public-hearings
+DTSTAMP:20261130T013246Z
 DTSTART:20261130T040000Z
-SUMMARY:ROUNDTABLE DISCUSSION – Office of Senator Borja
+SUMMARY:POSTPONED:ROUNDTABLE DISCUSSION – Office of Senator Borja
 DESCRIPTION:Håfa Adai! The Committee on Education\, Libraries & Public Bro
- adcasting will conduct a Roundtable Discussion regarding the Guam Departme
- nt of Education on Monday\, November 30\, 2026\, beginning at 2:00 P.M.\, 
- in the Public Hearing Room of the Guam Congress Building. The Roundtable D
- iscussion will provide an opportunity for the Legislature\, stakeholders\,
-  and the public to receive updates and engage in discussion on the followi
- ng agenda: Guam Department of Education Roundtable Discussion I. Fiscal St
- atus of the Guam Department of Education · FY2027 appropriations\, expend
- itures\, and available balanc…
+ adcasting has postponed a Roundtable Discussion regarding the Guam Departm
+ ent of Education on Monday\, November 30\, 2026\, beginning at 2:00 P.M.\,
+  in the Public Hearing Room of the Guam Congress Building. The roundtable 
+ discussion will be rescheduled to a later date. The Roundtable Discussion 
+ will provide an opportunity for the Legislature\, stakeholders\, and the p
+ ublic to receive updates and engage in discussion on the following agenda:
+  Guam Department of Education Roundtable Discussion I. Fiscal Status of th
+ e Guam Department of Educa…
 LOCATION:Public Hearing Room of the Guam Congress Building
 END:VEVENT
 BEGIN:VEVENT

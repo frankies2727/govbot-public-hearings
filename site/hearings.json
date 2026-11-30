@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:10:48Z",
+  "generated_at": "2026-11-30T01:32:46Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -7,14 +7,14 @@
       "name": "USA (Federal)",
       "participation": "public_comment",
       "portal_url": "https://www.regulations.gov/",
-      "open_total": 219,
-      "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=11%2F29%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
-      "notice_total": 752,
+      "open_total": 229,
+      "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=11%2F30%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
+      "notice_total": 792,
       "notice_categories": [
         {
           "key": "rfi",
           "label": "Requests for ideas & information",
-          "total": 26
+          "total": 29
         },
         {
           "key": "environment",
@@ -24,7 +24,7 @@
         {
           "key": "permits",
           "label": "Permits, licenses & approvals",
-          "total": 90
+          "total": 100
         },
         {
           "key": "meetings",
@@ -39,15 +39,15 @@
         {
           "key": "paperwork",
           "label": "Forms & paperwork reviews",
-          "total": 505
+          "total": 526
         },
         {
           "key": "other",
           "label": "Other notices",
-          "total": 101
+          "total": 107
         }
       ],
-      "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=11%2F29%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
+      "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=11%2F30%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
     },
     {
       "code": "usa",
@@ -56,12 +56,6 @@
       "portal_url": "https://www.congress.gov/members/find-your-member",
       "full_list_url": "https://www.congress.gov/committee-schedule",
       "how_to": "Congressional hearings hear from invited witnesses. You weigh in by contacting your representative and senators, who sit on the committees; some committees also accept written statements from the public for the hearing record (each committee's site says how)."
-    },
-    {
-      "code": "ak",
-      "name": "Alaska",
-      "participation": "public_comment",
-      "portal_url": "https://www.akleg.gov/poms/"
     },
     {
       "code": "al",
@@ -268,7 +262,8 @@
       "code": "ok",
       "name": "Oklahoma",
       "participation": "contact_only",
-      "portal_url": "https://www.oklegislature.gov/"
+      "portal_url": "https://www.oklegislature.gov/",
+      "last_confirmed": "2026-11-29T18:10:48Z"
     },
     {
       "code": "or",
@@ -346,7 +341,6 @@
   "counts": {
     "us": 21,
     "usa": 27,
-    "ak": 3,
     "al": 1,
     "ar": 23,
     "az": 55,
@@ -359,7 +353,7 @@
     "cta": 1,
     "dc": 15,
     "ga": 2,
-    "gu": 5,
+    "gu": 3,
     "hi": 1,
     "ia": 8,
     "il": 2,
@@ -369,7 +363,7 @@
     "me": 1,
     "mi": 2,
     "mn": 16,
-    "mp": 1,
+    "mp": 2,
     "ms": 1,
     "mt": 19,
     "nc": 3,
@@ -1481,54 +1475,6 @@
       "witness_slip_url": null,
       "source": "senate.gov",
       "details_url": "https://www.senate.gov/isvp/?comm=csce&filename=csce120326"
-    },
-    {
-      "id": "ak-joint-LEC-2026-11-30-130000",
-      "jurisdiction": "ak",
-      "chamber": "joint",
-      "committee": "Legislative Council",
-      "title": "",
-      "scheduled_iso": "2026-11-30T13:00:00",
-      "scheduled_display": "2026-11-30T13:00:00",
-      "timezone": "America/Anchorage",
-      "location": "Anchorage Legislative Information Office DENALI Room",
-      "status": "scheduled",
-      "bills": [],
-      "details_url": "https://www.akleg.gov/basis/Meeting/Detail?Meeting=HLEC%202026-11-30%2013:00:00",
-      "witness_slip_url": null,
-      "source": "akleg.gov"
-    },
-    {
-      "id": "ak-joint-BUD-2026-12-01-100000",
-      "jurisdiction": "ak",
-      "chamber": "joint",
-      "committee": "Legislative Budget & Audit",
-      "title": "-- Testimony <Invitation Only> --",
-      "scheduled_iso": "2026-12-01T10:00:00",
-      "scheduled_display": "2026-12-01T10:00:00",
-      "timezone": "America/Anchorage",
-      "location": "Anchorage Legislative Information Office DENALI Room",
-      "status": "scheduled",
-      "bills": [],
-      "details_url": "https://www.akleg.gov/basis/Meeting/Detail?Meeting=HBUD%202026-12-01%2010:00:00",
-      "witness_slip_url": null,
-      "source": "akleg.gov"
-    },
-    {
-      "id": "ak-house-ENE-2026-12-04-090000",
-      "jurisdiction": "ak",
-      "chamber": "house",
-      "committee": "Energy",
-      "title": "",
-      "scheduled_iso": "2026-12-04T09:00:00",
-      "scheduled_display": "2026-12-04T09:00:00",
-      "timezone": "America/Anchorage",
-      "location": "Anchorage Legislative Information Office DENALI Room",
-      "status": "scheduled",
-      "bills": [],
-      "details_url": "https://www.akleg.gov/basis/Meeting/Detail?Meeting=HENE%202026-12-04%2009:00:00",
-      "witness_slip_url": null,
-      "source": "akleg.gov"
     },
     {
       "id": "al-os-753f740433c5",
@@ -5015,57 +4961,11 @@
       "details_url": "https://www.legis.ga.gov/api/document/agendas/house/Appropriations%2FJoint%20House%20and%20Senate%20Appropriations%20Committe%20Meeting%2012-17-26.pdf"
     },
     {
-      "id": "gu-os-dd0ae10bfc80",
+      "id": "gu-os-2b51402c1903",
       "jurisdiction": "gu",
       "chamber": "other",
-      "committee": "* Presentation for Resolution No. 238-38 (COR) - Senator Chris Duenas",
-      "title": "Presentation of Resolution No. 238-38",
-      "scheduled_iso": "2026-11-29T11:00:00",
-      "scheduled_display": "2026-11-29T11:00:00",
-      "timezone": "Pacific/Guam",
-      "location": "Government House.",
-      "status": "scheduled",
-      "bills": [
-        {
-          "id": "R23838",
-          "url": null,
-          "slips": null,
-          "title": "Relative to recognizing Lucia Eustaquio Garcia McDonald on the celebration of one hundred (100) years of longevity; and commending her as a Centenarian"
-        }
-      ],
-      "witness_slip_url": null,
-      "source": "guamlegislature.com",
-      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/"
-    },
-    {
-      "id": "gu-os-c4b6ef52453f",
-      "jurisdiction": "gu",
-      "chamber": "other",
-      "committee": "* Resolution Presentation - Vice Speaker V. Anthony Ada",
-      "title": "Presentation of Resolution No. 237-38",
-      "scheduled_iso": "2026-11-29T18:00:00",
-      "scheduled_display": "2026-11-29T18:00:00",
-      "timezone": "Pacific/Guam",
-      "location": "Dusit Thani Guam Resort",
-      "status": "scheduled",
-      "bills": [
-        {
-          "id": "R23738",
-          "url": null,
-          "slips": null,
-          "title": "Relative to recognizing the Guam Harmony Lions Club for their service and contributions to our island community and commemorating the celebration of its Twenty-eighth (28th) Anniversary"
-        }
-      ],
-      "witness_slip_url": null,
-      "source": "guamlegislature.com",
-      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/"
-    },
-    {
-      "id": "gu-os-f4e208802acb",
-      "jurisdiction": "gu",
-      "chamber": "other",
-      "committee": "ROUNDTABLE DISCUSSION – Office of Senator Borja",
-      "title": "Håfa Adai! The Committee on Education, Libraries & Public Broadcasting will conduct a Roundtable Discussion regarding the Guam Department of Education on Monday, November 30, 2026, beginning at 2:00 P.M., in the Public Hearing Room of the Guam Congress Building. The Roundtable Discussion will provide an opportunity for the Legislature, stakeholders, and the public to receive updates and engage in discussion on the following agenda: Guam Department of Education Roundtable Discussion I. Fiscal Status of the Guam Department of Education · FY2027 appropriations, expenditures, and available balanc…",
+      "committee": "POSTPONED:ROUNDTABLE DISCUSSION – Office of Senator Borja",
+      "title": "Håfa Adai! The Committee on Education, Libraries & Public Broadcasting has postponed a Roundtable Discussion regarding the Guam Department of Education on Monday, November 30, 2026, beginning at 2:00 P.M., in the Public Hearing Room of the Guam Congress Building. The roundtable discussion will be rescheduled to a later date. The Roundtable Discussion will provide an opportunity for the Legislature, stakeholders, and the public to receive updates and engage in discussion on the following agenda: Guam Department of Education Roundtable Discussion I. Fiscal Status of the Guam Department of Educa…",
       "scheduled_iso": "2026-11-30T14:00:00",
       "scheduled_display": "2026-11-30T14:00:00",
       "timezone": "Pacific/Guam",
@@ -5132,7 +5032,7 @@
       "details_url": "https://www.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEARING_CPC-JUD-TRN_12-02-26_INFO_.HTM"
     },
     {
-      "id": "ia-os-166612ff0602",
+      "id": "ia-os-7e8e5ad6b6cf",
       "jurisdiction": "ia",
       "chamber": "joint",
       "committee": "Early Childhood Interim Committee",
@@ -5145,10 +5045,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/19/2026&eDate=12/09/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/20/2026&eDate=12/10/2026"
     },
     {
-      "id": "ia-os-bb5dd0ee0ebf",
+      "id": "ia-os-9046272d5507",
       "jurisdiction": "ia",
       "chamber": "joint",
       "committee": "Early Childhood Interim Committee",
@@ -5161,10 +5061,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/19/2026&eDate=12/09/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/20/2026&eDate=12/10/2026"
     },
     {
-      "id": "ia-os-6a5b37b8e378",
+      "id": "ia-os-36e74505497c",
       "jurisdiction": "ia",
       "chamber": "other",
       "committee": "State Government Efficiency Review Committee",
@@ -5177,10 +5077,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/19/2026&eDate=12/09/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/20/2026&eDate=12/10/2026"
     },
     {
-      "id": "ia-os-c8fdb409147c",
+      "id": "ia-os-40da1c993898",
       "jurisdiction": "ia",
       "chamber": "other",
       "committee": "State Government Efficiency Review Committee",
@@ -5193,10 +5093,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/19/2026&eDate=12/09/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/20/2026&eDate=12/10/2026"
     },
     {
-      "id": "ia-os-90a8b5c4bbd9",
+      "id": "ia-os-663212fd73c8",
       "jurisdiction": "ia",
       "chamber": "other",
       "committee": "Administrative Rules Review Committee",
@@ -5209,10 +5109,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/19/2026&eDate=12/09/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/20/2026&eDate=12/10/2026"
     },
     {
-      "id": "ia-os-a8f782a5e8ea",
+      "id": "ia-os-b5770878ec9b",
       "jurisdiction": "ia",
       "chamber": "other",
       "committee": "Administrative Rules Review Committee",
@@ -5225,10 +5125,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/19/2026&eDate=12/09/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/20/2026&eDate=12/10/2026"
     },
     {
-      "id": "ia-os-2e616d23083a",
+      "id": "ia-os-ccd6aa4375a9",
       "jurisdiction": "ia",
       "chamber": "joint",
       "committee": "Revenue Estimating Conference",
@@ -5241,10 +5141,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/19/2026&eDate=12/09/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/20/2026&eDate=12/10/2026"
     },
     {
-      "id": "ia-os-433d16450e27",
+      "id": "ia-os-d4d0956f781c",
       "jurisdiction": "ia",
       "chamber": "joint",
       "committee": "Revenue Estimating Conference",
@@ -5257,7 +5157,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/19/2026&eDate=12/09/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/20/2026&eDate=12/10/2026"
     },
     {
       "id": "il-house-3222-23238",
@@ -5935,6 +5835,22 @@
       "status": "scheduled",
       "bills": [],
       "details_url": "https://www.cnmileg.net/resources/files/24th%20House/JGO%20Committee%2011302026.pdf",
+      "witness_slip_url": null,
+      "source": "cnmileg.net"
+    },
+    {
+      "id": "mp-9487",
+      "jurisdiction": "mp",
+      "chamber": "house",
+      "committee": "House Standing Committee on Judiciary & Governmental Operations",
+      "title": "On the agenda: Adoption of Agenda; Miscellaneous",
+      "scheduled_iso": "2026-12-03T13:00:00",
+      "scheduled_display": "2026-12-03T13:00:00",
+      "timezone": "Pacific/Saipan",
+      "location": "House Chamber at the Vice Speaker Jesus P. Mafnas Memorial Building, Capitol Hill, Saipan",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://www.cnmileg.net/resources/files/24th%20House/261130%20HSC%20JGO%20261203%201300.pdf",
       "witness_slip_url": null,
       "source": "cnmileg.net"
     },
@@ -7052,11 +6968,11 @@
       "scheduled_display": "Nov 30, 2026 · time not posted",
       "timezone": "America/New_York",
       "location": "New Jersey Statehouse, 125 W State St, Trenton, NJ 08608",
-      "status": "canceled",
+      "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,
       "source": "www.njleg.state.nj.us",
-      "calendar_url": "https://www.njleg.state.nj.us/legislative-calendar"
+      "details_url": "https://www.njleg.state.nj.us/live-proceedings/2026-11-30-00:00:00/SLA/Meeting"
     },
     {
       "id": "nj-os-61859f8867b8",
@@ -10300,36 +10216,36 @@
       "source": "legislature.ohio.gov"
     },
     {
-      "id": "ok-os-6e6e5e4fed7a",
-      "jurisdiction": "ok",
+      "bills": [],
       "chamber": "other",
       "committee": "Early Childhood Task Force",
-      "title": "",
-      "scheduled_iso": "2026-12-01T13:00:00",
-      "scheduled_display": "2026-12-01T13:00:00",
-      "timezone": "America/Chicago",
+      "details_url": "https://www.okhouse.gov/events/jointectfh-20261201-13000000",
+      "id": "ok-os-6e6e5e4fed7a",
+      "jurisdiction": "ok",
       "location": "ROOM 4S5 2300 N Lincoln Blvd, Oklahoma City, OK 73105",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-01T13:00:00",
+      "scheduled_iso": "2026-12-01T13:00:00",
       "source": "www.okhouse.gov",
-      "details_url": "https://www.okhouse.gov/events/jointectfh-20261201-13000000"
+      "status": "scheduled",
+      "timezone": "America/Chicago",
+      "title": "",
+      "witness_slip_url": null
     },
     {
-      "id": "ok-os-110d1b41f8f0",
-      "jurisdiction": "ok",
+      "bills": [],
       "chamber": "other",
       "committee": "Task Force on Rethinking Paying Subminimal Wage for Persons with Disabilities",
-      "title": "",
-      "scheduled_iso": "2026-12-07T13:00:00",
-      "scheduled_display": "2026-12-07T13:00:00",
-      "timezone": "America/Chicago",
+      "details_url": "https://www.okhouse.gov/events/jointrethinkh-20261207-13000000",
+      "id": "ok-os-110d1b41f8f0",
+      "jurisdiction": "ok",
       "location": "ROOM 206 2300 N Lincoln Blvd, Oklahoma City, OK 73105",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-07T13:00:00",
+      "scheduled_iso": "2026-12-07T13:00:00",
       "source": "www.okhouse.gov",
-      "details_url": "https://www.okhouse.gov/events/jointrethinkh-20261207-13000000"
+      "status": "scheduled",
+      "timezone": "America/Chicago",
+      "title": "",
+      "witness_slip_url": null
     },
     {
       "id": "or-2025i1-jtfbe-202611301300",
@@ -11377,7 +11293,7 @@
       "details_url": "https://sdlegislature.gov/Session/Committee/None/Detail"
     },
     {
-      "id": "tn-os-a34a9c9c8087",
+      "id": "tn-os-6d214826f8fa",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Fiscal Review",
@@ -11390,10 +11306,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/13/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/07/2026"
     },
     {
-      "id": "tn-os-821111782310",
+      "id": "tn-os-cc40650ebf25",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "CLTA Joint Sub of Gov Op",
@@ -11406,10 +11322,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
     },
     {
-      "id": "tn-os-23449a41b483",
+      "id": "tn-os-96f02dc8e480",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Jud & Gov Joint Sub of Gov Op",
@@ -11422,26 +11338,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
     },
     {
-      "id": "tn-os-1e65955d8219",
-      "jurisdiction": "tn",
-      "chamber": "joint",
-      "committee": "Ed., Health & GW Joint Sub of Gov Op",
-      "title": "",
-      "scheduled_iso": "2026-12-16T09:00:00",
-      "scheduled_display": "2026-12-16T09:00:00",
-      "timezone": "America/Chicago",
-      "location": "House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
-    },
-    {
-      "id": "tn-os-aeacbc5d298e",
+      "id": "tn-os-217a92b1cb4f",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Advisory Task Force on Solid Waste",
@@ -11454,10 +11354,26 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
     },
     {
-      "id": "tn-os-e82371e87c95",
+      "id": "tn-os-c525c87f08cb",
+      "jurisdiction": "tn",
+      "chamber": "joint",
+      "committee": "Ed., Health & GW Joint Sub of Gov Op",
+      "title": "",
+      "scheduled_iso": "2026-12-16T09:00:00",
+      "scheduled_display": "2026-12-16T09:00:00",
+      "timezone": "America/Chicago",
+      "location": "House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "wapp.capitol.tn.gov",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
+    },
+    {
+      "id": "tn-os-416309602d16",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Government Operations - Rule Review",
@@ -11470,10 +11386,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
     },
     {
-      "id": "tn-os-e895a2251057",
+      "id": "tn-os-95b1192f9a83",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Joint Miscellaneous",
@@ -11486,10 +11402,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
     },
     {
-      "id": "tn-os-c1610a039b1d",
+      "id": "tn-os-8ea352aea134",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission",
@@ -11502,10 +11418,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
     },
     {
-      "id": "tn-os-d9c3375ef3d0",
+      "id": "tn-os-0b1b881cc531",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission Executive Subcommittee",
@@ -11518,7 +11434,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
     },
     {
       "id": "ut-os-e1ac3fe3427c",
