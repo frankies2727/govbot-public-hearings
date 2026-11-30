@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "SB820",
+      "slips": null,
+      "title": "Elections: precinct boundaries; consolidated precincts; allow during certain local elections",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0820"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Election Integrity",
+  "details_url": "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6212",
+  "first_seen": "2026-11-30T20:25:48Z",
+  "id": "mi-6212",
+  "jurisdiction": "mi",
+  "location": "Room 307, House Office Building",
+  "scheduled_display": "2026-12-01T09:00:00",
+  "scheduled_iso": "2026-12-01T09:00:00",
+  "source": "legislature.mi.gov",
+  "status": "scheduled",
+  "timezone": "America/Detroit",
+  "title": "Presentation on why Michigan Needs a Physical Configuration Audit of our Voting Machines…",
+  "witness_slip_url": null
+}

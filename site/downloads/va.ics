@@ -53,9 +53,10 @@ DTSTAMP:20261128T050421Z
 DTSTART:20261203T190000Z
 SUMMARY:Joint Meeting of House and Senate Committees for Courts of Justice 
  - Addressing Virginia's
-DESCRIPTION:
+DESCRIPTION:https://lis.blob.core.windows.net/files/1232214.PDF
 LOCATION:Legal Deserts: Workforce Challenges and Access to Justice in the C
  ommonwealth House Room A\, Room 008\, General Assembly Building
+URL:https://lis.blob.core.windows.net/files/1232214.PDF
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-ea3817d1d7ad@govbot-public-hearings
@@ -63,9 +64,10 @@ DTSTAMP:20261128T050421Z
 DTSTART:20261203T190000Z
 SUMMARY:Joint Meeting of Senate and House Committees for Courts of Justice 
  - Addressing Virginia's
-DESCRIPTION:
+DESCRIPTION:https://lis.blob.core.windows.net/files/1232215.PDF
 LOCATION:Legal Deserts: Workforce Challenges and Access to Justice in the C
  ommonwealth House Room A\, Room 008\, General Assembly Building
+URL:https://lis.blob.core.windows.net/files/1232215.PDF
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-598acef03531@govbot-public-hearings
@@ -102,6 +104,14 @@ SUMMARY:Joint Meeting of Senate and House Committees for Courts of Justice
  - Judicial Interviews
 DESCRIPTION:
 LOCATION:House Room A\, Room 008\, General Assembly Building
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-3a8d3f4eb931@govbot-public-hearings
+DTSTAMP:20261130T202548Z
+DTSTART:20261208T143000Z
+SUMMARY:Senator Frank M. Ruff\, Jr. Center for Rural Virginia
+DESCRIPTION:
+LOCATION:Virtual Meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-b9965e01e925@govbot-public-hearings
@@ -153,6 +163,14 @@ DESCRIPTION:https://lis.blob.core.windows.net/files/1232212.PDF
 LOCATION:Blue Ridge Community College\, Houff Student Center (G)\, One Coll
  ege Lane\, Weyers Cave
 URL:https://lis.blob.core.windows.net/files/1232212.PDF
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-df2ea257dc2f@govbot-public-hearings
+DTSTAMP:20261130T202548Z
+DTSTART:20261216T180000Z
+SUMMARY:Joint Subcommittee on Tax Policy
+DESCRIPTION:
+LOCATION:House Appropriations Room\, Room 1200\, General Assembly Building
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-2188f6a62f8e@govbot-public-hearings

@@ -60,6 +60,15 @@ URL:https://www.cga.ct.gov/2026/APPdata/oa/pdf/2026oa-01204-R001300APP-oa.p
  df
 END:VEVENT
 BEGIN:VEVENT
+UID:ct-cal-82821@govbot-public-hearings
+DTSTAMP:20261130T202548Z
+DTSTART:20261207T160000Z
+SUMMARY:AI Working Group
+DESCRIPTION:
+LOCATION:Room 2B · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
+END:VEVENT
+BEGIN:VEVENT
 UID:ct-cal-83283@govbot-public-hearings
 DTSTAMP:20261128T235735Z
 DTSTART:20261214T180000Z

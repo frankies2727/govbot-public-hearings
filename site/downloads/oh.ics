@@ -22,9 +22,9 @@ UID:oh-cmte_h_insurance_1_2026-12-01-0930_1565@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261201T143000Z
 SUMMARY:Insurance
-DESCRIPTION:Bills: SB306\, HB652\, SB160\, HB682\, HB192\, HB861\, HB869\, 
- HB888\, HB890\nhttps://www.ohiohouse.gov/committees/insurance/meetings/cmt
- e_h_insurance_1_2026-12-01-0930_1565
+DESCRIPTION:Bills: SB306\, HB192\, HB652\, HB682\, HB861\, HB869\, HB888\, 
+ HB890\nhttps://www.ohiohouse.gov/committees/insurance/meetings/cmte_h_insu
+ rance_1_2026-12-01-0930_1565
 LOCATION:Room 122\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/insurance/meetings/cmte_h_insuranc
  e_1_2026-12-01-0930_1565
@@ -92,9 +92,9 @@ UID:oh-cmte_h_children_human_services_1_2026-12-01-1030_1550@govbot-public-
 DTSTAMP:20261129T024038Z
 DTSTART:20261201T153000Z
 SUMMARY:Children and Human Services
-DESCRIPTION:Bills: HB496\, HB1043\, HB885\, HB768\, HB781\, HB782\, HB712\n
- https://www.ohiohouse.gov/committees/children-and-human-services/meetings/
- cmte_h_children_human_services_1_2026-12-01-1030_1550
+DESCRIPTION:Bills: HB496\, HB1043\, HB768\, HB781\, HB782\, HB712\nhttps://
+ www.ohiohouse.gov/committees/children-and-human-services/meetings/cmte_h_c
+ hildren_human_services_1_2026-12-01-1030_1550
 LOCATION:Room 121\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/children-and-human-services/meetin
  gs/cmte_h_children_human_services_1_2026-12-01-1030_1550
@@ -190,9 +190,8 @@ UID:oh-cmte_h_govt_1_2026-12-01-0245_1545@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261201T201500Z
 SUMMARY:Government Oversight
-DESCRIPTION:Bills: HJR2\, HJR3\, HB315\, HR349\, HB807\nhttps://www.ohiohou
- se.gov/committees/government-oversight/meetings/cmte_h_govt_1_2026-12-01-0
- 245_1545
+DESCRIPTION:Bills: HJR2\, HJR3\, HB315\, HB807\nhttps://www.ohiohouse.gov/c
+ ommittees/government-oversight/meetings/cmte_h_govt_1_2026-12-01-0245_1545
 LOCATION:Room 114\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/government-oversight/meetings/cmte
  _h_govt_1_2026-12-01-0245_1545
@@ -216,7 +215,7 @@ SUMMARY:Judiciary
 DESCRIPTION:Bills: SB61\, SB422\, HB435\, HB902\, HB908\, HB933\, HCR43\, H
  B693\nhttps://www.ohiohouse.gov/committees/judiciary/meetings/cmte_h_judic
  iary_1_2026-12-01-0330_1573
-LOCATION:Room 018\, Ohio Statehouse\, Columbus
+LOCATION:Room 116\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/judiciary/meetings/cmte_h_judiciar
  y_1_2026-12-01-0330_1573
 END:VEVENT
@@ -311,10 +310,10 @@ UID:oh-cmte_s_govt_reform_1_2026-12-02-0945_1553@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261202T140000Z
 SUMMARY:Government Oversight and Reform
-DESCRIPTION:Bills: SCR18\, SB73\, SR93\, SB130\, SB70\, SB211\, SB196\, SB3
- 97\, SB41\, SB264\, HB582\, SB488\nhttps://www.ohiosenate.gov/committees/g
- overnment-oversight-and-reform/meetings/cmte_s_govt_reform_1_2026-12-02-09
- 45_1553
+DESCRIPTION:Confirmation hearings for 48 appointees to state boards\nBills:
+  SCR18\, SB73\, SR93\, SB130\, SB70\, SB211\, SB196\, SB397\, SB41\, SB264
+ \, HB582\, HB732\, SB488\nhttps://www.ohiosenate.gov/committees/government
+ -oversight-and-reform/meetings/cmte_s_govt_reform_1_2026-12-02-0945_1553
 LOCATION:Grant Hearing Room\, Ohio Statehouse\, Columbus
 URL:https://www.ohiosenate.gov/committees/government-oversight-and-reform/m
  eetings/cmte_s_govt_reform_1_2026-12-02-0945_1553
@@ -337,9 +336,9 @@ UID:oh-cmte_h_development_1_2026-12-02-0800_1535@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261202T144500Z
 SUMMARY:Development
-DESCRIPTION:Bills: HB765\, SB102\, HB313\, HB979\, HB981\, HB982\, SB135\nh
- ttps://www.ohiohouse.gov/committees/development/meetings/cmte_h_developmen
- t_1_2026-12-02-0800_1535
+DESCRIPTION:Bills: HB765\, SB102\, HB313\, HB979\, HB982\, SB135\nhttps://w
+ ww.ohiohouse.gov/committees/development/meetings/cmte_h_development_1_2026
+ -12-02-0800_1535
 LOCATION:Room 122\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/development/meetings/cmte_h_develo
  pment_1_2026-12-02-0800_1535
@@ -366,6 +365,19 @@ DESCRIPTION:Bills: HB945\, SB354\, SB324\, SB149\, SB230\nhttps://www.ohioh
 LOCATION:Room 121\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/health/meetings/cmte_h_health_1_20
  26-12-02-1000_1541
+END:VEVENT
+BEGIN:VEVENT
+UID:oh-cmte_h_pub_ins_pensions_1_2026-12-02-1000_1576@govbot-public-hearing
+ s
+DTSTAMP:20261130T202548Z
+DTSTART:20261202T150000Z
+SUMMARY:Public Insurance and Pensions
+DESCRIPTION:Bills: HB877\, HB833\nhttps://www.ohiohouse.gov/committees/publ
+ ic-insurance-and-pensions/meetings/cmte_h_pub_ins_pensions_1_2026-12-02-10
+ 00_1576
+LOCATION:Room 114\, Ohio Statehouse\, Columbus
+URL:https://www.ohiohouse.gov/committees/public-insurance-and-pensions/meet
+ ings/cmte_h_pub_ins_pensions_1_2026-12-02-1000_1576
 END:VEVENT
 BEGIN:VEVENT
 UID:oh-cmte_h_rules_ref_1_2026-12-02-0800_1540@govbot-public-hearings

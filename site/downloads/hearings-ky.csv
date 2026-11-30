@@ -1,5 +1,5 @@
 ﻿jurisdiction,place,date,time,timezone,committee,chamber,title,location,status,bills,details_url,first_seen,id
 ky,Kentucky,2026-12-01,11:00,America/New_York,Interim Joint Committee on Transportation,joint,,Annex Room 154,canceled,,,2026-11-28T05:50:20Z,ky-os-1e3b287e9468
 ky,Kentucky,2026-12-01,13:00,America/New_York,Interim Joint Committee on Transportation,joint,,Annex Room 149,scheduled,,,2026-11-28T05:50:20Z,ky-os-e252042a83f4
-ky,Kentucky,2026-12-02,11:00,America/New_York,Medicaid Oversight and Advisory Board,other,,Annex Room 154,scheduled,,,2026-11-28T05:50:20Z,ky-os-503bd664f621
-ky,Kentucky,2026-12-02,13:00,America/New_York,Interim Joint Committee on Health Services,joint,,Annex Room 149,scheduled,,,2026-11-28T05:50:20Z,ky-os-799636e6ac4a
+ky,Kentucky,2026-12-02,11:00,America/New_York,Medicaid Oversight and Advisory Board,other,,Annex Room 154,scheduled,SB74; SCR110; HB583,,2026-11-28T05:50:20Z,ky-os-503bd664f621
+ky,Kentucky,2026-12-02,13:00,America/New_York,Interim Joint Committee on Health Services,joint,,Annex Room 149,scheduled,SB74; SCR110; HB583,,2026-11-28T05:50:20Z,ky-os-799636e6ac4a

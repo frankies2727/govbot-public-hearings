@@ -1,0 +1,84 @@
+{
+  "bills": [
+    {
+      "id": "HB5488",
+      "slips": null,
+      "title": "Health occupations: emergency medical services personnel; licensure of medical first responders and emergency medical technicians; allow at 17 years of age",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5488"
+    },
+    {
+      "id": "HB5489",
+      "slips": null,
+      "title": "Health occupations: emergency medical services personnel; licensure of medical first responders and emergency medical technicians; allow at 17 years of age",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5489"
+    },
+    {
+      "id": "HB6156",
+      "slips": null,
+      "title": "Individual income tax: credit; credit for certain advanced practice registered nurses who serve as a preceptor; provide for",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6156"
+    },
+    {
+      "id": "HB6288",
+      "slips": null,
+      "title": "Human services: medical services; primary care spending target; establish",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6288"
+    },
+    {
+      "id": "HB6289",
+      "slips": null,
+      "title": "Health: other; primary care access, improvement, and transformation commission; establish",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6289"
+    },
+    {
+      "id": "HB6290",
+      "slips": null,
+      "title": "Health: other; office of primary care transformation; establish",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6290"
+    },
+    {
+      "id": "HB6291",
+      "slips": null,
+      "title": "Higher education: financial aid; medical education debt stabilization for students program; establish",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6291"
+    },
+    {
+      "id": "HB6292",
+      "slips": null,
+      "title": "Health occupations: physicians; Michigan doctors in underserved, rural, and systemic equity settings (MIDOCS) program; establish",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6292"
+    },
+    {
+      "id": "HB6293",
+      "slips": null,
+      "title": "Health: other; program to increase recruitment, placement, and retention of nurses in certain areas of this state; establish",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6293"
+    },
+    {
+      "id": "HB6294",
+      "slips": null,
+      "title": "Individual income tax: credit; credit for certain health professionals who serve as a preceptor; provide for",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6294"
+    },
+    {
+      "id": "HB6295",
+      "slips": null,
+      "title": "Health: other; grant program for promoting health professions in primary care to students in this state; establish",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6295"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Health Policy",
+  "details_url": "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6215",
+  "first_seen": "2026-11-30T20:25:48Z",
+  "id": "mi-6215",
+  "jurisdiction": "mi",
+  "location": "Room 519, House Office Building",
+  "scheduled_display": "2026-12-02T09:00:00",
+  "scheduled_iso": "2026-12-02T09:00:00",
+  "source": "legislature.mi.gov",
+  "status": "scheduled",
+  "timezone": "America/Detroit",
+  "title": "",
+  "witness_slip_url": null
+}

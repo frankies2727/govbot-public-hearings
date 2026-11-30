@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "General Statutes Commission",
+  "details_url": "https://www.ncleg.gov/LegislativeCalendarEvent/134626",
+  "first_seen": "2026-11-30T20:25:48Z",
+  "id": "nc-cal-134626",
+  "jurisdiction": "nc",
+  "location": "1228/1327 LB",
+  "scheduled_display": "2026-12-04T10:00:00",
+  "scheduled_iso": "2026-12-04T10:00:00",
+  "source": "ncleg.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

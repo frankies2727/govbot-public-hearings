@@ -1,7 +1,6 @@
 {
   "bills": [],
   "chamber": "other",
-  "comment_deadline": "2026-12-02T17:00:00",
   "committee": "Committee on Education and Child Development",
   "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=CADC36CE-69E7-F111-84E9-001DD80AA3CC",
   "first_seen": "2026-11-28T05:04:21Z",
@@ -11,8 +10,8 @@
   "scheduled_display": "2026-12-03T10:30:00",
   "scheduled_iso": "2026-12-03T10:30:00",
   "source": "chicityclerkelms.chicago.gov",
-  "status": "scheduled",
+  "status": "canceled",
   "timezone": "America/Chicago",
-  "title": "No votes will be taken.",
+  "title": "Cancelled",
   "witness_slip_url": null
 }

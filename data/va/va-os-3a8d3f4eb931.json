@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://lis.virginia.gov/schedule",
+  "chamber": "other",
+  "committee": "Senator Frank M. Ruff, Jr. Center for Rural Virginia",
+  "first_seen": "2026-11-30T20:25:48Z",
+  "id": "va-os-3a8d3f4eb931",
+  "jurisdiction": "va",
+  "location": "Virtual Meeting",
+  "scheduled_display": "2026-12-08T09:30:00",
+  "scheduled_iso": "2026-12-08T09:30:00",
+  "source": "lis.virginia.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

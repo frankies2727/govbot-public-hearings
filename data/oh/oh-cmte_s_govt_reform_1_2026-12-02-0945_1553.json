@@ -67,6 +67,12 @@
       "url": "https://www.ohiohouse.gov/legislation/136/hb582"
     },
     {
+      "id": "HB732",
+      "slips": null,
+      "title": "Create the Ohio, The Heart of It All Pass program",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb732"
+    },
+    {
       "id": "SB488",
       "slips": null,
       "title": "Revise the law governing regulation of cosmetologists, barbers",
@@ -85,6 +91,6 @@
   "source": "legislature.ohio.gov",
   "status": "scheduled",
   "timezone": "America/New_York",
-  "title": "",
+  "title": "Confirmation hearings for 48 appointees to state boards",
   "witness_slip_url": null
 }

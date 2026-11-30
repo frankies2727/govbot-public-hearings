@@ -1,6 +1,16 @@
 {
   "bills": [
     {
+      "id": "A5693",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5693"
+    },
+    {
+      "id": "A5694",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5694"
+    },
+    {
       "id": "A1077",
       "slips": null,
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A1077"

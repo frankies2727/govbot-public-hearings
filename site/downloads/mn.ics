@@ -52,6 +52,14 @@ DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2338
 URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2338
 END:VEVENT
 BEGIN:VEVENT
+UID:mn-os-3619e972bf0a@govbot-public-hearings
+DTSTAMP:20261130T202548Z
+DTSTART:20261204T210000Z
+SUMMARY:Senate Advisory Committee on Capitol Area Security
+DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2346
+URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2346
+END:VEVENT
+BEGIN:VEVENT
 UID:mn-os-642671251717@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261207T160000Z

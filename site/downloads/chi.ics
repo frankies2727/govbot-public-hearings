@@ -78,12 +78,13 @@ UID:chi-cadc36ce-69e7-f111-84e9-001dd80aa3cc@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261203T163000Z
 SUMMARY:Committee on Education and Child Development
-DESCRIPTION:No votes will be taken.\nhttps://chicityclerkelms.chicago.gov/M
- eeting/?meetingId=CADC36CE-69E7-F111-84E9-001DD80AA3CC
+DESCRIPTION:Cancelled\nhttps://chicityclerkelms.chicago.gov/Meeting/?meetin
+ gId=CADC36CE-69E7-F111-84E9-001DD80AA3CC
 LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=CADC36CE-69E7-F
  111-84E9-001DD80AA3CC
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:chi-3a60cfe5-9bdf-f111-84ea-001dd80b58e5@govbot-public-hearings

@@ -228,6 +228,14 @@ DESCRIPTION:
 LOCATION:Historic Senate Chamber
 END:VEVENT
 BEGIN:VEVENT
+UID:az-os-96881d7a87ee@govbot-public-hearings
+DTSTAMP:20261130T202548Z
+DTSTART:20270113T003000Z
+SUMMARY:St. Thomas More Society of Phoenix 57th Annual Red Mass
+DESCRIPTION:
+LOCATION:Diocesan Pastoral Center\; 400 E. Monroe St\, Phoenix AZ 85004
+END:VEVENT
+BEGIN:VEVENT
 UID:az-os-041accfb4e6d@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20270113T150000Z
@@ -242,14 +250,6 @@ DTSTART:20270113T180000Z
 SUMMARY:Lunch on the Plaza\, Hosted by UA Local 469 Plumbers & Pipefitters
 DESCRIPTION:
 LOCATION:Wesley Bolin Plaza
-END:VEVENT
-BEGIN:VEVENT
-UID:az-os-4c8b5ef6838a@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20270114T003000Z
-SUMMARY:St. Thomas More Society of Phoenix 57th Annual Red Mass
-DESCRIPTION:
-LOCATION:Diocesan Pastoral Center\; 400 E. Monroe St\, Phoenix AZ 85004
 END:VEVENT
 BEGIN:VEVENT
 UID:az-os-77c2b167b183@govbot-public-hearings

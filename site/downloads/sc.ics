@@ -39,6 +39,38 @@ LOCATION:Virtual Meeting
 URL:https://www.scstatehouse.gov/agendas/126s16688.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:sc-os-e4bf9965eeeb@govbot-public-hearings
+DTSTAMP:20261130T202548Z
+DTSTART:20261201T160000Z
+SUMMARY:JBRC Fiscal Oversight Subcommittee
+DESCRIPTION:On the agenda: Report of the South Carolina State Ports Authori
+ ty *Agenda date and time subject to change Live streaming of…\nhttps://w
+ ww.scstatehouse.gov/agendas/126j16691.pdf
+LOCATION:Gressette Building\, 1101 Pendleton St\, Columbia\, SC 29201 Room 
+ 105
+URL:https://www.scstatehouse.gov/agendas/126j16691.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-os-98db29a0f233@govbot-public-hearings
+DTSTAMP:20261130T202548Z
+DTSTART:20261201T180000Z
+SUMMARY:Joint Bond Review Committee
+DESCRIPTION:Bills: H270\, H27\, H170\, H24\, H150\, H590\, H1\, H163\, H470
+ \, H240\, H3\, H4001\, H4300\, H3504\, H4101\, H5151\, S20\, S2\, H4951\, 
+ H4026\nhttps://www.scstatehouse.gov/agendas/126j16692.pdf
+LOCATION:Gressette Building\, 1101 Pendleton St\, Columbia\, SC 29201 Room 
+ 105
+URL:https://www.scstatehouse.gov/agendas/126j16692.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-os-1870ee72dd21@govbot-public-hearings
+DTSTAMP:20261130T202548Z
+DTSTART:20261201T203000Z
+SUMMARY:York County Legislative Delegation
+DESCRIPTION:
+LOCATION:110 Carmel Road\, Rock Hill\, SC 29730
+END:VEVENT
+BEGIN:VEVENT
 UID:sc-os-02b11168f595@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261208T160000Z

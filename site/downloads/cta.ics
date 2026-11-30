@@ -14,4 +14,17 @@ SUMMARY:Chicago Transit Board
 DESCRIPTION:Regular board meeting
 LOCATION:CTA headquarters\, 567 W. Lake St.\, 2nd floor Board Room
 END:VEVENT
+BEGIN:VEVENT
+UID:cta-20261214-regular-board-meeting-of-chicago-transit@govbot-public-hea
+ rings
+DTSTAMP:20261130T202548Z
+DTSTART:20261214T143000Z
+SUMMARY:Regular Board Meeting of Chicago Transit Board
+DESCRIPTION:https://www.transitchicago.com/assets/1/21/ChangeofDate_TimePub
+ lication_-Dec2026.pdf?44755
+LOCATION:CTA Headquarters\, 567 West Lake Street\, Boardroom\, 2nd Floor\, 
+ Chicago\, IL \, 60661
+URL:https://www.transitchicago.com/assets/1/21/ChangeofDate_TimePublication
+ _-Dec2026.pdf?44755
+END:VEVENT
 END:VCALENDAR

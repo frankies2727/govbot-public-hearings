@@ -1,5 +1,12 @@
 {
-  "bills": [],
+  "bills": [
+    {
+      "id": "1477-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Public Health to enter into one or more contracts with The Merrick House, Friendly Inn Settlement, Inc., Lexington Bell Community Center, Birthing Beautiful…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37885&GUID=749B6890-683D-43AB-AADC-CDC65D3D10FB"
+    }
+  ],
   "chamber": "other",
   "committee": "Health, Human Services and the Arts Committee",
   "details_url": "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3976&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD",

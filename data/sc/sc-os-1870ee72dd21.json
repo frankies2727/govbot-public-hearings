@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.scstatehouse.gov/meetings.php?chamber=J",
+  "chamber": "other",
+  "committee": "York County Legislative Delegation",
+  "first_seen": "2026-11-30T20:25:48Z",
+  "id": "sc-os-1870ee72dd21",
+  "jurisdiction": "sc",
+  "location": "110 Carmel Road, Rock Hill, SC 29730",
+  "scheduled_display": "2026-12-01T15:30:00",
+  "scheduled_iso": "2026-12-01T15:30:00",
+  "source": "www.scstatehouse.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

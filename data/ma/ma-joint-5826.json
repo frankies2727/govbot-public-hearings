@@ -1,0 +1,72 @@
+{
+  "bills": [
+    {
+      "id": "S3288",
+      "slips": null,
+      "title": "An Act relative to the retirement of police sergeant Vincent Fernandez from the city of Lowell police department",
+      "url": "https://malegislature.gov/Bills/194/S3288"
+    },
+    {
+      "id": "S3303",
+      "slips": null,
+      "title": "An Act establishing a sick leave bank for Thomas Ryan, an employee of the Department of Correction",
+      "url": "https://malegislature.gov/Bills/194/S3303"
+    },
+    {
+      "id": "S3304",
+      "slips": null,
+      "title": "An Act establishing a sick leave bank for Karrie Medeiros, an employee of the department of transitional assistance",
+      "url": "https://malegislature.gov/Bills/194/S3304"
+    },
+    {
+      "id": "H5705",
+      "slips": null,
+      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Melvin Casseus",
+      "url": "https://malegislature.gov/Bills/194/H5705"
+    },
+    {
+      "id": "H5714",
+      "slips": null,
+      "title": "An Act authorizing the town of Holland to continue the employment of Barton Temple",
+      "url": "https://malegislature.gov/Bills/194/H5714"
+    },
+    {
+      "id": "H5716",
+      "slips": null,
+      "title": "An Act directing the city of Boston Fire Department to waive the maximum age requirement for firefighters for Stephen Maguire",
+      "url": "https://malegislature.gov/Bills/194/H5716"
+    },
+    {
+      "id": "H5717",
+      "slips": null,
+      "title": "An Act directing the city of Boston Police Department to waive the maximum age requirement for police officers for Haji-Mohamed Bayour",
+      "url": "https://malegislature.gov/Bills/194/H5717"
+    },
+    {
+      "id": "H5722",
+      "slips": null,
+      "title": "An Act authorizing Michael Kane to continue serving the town of Hampden police department",
+      "url": "https://malegislature.gov/Bills/194/H5722"
+    },
+    {
+      "id": "H5723",
+      "slips": null,
+      "title": "An Act providing for the retirement of Donald M. Delaney, a police officer in the city known as the town of Braintree",
+      "url": "https://malegislature.gov/Bills/194/H5723"
+    }
+  ],
+  "chamber": "joint",
+  "committee": "Joint Committee on Public Service",
+  "details_url": "https://malegislature.gov/Events/Hearings/Detail/5826",
+  "first_seen": "2026-11-30T20:25:48Z",
+  "id": "ma-joint-5826",
+  "jurisdiction": "ma",
+  "location": "Written Testimony Only · 24 Beacon Street · Boston, MA",
+  "scheduled_display": "2026-12-10T09:00:00",
+  "scheduled_iso": "2026-12-10T09:00:00",
+  "source": "malegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Miscellaneous Bills",
+  "witness_slip_url": "https://malegislature.gov/Events/Hearings/Detail/5826"
+}
