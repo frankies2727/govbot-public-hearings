@@ -314,7 +314,7 @@
     font-size: 12px; letter-spacing: .08em; text-transform: uppercase; line-height: 1.5; white-space: nowrap; }
   .h-kind { --pc: var(--z-c1); }
   .h-kind.is-due { --pc: var(--z-c3); }
-  .h-open.is-deadline { white-space: normal; max-width: 100%; border-radius: 14px; }
+  .h-kind.is-closed { --pc: var(--z-c4); }
   .h-badge { margin-left: 8px; --pc: var(--z-c4); }
   .h-open, .pstate-live { --pc: var(--z-c2); }
   /* Status pills are outlined, not filled (per request): a 2px ring in the pill's colour around
@@ -1324,7 +1324,8 @@
     } else {
       // Rows live in their own wrapper so zebra :nth-child counts rows, not head.
       const rows = eln("div", "hgroup-rows");
-      listed.slice(0, SHOW_MAX).forEach((h) => rows.append(hearingRow(h)));
+      // In the order things are due: a comment deadline that comes before its meeting leads.
+      listed.slice().sort((a, b) => actBy(a).localeCompare(actBy(b))).slice(0, SHOW_MAX).forEach((h) => rows.append(hearingRow(h)));
       group.append(rows);
       if (listed.length > SHOW_MAX && (juris.full_list_url || juris.portal_url)) {
         group.append(seeAllRow("Showing the next " + SHOW_MAX + ".",
@@ -1487,25 +1488,26 @@
     const row = eln("div", "hearing-row" + (h.status === "canceled" ? " is-canceled" : ""));
 
     const when = eln("div", "h-when");
+    // A meeting with its own written-comment deadline (Chicago's) lists that deadline first, since it
+    // comes first: "Comment due" while it's ahead, "Comments closed" once it has passed (so the row
+    // never reads as if comment were still possible), then the hearing itself.
+    if (h.comment_deadline && h.status !== "canceled") {
+      const open = h.comment_deadline > localNow(h.timezone);
+      const zone = TZ_ABBR[h.timezone];
+      const due = (prettyLocal(h.comment_deadline) || h.comment_deadline) + (zone ? " " + zone : "");
+      when.append(eln("span", "h-kind " + (open ? "is-due" : "is-closed"), open ? "Comment due" : "Comments closed"));
+      const dueRow = eln("div", "h-when-time");
+      dueRow.append(eln("b", null, due));
+      when.append(dueRow);
+    }
     const kind = whenKind(h);
     when.append(eln("span", "h-kind" + (kind.cls ? " " + kind.cls : ""), kind.text));
     const timeRow = eln("div", "h-when-time");
     timeRow.append(eln("b", null, hearingWhen(h)));
     if (h.status === "canceled") timeRow.append(eln("span", "h-badge", "Canceled"));
     when.append(timeRow);
-    if (h.status !== "canceled") {
-      // Chicago states its written-comment deadline: show it while it's still ahead,
-      // and never call comment "open" once it has passed.
-      if (h.comment_deadline) {
-        if (h.comment_deadline > localNow(h.timezone)) {
-          // Short (no year: it's days away) and allowed to wrap in the narrow date column.
-          const due = (prettyLocal(h.comment_deadline) || h.comment_deadline).replace(/, \d{4},/, ",");
-          when.append(eln("span", "h-open is-deadline", "Comments due " + due));
-        }
-      } else if (h.witness_slip_url && h.jurisdiction !== "chi") {
-        when.append(eln("span", "h-open", "Public comment open"));
-      }
-    }
+    if (h.status !== "canceled" && !h.comment_deadline && h.witness_slip_url && h.jurisdiction !== "chi")
+      when.append(eln("span", "h-open", "Public comment open"));
     row.append(when);
 
     const main = eln("div", "h-main");
@@ -1643,6 +1645,11 @@
         hourCycle: "h23" }).formatToParts(new Date()).map((x) => [x.type, x.value]));
       return p.year + "-" + p.month + "-" + p.day + "T" + p.hour + ":" + p.minute + ":" + p.second;
     } catch (e) { return new Date().toISOString().slice(0, 19); }
+  }
+  // What to sort a hearing by: its comment deadline while that's still ahead (it comes first),
+  // else the hearing itself.
+  function actBy(h) {
+    return h.comment_deadline && h.comment_deadline > localNow(h.timezone) ? h.comment_deadline : (h.scheduled_iso || "");
   }
   function whenKind(h) {
     return h.jurisdiction === "us"
@@ -2036,7 +2043,7 @@
   function drawAll(panel, codes) {
     const byPlace = {};
     codes.forEach((c) => { byPlace[c] = placeData[c].filter((h) => h.status !== "canceled" && h.scheduled_iso)
-      .sort((a, b) => a.scheduled_iso.localeCompare(b.scheduled_iso)); });
+      .sort((a, b) => actBy(a).localeCompare(actBy(b))); });
     const list = eln("div", "mp-allgroups");
     const nav = placePills("Jump to", codes.map((code, gi) => ({ code, gi, href: "#all-" + code })), (code) => {
       // Land the group's heading just below the pinned pills, whatever height they wrap to: inside the panel
@@ -2371,7 +2378,7 @@
     // Every bill on an upcoming, not-canceled Illinois hearing, once (its soonest hearing), soonest first.
     const byBill = new Map();
     (data.hearings || []).filter((h) => h.jurisdiction === "il" && h.status !== "canceled" && h.scheduled_iso && h.scheduled_iso > localNow(h.timezone))
-      .sort((a, b) => a.scheduled_iso.localeCompare(b.scheduled_iso))
+      .sort((a, b) => actBy(a).localeCompare(actBy(b)))
       .forEach((h) => (h.bills || []).forEach((b) => { if (!byBill.has(b.id)) byBill.set(b.id, { b, h }); }));
     const items = [...byBill.values()];
     if (!items.length) {

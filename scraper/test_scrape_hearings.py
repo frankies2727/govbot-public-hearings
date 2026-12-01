@@ -708,6 +708,16 @@ class MorePlaces(unittest.TestCase):
         self.assertLessEqual(len(r["bills"][0]["title"]), 221)
         self.assertEqual(r["details_url"], "https://senado.pr.gov/calendariolegislativo?id=733")
 
+    def test_comment_deadline_comes_first_in_the_feed(self):
+        import xml.etree.ElementTree as ET
+        ch = ET.Element("channel")
+        h = {"id": "chi-1", "jurisdiction": "chi", "committee": "Committee on Finance",
+             "scheduled_iso": "2026-11-30T10:30:00", "comment_deadline": "2026-11-27T10:30:00", "bills": []}
+        main._add_item(ch, h, "Chicago", "Sun, 29 Nov 2026 12:00:00 -0600")
+        title = ch.find("item/title").text
+        self.assertIn("Comments due Nov 27, 2026, 10:30 AM; hearing Nov 30, 2026, 10:30 AM", title)
+        self.assertLess(title.index("Comments due"), title.index("hearing"))
+
     def test_dead_link_falls_back_to_the_calendar(self):
         from datetime import datetime, timezone
         dead = "https://apps.legislature.ky.gov/CommitteeDocuments/45764/12-1-26%20Agenda.pdf"

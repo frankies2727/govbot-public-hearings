@@ -270,6 +270,12 @@ Council agendas (~650 items) are skipped. The refresh downloads Govbot's `bills/
 `enrich_from_govbot` adds each item's title and topics (~95% matched). Agendas post a few days before a meeting, so
 items appear on a later refresh. (The "via govbot ↗" links were removed, per request.)
 
+**A comment deadline comes first (Dec 2026, per request).** A meeting with its own written-comment deadline
+(`comment_deadline`, Chicago's today) shows that deadline first in its row, "Comment due" while it's ahead and
+"Comments closed" (pink) once it has passed, then "Hearing" and the meeting time, so a row never reads as if
+comment were still open; lists sort by `actBy` (the deadline while open, else the meeting), and the feed item says
+"Comments due …; hearing …" (`_add_item`; test `MorePlaces.test_comment_deadline_comes_first_in_the_feed`).
+
 **Past meetings drop off between refreshes (Nov 2026).** The data is rebuilt twice a day, so the page leaves out any
 hearing whose day has passed in its own place's time zone (`notPast`, and the index counts by each place's `tz`; a
 federal comment period once its deadline has). (Prompted by a Chicago Finance meeting on Nov 30 that looked past; the

@@ -3390,6 +3390,10 @@ def _add_item(ch, h, state, built_822):
             months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep",
                       "Oct", "Nov", "Dec"]
             when = f"Comments due {months[int(m.group(2)) - 1]} {int(m.group(3))}, {m.group(1)}"
+    # A meeting with its own written-comment deadline (Chicago's) says that first: it comes first.
+    due = _pretty_when({"scheduled_iso": h["comment_deadline"]}) if h.get("comment_deadline") else ""
+    if due and not canceled:
+        when = f"Comments due {due}; hearing {when}"
     title = f"{state} · {what}{who} — {when}{status}{on}"
 
     lines = []

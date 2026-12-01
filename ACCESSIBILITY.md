@@ -8,6 +8,7 @@ We aim to meet [WCAG 2.2](https://www.w3.org/TR/WCAG22/) Level AA. That is a tar
 
 ## What the site does today
 
+- **Keyboard:** the first stop on every page is a "Skip to content" link past the header and its menus.
 - **Every place without the map:** each state, city and board can be picked from a labelled list as well as from the map. Each map state is also a button you can reach with the keyboard.
 - **Plain pages for every place:** each one has its own page (for example [Illinois](https://govbot-public-hearings.vercel.app/places/illinois.html)) with its steps and upcoming hearings as plain text, readable without JavaScript.
 - **Your calendar or spreadsheet:** hearings come as calendar files and spreadsheets, so you can use them in tools you already know.
@@ -26,7 +27,6 @@ We aim to meet [WCAG 2.2](https://www.w3.org/TR/WCAG22/) Level AA. That is a tar
 
 ## Known limitations
 
-- **There is no "Skip to content" link yet.** The page header is shared with Govbot's site, and the link is being added there.
 - **The map is visual.** Use the "Pick from the list" menu or a place's own page instead.
 - **Government documents aren't ours.** Agendas, notices and comment forms belong to each legislature, council or agency, and many are scanned PDFs that a screen reader can't read. Where we can, the hearing's subject and bills are written on our page with a link to the source.
 
