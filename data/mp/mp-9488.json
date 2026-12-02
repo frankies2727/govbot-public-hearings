@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Standing Committee on Executive Appointments & Government Investigations Public Hearing [CNMI Scholarhship Board of Directors]",
+  "details_url": "https://www.cnmileg.net/resources/files/24th%20Senate/EAGI%20OGA%20FOR%20DIANA%20B.%20HOCOG%20-%20FRIDAY%20-%20DEC.04.2026.pdf",
+  "first_seen": "2026-12-02T04:39:15Z",
+  "id": "mp-9488",
+  "jurisdiction": "mp",
+  "location": "Senate Chamber at the Vice Speaker Jesus P. Mafnas Memorial Building, Capitol Hill, Saipan",
+  "scheduled_display": "2026-12-04T13:00:00",
+  "scheduled_iso": "2026-12-04T13:00:00",
+  "source": "cnmileg.net",
+  "status": "scheduled",
+  "timezone": "Pacific/Saipan",
+  "title": "Public hearing",
+  "witness_slip_url": null
+}

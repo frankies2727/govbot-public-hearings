@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Budget Committee",
+  "details_url": "https://leg.colorado.gov/agenda/committee/2026112711452619",
+  "first_seen": "2026-12-02T04:39:15Z",
+  "id": "co-os-cf1fd65dc5d3",
+  "jurisdiction": "co",
+  "location": "JBC, 200 E Colfax Ave, Denver, CO 80203",
+  "scheduled_display": "2026-12-16T09:00:00",
+  "scheduled_iso": "2026-12-16T09:00:00",
+  "source": "leg.colorado.gov",
+  "status": "scheduled",
+  "timezone": "America/Denver",
+  "title": "On the agenda: Hearing for the Department of Revenue; Hearing for the Judicial Department Independent Agencies (Office of State Public Defender/ Office of…; Hearing for the Department of Labor & Employment; Hearing for the Department of Public Safety (Executive Director’s Office/ Colorado State Patrol/ Division of…",
+  "witness_slip_url": null
+}

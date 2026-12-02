@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Legislative Meeting",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3494",
+  "first_seen": "2026-12-02T04:39:15Z",
+  "id": "dc-3494",
+  "jurisdiction": "dc",
+  "location": "Room 500 (Track A), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2027-01-04T12:00:00",
+  "scheduled_iso": "2027-01-04T12:00:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Organizational Meeting",
+  "witness_slip_url": null
+}

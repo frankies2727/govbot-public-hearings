@@ -7,60 +7,6 @@ X-WR-CALNAME:Colorado hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:co-os-45557e7ce4fd@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261130T160000Z
-SUMMARY:Joint Budget Committee
-DESCRIPTION:On the agenda: Briefing for the Department of Natural Resources
- \; Briefings for Treasury & Personnel [Compensation Common Policies (PERA 
- Only)]\; Hearing for the Department of State\; Hearing for the Department 
- of Regulatory Agencies\nhttps://leg.colorado.gov/agenda/committee/20261015
- 15311412
-LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026101515311412
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-495a6c23957a@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261201T150000Z
-SUMMARY:New Legislator Orientation
-DESCRIPTION:https://leg.colorado.gov/agenda/committee/202681013190122
-LOCATION:Off-site\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/202681013190122
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-2bbffab5e29e@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261201T160000Z
-SUMMARY:Joint Budget Committee
-DESCRIPTION:On the agenda: Hearing for the Department of Agriculture\; Brie
- fing for the Department of Public Health and Environment (Administration a
- nd Support/ Air Pollution and…\; Hearing for the Department of Local Aff
- airs\nhttps://leg.colorado.gov/agenda/committee/2026101515313108
-LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026101515313108
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-83b06fc8e0bb@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261201T160000Z
-SUMMARY:Executive Committee of the Legislative Council
-DESCRIPTION:On the agenda: Overview of the Legislative Department Budget\nh
- ttps://leg.colorado.gov/agenda/committee/2026112314025510
-LOCATION:SCR 357\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026112314025510
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-8c507777a9a1@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261201T210000Z
-SUMMARY:Black Coloradan Racial Equity Study Commission
-DESCRIPTION:On the agenda: History Colorado Research Update\; Discussion of
-  RFQ Responses\nhttps://leg.colorado.gov/agenda/committee/202651814444318
-LOCATION:Old Supreme Court\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/202651814444318
-END:VEVENT
-BEGIN:VEVENT
 UID:co-os-86ac790d4656@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261202T150000Z
@@ -205,6 +151,29 @@ LOCATION:HCR 0112\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/2026102909570519
 END:VEVENT
 BEGIN:VEVENT
+UID:co-os-947ed30ff927@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261214T160000Z
+SUMMARY:Joint Budget Committee
+DESCRIPTION:On the agenda: Briefing for the Judicial Department (Supreme Co
+ urt and Court of Appeals/ State Courts Administration/ Trial…\; Briefing
+  for the Department of Higher Education\nhttps://leg.colorado.gov/agenda/c
+ ommittee/2026112711445920
+LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026112711445920
+END:VEVENT
+BEGIN:VEVENT
+UID:co-os-a43f1e8394ec@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261215T160000Z
+SUMMARY:Joint Budget Committee
+DESCRIPTION:On the agenda: Hearing for the Department of Human Services\; C
+ ontinued - Hearing for the Department of Human Services\nhttps://leg.color
+ ado.gov/agenda/committee/2026112711451213
+LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026112711451213
+END:VEVENT
+BEGIN:VEVENT
 UID:co-os-c80cd9c31352@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261215T160000Z
@@ -245,6 +214,20 @@ LOCATION:SCR 357\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/202661514271911
 END:VEVENT
 BEGIN:VEVENT
+UID:co-os-cf1fd65dc5d3@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261216T160000Z
+SUMMARY:Joint Budget Committee
+DESCRIPTION:On the agenda: Hearing for the Department of Revenue\; Hearing 
+ for the Judicial Department Independent Agencies (Office of State Public D
+ efender/ Office of…\; Hearing for the Department of Labor & Employment\;
+  Hearing for the Department of Public Safety (Executive Director’s Offic
+ e/ Colorado State Patrol/ Division of…\nhttps://leg.colorado.gov/agenda/
+ committee/2026112711452619
+LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026112711452619
+END:VEVENT
+BEGIN:VEVENT
 UID:co-os-3e8668037aa6@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261217T160000Z
@@ -253,5 +236,18 @@ DESCRIPTION:On the agenda: Day 3 of FY 27-28 Capital Request Hearings\nhttp
  s://leg.colorado.gov/agenda/committee/202661514273018
 LOCATION:SCR 357\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/202661514273018
+END:VEVENT
+BEGIN:VEVENT
+UID:co-os-c4e3bc7da6d7@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261217T160000Z
+SUMMARY:Joint Budget Committee
+DESCRIPTION:On the agenda: Hearing for Treasury\; Hearing for the Departmen
+ t of Personnel\; Briefing for the Department of Public Safety (Division of
+  Criminal Justice)\; Briefings for the Office of the Governor (Office of I
+ nformation Technology)\, and Capital Construction…\nhttps://leg.colorado
+ .gov/agenda/committee/2026112711453822
+LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026112711453822
 END:VEVENT
 END:VCALENDAR

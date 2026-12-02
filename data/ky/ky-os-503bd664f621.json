@@ -1,24 +1,9 @@
 {
-  "bills": [
-    {
-      "id": "SB74",
-      "slips": null,
-      "url": "https://apps.legislature.ky.gov/record/26RS/sb74.html"
-    },
-    {
-      "id": "SCR110",
-      "slips": null,
-      "url": "https://apps.legislature.ky.gov/record/26RS/scr110.html"
-    },
-    {
-      "id": "HB583",
-      "slips": null,
-      "url": "https://apps.legislature.ky.gov/record/26RS/hb583.html"
-    }
-  ],
+  "bills": [],
   "calendar_url": "https://apps.legislature.ky.gov/legislativecalendar",
   "chamber": "other",
   "committee": "Medicaid Oversight and Advisory Board",
+  "details_url": null,
   "first_seen": "2026-11-28T05:50:20Z",
   "id": "ky-os-503bd664f621",
   "jurisdiction": "ky",

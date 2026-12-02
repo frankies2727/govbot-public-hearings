@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://www.senate.gov/committees/hearings_meetings.htm",
   "chamber": "senate",
   "committee": "Senate Foreign Relations",
+  "details_url": "https://www.senate.gov/isvp/?comm=foreign&filename=foreign120126",
   "first_seen": "2026-11-28T05:50:20Z",
   "id": "usa-senate-338904",
   "jurisdiction": "usa",
@@ -12,6 +12,6 @@
   "source": "senate.gov",
   "status": "scheduled",
   "timezone": "America/New_York",
-  "title": "Open Business Meeting: Business meeting to consider pending nominations.",
+  "title": "Open Business Meeting: Business meeting to consider the nominations of Sarah B. Rogers, of New York, to be Chief Executive Officer of the United States Agency for Global Media, Scott Bessent, of South Carolina, to be United States Governor of the European Bank for Reconstruction and Development; United States Governor of the Inter-American Development Bank for a term of five years; United States Governor of the International Bank for Reconstruction and Development for a term of five years; and United States Governor of the International Monetary Fund for a term of five years, and Elliott Hulse, of California, to be Chief Executive Officer, Millennium Challenge Corporation, and Jane Lynch, of North Carolina, to be Ambassador at Large for International Religious Freedom, Asa Pitt, of the District of Columbia, to be United States Representative to the Organization for the Prohibition of Chemical Weapons, with rank of Ambassador, Austin Holmes, of Florida, to be Ambassador to the Republic of Haiti, and Devin Kennington, of California, to be Ambassador to the Federal Republic of Somalia, all of the Department of State, and a promotion list in the Foreign Service.",
   "witness_slip_url": null
 }

@@ -7,19 +7,6 @@ X-WR-CALNAME:Arizona hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:az-os-af74ad76aa63@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261201T170000Z
-SUMMARY:Legislative Study Committee on Secure State Mental Health Facilitie
- s (2R)
-DESCRIPTION:On the agenda: Review and Adoption of Committee Recommendations
- \nhttps://www.azleg.gov/iagenda/House/12012026legislativestudycommitteesec
- urestatementalhealthfacilities.1.2r.pdf
-LOCATION:1700 W. Washington St.\, Phoenix\, Arizona\, 85007
-URL:https://www.azleg.gov/iagenda/House/12012026legislativestudycommitteese
- curestatementalhealthfacilities.1.2r.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:az-os-f6591bcc74ae@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261202T120000Z
@@ -450,5 +437,13 @@ DTSTART:20270128T170000Z
 SUMMARY:Food Banking in Action: Learn More
 DESCRIPTION:
 LOCATION:Historic Senate Chamber
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-257d3f11b4b5@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20270130T180000Z
+SUMMARY:Arizona March for Life
+DESCRIPTION:
+LOCATION:Wesley Bolin Plaza\, House & Senate lawn
 END:VEVENT
 END:VCALENDAR

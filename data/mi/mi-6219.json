@@ -1,0 +1,60 @@
+{
+  "bills": [
+    {
+      "id": "HB6311",
+      "slips": null,
+      "title": "Employment security: administration; notice requirements for determination of benefits; modify",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6311"
+    },
+    {
+      "id": "HB6312",
+      "slips": null,
+      "title": "Employment security: administration; digital retention of certain documents; require",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6312"
+    },
+    {
+      "id": "HB6313",
+      "slips": null,
+      "title": "Employment security: administration; unemployment insurance agency reporting requirements on shared-work plans; modify to include benefit error rate",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6313"
+    },
+    {
+      "id": "HB6314",
+      "slips": null,
+      "title": "Employment security: other; conspiracy and fraud provisions; modify",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6314"
+    },
+    {
+      "id": "HB6315",
+      "slips": null,
+      "title": "Employment security: administration; employing unit's books, records, and papers; prohibit the unemployment agency from requiring that they be in a different form",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6315"
+    },
+    {
+      "id": "HB6316",
+      "slips": null,
+      "title": "Employment security: administration; unemployment insurance agency procedures to electronically access certain departments' databases; require",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6316"
+    },
+    {
+      "id": "HB6420",
+      "slips": null,
+      "title": "Employment security: claimants; weather conditions as a reason to extend a waiver of certain job search requirements; include",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6420"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Economic Competitiveness",
+  "details_url": "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6219",
+  "first_seen": "2026-12-02T04:39:15Z",
+  "id": "mi-6219",
+  "jurisdiction": "mi",
+  "location": "Room 521, House Office Building",
+  "scheduled_display": "2026-12-03T10:30:00",
+  "scheduled_iso": "2026-12-03T10:30:00",
+  "source": "legislature.mi.gov",
+  "status": "scheduled",
+  "timezone": "America/Detroit",
+  "title": "",
+  "witness_slip_url": null
+}

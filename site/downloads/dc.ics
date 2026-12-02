@@ -7,38 +7,6 @@ X-WR-CALNAME:District of Columbia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:dc-3481@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261201T140000Z
-SUMMARY:Legislative Meeting
-DESCRIPTION:https://lims.dccouncil.gov/Hearings/hearings/3481
-LOCATION:1350 Pennsylvania Ave NW\, Washington DC 20004
-URL:https://lims.dccouncil.gov/Hearings/hearings/3481
-END:VEVENT
-BEGIN:VEVENT
-UID:dc-3491@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261201T160000Z
-SUMMARY:Committee of the Whole
-DESCRIPTION:Bills: B260259\, B260324\, B260325\, B260403\, B260484\, B26049
- 5\, B260771\, B260814\, B260820\, B260332\, B260844\nhttps://lims.dccounci
- l.gov/Hearings/hearings/3491
-LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
- 4
-URL:https://lims.dccouncil.gov/Hearings/hearings/3491
-END:VEVENT
-BEGIN:VEVENT
-UID:dc-2047@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261201T170000Z
-SUMMARY:Legislative Meeting
-DESCRIPTION:Forty-First Legislative Meeting\nhttps://lims.dccouncil.gov/Hea
- rings/hearings/2047
-LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
- 4
-URL:https://lims.dccouncil.gov/Hearings/hearings/2047
-END:VEVENT
-BEGIN:VEVENT
 UID:dc-3490@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261202T190000Z
@@ -170,5 +138,37 @@ DESCRIPTION:https://lims.dccouncil.gov/Hearings/hearings/2048
 LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
  4
 URL:https://lims.dccouncil.gov/Hearings/hearings/2048
+END:VEVENT
+BEGIN:VEVENT
+UID:dc-3494@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20270104T170000Z
+SUMMARY:Legislative Meeting
+DESCRIPTION:Organizational Meeting\nhttps://lims.dccouncil.gov/Hearings/hea
+ rings/3494
+LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
+ 4
+URL:https://lims.dccouncil.gov/Hearings/hearings/3494
+END:VEVENT
+BEGIN:VEVENT
+UID:dc-3495@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20270105T170000Z
+SUMMARY:Legislative Meeting
+DESCRIPTION:https://lims.dccouncil.gov/Hearings/hearings/3495
+LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
+ 4
+URL:https://lims.dccouncil.gov/Hearings/hearings/3495
+END:VEVENT
+BEGIN:VEVENT
+UID:dc-3496@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20270119T160000Z
+SUMMARY:Legislative Meeting
+DESCRIPTION:Committee of the Whole\nhttps://lims.dccouncil.gov/Hearings/hea
+ rings/3496
+LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
+ 4
+URL:https://lims.dccouncil.gov/Hearings/hearings/3496
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Budget Committee",
+  "details_url": "https://leg.colorado.gov/agenda/committee/2026112711453822",
+  "first_seen": "2026-12-02T04:39:15Z",
+  "id": "co-os-c4e3bc7da6d7",
+  "jurisdiction": "co",
+  "location": "JBC, 200 E Colfax Ave, Denver, CO 80203",
+  "scheduled_display": "2026-12-17T09:00:00",
+  "scheduled_iso": "2026-12-17T09:00:00",
+  "source": "leg.colorado.gov",
+  "status": "scheduled",
+  "timezone": "America/Denver",
+  "title": "On the agenda: Hearing for Treasury; Hearing for the Department of Personnel; Briefing for the Department of Public Safety (Division of Criminal Justice); Briefings for the Office of the Governor (Office of Information Technology), and Capital Construction…",
+  "witness_slip_url": null
+}

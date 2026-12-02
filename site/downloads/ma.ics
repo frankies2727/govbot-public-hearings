@@ -7,47 +7,6 @@ X-WR-CALNAME:Massachusetts hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ma-joint-5821@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261130T140000Z
-SUMMARY:Joint Committee on Municipalities and Regional Government
-DESCRIPTION:Town of Pepperell home rule petition\nBills: H4963\, S3301\nhtt
- ps://malegislature.gov/Events/Hearings/Detail/5821
-LOCATION:Written Testimony Only · 24 Beacon Street · Boston\, MA
-URL:https://malegislature.gov/Events/Hearings/Detail/5821
-END:VEVENT
-BEGIN:VEVENT
-UID:ma-other-5825@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261130T180000Z
-SUMMARY:Committee
-DESCRIPTION:Meeting of the Special Commission on Correctional Consolidation
-  and Collaboration\nhttps://malegislature.gov/Events/Hearings/Detail/5825
-LOCATION:Virtual Hearing · 24 Beacon Street · Boston\, MA
-URL:https://malegislature.gov/Events/Hearings/Detail/5825
-END:VEVENT
-BEGIN:VEVENT
-UID:ma-other-5822@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261130T210000Z
-SUMMARY:Committee
-DESCRIPTION:SPECIAL COMMISSION ON CABO VERDEAN CULTURAL CENTER\nhttps://mal
- egislature.gov/Events/Hearings/Detail/5822
-LOCATION:Virtual Hearing · 24 Beacon Street · Boston\, MA
-URL:https://malegislature.gov/Events/Hearings/Detail/5822
-END:VEVENT
-BEGIN:VEVENT
-UID:ma-joint-5804@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261201T180000Z
-SUMMARY:Joint Committee on Racial Equity\, Civil Rights\, and Inclusion
-DESCRIPTION:Informational Briefing: The Racial Wealth Gap in Massachusetts\
- nhttps://malegislature.gov/Events/Hearings/Detail/5804
-LOCATION:Room 428 · 24 Beacon Street · Boston\, MA
-URL:https://malegislature.gov/Events/Hearings/Detail/5804
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
 UID:ma-joint-5820@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261202T150000Z
@@ -86,6 +45,16 @@ DESCRIPTION:Late File Legislation\nBills: H5668\nhttps://malegislature.gov/
  Events/Hearings/Detail/5818
 LOCATION:Written Testimony Only · 24 Beacon Street · Boston\, MA
 URL:https://malegislature.gov/Events/Hearings/Detail/5818
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-other-5827@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261209T160000Z
+SUMMARY:Committee
+DESCRIPTION:Massachusetts Commission on LGBTQ Aging - Quarterly Meeting\nht
+ tps://malegislature.gov/Events/Hearings/Detail/5827
+LOCATION:Room 428 · 24 Beacon Street · Boston\, MA
+URL:https://malegislature.gov/Events/Hearings/Detail/5827
 END:VEVENT
 BEGIN:VEVENT
 UID:ma-joint-5826@govbot-public-hearings

@@ -7,6 +7,18 @@ X-WR-CALNAME:Cook County Board hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:cook-lg-9638@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261202T153000Z
+SUMMARY:Cook County Land Bank Authority Finance Committee
+DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9638&
+ GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+LOCATION:69 West Washington Street\, 22nd Floor\, Chicago\, IL 60602 Confer
+ ence Room B&C
+URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9638&GID=301&
+ G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+END:VEVENT
+BEGIN:VEVENT
 UID:cook-lg-9593@govbot-public-hearings
 DTSTAMP:20261129T181048Z
 DTSTART:20261202T170000Z
@@ -27,6 +39,18 @@ DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9596&
  GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
 LOCATION:69 W. WASHINGTON\, Conference Rm. B\, 22nd fl
 URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9596&GID=301&
+ G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+END:VEVENT
+BEGIN:VEVENT
+UID:cook-lg-9632@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261203T160000Z
+SUMMARY:Cook County Land Bank Authority Board of Directors
+DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9632&
+ GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+LOCATION:69 West Washington\, Chicago\, IL 60602 Floor 22\, Conference Room
+  B & C
+URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9632&GID=301&
  G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
 END:VEVENT
 END:VCALENDAR

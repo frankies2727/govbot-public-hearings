@@ -7,68 +7,13 @@ X-WR-CALNAME:South Carolina hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:sc-os-2c32aa388dc6@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261130T153000Z
-SUMMARY:SC Education Oversight EIA and Improvement Mechanisms Subcommittee
-DESCRIPTION:On the agenda: Information: EIA Reports & 2027-28 Budget Reques
- ts (Additional Information)\; EOC Staff Recommendations\; EIA Consideratio
- ns & Recommendations\nhttps://www.scstatehouse.gov/agendas/126j16690.pdf
-LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 433
-URL:https://www.scstatehouse.gov/agendas/126j16690.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:sc-os-d6dff62cc22b@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261201T140000Z
-SUMMARY:Special Committee on Growth Transportation Infrastructure Subcommit
- tee
-DESCRIPTION:https://www.scstatehouse.gov/agendas/126s16687.pdf
-LOCATION:Gressette Building\, 1101 Pendleton St\, Columbia\, SC 29201 Room 
- 308
-URL:https://www.scstatehouse.gov/agendas/126s16687.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:sc-os-6dc0a993fbbe@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261201T160000Z
-SUMMARY:Special Committee on Growth Environmental and Agricultural Protecti
- on Subcommittee
-DESCRIPTION:https://www.scstatehouse.gov/agendas/126s16688.pdf
-LOCATION:Virtual Meeting
-URL:https://www.scstatehouse.gov/agendas/126s16688.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:sc-os-e4bf9965eeeb@govbot-public-hearings
-DTSTAMP:20261130T202548Z
-DTSTART:20261201T160000Z
-SUMMARY:JBRC Fiscal Oversight Subcommittee
-DESCRIPTION:On the agenda: Report of the South Carolina State Ports Authori
- ty *Agenda date and time subject to change Live streaming of…\nhttps://w
- ww.scstatehouse.gov/agendas/126j16691.pdf
-LOCATION:Gressette Building\, 1101 Pendleton St\, Columbia\, SC 29201 Room 
- 105
-URL:https://www.scstatehouse.gov/agendas/126j16691.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:sc-os-98db29a0f233@govbot-public-hearings
-DTSTAMP:20261130T202548Z
-DTSTART:20261201T180000Z
-SUMMARY:Joint Bond Review Committee
-DESCRIPTION:Bills: H270\, H27\, H170\, H24\, H150\, H590\, H1\, H163\, H470
- \, H240\, H3\, H4001\, H4300\, H3504\, H4101\, H5151\, S20\, S2\, H4951\, 
- H4026\nhttps://www.scstatehouse.gov/agendas/126j16692.pdf
-LOCATION:Gressette Building\, 1101 Pendleton St\, Columbia\, SC 29201 Room 
- 105
-URL:https://www.scstatehouse.gov/agendas/126j16692.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:sc-os-1870ee72dd21@govbot-public-hearings
-DTSTAMP:20261130T202548Z
-DTSTART:20261201T203000Z
-SUMMARY:York County Legislative Delegation
-DESCRIPTION:
-LOCATION:110 Carmel Road\, Rock Hill\, SC 29730
+UID:sc-os-d3d10b925767@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART;VALUE=DATE:20261208
+SUMMARY:House Legislative Ethics Committee
+DESCRIPTION:https://www.scstatehouse.gov/agendas/126h16698.pdf
+LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 516
+URL:https://www.scstatehouse.gov/agendas/126h16698.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-os-02b11168f595@govbot-public-hearings
@@ -92,6 +37,34 @@ DESCRIPTION:On the agenda: Nominations for Chairman Election of Chairman\;
  endas/126h16683.pdf
 LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 110
 URL:https://www.scstatehouse.gov/agendas/126h16683.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-os-16040e5b5f93@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Agriculture\, Natural Resources and Environmental Affairs Committee
+DESCRIPTION:https://www.scstatehouse.gov/agendas/126h16695.pdf
+LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 409
+URL:https://www.scstatehouse.gov/agendas/126h16695.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-os-2af2d4cef084@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Judiciary Full Committee
+DESCRIPTION:On the agenda: Election of Officers\; Adoption of Committee Rul
+ es\nhttps://www.scstatehouse.gov/agendas/126h16694.pdf
+LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 516
+URL:https://www.scstatehouse.gov/agendas/126h16694.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-os-33ce89e3e5c0@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:E.P.W. Full Committee
+DESCRIPTION:https://www.scstatehouse.gov/agendas/126h16696.pdf
+LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 433
+URL:https://www.scstatehouse.gov/agendas/126h16696.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-os-45af0a4ded1f@govbot-public-hearings
@@ -120,5 +93,18 @@ DESCRIPTION:On the agenda: Election of Officers\; Adoption of Committee Rul
  es\nhttps://www.scstatehouse.gov/agendas/126h16689.pdf
 LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 403
 URL:https://www.scstatehouse.gov/agendas/126h16689.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-os-7e682c7df07a@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261214T180000Z
+SUMMARY:SC Education Oversight Full Committee
+DESCRIPTION:On the agenda: Special Presentation: Presentation from the 2026
+  Middle School Data Trailblazer Award Winners\, Rebecca…\; Academic Stan
+ dards & Assessments Subcommittee\; EIA & Improvement Mechanisms Subcommitt
+ ee\; Executive Director’s Update\nhttps://www.scstatehouse.gov/agendas/1
+ 26j16697.pdf
+LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 433
+URL:https://www.scstatehouse.gov/agendas/126j16697.pdf
 END:VEVENT
 END:VCALENDAR

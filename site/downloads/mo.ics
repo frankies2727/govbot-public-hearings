@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Govbot//Public Hearings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Missouri hearings · Govbot
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mo-os-4ca4f37b49af@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261209T170000Z
+SUMMARY:Joint Committee on Public Employee Retirement
+DESCRIPTION:https://house.mo.gov/HearingsTimeOrder.aspx
+LOCATION:Joint Hearing Room (117)
+URL:https://house.mo.gov/HearingsTimeOrder.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:mo-os-78a00f3be10b@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261209T170000Z
+SUMMARY:Joint Committee on Public Employee Retirement
+DESCRIPTION:
+LOCATION:Joint Committee Room - 117\, 201 W Capitol Ave\, Jefferson City\, 
+ MO 65101
+END:VEVENT
+END:VCALENDAR

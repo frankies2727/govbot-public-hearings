@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "house",
+  "committee": "House Committee on Science, Space, and Technology · Subcommittee on Research and Technology",
+  "details_url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119623",
+  "first_seen": "2026-12-02T04:39:15Z",
+  "id": "usa-house-119623",
+  "jurisdiction": "usa",
+  "location": "2318 · Rayburn House Office Building · Washington, DC",
+  "scheduled_display": "2026-12-01T14:00:00",
+  "scheduled_iso": "2026-12-01T14:00:00",
+  "source": "docs.house.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery",
+  "witness_slip_url": null
+}

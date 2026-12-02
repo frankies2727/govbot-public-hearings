@@ -11,9 +11,12 @@ UID:ga-os-57bcf90e308f@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261217T150000Z
 SUMMARY:Joint Senate and House Appropriations Committee Meeting
-DESCRIPTION:
+DESCRIPTION:https://www.legis.ga.gov/api/document/agendas/senate/JtAppropsA
+ genda12.17.26.pdf
 LOCATION:State Capitol\, 3402 LOB\, 206 Washington St SW\, Atlanta\, GA 303
  34
+URL:https://www.legis.ga.gov/api/document/agendas/senate/JtAppropsAgenda12.
+ 17.26.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ga-os-b8b42443e98e@govbot-public-hearings

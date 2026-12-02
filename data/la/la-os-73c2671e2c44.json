@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "America 250 Louisiana State Commission",
+  "details_url": "https://www.legis.la.gov/legis/Agenda.aspx?m=6255",
+  "first_seen": "2026-12-02T04:39:15Z",
+  "id": "la-os-73c2671e2c44",
+  "jurisdiction": "la",
+  "location": "Capitol Annex Building",
+  "scheduled_display": "2026-12-02T13:00:00",
+  "scheduled_iso": "2026-12-02T13:00:00",
+  "source": "www.legis.la.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "Meeting on December 2, 2026 of the America 250 Louisiana State Commission",
+  "witness_slip_url": null
+}

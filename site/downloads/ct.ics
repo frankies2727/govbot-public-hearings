@@ -7,27 +7,6 @@ X-WR-CALNAME:Connecticut hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ct-cal-83332@govbot-public-hearings
-DTSTAMP:20261128T235735Z
-DTSTART:20261201T000000Z
-SUMMARY:Veterinary Telemedicine Working Group Meeting
-DESCRIPTION:On the agenda: Subject Matter Expert Guest Speaker(S) Presentat
- ions\; Question and Answer with Guest Speakers\; DATA and Research Collect
- ed\; Outstanding Questions and NEXT Steps\nhttps://www.cga.ct.gov/2026/PHd
- ata/oa/pdf/2026oa-01130-R001900PH-oa.pdf
-LOCATION:Zoom and YouTube Live
-URL:https://www.cga.ct.gov/2026/PHdata/oa/pdf/2026oa-01130-R001900PH-oa.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ct-cal-83331@govbot-public-hearings
-DTSTAMP:20261128T235735Z
-DTSTART:20261201T160000Z
-SUMMARY:Interest on Real Estate Broker's Trust Account (IOREBTA) Housing Ad
- visory Committee Meeting
-DESCRIPTION:
-LOCATION:Zoom and YouTube Live
-END:VEVENT
-BEGIN:VEVENT
 UID:ct-cal-83299@govbot-public-hearings
 DTSTAMP:20261128T235735Z
 DTSTART:20261203T150000Z
@@ -69,6 +48,15 @@ LOCATION:Room 2B · Legislative Office Building\, Hartford · Zoom and YouT
  ube Live
 END:VEVENT
 BEGIN:VEVENT
+UID:ct-cal-83341@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261209T190000Z
+SUMMARY:Juvenile Justice Policy Oversight Committee
+DESCRIPTION:
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
+END:VEVENT
+BEGIN:VEVENT
 UID:ct-cal-83283@govbot-public-hearings
 DTSTAMP:20261128T235735Z
 DTSTART:20261214T180000Z
@@ -85,6 +73,34 @@ DTSTART:20261215T160000Z
 SUMMARY:Regulation Review Committee Meeting
 DESCRIPTION:
 LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-cal-83339@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261216T190000Z
+SUMMARY:Transforming Children's Behavioral Health Policy and Planning Commi
+ ttee
+DESCRIPTION:
+LOCATION:Room 2D · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-cal-83342@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261217T140000Z
+SUMMARY:CT Council for Advancing Nuclear Energy Development
+DESCRIPTION:
+LOCATION:Room 1D · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-cal-83343@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261230T140000Z
+SUMMARY:CT Council for Advancing Nuclear Energy Development
+DESCRIPTION:
+LOCATION:Room 2B · Legislative Office Building\, Hartford · Zoom and YouT
  ube Live
 END:VEVENT
 BEGIN:VEVENT

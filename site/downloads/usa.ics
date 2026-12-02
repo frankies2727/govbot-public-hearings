@@ -7,181 +7,6 @@ X-WR-CALNAME:U.S. Congress hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:usa-house-118863@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261130T210000Z
-SUMMARY:House Committee on Rules
-DESCRIPTION:Bills: HR2347\, HR11142\, HR3495\, HR5267\nhttps://docs.house.g
- ov/Committee/Calendar/ByEvent.aspx?EventID=118863
-LOCATION:H-313 · U.S. Capitol · Washington\, DC
-URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118863
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338904@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261201T140000Z
-SUMMARY:Senate Foreign Relations
-DESCRIPTION:Open Business Meeting: Business meeting to consider pending nom
- inations.
-LOCATION:S-116 · U.S. Capitol complex\, Washington\, DC
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-house-119601@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261201T150000Z
-SUMMARY:House Committee on the Judiciary · Subcommittee on Courts\, Intell
- ectual Property\, Artificial Intelligence\, and the Internet
-DESCRIPTION:“A Climate of Bias: How Environmental Activists Influence the
-  Judiciary”\nhttps://docs.house.gov/Committee/Calendar/ByEvent.aspx?Even
- tID=119601
-LOCATION:2141 · Rayburn House Office Building · Washington\, DC
-URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119601
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-house-119615@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261201T150000Z
-SUMMARY:House Committee on Financial Services
-DESCRIPTION:Oversight of Prudential Regulators\nhttps://docs.house.gov/Comm
- ittee/Calendar/ByEvent.aspx?EventID=119615
-LOCATION:2128 · Rayburn House Office Building · Washington\, DC
-URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119615
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338860@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261201T150000Z
-SUMMARY:Senate Commerce\, Science\, and Transportation
-DESCRIPTION:Open Hearing: Hearings to examine the nominations of Peter A. F
- eldman\, of the District of Columbia\, to be a Commissioner of the Consume
- r Product Safety Commission\, Christopher Mufarrige\, of Texas\, to be a F
- ederal Trade Commissioner\, and Loren Smith\, Jr.\, of Virginia\, to be an
-  Assistant Secretary of Transportation.\nhttps://www.senate.gov/isvp/?comm
- =commerce&filename=commerce112426
-LOCATION:SR-253 · U.S. Capitol complex\, Washington\, DC
-URL:https://www.senate.gov/isvp/?comm=commerce&filename=commerce112426
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338905@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261201T151500Z
-SUMMARY:Senate Judiciary
-DESCRIPTION:Open Business Meeting: Business meeting on the bills below and 
- Gregory Todd Butler\, of Mississippi\, to be United States Circuit Judge f
- or the Fifth Circuit\, Samuel D. Adkisson\, to be United States District J
- udge for the Eastern District of Tennessee\, Zachary Paul West\, to be Uni
- ted States District Judge for the Eastern District of Oklahoma\, Philip Ax
- t\, to be United States District Judge for the District of North Dakota\, 
- Bradford J. Kelley\, to be United States District Judge for the Eastern Di
- strict of Louisiana\, Trevor Scott Pemberton\, to be United States Distric
- t Judge for the Northern District of Oklahoma\, Scott Krueger\, to be Unit
- ed States Marshal for the Northern District of Indiana\, and Arthur Kleins
- chmidt\, of Virginia\, to be an Assistant Attorney General\, Department of
-  Justice\nBills: S5289
-LOCATION:SH-216 · U.S. Capitol complex\, Washington\, DC
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338902@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261201T153000Z
-SUMMARY:Senate Homeland Security and Governmental Affairs
-DESCRIPTION:Open Business Meeting: Business meeting on the bills below and 
- the nominations of Eric Matthew Ueland\, of Virginia\, to be Comptroller G
- eneral of the United States\, Michael Chamberlain\, of Virginia\, to be Di
- rector of the Office of Government Ethics\, Robert Steffens\, of Texas\, t
- o be a Governor of the United States Postal Service\, Jeffrey Zisk\, of Te
- xas\, to be a Commissioner of the Postal Regulatory Commission\, Mark Prie
- be\, of Virginia\, to be Inspector General\, Department of Education\, Den
- nis Kirk\, of Virginia\, to be Inspector General\, Department of the Inter
- ior\, Maria D' Avanzo\, of New York\, to be Inspector General\, General Se
- rvices Administration\, Robert Steinau\, of Maryland\, to be Inspector Gen
- eral\, National Aeronautics and Space Administration\, and Eric Sebastian 
- Glover\, Fernando Campoamor-Sanchez\, Roman Marian Chaban\, and Bernard Mi
- chael Desrosiers\, each to be an Associate Judge of the Superior Court of 
- the District of Columbia\nBills: S5239\nhttps://www.senate.gov/isvp/?comm=
- govtaff&filename=govtaff120126
-LOCATION:SD-342 · U.S. Capitol complex\, Washington\, DC
-URL:https://www.senate.gov/isvp/?comm=govtaff&filename=govtaff120126
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338909@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261201T160000Z
-SUMMARY:Senate Energy and Natural Resources
-DESCRIPTION:Open Business Meeting: Business meeting on the bills below and 
- the nominations of Dennis Kirk\, of Virginia\, to be Inspector General\, D
- epartment of the Interior\, and Toby Deen\, of Colorado\, to be an Assista
- nt Secretary of Energy (Hydrocarbons and Geothermal Energy)\nBills: HR1682
- \, HR2317\, HR2709\, HR900\, S462\, S791\, S1005\, S1195\, S2644\, S2968\,
-  S3409\, S3501\, S3542\, S4103\, S4200\, S4489\, S4561\, S4595\, S4767\, S
- 5608\nhttps://www.senate.gov/isvp/?comm=energy&filename=energy120126
-LOCATION:SD-366 · U.S. Capitol complex\, Washington\, DC
-URL:https://www.senate.gov/isvp/?comm=energy&filename=energy120126
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338910@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261201T163000Z
-SUMMARY:Senate Banking\, Housing\, and Urban Affairs
-DESCRIPTION:Open Business Meeting: Business meeting to consider the nominat
- ions of Mark Aesch\, of Florida\, to be Federal Transit Administrator\, Hu
- go Dante\, Jr.\, of Alabama\, to be Director\, Office of Financial Researc
- h\, and Rebekah Jurata\, of California\, to be an Assistant Secretary\, bo
- th of the Department of the Treasury\, and Kristin N. Johnson\, of Michiga
- n\, and Steven Levine\, of Maryland\, both to be a Member of the Securitie
- s and Exchange Commission.
-LOCATION:TBA · U.S. Capitol complex\, Washington\, DC
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338901@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261201T171500Z
-SUMMARY:Senate Rules and Administration
-DESCRIPTION:Open Business Meeting: Business meeting to consider the nominat
- ions of Ashley Stow\, of Texas\, and Andrew Woodson\, of Virginia\, both t
- o be a Member of the Federal Election Commission.
-LOCATION:S-216 · U.S. Capitol complex\, Washington\, DC
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-house-119617@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261201T190000Z
-SUMMARY:House Committee on Small Business · Subcommittee on Economic Growt
- h\, Tax\, and Capital Access
-DESCRIPTION:"Beyond the Content: Small Businesses in America's Creator Econ
- omy."\nhttps://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=1196
- 17
-LOCATION:2360 · Rayburn House Office Building · Washington\, DC
-URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119617
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338881@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261201T190000Z
-SUMMARY:Senate Intelligence
-DESCRIPTION:Closed Business Meeting: Closed business meeting to consider ce
- rtain intelligence matters.
-LOCATION:TBA · U.S. Capitol complex\, Washington\, DC
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338907@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261201T190000Z
-SUMMARY:Senate Foreign Relations
-DESCRIPTION:Closed Hearing: To receive a closed briefing on an update on Uk
- raine.
-LOCATION:SVC-217 · U.S. Capitol complex\, Washington\, DC
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338882@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261201T200000Z
-SUMMARY:Senate Intelligence
-DESCRIPTION:Closed Hearing: To receive a closed briefing on certain intelli
- gence matters.
-LOCATION:SH-219 · U.S. Capitol complex\, Washington\, DC
-END:VEVENT
-BEGIN:VEVENT
 UID:usa-house-119616@govbot-public-hearings
 DTSTAMP:20261128T055020Z
 DTSTART:20261202T150000Z
@@ -276,7 +101,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:usa-senate-338880@govbot-public-hearings
 DTSTAMP:20261128T055020Z
-DTSTART:20261202T203000Z
+DTSTART:20261202T210000Z
 SUMMARY:Senate Aging
 DESCRIPTION:Open Hearing: Hearings to examine caregivers and AI\, focusing 
  on opportunities\, challenges\, and threats.\nhttps://www.senate.gov/isvp/
@@ -330,5 +155,45 @@ DESCRIPTION:Open Hearing: To receive a briefing on saving lines on the fron
  tps://www.senate.gov/isvp/?comm=csce&filename=csce120326
 LOCATION:CHOB-210 · U.S. Capitol complex\, Washington\, DC
 URL:https://www.senate.gov/isvp/?comm=csce&filename=csce120326
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338913@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261208T140000Z
+SUMMARY:Senate Judiciary
+DESCRIPTION:Open Business Meeting: Business meeting to consider the nominat
+ ions of Gregory Todd Butler\, of Mississippi\, to be United States Circuit
+  Judge for the Fifth Circuit\, James Cody Hiland\, of Arkansas\, to be Uni
+ ted States Circuit Judge for the Eighth Circuit\, Samuel D. Adkisson\, to 
+ be United States District Judge for the Eastern District of Tennessee\, Ph
+ ilip Lawrence Aubart\, to be United States District Judge for the Middle D
+ istrict of North Carolina\, Philip Axt\, to be United States District Judg
+ e for the District of North Dakota\, Joseph Patrick Falvey\, to be United 
+ States District Judge for the Northern District of Indiana\, Eric James Ha
+ milton\, to be United States District Judge for the District of Nebraska\,
+  Bradford J. Kelley\, to be United States District Judge for the Eastern D
+ istrict of Louisiana\, William Grayson Lambert\, to be United States Distr
+ ict Judge for the District of South Carolina\, Brian S. Meyers\, to be Uni
+ ted States District Judge for the Eastern District of North Carolina\, and
+  James P. Sullivan\, to be United States District Judge for the Western Di
+ strict of Texas\, and Arthur Kleinschmidt\, of Virginia\, to be an Assista
+ nt Attorney General\, Department of Justice.\nhttps://www.senate.gov/isvp/
+ ?comm=judiciary&filename=judiciary120826
+LOCATION:SH-216 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary120826
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338914@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261208T150000Z
+SUMMARY:Senate Commerce\, Science\, and Transportation
+DESCRIPTION:Open Business Meeting: Business meeting to consider the nominat
+ ions of Peter A. Feldman\, of the District of Columbia\, to be a Commissio
+ ner of the Consumer Product Safety Commission\, Christopher Mufarrige\, of
+  Texas\, to be a Federal Trade Commissioner\, and Loren Smith\, Jr.\, of V
+ irginia\, to be an Assistant Secretary of Transportation.\nhttps://www.sen
+ ate.gov/isvp/?comm=commerce&filename=commerce120826
+LOCATION:SR-253 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=commerce&filename=commerce120826
 END:VEVENT
 END:VCALENDAR

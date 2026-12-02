@@ -7,28 +7,6 @@ X-WR-CALNAME:Puerto Rico hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:pr-senado-733@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261130T143000Z
-SUMMARY:Comisión de Relaciones Federales y Viabilización del Mandato del 
- Pueblo para la Solución del Estatus
-DESCRIPTION:Public hearing (Vista Pública)\nBills: RS429\nhttps://senado.p
- r.gov/calendariolegislativo?id=733
-LOCATION:Salón Leopoldo Figueroa Carreras\, El Capitolio\, San Juan
-URL:https://senado.pr.gov/calendariolegislativo?id=733
-END:VEVENT
-BEGIN:VEVENT
-UID:pr-senado-718@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261201T140000Z
-SUMMARY:Comisión de Salud
-DESCRIPTION:Public hearing (Vista Pública)\nBills: PS1525\nhttps://senado.
- pr.gov/calendariolegislativo?id=718
-LOCATION:Salón María Martínez de Pérez Almiroty\, El Capitolio\, San Ju
- an
-URL:https://senado.pr.gov/calendariolegislativo?id=718
-END:VEVENT
-BEGIN:VEVENT
 UID:pr-senado-734@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261202T130000Z

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Public Hearing",
+  "details_url": "https://chicagoparkdistrict.legistar.com/MeetingDetail.aspx?LEGID=1339&GID=377&G=BDF7FB30-9B25-45F4-805F-0F6A7DE36D14",
+  "first_seen": "2026-12-02T04:39:15Z",
+  "id": "cpd-lg-1339",
+  "jurisdiction": "cpd",
+  "location": "Chicago Park District Administration Building 4830 South Western Avenue, Chicago, IL 60609",
+  "scheduled_display": "2026-12-09T08:50:00",
+  "scheduled_iso": "2026-12-09T08:50:00",
+  "source": "chicagoparkdistrict.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "PUBLIC HEARING",
+  "witness_slip_url": null
+}

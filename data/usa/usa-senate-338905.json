@@ -7,9 +7,9 @@
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5289"
     }
   ],
-  "calendar_url": "https://www.senate.gov/committees/hearings_meetings.htm",
   "chamber": "senate",
   "committee": "Senate Judiciary",
+  "details_url": "https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary120126",
   "first_seen": "2026-11-28T05:50:20Z",
   "id": "usa-senate-338905",
   "jurisdiction": "usa",
@@ -19,6 +19,6 @@
   "source": "senate.gov",
   "status": "scheduled",
   "timezone": "America/New_York",
-  "title": "Open Business Meeting: Business meeting on the bills below and Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, Samuel D. Adkisson, to be United States District Judge for the Eastern District of Tennessee, Zachary Paul West, to be United States District Judge for the Eastern District of Oklahoma, Philip Axt, to be United States District Judge for the District of North Dakota, Bradford J. Kelley, to be United States District Judge for the Eastern District of Louisiana, Trevor Scott Pemberton, to be United States District Judge for the Northern District of Oklahoma, Scott Krueger, to be United States Marshal for the Northern District of Indiana, and Arthur Kleinschmidt, of Virginia, to be an Assistant Attorney General, Department of Justice",
+  "title": "Open Business Meeting: Business meeting on the bills below and the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District Judge for the Eastern District of Tennessee, Philip Lawrence Aubart, to be United States District Judge for the Middle District of North Carolina, Philip Axt, to be United States District Judge for the District of North Dakota, Joseph Patrick Falvey, to be United States District Judge for the Northern District of Indiana, Eric James Hamilton, to be United States District Judge for the District of Nebraska, Bradford J. Kelley, to be United States District Judge for the Eastern District of Louisiana, William Grayson Lambert, to be United States District Judge for the District of South Carolina, Brian S. Meyers, to be United States District Judge for the Eastern District of North Carolina, Trevor Scott Pemberton, to be United States District Judge for the Northern District of Oklahoma, James P. Sullivan, to be United States District Judge for the Western District of Texas, Zachary Paul West, to be United States District Judge for the Eastern District of Oklahoma, Scott Krueger, to be United States Marshal for the Northern District of Indiana, and Arthur Kleinschmidt, of Virginia, to be an Assistant Attorney General, Department of Justice",
   "witness_slip_url": null
 }

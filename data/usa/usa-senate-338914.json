@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Commerce, Science, and Transportation",
+  "details_url": "https://www.senate.gov/isvp/?comm=commerce&filename=commerce120826",
+  "first_seen": "2026-12-02T04:39:15Z",
+  "id": "usa-senate-338914",
+  "jurisdiction": "usa",
+  "location": "SR-253 · U.S. Capitol complex, Washington, DC",
+  "scheduled_display": "2026-12-08T10:00:00",
+  "scheduled_iso": "2026-12-08T10:00:00",
+  "source": "senate.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Open Business Meeting: Business meeting to consider the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of Virginia, to be an Assistant Secretary of Transportation.",
+  "witness_slip_url": null
+}

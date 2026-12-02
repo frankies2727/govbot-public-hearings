@@ -7,44 +7,53 @@ X-WR-CALNAME:Guam hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:gu-os-2b51402c1903@govbot-public-hearings
-DTSTAMP:20261130T013246Z
-DTSTART:20261130T040000Z
-SUMMARY:POSTPONED:ROUNDTABLE DISCUSSION – Office of Senator Borja
-DESCRIPTION:Håfa Adai! The Committee on Education\, Libraries & Public Bro
- adcasting has postponed a Roundtable Discussion regarding the Guam Departm
- ent of Education on Monday\, November 30\, 2026\, beginning at 2:00 P.M.\,
-  in the Public Hearing Room of the Guam Congress Building. The roundtable 
- discussion will be rescheduled to a later date. The Roundtable Discussion 
- will provide an opportunity for the Legislature\, stakeholders\, and the p
- ublic to receive updates and engage in discussion on the following agenda:
-  Guam Department of Education Roundtable Discussion I. Fiscal Status of th
- e Guam Department of Educa…
-LOCATION:Public Hearing Room of the Guam Congress Building
+UID:gu-os-889719f550ac@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261201T233000Z
+SUMMARY:SESSION – Speaker Frank F. Blas Jr.
+DESCRIPTION:VIDEO ARCHIVE: https://youtube.com/live/fXaAA7Ztd-s Håfa Adai\
+ , I Liheslaturan Guåhan will resume Session on Wednesday\, December 2\, 2
+ 026\, at 9:00 A.M. in the Speaker Antonio R. Unpingco Legislative Session 
+ Hall in the Guam Congress Building. The placement of bills\, resolutions\,
+  and appointments on the session agenda will be pursuant to our standing r
+ ules. A copy of the session agenda can be viewed at\; https://drive.google
+ .com/file/ d/1s2g4p43ofCexZZpgN- jy69rDy04fNWPv/view?usp= sharing The Sess
+ ion will be broadcast on GTA Channel 21\, Docomo Channel 117 or 112-4 and 
+ at heep:// www.guamlegislatu…\nhttps://youtube.com/live/fXaAA7Ztd
+LOCATION:Speaker Antonio R. Unpingco Legislative Session Hall in the Guam C
+ ongress Building.
+URL:https://youtube.com/live/fXaAA7Ztd
 END:VEVENT
 BEGIN:VEVENT
-UID:gu-os-3d9381ef630b@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261130T223000Z
-SUMMARY:Presentation Resolution No. 235-38 (COR) - Office of Senator Sabrin
- a Salas Matanane
-DESCRIPTION:Presentation of Resolution No. 235-38\nBills: R23538
-LOCATION:Public Hearing Room at the Guam Legislature Building.
+UID:gu-os-e4ddd100c207@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261203T013000Z
+SUMMARY:Presentation-Certificate No. 492-38 (COR)- Senator Jesse A. Lujan
+DESCRIPTION:Buenas yan Håfa Adai! Please join me in presenting Certificate
+  No. 492-38 (COR) – Jesse A. Lujan relative to recognizing John Tasurmwa
+ i and Jason Yanelpiy\, Beach Safety Officers with G4S Secure Solutions\, f
+ or providing care and health -emergency service on November 2\, 2026\, tha
+ t prevented a tragedy\; and to commend them for their swift and selfless l
+ ifesaving actions. Presentation of Certificate 492-38 (COR) will take plac
+ e on Thursday\, December 3\, 2026\, at 11:30 a.m. in the Public Hearing Ro
+ om\, Guam Congress Bldg. in Hagatna . We look forward to your attendance a
+ nd participation. Si Yu’os Ma’…
+LOCATION:Guam Congress Building\, 163 Chalan Santo Papa Street\, Hagåtña\
+ , 96910\, Guam
 END:VEVENT
 BEGIN:VEVENT
-UID:gu-os-117f6a233685@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261130T230000Z
-SUMMARY:CALL TO SESSION – Speaker Frank Blas Jr.
-DESCRIPTION:Håfa Adai\, I Liheslaturan Guåhan will be called into Session
-  on Tuesday\, December 1\, 2026\, at 9:00 A.M. in the Speaker Antonio R. U
- npingco Legislative Session Hall in the Guam Congress Building. The placem
- ent of bills\, resolutions\, and appointments on the session agenda will b
- e pursuant to our standing rules. A copy of the session agenda can be view
- ed at\; https://drive.google.com/file/ d/1s2g4p43ofCexZZpgN- jy69rDy04fNWP
- v/view?usp= sharing The Session will be broadcast on GTA Channel 21\, Doco
- mo Channel 117 or 112-4 and at heep:// www.guamlegislature. gov/live_feed.
- htm . A recording of the ses…
-LOCATION:Speaker Antonio R. Unpingco Legislative Session Hall
+UID:gu-os-6343c84f84ec@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261204T080000Z
+SUMMARY:* Presentation of Certificate No. 495-38 (COR) -Senator Tina Rose M
+ uña-Barnes
+DESCRIPTION:Buenas yan Håfa Adai! Please join me in presenting Certificate
+  No. 495-38 (COR)\, recognizing Pauline Cing on her thirty-three (33) year
+ s of service to the Government of Guam at the Guam Memorial Hospital Autho
+ rity Labor and Delivery Department\, and congratulating her on her retirem
+ ent. Presentation is scheduled during Pauline Cing’s retirement celebrat
+ ion on Friday\, December 4\, 2026 beginning at 6pm at Nikko Hotel. Si Yu
+ ’os Ma’åse’! 12.2.26 10:44AM (FN)
+LOCATION:Nikko Hotel.
 END:VEVENT
 END:VCALENDAR

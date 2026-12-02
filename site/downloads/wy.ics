@@ -7,25 +7,6 @@ X-WR-CALNAME:Wyoming hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wy-os-5206ea81a861@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261130T153000Z
-SUMMARY:Joint Revenue
-DESCRIPTION:The purpose of this meeting is to finalize the Committee's inte
- rim work. The Committee will consider bill drafts and receive information 
- on: 1) residential property tax\; 2) governmental property\; 3) industrial
-  property tax\; 4) motor vehicle property tax relief\; 5) vehicle sales ta
- x collection\; 6) sales and use tax exemption reporting requirements\; 7) 
- penny rounding\; 8) linear infrastructure taxation\; 9) modified netback\;
-  10) severance tax: and 11) electricity taxation. The meeting will be held
-  in-person in Cheyenne and remotely with a live video stream available on 
- the Legislature's Website (…\nhttps://www.wyoleg.gov/Calendar/20261101/M
- eeting?type=committee&id=15126
-LOCATION:Capitol Extension Room E005 200 W 24th Street
-URL:https://www.wyoleg.gov/Calendar/20261101/Meeting?type=committee&id=1512
- 6
-END:VEVENT
-BEGIN:VEVENT
 UID:wy-os-4d8708fa059e@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261207T153000Z

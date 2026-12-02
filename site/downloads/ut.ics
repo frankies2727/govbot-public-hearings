@@ -25,6 +25,15 @@ LOCATION:445 State Capitol\, 350 State St\, Salt Lake City\, UT 84103
 URL:https://le.utah.gov/Interim/2026/html/00002125.htm
 END:VEVENT
 BEGIN:VEVENT
+UID:ut-os-24eb24c09b57@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261208T220000Z
+SUMMARY:Legislative Audit Subcommittee
+DESCRIPTION:https://le.utah.gov/Interim/2026/html/00004269.htm
+LOCATION:445 State Capitol\, 350 State St\, Salt Lake City\, UT 84103
+URL:https://le.utah.gov/Interim/2026/html/00004269.htm
+END:VEVENT
+BEGIN:VEVENT
 UID:ut-os-6911126130b5@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261208T223000Z
@@ -43,5 +52,26 @@ DESCRIPTION:https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEJ
 LOCATION:110 Senate Building\, Utah State Capitol\, 350 State St\, Salt Lak
  e City\, UT 84103
 URL:https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEJC
+END:VEVENT
+BEGIN:VEVENT
+UID:ut-os-19d71de4b132@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261215T200000Z
+SUMMARY:Senate Judicial Confirmation Committee
+DESCRIPTION:https://le.utah.gov/Interim/2026/html/00004260.htm
+LOCATION:120 Senate Building\, Utah State Capitol\, 350 State St\, Salt Lak
+ e City\, UT 84103
+URL:https://le.utah.gov/Interim/2026/html/00004260.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:ut-os-2580a6469460@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261216T210000Z
+SUMMARY:Senate Natural Resources\, Agriculture\, and Environment Confirmati
+ on Committee
+DESCRIPTION:https://le.utah.gov/Interim/2026/html/00004263.htm
+LOCATION:110 Senate Building\, Utah State Capitol\, 350 State St\, Salt Lak
+ e City\, UT 84103
+URL:https://le.utah.gov/Interim/2026/html/00004263.htm
 END:VEVENT
 END:VCALENDAR

@@ -16,4 +16,13 @@ DESCRIPTION:Study Meeting\nhttps://docs.legis.wisconsin.gov/raw/cid/2018356
 LOCATION:300 Northeast\, 2 E Main St\, Madison\, WI 53703
 URL:https://docs.legis.wisconsin.gov/raw/cid/2018356
 END:VEVENT
+BEGIN:VEVENT
+UID:wi-os-9fdd300b8e77@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261208T163000Z
+SUMMARY:2026 Floodplain Restoration (Legislative Council)
+DESCRIPTION:Study Meeting\nhttps://docs.legis.wisconsin.gov/raw/cid/2018579
+LOCATION:225 Northwest\, 2 E Main St\, Madison\, WI 53703
+URL:https://docs.legis.wisconsin.gov/raw/cid/2018579
+END:VEVENT
 END:VCALENDAR

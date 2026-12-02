@@ -6,41 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Rhode Island hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:ri-os-43f0bdde517b@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261130T200000Z
-SUMMARY:Meeting Notice
-DESCRIPTION:On the agenda: Nomination of The Honorable Luis M. Matos VICE A
- ssociate Justice Maureen McKenna Goldberg as Associate…\; Reappointment 
- of the Honorable Erika Kruse Weller as Magistrate of the Rhode Island Traf
- fic Tribunal for a…\nhttps://status.rilegislature.gov/agenda_all.aspx?id
- list=21785|21789
-LOCATION:Room 313 - State House
-URL:https://status.rilegislature.gov/agenda_all.aspx?idlist=21785|21789
-END:VEVENT
-BEGIN:VEVENT
-UID:ri-os-694e70fbdf82@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261130T200000Z
-SUMMARY:Senate Committee on Judiciary
-DESCRIPTION:On the agenda: Nomination of The Honorable Luis M. Matos VICE A
- ssociate Justice Maureen McKenna Goldberg as Associate…\; Reappointment 
- of the Honorable Erika Kruse Weller as Magistrate of the Rhode Island Traf
- fic Tribunal for a…\nhttps://status.rilegislature.gov/documents/agenda-2
- 1785.aspx
-LOCATION:Room 313 - State House
-URL:https://status.rilegislature.gov/documents/agenda-21785.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:ri-os-15ece681e0a0@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261130T210000Z
-SUMMARY:Senate Committee on Judiciary
-DESCRIPTION:On the agenda: Appointment of The Honorable Debra A. Saunders V
- ICE Chief Judge Jeanne LaFazia as Chief Judge of the Rhode…\nhttps://sta
- tus.rilegislature.gov/documents/agenda-21789.aspx
-LOCATION:Room 313 - State House
-URL:https://status.rilegislature.gov/documents/agenda-21789.aspx
-END:VEVENT
 END:VCALENDAR

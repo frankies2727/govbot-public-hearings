@@ -276,6 +276,20 @@ LOCATION:Senate Hearing Rm 4 and Virtual · J.A. Cherberg Building · Olymp
 URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34313
 END:VEVENT
 BEGIN:VEVENT
+UID:wa-other-34330@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261209T230000Z
+SUMMARY:Legislative Oral History Committee
+DESCRIPTION:Meeting is scheduled to end at 4:00 p.m.\n\nTo view committee m
+ eetings or access the committee meeting documents\, visit the Legislature'
+ s committee schedules\, agendas\, and documents website: https://app.leg.w
+ a.gov/committeeschedules\nhttps://app.leg.wa.gov/committeeschedules/Home/A
+ genda/34330
+LOCATION:Senate Hearing Rm 3 and Virtual · J.A. Cherberg Building · Olymp
+ ia
+URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34330
+END:VEVENT
+BEGIN:VEVENT
 UID:wa-house-34268@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261210T160000Z

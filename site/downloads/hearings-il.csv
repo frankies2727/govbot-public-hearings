@@ -1,3 +1,5 @@
 ﻿jurisdiction,place,date,time,timezone,committee,chamber,title,location,status,bills,details_url,first_seen,id
 il,Illinois,2026-12-01,13:00,America/Chicago,Special Investigating Committee,house,,"114 and Virtual Room 1 · Capitol Building · Springfield, IL",scheduled,,https://ilga.gov/House/hearings/details/3222/23238,2026-11-28T05:04:21Z,il-house-3222-23238
+il,Illinois,2026-12-02,08:00,America/Chicago,Energy & Environment Committee,house,,"Room 114 · Capitol Building · Springfield, IL",canceled,,https://ilga.gov/House/hearings/details/3096/23254,2026-12-02T04:39:15Z,il-house-3096-23254
+il,Illinois,2026-12-02,08:30,America/Chicago,Labor & Commerce Committee,house,,"Room 114 · Capitol Building · Springfield, IL",scheduled,,https://ilga.gov/House/hearings/details/3063/23255,2026-12-02T04:39:15Z,il-house-3063-23255
 il,Illinois,2026-12-03,09:00,America/Chicago,Executive Appointments,senate,,"212 · Capitol · Springfield, IL",scheduled,,https://ilga.gov/Senate/hearings/details/3071/23239,2026-11-28T05:04:21Z,il-senate-3071-23239

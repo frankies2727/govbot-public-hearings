@@ -1,103 +1,103 @@
 {
   "al": {
-    "failed_runs": 0,
+    "failed_runs": 1,
     "last_ok": "2026-11-30T20:25:48Z",
     "meetings": 2
   },
   "ar": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
-    "meetings": 23
+    "last_ok": "2026-12-02T04:39:15Z",
+    "meetings": 21
   },
   "az": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 55
   },
   "co": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
-    "meetings": 22
+    "last_ok": "2026-12-02T04:39:15Z",
+    "meetings": 25
   },
   "de": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 0
   },
   "fl": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 0
   },
   "ga": {
-    "failed_runs": 1,
-    "last_ok": "2026-11-30T01:32:46Z",
+    "failed_runs": 0,
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 2
   },
   "gu": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
-    "meetings": 576
+    "last_ok": "2026-12-02T04:39:15Z",
+    "meetings": 579
   },
   "hi": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
-    "meetings": 1
+    "last_ok": "2026-12-02T04:39:15Z",
+    "meetings": 2
   },
   "ia": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 8
   },
   "id": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 0
   },
   "ks": {
-    "failed_runs": 0,
+    "failed_runs": 1,
     "last_ok": "2026-11-30T20:25:48Z",
     "meetings": 0
   },
   "ky": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 4
   },
   "la": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
-    "meetings": 3
+    "last_ok": "2026-12-02T04:39:15Z",
+    "meetings": 5
   },
   "md": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 0
   },
   "me": {
-    "failed_runs": 0,
+    "failed_runs": 1,
     "last_ok": "2026-11-30T20:25:48Z",
     "meetings": 1
   },
   "mn": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
-    "meetings": 17
+    "last_ok": "2026-12-02T04:39:15Z",
+    "meetings": 16
   },
   "mo": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
-    "meetings": 0
+    "last_ok": "2026-12-02T04:39:15Z",
+    "meetings": 2
   },
   "ms": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 1
   },
   "mt": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
-    "meetings": 24
+    "last_ok": "2026-12-02T04:39:15Z",
+    "meetings": 25
   },
   "nc": {
     "failed_runs": 0,
@@ -106,37 +106,37 @@
   },
   "nd": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 0
   },
   "ne": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
-    "meetings": 4
+    "last_ok": "2026-12-02T04:39:15Z",
+    "meetings": 2
   },
   "nh": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 100
   },
   "nj": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 388
   },
   "nm": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 0
   },
   "nv": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 0
   },
   "ok": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 56
   },
   "or": {
@@ -146,63 +146,63 @@
   },
   "pa": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 6
   },
   "ri": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
-    "meetings": 3
+    "last_ok": "2026-12-02T04:39:15Z",
+    "meetings": 0
   },
   "sc": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
-    "meetings": 11
+    "last_ok": "2026-12-02T04:39:15Z",
+    "meetings": 16
   },
   "sd": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 298
   },
   "tn": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 10
   },
   "tx": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 0
   },
   "ut": {
-    "failed_runs": 1,
-    "last_ok": "2026-11-30T01:32:46Z",
-    "meetings": 574
+    "failed_runs": 0,
+    "last_ok": "2026-12-02T04:39:15Z",
+    "meetings": 577
   },
   "va": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
-    "meetings": 53
+    "last_ok": "2026-12-02T04:39:15Z",
+    "meetings": 52
   },
   "vi": {
-    "failed_runs": 18
+    "failed_runs": 19
   },
   "vt": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
+    "last_ok": "2026-12-02T04:39:15Z",
     "meetings": 0
   },
   "wi": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
-    "meetings": 863
+    "last_ok": "2026-12-02T04:39:15Z",
+    "meetings": 864
   },
   "wv": {
-    "failed_runs": 18
+    "failed_runs": 19
   },
   "wy": {
     "failed_runs": 0,
-    "last_ok": "2026-11-30T20:25:48Z",
-    "meetings": 34
+    "last_ok": "2026-12-02T04:39:15Z",
+    "meetings": 27
   }
 }

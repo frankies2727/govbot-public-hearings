@@ -7,17 +7,6 @@ X-WR-CALNAME:Minnesota hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:mn-os-7f79159bea39@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261130T200000Z
-SUMMARY:Senate Legislative Audit Commission
-DESCRIPTION:On the agenda: Legislative Auditor performance review\; Office 
- of the Legislative Auditor budget for the 2028-2029 biennium\; Presentatio
- n of the key findings and recommendations for the performance audit Minnes
- ota Department of…\nhttps://www.leg.mn.gov/cal?type=single&mtgid=c_2341
-URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2341
-END:VEVENT
-BEGIN:VEVENT
 UID:mn-os-99c6bbb10c9b@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261202T160000Z

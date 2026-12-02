@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Govbot//Public Hearings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Park District Board hearings · Govbot
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:cpd-lg-1339@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261209T145000Z
+SUMMARY:Public Hearing
+DESCRIPTION:PUBLIC HEARING\nhttps://chicagoparkdistrict.legistar.com/Meetin
+ gDetail.aspx?LEGID=1339&GID=377&G=BDF7FB30-9B25-45F4-805F-0F6A7DE36D14
+LOCATION:Chicago Park District Administration Building 4830 South Western A
+ venue\, Chicago\, IL 60609
+URL:https://chicagoparkdistrict.legistar.com/MeetingDetail.aspx?LEGID=1339&
+ GID=377&G=BDF7FB30-9B25-45F4-805F-0F6A7DE36D14
+END:VEVENT
+END:VCALENDAR

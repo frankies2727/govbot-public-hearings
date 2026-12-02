@@ -1,11 +1,4 @@
 {
-  "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=08A631B6-4FE7-F111-84E9-001DD80AA3CC": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
   "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=898BAF5A-97C8-F111-AAAE-001DD803847B": [
     [
       "",
@@ -14,13 +7,6 @@
     "2026-11-29"
   ],
   "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=93D04C47-98C8-F111-AAAE-001DD803847B": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9D3B8797-CFE2-F111-84EA-001DD80AA3CC": [
     [
       "",
       false
@@ -48,13 +34,6 @@
     ],
     "2026-11-29"
   ],
-  "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3964&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
   "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3971&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD": [
     [
       "Safety Comm Notice 12/2/2026 Not available Not available 1231-2026 1 Emergency Ordinance AN EMERGENCY…",
@@ -65,27 +44,6 @@
   "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3972&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD": [
     [
       "Safety Comm Notice 12/3/2026 Not available Not available 1378-2026 1 Emergency Ordinance AN EMERGENCY…",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3977&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD": [
-    [
-      "Finance, Diversity, Equity and Inclusion Comm Notice 11/30/2026 Not available Not available 1434-2026 1…",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3979&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD": [
-    [
-      "Development, Planning and Sustainability Comm Notice 12/1/2026 Not available Not available 1323-2026 1…",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3980&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD": [
-    [
-      "Mayor's Appointment Comm Notice 12/1/2026 Not available Not available",
       false
     ],
     "2026-11-29"
@@ -104,6 +62,20 @@
     ],
     "2026-11-29"
   ],
+  "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9632&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A": [
+    [
+      "",
+      false
+    ],
+    "2026-12-02"
+  ],
+  "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9638&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A": [
+    [
+      "",
+      false
+    ],
+    "2026-12-02"
+  ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2086&et=2": [
     [
       "",
@@ -112,13 +84,6 @@
     "2026-11-29"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3020&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3122&et=2": [
     [
       "",
       false
@@ -147,13 +112,6 @@
     "2026-11-29"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3213&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3216&et=2": [
     [
       "",
       false
@@ -223,13 +181,6 @@
     ],
     "2026-11-29"
   ],
-  "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3244&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3245&et=2": [
     [
       "",
@@ -238,13 +189,6 @@
     "2026-11-29"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3246&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3248&et=2": [
     [
       "",
       false
@@ -266,13 +210,6 @@
     "2026-11-29"
   ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3020&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3122&et=2": [
     [
       "",
       false
@@ -301,13 +238,6 @@
     "2026-11-29"
   ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3213&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3216&et=2": [
     [
       "",
       false
@@ -377,13 +307,6 @@
     ],
     "2026-11-29"
   ],
-  "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3244&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3245&et=2": [
     [
       "",
@@ -398,13 +321,6 @@
     ],
     "2026-11-29"
   ],
-  "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3248&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3250&et=2": [
     [
       "",
@@ -412,12 +328,19 @@
     ],
     "2026-11-30"
   ],
-  "https://ilga.gov/House/hearings/details/3222/23238": [
+  "https://ilga.gov/House/hearings/details/3063/23255": [
     [
       "",
       false
     ],
-    "2026-11-29"
+    "2026-12-02"
+  ],
+  "https://ilga.gov/House/hearings/details/3096/23254": [
+    [
+      "",
+      false
+    ],
+    "2026-12-02"
   ],
   "https://ilga.gov/Senate/hearings/details/3071/23239": [
     [
@@ -447,23 +370,30 @@
     ],
     "2026-11-29"
   ],
-  "https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEJC": [
+  "https://le.utah.gov/Interim/2026/html/00004260.htm": [
     [
       "",
       false
     ],
-    "2026-11-29"
+    "2026-12-02"
   ],
-  "https://leg.colorado.gov/agenda/committee/2026101515311412": [
+  "https://le.utah.gov/Interim/2026/html/00004263.htm": [
     [
-      "Briefing for the Department of Natural Resources; Briefings for Treasury & Personnel [Compensation Common Policies (PERA Only)]; Hearing for the Department of State; Hearing for the Department of Regulatory Agencies",
+      "",
       false
     ],
-    "2026-11-29"
+    "2026-12-02"
   ],
-  "https://leg.colorado.gov/agenda/committee/2026101515313108": [
+  "https://le.utah.gov/Interim/2026/html/00004269.htm": [
     [
-      "Hearing for the Department of Agriculture; Briefing for the Department of Public Health and Environment (Administration and Support/ Air Pollution and…; Hearing for the Department of Local Affairs",
+      "",
+      false
+    ],
+    "2026-12-02"
+  ],
+  "https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEJC": [
+    [
+      "",
       false
     ],
     "2026-11-29"
@@ -524,12 +454,33 @@
     ],
     "2026-11-29"
   ],
-  "https://leg.colorado.gov/agenda/committee/2026112314025510": [
+  "https://leg.colorado.gov/agenda/committee/2026112711445920": [
     [
-      "Overview of the Legislative Department Budget",
-      true
+      "Briefing for the Judicial Department (Supreme Court and Court of Appeals/ State Courts Administration/ Trial…; Briefing for the Department of Higher Education",
+      false
     ],
-    "2026-11-29"
+    "2026-12-02"
+  ],
+  "https://leg.colorado.gov/agenda/committee/2026112711451213": [
+    [
+      "Hearing for the Department of Human Services; Continued - Hearing for the Department of Human Services",
+      false
+    ],
+    "2026-12-02"
+  ],
+  "https://leg.colorado.gov/agenda/committee/2026112711452619": [
+    [
+      "Hearing for the Department of Revenue; Hearing for the Judicial Department Independent Agencies (Office of State Public Defender/ Office of…; Hearing for the Department of Labor & Employment; Hearing for the Department of Public Safety (Executive Director’s Office/ Colorado State Patrol/ Division of…",
+      false
+    ],
+    "2026-12-02"
+  ],
+  "https://leg.colorado.gov/agenda/committee/2026112711453822": [
+    [
+      "Hearing for Treasury; Hearing for the Department of Personnel; Briefing for the Department of Public Safety (Division of Criminal Justice); Briefings for the Office of the Governor (Office of Information Technology), and Capital Construction…",
+      false
+    ],
+    "2026-12-02"
   ],
   "https://leg.colorado.gov/agenda/committee/202611510263418": [
     [
@@ -541,13 +492,6 @@
   "https://leg.colorado.gov/agenda/committee/202632712434018": [
     [
       "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://leg.colorado.gov/agenda/committee/202651814444318": [
-    [
-      "History Colorado Research Update; Discussion of RFQ Responses",
       false
     ],
     "2026-11-29"
@@ -569,13 +513,6 @@
   "https://leg.colorado.gov/agenda/committee/202661514273018": [
     [
       "Day 3 of FY 27-28 Capital Request Hearings",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://leg.colorado.gov/agenda/committee/202681013190122": [
-    [
-      "",
       false
     ],
     "2026-11-29"
@@ -643,19 +580,12 @@
     ],
     "2026-11-29"
   ],
-  "https://lims.dccouncil.gov/Hearings/hearings/3481": [
+  "https://lims.dccouncil.gov/Hearings/hearings/3495": [
     [
       "",
       false
     ],
-    "2026-11-29"
-  ],
-  "https://lims.dccouncil.gov/Hearings/hearings/3491": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
+    "2026-12-02"
   ],
   "https://lis.blob.core.windows.net/files/1232122.PDF": [
     [
@@ -668,13 +598,6 @@
     [
       "",
       false
-    ],
-    "2026-11-29"
-  ],
-  "https://lis.blob.core.windows.net/files/1232213.PDF": [
-    [
-      "Policy Considerations/Recap of Research Findings; Shared Energy Managers Program for Public Schools; Solar Interconnection Grant Fund (Extend Sunset); Modernizing Interconnection Chapters 314 and 315 …",
-      true
     ],
     "2026-11-29"
   ],
@@ -692,6 +615,13 @@
     ],
     "2026-11-30"
   ],
+  "https://lis.blob.core.windows.net/files/1232252.PDF": [
+    [
+      "",
+      false
+    ],
+    "2026-12-02"
+  ],
   "https://sdlegislature.gov/Interim/Committee/496/Detail": [
     [
       "",
@@ -706,35 +636,7 @@
     ],
     "2026-11-29"
   ],
-  "https://status.rilegislature.gov/agenda_all.aspx?idlist=21785|21789": [
-    [
-      "Nomination of The Honorable Luis M. Matos VICE Associate Justice Maureen McKenna Goldberg as Associate…; Reappointment of the Honorable Erika Kruse Weller as Magistrate of the Rhode Island Traffic Tribunal for a…",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://status.rilegislature.gov/documents/agenda-21785.aspx": [
-    [
-      "Nomination of The Honorable Luis M. Matos VICE Associate Justice Maureen McKenna Goldberg as Associate…; Reappointment of the Honorable Erika Kruse Weller as Magistrate of the Rhode Island Traffic Tribunal for a…",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://status.rilegislature.gov/documents/agenda-21789.aspx": [
-    [
-      "Appointment of The Honorable Debra A. Saunders VICE Chief Judge Jeanne LaFazia as Chief Judge of the Rhode…",
-      false
-    ],
-    "2026-11-29"
-  ],
   "https://www.akleg.gov/basis/Meeting/Detail?Meeting=HENE%202026-12-04%2009:00:00": [
-    [
-      "",
-      false
-    ],
-    "2026-11-30"
-  ],
-  "https://www.akleg.gov/basis/Meeting/Detail?Meeting=HLEC%202026-11-30%2013:00:00": [
     [
       "",
       false
@@ -755,19 +657,12 @@
     ],
     "2026-11-29"
   ],
-  "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F430%2F28074%2F28074.pdf": [
+  "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F420%2F28076%2F28076.pdf": [
     [
-      "Consideration for Adoption of Interim Study Proposals (ISP); Update on Public Health Subcommittees; Discussion and Overview of ARHome; Update on Maternal Health in Arkansas …",
+      "Discussion of How to Reduce the Number of Prison Beds Needed in Arkansas; Nathan Lee, Vice Chairman, BOC; Dr. William “Dubs” Byers, Member, BOC",
       false
     ],
-    "2026-11-29"
-  ],
-  "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F440%2F28043%2F28043.pdf": [
-    [
-      "Presentation on the Arkansas Electronic Vehicle Registration (EVR) Project; Discussion of Use of Dyed Diesel Fuel; Discussion of Terminal Expansion and Modernization Project; Overview of Public Transit in the State",
-      false
-    ],
-    "2026-11-29"
+    "2026-12-02"
   ],
   "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F470%2F28081%2F28081.pdf": [
     [
@@ -818,23 +713,9 @@
     ],
     "2026-11-29"
   ],
-  "https://www.azleg.gov/iagenda/House/12012026legislativestudycommitteesecurestatementalhealthfacilities.1.2r.pdf": [
-    [
-      "Review and Adoption of Committee Recommendations",
-      true
-    ],
-    "2026-11-29"
-  ],
   "https://www.cga.ct.gov/2026/APPdata/oa/pdf/2026oa-01204-R001300APP-oa.pdf": [
     [
       "Fiscal Accountability Report Presentations; Neil Ayers, Director, Office of Fiscal Analysis; Joshua Wojcik, Secretary, Office of Policy and Management",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.cga.ct.gov/2026/PHdata/oa/pdf/2026oa-01130-R001900PH-oa.pdf": [
-    [
-      "Subject Matter Expert Guest Speaker(S) Presentations; Question and Answer with Guest Speakers; DATA and Research Collected; Outstanding Questions and NEXT Steps",
       false
     ],
     "2026-11-29"
@@ -916,13 +797,6 @@
     ],
     "2026-11-29"
   ],
-  "https://www.leg.mn.gov/cal?type=single&mtgid=c_2341": [
-    [
-      "Legislative Auditor performance review; Office of the Legislative Auditor budget for the 2028-2029 biennium; Presentation of the key findings and recommendations for the performance audit Minnesota Department of…",
-      false
-    ],
-    "2026-11-29"
-  ],
   "https://www.leg.mn.gov/cal?type=single&mtgid=c_2342": [
     [
       "",
@@ -965,12 +839,12 @@
     ],
     "2026-11-29"
   ],
-  "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6211": [
+  "https://www.legis.ga.gov/api/document/agendas/senate/JtAppropsAgenda12.17.26.pdf": [
     [
       "",
       false
     ],
-    "2026-11-29"
+    "2026-12-02"
   ],
   "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6213": [
     [
@@ -986,19 +860,26 @@
     ],
     "2026-11-30"
   ],
-  "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6217": [
-    [
-      "",
-      false
-    ],
-    "2026-11-30"
-  ],
   "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6218": [
     [
       "",
       false
     ],
     "2026-11-30"
+  ],
+  "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6219": [
+    [
+      "",
+      false
+    ],
+    "2026-12-02"
+  ],
+  "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6221": [
+    [
+      "",
+      false
+    ],
+    "2026-12-02"
   ],
   "https://www.legmt.gov/event/education-interim-budget-committee-2/": [
     [
@@ -1027,6 +908,13 @@
       false
     ],
     "2026-11-29"
+  ],
+  "https://www.legmt.gov/event/h-rules-5/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-02"
   ],
   "https://www.legmt.gov/event/health-and-human-services-interim-budget-committee-3/": [
     [
@@ -1161,34 +1049,6 @@
     ],
     "2026-11-30"
   ],
-  "https://www.njleg.state.nj.us/live-proceedings/2026-11-30-00:00:00/SLA/Meeting": [
-    [
-      "",
-      false
-    ],
-    "2026-11-30"
-  ],
-  "https://www.njleg.state.nj.us/live-proceedings/2026-11-30-10:00:00/SCU/Hearing": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.njleg.state.nj.us/live-proceedings/2026-11-30-10:00:00/SED/Meeting": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.njleg.state.nj.us/live-proceedings/2026-11-30-11:00:00/STR/Meeting": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
   "https://www.njleg.state.nj.us/live-proceedings/2026-12-03-10:00:00/AFI/Meeting": [
     [
       "",
@@ -1259,28 +1119,7 @@
     ],
     "2026-11-29"
   ],
-  "https://www.ohiohouse.gov/committees/arts-athletics-and-tourism/meetings/cmte_h_arts_athletics_tourism_1_2026-12-01-0415_1552": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.ohiohouse.gov/committees/children-and-human-services/meetings/cmte_h_children_human_services_1_2026-12-01-1030_1550": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
   "https://www.ohiohouse.gov/committees/commerce-and-labor/meetings/cmte_h_commerce_labor_1_2026-12-02-1100_1554": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.ohiohouse.gov/committees/community-revitalization/meetings/cmte_h_community_revitalization_1_2026-12-01-0315_1561": [
     [
       "",
       false
@@ -1294,28 +1133,7 @@
     ],
     "2026-11-29"
   ],
-  "https://www.ohiohouse.gov/committees/education/meetings/cmte_h_education_1_2026-11-30-0330_1571": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.ohiohouse.gov/committees/education/meetings/cmte_h_education_1_2026-12-01-0330_1572": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
   "https://www.ohiohouse.gov/committees/energy/meetings/cmte_h_energy_1_2026-12-02-1200_1570": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.ohiohouse.gov/committees/finance/meetings/cmte_h_finance_1_2026-12-01-1000_1457": [
     [
       "",
       false
@@ -1329,35 +1147,7 @@
     ],
     "2026-11-29"
   ],
-  "https://www.ohiohouse.gov/committees/general-government/meetings/cmte_h_gen_govt_1_2026-12-01-1030_1562": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.ohiohouse.gov/committees/government-oversight/meetings/cmte_h_govt_1_2026-12-01-0245_1545": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
   "https://www.ohiohouse.gov/committees/health/meetings/cmte_h_health_1_2026-12-02-1000_1541": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.ohiohouse.gov/committees/insurance/meetings/cmte_h_insurance_1_2026-12-01-0930_1565": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.ohiohouse.gov/committees/judiciary/meetings/cmte_h_judiciary_1_2026-12-01-0330_1573": [
     [
       "",
       false
@@ -1392,21 +1182,7 @@
     ],
     "2026-11-30"
   ],
-  "https://www.ohiohouse.gov/committees/public-safety/meetings/cmte_h_pub_safety_1_2026-12-01-0930_1555": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
   "https://www.ohiohouse.gov/committees/rules-and-reference/meetings/cmte_h_rules_ref_1_2026-12-02-0800_1540": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.ohiohouse.gov/committees/transportation/meetings/cmte_h_trans_1_2026-12-01-0330_1549": [
     [
       "",
       false
@@ -1427,28 +1203,7 @@
     ],
     "2026-11-29"
   ],
-  "https://www.ohiosenate.gov/committees/judiciary/meetings/cmte_s_judiciary_1_2026-12-01-1100_1537": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
   "https://www.ohiosenate.gov/committees/judiciary/meetings/cmte_s_judiciary_1_2026-12-02-0945_1538": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.ohiosenate.gov/committees/local-government/meetings/cmte_s_local_govt_1_2026-12-01-0245_1567": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.ohiosenate.gov/committees/medicaid/meetings/cmte_s_medicaid_1_2026-12-01-1000_1548": [
     [
       "",
       false
@@ -1463,27 +1218,6 @@
     "2026-11-29"
   ],
   "https://www.ohiosenate.gov/committees/select-committee-on-gaming/meetings/cmte_s_gaming_1_2026-12-02-0900_1566": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.ohiosenate.gov/committees/ways-and-means/meetings/cmte_s_wm_1_2026-12-01-1100_1547": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.ohiosenate.gov/committees/workforce-development/meetings/cmte_s_workforce_dev_1_2026-12-01-1015_1557": [
-    [
-      "",
-      false
-    ],
-    "2026-11-29"
-  ],
-  "https://www.okhouse.gov/events/jointectfh-20261201-13000000": [
     [
       "",
       false
@@ -1525,33 +1259,40 @@
     ],
     "2026-11-29"
   ],
-  "https://www.scstatehouse.gov/agendas/126j16690.pdf": [
+  "https://www.scstatehouse.gov/agendas/126h16694.pdf": [
     [
-      "Information: EIA Reports & 2027-28 Budget Requests (Additional Information); EOC Staff Recommendations; EIA Considerations & Recommendations",
+      "Election of Officers; Adoption of Committee Rules",
       false
     ],
-    "2026-11-29"
+    "2026-12-02"
   ],
-  "https://www.scstatehouse.gov/agendas/126j16691.pdf": [
+  "https://www.scstatehouse.gov/agendas/126h16695.pdf": [
     [
-      "Report of the South Carolina State Ports Authority *Agenda date and time subject to change Live streaming of…",
+      "",
       false
     ],
-    "2026-11-30"
+    "2026-12-02"
   ],
-  "https://www.scstatehouse.gov/agendas/126s16687.pdf": [
+  "https://www.scstatehouse.gov/agendas/126h16696.pdf": [
     [
       "",
-      true
+      false
     ],
-    "2026-11-29"
+    "2026-12-02"
   ],
-  "https://www.scstatehouse.gov/agendas/126s16688.pdf": [
+  "https://www.scstatehouse.gov/agendas/126h16698.pdf": [
     [
       "",
-      true
+      false
     ],
-    "2026-11-29"
+    "2026-12-02"
+  ],
+  "https://www.scstatehouse.gov/agendas/126j16697.pdf": [
+    [
+      "Special Presentation: Presentation from the 2026 Middle School Data Trailblazer Award Winners, Rebecca…; Academic Standards & Assessments Subcommittee; EIA & Improvement Mechanisms Subcommittee; Executive Director’s Update",
+      false
+    ],
+    "2026-12-02"
   ],
   "https://www.transitchicago.com/assets/1/21/ChangeofDate_TimePublication_-Dec2026.pdf?44755": [
     [

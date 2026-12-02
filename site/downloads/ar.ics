@@ -7,37 +7,6 @@ X-WR-CALNAME:Arkansas hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ar-os-e5f02e67e075@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261130T193000Z
-SUMMARY:Public Health\, Welfare and Labor Committee - Senate and House
-DESCRIPTION:On the agenda: Consideration for Adoption of Interim Study Prop
- osals (ISP)\; Update on Public Health Subcommittees\; Discussion and Overv
- iew of ARHome\; Update on Maternal Health in Arkansas …\nhttps://www.ark
- leg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F
- 430%2F28074%2F28074.pdf
-LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F430%2F28074%2F28074.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-6053ec81b70f@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261201T160000Z
-SUMMARY:Joint House Public Transportation & Senate Transportation\, Technol
- ogy\, & Legislative Affairs
-DESCRIPTION:On the agenda: Presentation on the Arkansas Electronic Vehicle 
- Registration (EVR) Project\; Discussion of Use of Dyed Diesel Fuel\; Discu
- ssion of Terminal Expansion and Modernization Project\; Overview of Public
-  Transit in the State\nhttps://www.arkleg.state.ar.us/Home/FTPDocument?pat
- h=%2FAssembly%2FMeeting+Attachments%2F440%2F28043%2F28043.pdf
-LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F440%2F28043%2F28043.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:ar-os-7067122ce1a4@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261203T163000Z
@@ -150,8 +119,13 @@ UID:ar-os-ec6796a9922d@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261214T190000Z
 SUMMARY:Judiciary Committee - Senate and House
-DESCRIPTION:
+DESCRIPTION:On the agenda: Discussion of How to Reduce the Number of Prison
+  Beds Needed in Arkansas\; Nathan Lee\, Vice Chairman\, BOC\; Dr. William 
+ “Dubs” Byers\, Member\, BOC\nhttps://www.arkleg.state.ar.us/Home/FTPDo
+ cument?path=%2FAssembly%2FMeeting+Attachments%2F420%2F28076%2F28076.pdf
 LOCATION:Ouachita River Correctional Unit\, 100 Walco Lane\, Malvern
+URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
+ ing+Attachments%2F420%2F28076%2F28076.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-os-720da71e5e95@govbot-public-hearings

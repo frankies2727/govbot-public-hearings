@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "house",
+  "committee": "House Simplifying Permitting for Enhanced Economic Development (SPEED) Task Force",
+  "details_url": "https://www.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEARING_STF_12-09-26_INFO_.HTM",
+  "first_seen": "2026-12-02T04:39:15Z",
+  "id": "hi-os-669c2d2a8941",
+  "jurisdiction": "hi",
+  "location": "Room 325, Hawaii State Capitol, Honolulu · also by videoconference",
+  "scheduled_display": "2026-12-09T09:00:00",
+  "scheduled_iso": "2026-12-09T09:00:00",
+  "source": "www.capitol.hawaii.gov",
+  "status": "scheduled",
+  "timezone": "Pacific/Honolulu",
+  "title": "",
+  "witness_slip_url": null
+}

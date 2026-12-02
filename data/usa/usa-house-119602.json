@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "house",
+  "committee": "House Committee on Transportation and Infrastructure · Subcommittee on Aviation",
+  "details_url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119602",
+  "first_seen": "2026-12-02T04:39:15Z",
+  "id": "usa-house-119602",
+  "jurisdiction": "usa",
+  "location": "2167 · Rayburn House Office Building · Washington, DC",
+  "scheduled_display": "2026-12-01T10:00:00",
+  "scheduled_iso": "2026-12-01T10:00:00",
+  "source": "docs.house.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "\"Examining the Delivery of the Brand-New Air Traffic Control System (BNATCS) Initiative\"",
+  "witness_slip_url": null
+}

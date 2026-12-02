@@ -34,6 +34,15 @@ LOCATION:Room 317\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
 URL:https://www.legmt.gov/event/s-rules-7/
 END:VEVENT
 BEGIN:VEVENT
+UID:mt-os-3cf5d9b260a5@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261207T200000Z
+SUMMARY:(H) Rules
+DESCRIPTION:Bills: HR1\nhttps://www.legmt.gov/event/h-rules-5/
+LOCATION:Room 172\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/h-rules-5/
+END:VEVENT
+BEGIN:VEVENT
 UID:mt-os-b5ade053475d@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261208T180000Z

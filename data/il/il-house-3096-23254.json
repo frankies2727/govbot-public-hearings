@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "house",
+  "committee": "Energy & Environment Committee",
+  "details_url": "https://ilga.gov/House/hearings/details/3096/23254",
+  "first_seen": "2026-12-02T04:39:15Z",
+  "id": "il-house-3096-23254",
+  "jurisdiction": "il",
+  "location": "Room 114 · Capitol Building · Springfield, IL",
+  "scheduled_display": "12/2/2026 8:00 AM",
+  "scheduled_iso": "2026-12-02T08:00:00",
+  "source": "ilga.gov",
+  "status": "canceled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": "https://ilga.gov/House/hearings/details/3096/23254"
+}

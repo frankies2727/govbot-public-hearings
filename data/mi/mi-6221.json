@@ -1,0 +1,84 @@
+{
+  "bills": [
+    {
+      "id": "HB4894",
+      "slips": null,
+      "title": "Occupations: residential builders; restrictions on qualifying experience for building inspectors; modify",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4894"
+    },
+    {
+      "id": "HB5206",
+      "slips": null,
+      "title": "Occupations: cosmetologists; cut and color license option; provide for",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5206"
+    },
+    {
+      "id": "HB5729",
+      "slips": null,
+      "title": "Health: substance use disorder; persons required to hold a substance use disorder services program license; modify and require uniform rules as is reasonable",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5729"
+    },
+    {
+      "id": "HB5731",
+      "slips": null,
+      "title": "Health facilities: licensing; exemptions from the substance use disorder license requirement; include crisis stabilization units",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5731"
+    },
+    {
+      "id": "HB5737",
+      "slips": null,
+      "title": "Health: licensing; references to licenses for certain substance use disorder services programs in the social welfare act; modify to include those exempt from licensure",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5737"
+    },
+    {
+      "id": "HB5738",
+      "slips": null,
+      "title": "Health: licensing; references to licenses for certain substance use disorder services programs in the adult foster care facility licensing act; modify to include those exempt from licensure",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5738"
+    },
+    {
+      "id": "HB5943",
+      "slips": null,
+      "title": "Health: licensing; behavioral health transportation licensing requirements; provide for",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5943"
+    },
+    {
+      "id": "HB6303",
+      "slips": null,
+      "title": "Construction: code; code requirement to use air tightness testing to test a commercial building's building envelope; prohibit",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6303"
+    },
+    {
+      "id": "HB6304",
+      "slips": null,
+      "title": "Construction: code; definitions under Stille-DeRossett-Hale single state construction code act; modify",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6304"
+    },
+    {
+      "id": "SB1029",
+      "slips": null,
+      "title": "Financial institutions: credit unions; notice requirements for certain closures by credit unions; modify",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-1029"
+    },
+    {
+      "id": "SB1027",
+      "slips": null,
+      "title": "Financial institutions: credit unions; requirements for amending the bylaws of credit unions; modify",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-1027"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Rules",
+  "details_url": "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6221",
+  "first_seen": "2026-12-02T04:39:15Z",
+  "id": "mi-6221",
+  "jurisdiction": "mi",
+  "location": "Room 428, State Capitol Building",
+  "scheduled_display": "2026-12-03T10:30:00",
+  "scheduled_iso": "2026-12-03T10:30:00",
+  "source": "legislature.mi.gov",
+  "status": "scheduled",
+  "timezone": "America/Detroit",
+  "title": "",
+  "witness_slip_url": null
+}

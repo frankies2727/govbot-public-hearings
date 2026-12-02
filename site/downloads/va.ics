@@ -7,26 +7,6 @@ X-WR-CALNAME:Virginia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:va-os-3710ba279a11@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261130T170000Z
-SUMMARY:Energy Commission of Virginia
-DESCRIPTION:On the agenda: Policy Considerations/Recap of Research Findings
- \; Shared Energy Managers Program for Public Schools\; Solar Interconnecti
- on Grant Fund (Extend Sunset)\; Modernizing Interconnection Chapters 314 a
- nd 315 …\nhttps://lis.blob.core.windows.net/files/1232213.PDF
-LOCATION:Senate Room B\, Room 306\, General Assembly Building
-URL:https://lis.blob.core.windows.net/files/1232213.PDF
-END:VEVENT
-BEGIN:VEVENT
-UID:va-os-dbeed7c1e7fa@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261201T150000Z
-SUMMARY:Virginia-Israel Advisory Board
-DESCRIPTION:
-LOCATION:Senate Room C\, Room 311\, General Assembly Building
-END:VEVENT
-BEGIN:VEVENT
 UID:va-os-a9bcc0e00f1b@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261202T150000Z
@@ -126,8 +106,9 @@ UID:va-os-81417080b4e3@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261208T203000Z
 SUMMARY:Behavioral Health Commission
-DESCRIPTION:
+DESCRIPTION:https://lis.blob.core.windows.net/files/1232252.PDF
 LOCATION:Virtual Meeting
+URL:https://lis.blob.core.windows.net/files/1232252.PDF
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-dfb3f76d914d@govbot-public-hearings
@@ -137,6 +118,14 @@ SUMMARY:Child Support Guidelines Review Panel
 DESCRIPTION:
 LOCATION:Virginia Department of Social Services\, 5600 Cox Road\, Glen Alle
  n
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-791d011fbb18@govbot-public-hearings
+DTSTAMP:20261202T043915Z
+DTSTART:20261211T180000Z
+SUMMARY:Chesapeake Bay Restoration Fund Advisory Committee
+DESCRIPTION:
+LOCATION:Senate Room C\, Room 311\, General Assembly Building
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-4ce1513c6556@govbot-public-hearings

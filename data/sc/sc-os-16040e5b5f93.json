@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Agriculture, Natural Resources and Environmental Affairs Committee",
+  "details_url": "https://www.scstatehouse.gov/agendas/126h16695.pdf",
+  "first_seen": "2026-12-02T04:39:15Z",
+  "id": "sc-os-16040e5b5f93",
+  "jurisdiction": "sc",
+  "location": "Blatt Building, 1105 Pendleton St, Columbia, SC 29201 Room 409",
+  "scheduled_display": "Dec 9, 2026 · time not posted",
+  "scheduled_iso": "2026-12-09T00:00:00",
+  "source": "www.scstatehouse.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

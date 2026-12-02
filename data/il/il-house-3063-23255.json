@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "house",
+  "committee": "Labor & Commerce Committee",
+  "details_url": "https://ilga.gov/House/hearings/details/3063/23255",
+  "first_seen": "2026-12-02T04:39:15Z",
+  "id": "il-house-3063-23255",
+  "jurisdiction": "il",
+  "location": "Room 114 · Capitol Building · Springfield, IL",
+  "scheduled_display": "12/2/2026 8:30 AM",
+  "scheduled_iso": "2026-12-02T08:30:00",
+  "source": "ilga.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": "https://ilga.gov/House/hearings/details/3063/23255"
+}
