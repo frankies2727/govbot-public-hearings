@@ -1,0 +1,38 @@
+{
+  "bills": [
+    {
+      "id": "A5830",
+      "slips": null,
+      "url": null
+    },
+    {
+      "id": "A941",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A941"
+    },
+    {
+      "id": "A1894",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A1894"
+    },
+    {
+      "id": "A4140",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A4140"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Assembly Military and Veterans' Affairs Committee",
+  "details_url": "https://www.njleg.state.nj.us/live-proceedings/2026-12-07-10:00:00/AMV/Meeting",
+  "first_seen": "2026-12-03T09:13:11Z",
+  "id": "nj-os-6973ab7499a2",
+  "jurisdiction": "nj",
+  "location": "Committee Room 13, 4th Floor, State House Annex, 131-137 W State St, Trenton, NJ 08608",
+  "scheduled_display": "2026-12-07T10:00:00",
+  "scheduled_iso": "2026-12-07T10:00:00",
+  "source": "www.njleg.state.nj.us",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

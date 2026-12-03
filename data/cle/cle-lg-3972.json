@@ -1,6 +1,24 @@
 {
   "bills": [
     {
+      "id": "1231-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE Authorizing the Directors of Development and/or Public Safety, to enter into one or more agreements with the Board of Education of the Cleveland Municipal School District for the exchange of…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37598&GUID=DDB38495-6741-4DB1-8200-69A62967B5EB"
+    },
+    {
+      "id": "1361-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE Authorizing the Executive Director of the Community Relations Board to apply for and accept a grant from the Cuyahoga County Court of Common Pleas, Juvenile Court Division, to conduct the…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37758&GUID=8CEA4B28-485D-46A0-A7E7-941112185692"
+    },
+    {
+      "id": "1444-2026",
+      "slips": null,
+      "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Public Safety to amend Contract No. CT-6002-PS2024-0393 with Axon Enterprise, Inc. to add two additional one-year options to renew exercisable by the Director of…",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37852&GUID=870855F7-DD18-44EB-A291-32FF3A5E8B80"
+    },
+    {
       "id": "1378-2026",
       "slips": null,
       "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Public Safety to enter into contract with Axon Enterprises, Inc. for professional services necessary to install, design, implement and test an automated license plate…",
@@ -19,6 +37,6 @@
   "source": "cityofcleveland.legistar.com",
   "status": "scheduled",
   "timezone": "America/New_York",
-  "title": "On the agenda: Safety Comm Notice 12/3/2026 Not available Not available 1378-2026 1 Emergency Ordinance AN EMERGENCY…",
+  "title": "ADDENDUM",
   "witness_slip_url": null
 }

@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://lis.virginia.gov/schedule",
   "chamber": "joint",
   "committee": "Joint Meeting of House and Senate Committees for Courts of Justice - Judicial Interviews",
+  "details_url": "https://lis.blob.core.windows.net/files/1232293.PDF",
   "first_seen": "2026-11-28T05:04:21Z",
   "id": "va-os-2451ef5982e3",
   "jurisdiction": "va",
@@ -12,6 +12,6 @@
   "source": "lis.virginia.gov",
   "status": "scheduled",
   "timezone": "America/New_York",
-  "title": "",
+  "title": "Register to speak: (Register)-closes at 12:00 p.m. on Thursday, December 3, 2026",
   "witness_slip_url": null
 }

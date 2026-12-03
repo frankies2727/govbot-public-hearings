@@ -7,59 +7,6 @@ X-WR-CALNAME:Michigan hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:mi-6215@govbot-public-hearings
-DTSTAMP:20261130T202548Z
-DTSTART:20261202T140000Z
-SUMMARY:Health Policy
-DESCRIPTION:Bills: HB5488\, HB5489\, HB6156\, HB6288\, HB6289\, HB6290\, HB
- 6291\, HB6292\, HB6293\, HB6294\, HB6295\nhttps://www.legislature.mi.gov/C
- ommittees/Meeting?meetingID=6215
-LOCATION:Room 519\, House Office Building
-URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6215
-END:VEVENT
-BEGIN:VEVENT
-UID:mi-6220@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261202T140000Z
-SUMMARY:Appropriations
-DESCRIPTION:Any business properly before the committee\nhttps://www.legisla
- ture.mi.gov/Committees/Meeting?meetingID=6220
-LOCATION:Room 352\, State Capitol Building
-URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6220
-END:VEVENT
-BEGIN:VEVENT
-UID:mi-6214@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261202T153000Z
-SUMMARY:Corporate Subsidies and State Investments
-DESCRIPTION:Report on Recommendations of Findings for ESG\; Testimony on En
- ergy Policy:\; James Taylor\, President and CEO of The Heartland Institute
-  …\nhttps://www.legislature.mi.gov/Committees/Meeting?meetingID=6214
-LOCATION:Room 326\, House Office Building
-URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6214
-END:VEVENT
-BEGIN:VEVENT
-UID:mi-6218@govbot-public-hearings
-DTSTAMP:20261130T202548Z
-DTSTART:20261202T153000Z
-SUMMARY:Education and Workforce
-DESCRIPTION:Bills: HB6096\, HB6106\, HB6164\, HB6175\, HB6176\nhttps://www.
- legislature.mi.gov/Committees/Meeting?meetingID=6218
-LOCATION:Room 327\, House Office Building
-URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6218
-END:VEVENT
-BEGIN:VEVENT
-UID:mi-6216@govbot-public-hearings
-DTSTAMP:20261130T202548Z
-DTSTART:20261202T170000Z
-SUMMARY:Higher Education and Community Colleges
-DESCRIPTION:Presentations by Merit Networks and Educational Testing Service
-  (ETS) on Information…\nhttps://www.legislature.mi.gov/Committees/Meetin
- g?meetingID=6216
-LOCATION:Room 352\, State Capitol Building
-URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6216
-END:VEVENT
-BEGIN:VEVENT
 UID:mi-6213@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261203T140000Z
@@ -85,8 +32,8 @@ DTSTAMP:20261202T043915Z
 DTSTART:20261203T153000Z
 SUMMARY:Rules
 DESCRIPTION:Bills: HB4894\, HB5206\, HB5729\, HB5731\, HB5737\, HB5738\, HB
- 5943\, HB6303\, HB6304\, SB1029\, SB1027\nhttps://www.legislature.mi.gov/C
- ommittees/Meeting?meetingID=6221
+ 5943\, HB6303\, HB6304\, SB1029\, SB1027\, HB5103\nhttps://www.legislature
+ .mi.gov/Committees/Meeting?meetingID=6221
 LOCATION:Room 428\, State Capitol Building
 URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6221
 END:VEVENT

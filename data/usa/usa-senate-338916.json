@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Aging",
+  "details_url": "https://www.senate.gov/isvp/?comm=aging&filename=aging120926",
+  "first_seen": "2026-12-03T09:13:11Z",
+  "id": "usa-senate-338916",
+  "jurisdiction": "usa",
+  "location": "SD-G50 · U.S. Capitol complex, Washington, DC",
+  "scheduled_display": "2026-12-09T15:30:00",
+  "scheduled_iso": "2026-12-09T15:30:00",
+  "source": "senate.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Open Hearing: Hearings to examine fraud and American seniors, focusing on information you need to know.",
+  "witness_slip_url": null
+}

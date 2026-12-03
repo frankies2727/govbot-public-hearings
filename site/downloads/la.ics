@@ -7,16 +7,6 @@ X-WR-CALNAME:Louisiana hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:la-os-73c2671e2c44@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261202T190000Z
-SUMMARY:America 250 Louisiana State Commission
-DESCRIPTION:Meeting on December 2\, 2026 of the America 250 Louisiana State
-  Commission\nhttps://www.legis.la.gov/legis/Agenda.aspx?m=6255
-LOCATION:Capitol Annex Building
-URL:https://www.legis.la.gov/legis/Agenda.aspx?m=6255
-END:VEVENT
-BEGIN:VEVENT
 UID:la-os-51869be226f7@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261203T200000Z
@@ -46,6 +36,16 @@ DESCRIPTION:Meeting on December 10\, 2026 of the Louisiana Ports & Waterway
  s Investment Commission\nhttps://www.legis.la.gov/legis/Agenda.aspx?m=6257
 LOCATION:Reserve\, LA
 URL:https://www.legis.la.gov/legis/Agenda.aspx?m=6257
+END:VEVENT
+BEGIN:VEVENT
+UID:la-os-54c6e2350606@govbot-public-hearings
+DTSTAMP:20261203T091311Z
+DTSTART:20261210T160000Z
+SUMMARY:Joint Legislative Committee on the Budget
+DESCRIPTION:Meeting on December 10\, 2026 of the Joint Legislative Committe
+ e on the Budget\nhttps://www.legis.la.gov/legis/Agenda.aspx?m=26186
+LOCATION:Room 5
+URL:https://www.legis.la.gov/legis/Agenda.aspx?m=26186
 END:VEVENT
 BEGIN:VEVENT
 UID:la-os-bfa44b2980dd@govbot-public-hearings

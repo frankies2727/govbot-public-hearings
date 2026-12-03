@@ -7,20 +7,6 @@ X-WR-CALNAME:Chicago City Council hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:chi-110e3cf4-d3e8-f111-84e9-001dd80efcf5@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261202T160000Z
-SUMMARY:City Council
-DESCRIPTION:Special Meeting for reception of new council introductions and 
- committee referrals and for consideration of various referenda introductio
- ns to be placed on February 2027 ballot\nhttps://chicityclerkelms.chicago.
- gov/Meeting/?meetingId=110E3CF4-D3E8-F111-84E9-001DD80EFCF5
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=110E3CF4-D3E8-F
- 111-84E9-001DD80EFCF5
-END:VEVENT
-BEGIN:VEVENT
 UID:chi-cadc36ce-69e7-f111-84e9-001dd80aa3cc@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261203T163000Z
@@ -65,6 +51,19 @@ LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=F8691F79-75DF-F
  111-84EA-001DD80EFCF5
+END:VEVENT
+BEGIN:VEVENT
+UID:chi-6143a831-7eee-f111-84e9-001dd803894a@govbot-public-hearings
+DTSTAMP:20261203T091311Z
+DTSTART:20261207T183000Z
+SUMMARY:Committee on Budget and Government Operations
+DESCRIPTION:Votes may be taken. Written public comment deadline is December
+  4\, 2026\, 12:30 PM\nhttps://chicityclerkelms.chicago.gov/Meeting/?meetin
+ gId=6143A831-7EEE-F111-84E9-001DD803894A
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=6143A831-7EEE-F
+ 111-84E9-001DD803894A
 END:VEVENT
 BEGIN:VEVENT
 UID:chi-898baf5a-97c8-f111-aaae-001dd803847b@govbot-public-hearings
@@ -126,5 +125,18 @@ LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=E47D115D-3DE4-F
  111-84EA-001DD80AA3CC
+END:VEVENT
+BEGIN:VEVENT
+UID:chi-5d0b2052-6eee-f111-84e9-001dd80aa3cc@govbot-public-hearings
+DTSTAMP:20261203T091311Z
+DTSTART:20261217T160000Z
+SUMMARY:Committee on Transportation and Public Way
+DESCRIPTION:Written Public Comments Deadline: December 15\, 2026 at 10:00 A
+ M\nhttps://chicityclerkelms.chicago.gov/Meeting/?meetingId=5D0B2052-6EEE-F
+ 111-84E9-001DD80AA3CC
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=5D0B2052-6EEE-F
+ 111-84E9-001DD80AA3CC
 END:VEVENT
 END:VCALENDAR

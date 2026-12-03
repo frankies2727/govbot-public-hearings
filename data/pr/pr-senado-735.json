@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "PS1497",
+      "slips": null,
+      "title": "Para establecer, por un término de noventa (90) días, un Plan Especial de Incentivos para el Pago de Deudas por concepto de contribuciones sobre la propiedad mueble e inmueble impuestas al amparo del Libro VII de la…",
+      "url": null
+    },
+    {
+      "id": "PS1539",
+      "slips": null,
+      "title": "Para facultar al Centro de Recaudación de Ingresos Municipales (CRIM) a establecer, mediante reglamentación especial y por un término limitado, un Programa de Beneficio al Contribuyente para el Pago de la Deuda Morosa…",
+      "url": null
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Comisión de Asuntos Municipales",
+  "details_url": "https://senado.pr.gov/calendariolegislativo?id=735",
+  "first_seen": "2026-12-03T09:13:11Z",
+  "id": "pr-senado-735",
+  "jurisdiction": "pr",
+  "location": "Salón Miguel A. García Méndez, El Capitolio, San Juan",
+  "scheduled_display": "2026-12-07T09:30:00",
+  "scheduled_iso": "2026-12-07T09:30:00",
+  "source": "senado.pr.gov",
+  "status": "scheduled",
+  "timezone": "America/Puerto_Rico",
+  "title": "Public hearing (Vista Pública)",
+  "witness_slip_url": null
+}

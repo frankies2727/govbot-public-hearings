@@ -1,34 +1,24 @@
 {
   "bills": [
     {
-      "id": "A1511",
+      "id": "A3887",
       "slips": null,
-      "url": "https://www.njleg.state.nj.us/bill-search/2026/A1511"
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A3887"
     },
     {
-      "id": "S2782",
+      "id": "A4532",
       "slips": null,
-      "url": "https://www.njleg.state.nj.us/bill-search/2026/S2782"
-    },
-    {
-      "id": "A2355",
-      "slips": null,
-      "url": "https://www.njleg.state.nj.us/bill-search/2026/A2355"
-    },
-    {
-      "id": "A5439",
-      "slips": null,
-      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5439"
-    },
-    {
-      "id": "A5442",
-      "slips": null,
-      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5442"
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A4532"
     },
     {
       "id": "A5444",
       "slips": null,
       "url": null
+    },
+    {
+      "id": "A1511",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A1511"
     },
     {
       "id": "A1545",
@@ -39,6 +29,11 @@
       "id": "A1646",
       "slips": null,
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A1646"
+    },
+    {
+      "id": "A2355",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A2355"
     },
     {
       "id": "A3237",
@@ -56,9 +51,24 @@
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A4740"
     },
     {
+      "id": "A5439",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5439"
+    },
+    {
+      "id": "A5442",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5442"
+    },
+    {
       "id": "A5451",
       "slips": null,
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A5451"
+    },
+    {
+      "id": "S2782",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S2782"
     }
   ],
   "chamber": "house",
@@ -67,7 +77,7 @@
   "first_seen": "2026-11-28T05:04:21Z",
   "id": "nj-os-f3b6db03b050",
   "jurisdiction": "nj",
-  "location": "Committee Room 11, 4th Floor, State House Annex, 131-137 W State St, Trenton, NJ 08608",
+  "location": "New Jersey Statehouse, 125 W State St, Trenton, NJ 08608",
   "scheduled_display": "2026-09-17T12:00:00",
   "scheduled_iso": "2026-09-17T12:00:00",
   "source": "www.njleg.state.nj.us",

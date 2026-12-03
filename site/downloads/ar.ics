@@ -11,9 +11,10 @@ UID:ar-os-7067122ce1a4@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261203T163000Z
 SUMMARY:Agriculture\, Forestry & Economic Development-Senate & House
-DESCRIPTION:On the agenda: Presentation by Arkansas Farm Bureau\nhttps://ww
- w.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachmen
- ts%2F470%2F28081%2F28081.pdf
+DESCRIPTION:On the agenda: Drought Conditions and Weather in Arkansas Burea
+ u of Legislative Research\; James Bryant\, Meteorologist\, Arkansas Weathe
+ r Network\nhttps://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembl
+ y%2FMeeting+Attachments%2F470%2F28081%2F28081.pdf
 LOCATION:Hot Springs Convention Center\, 134 Convention Blvd\, Rooms 208-20
  9\, Hot Springs
 URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
@@ -105,9 +106,26 @@ URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
  ing+Attachments%2F550%2F28075%2F28075.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:ar-os-9796528fb25b@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:ar-os-b5aab757e12d@govbot-public-hearings
+DTSTAMP:20261203T091311Z
+DTSTART:20261211T170000Z
+SUMMARY:Public Health\, Welfare and Labor Committee - Senate and House
+DESCRIPTION:
+LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
+ ock\, AR 72201
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-os-95c868910847@govbot-public-hearings
+DTSTAMP:20261203T091311Z
 DTSTART:20261214T160000Z
+SUMMARY:* Christmas in the Capitol TOY Drive
+DESCRIPTION:
+LOCATION:OSC
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-os-f554307a5c57@govbot-public-hearings
+DTSTAMP:20261203T091311Z
+DTSTART:20261214T163000Z
 SUMMARY:ALC - Hospital\, Medicaid\, & Developmental Disabilities Study Subc
  ommittee
 DESCRIPTION:
@@ -148,11 +166,11 @@ DTSTAMP:20261128T050421Z
 DTSTART:20261214T210000Z
 SUMMARY:ALC-Game & Fish/State Police
 DESCRIPTION:On the agenda: Discussion of Recommendations for Emergency Syst
- ems Report to ALC\; Thanking Director of Arkansas Game and Fish\, Doug Sho
- anrock for His Services to the State\; Presentation by Arkansas State Poli
- ce Thanking Arkansas State Legislators\nhttps://www.arkleg.state.ar.us/Hom
- e/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F008%2F28084%2F28084
- .pdf
+ ems Report to ALC\; Thanking Director of Arkansas Game and Fish\, Doug Sch
+ oenrock for His Services to the State\; Presentation by Arkansas State Pol
+ ice Thanking Arkansas State Legislators\nhttps://www.arkleg.state.ar.us/Ho
+ me/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F008%2F28084%2F2808
+ 4.pdf
 LOCATION:Room B\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
  ock\, AR 72201
 URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
@@ -190,9 +208,13 @@ UID:ar-os-536ce0a044cf@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261216T150000Z
 SUMMARY:ALC-Medical Marijuana Oversight Subcommittee
-DESCRIPTION:
+DESCRIPTION:On the agenda: Rules Governing Medical Marijuana Registration\,
+  Testing\, and Labeling in Arkansas\nhttps://www.arkleg.state.ar.us/Home/F
+ TPDocument?path=%2FAssembly%2FMeeting+Attachments%2F051%2F28127%2F28127.pdf
 LOCATION:Room B\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
  ock\, AR 72201
+URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
+ ing+Attachments%2F051%2F28127%2F28127.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-os-c11860f5ef12@govbot-public-hearings

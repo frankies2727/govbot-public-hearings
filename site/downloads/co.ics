@@ -7,29 +7,6 @@ X-WR-CALNAME:Colorado hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:co-os-86ac790d4656@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261202T150000Z
-SUMMARY:New Legislator Orientation
-DESCRIPTION:https://leg.colorado.gov/agenda/committee/202681013191220
-LOCATION:Off-site\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/202681013191220
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-ac02a27c420d@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261202T160000Z
-SUMMARY:Joint Budget Committee
-DESCRIPTION:On the agenda: Hearing for the Department of Law (Attorney Gene
- ral’s Office)\; Briefing for the Department of Human Services [Executive
-  Director's Office/ Indirect Costs (lead)/…\; Briefing for the Departmen
- t of Human Services Office of Economic Security (Administration/ Employmen
- t and…\; Hearing for the Department of Military & Veterans Affairs\nhttp
- s://leg.colorado.gov/agenda/committee/2026101515313719
-LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026101515313719
-END:VEVENT
-BEGIN:VEVENT
 UID:co-os-b1742e63dc9a@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261203T150000Z
@@ -58,7 +35,9 @@ UID:co-os-ccda7e3cd04f@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261203T200000Z
 SUMMARY:Committee on Legal Services
-DESCRIPTION:https://leg.colorado.gov/agenda/committee/202611510263418
+DESCRIPTION:On the agenda: Review of New Rules concerning sales tax filing 
+ schedules\; Retention of Counsel Issues\nhttps://leg.colorado.gov/agenda/c
+ ommittee/202611510263418
 LOCATION:HCR 0112\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/202611510263418
 END:VEVENT
@@ -67,7 +46,12 @@ UID:co-os-48fe6ecb3969@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261207T160000Z
 SUMMARY:Legislative Audit Committee
-DESCRIPTION:https://leg.colorado.gov/agenda/committee/202632712434018
+DESCRIPTION:On the agenda: Department of Public Health and Environment\, Ai
+ r Pollution Control Division\, Performance Audit\, November 2026\; Colorad
+ o Community College System (CCCS)\, Information Security\, Information Tec
+ hnology (IT) Performance…\; Executive Session Pursuant to Section 24-6-4
+ 02(3)(a)(IV): Colorado Community College System (CMMC)\,…\; End Executiv
+ e Session …\nhttps://leg.colorado.gov/agenda/committee/202632712434018
 LOCATION:Old Supreme Court\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/202632712434018
 END:VEVENT
@@ -249,5 +233,28 @@ DESCRIPTION:On the agenda: Hearing for Treasury\; Hearing for the Departmen
  .gov/agenda/committee/2026112711453822
 LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/2026112711453822
+END:VEVENT
+BEGIN:VEVENT
+UID:co-os-cac62ccc4569@govbot-public-hearings
+DTSTAMP:20261203T091311Z
+DTSTART:20261218T160000Z
+SUMMARY:Joint Budget Committee
+DESCRIPTION:On the agenda: Presentation of the December Economic and Revenu
+ e Forecast by Legislative Council Staff & Office of State…\nhttps://leg.
+ colorado.gov/agenda/committee/2026112711455819
+LOCATION:LSB B\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026112711455819
+END:VEVENT
+BEGIN:VEVENT
+UID:co-os-892c89f6e4a2@govbot-public-hearings
+DTSTAMP:20261203T091311Z
+DTSTART:20261218T203000Z
+SUMMARY:Joint Budget Committee
+DESCRIPTION:On the agenda: Briefing for Capital Construction (Controlled Ma
+ intenance/ Capital Renewal and Recapitalization\, and Capital…\; Briefin
+ g for the Department of Corrections\nhttps://leg.colorado.gov/agenda/commi
+ ttee/2026112711461412
+LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026112711461412
 END:VEVENT
 END:VCALENDAR

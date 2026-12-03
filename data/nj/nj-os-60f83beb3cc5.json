@@ -1,14 +1,29 @@
 {
   "bills": [
     {
-      "id": "S2866",
+      "id": "S4033",
       "slips": null,
-      "url": "https://www.njleg.state.nj.us/bill-search/2026/S2866"
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4033"
     },
     {
       "id": "S2975",
       "slips": null,
       "url": "https://www.njleg.state.nj.us/bill-search/2026/S2975"
+    },
+    {
+      "id": "S1576",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S1576"
+    },
+    {
+      "id": "A425",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A425"
+    },
+    {
+      "id": "S2866",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S2866"
     },
     {
       "id": "S3661",

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Legislative Committee on the Budget",
+  "details_url": "https://www.legis.la.gov/legis/Agenda.aspx?m=26186",
+  "first_seen": "2026-12-03T09:13:11Z",
+  "id": "la-os-54c6e2350606",
+  "jurisdiction": "la",
+  "location": "Room 5",
+  "scheduled_display": "2026-12-10T10:00:00",
+  "scheduled_iso": "2026-12-10T10:00:00",
+  "source": "www.legis.la.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "Meeting on December 10, 2026 of the Joint Legislative Committee on the Budget",
+  "witness_slip_url": null
+}

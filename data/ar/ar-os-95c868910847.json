@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.arkleg.state.ar.us/Calendars/Meetings",
+  "chamber": "other",
+  "committee": "* Christmas in the Capitol TOY Drive",
+  "first_seen": "2026-12-03T09:13:11Z",
+  "id": "ar-os-95c868910847",
+  "jurisdiction": "ar",
+  "location": "OSC",
+  "scheduled_display": "2026-12-14T10:00:00",
+  "scheduled_iso": "2026-12-14T10:00:00",
+  "source": "www.arkleg.state.ar.us",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

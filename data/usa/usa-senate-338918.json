@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Intelligence",
+  "details_url": "https://www.senate.gov/isvp/?comm=intel&filename=intel120926",
+  "first_seen": "2026-12-03T09:13:11Z",
+  "id": "usa-senate-338918",
+  "jurisdiction": "usa",
+  "location": "SH-216 · U.S. Capitol complex, Washington, DC",
+  "scheduled_display": "2026-12-09T15:00:00",
+  "scheduled_iso": "2026-12-09T15:00:00",
+  "source": "senate.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Open Hearing: Hearings to examine how China-linked transnational criminal organizations affect the American people.",
+  "witness_slip_url": null
+}

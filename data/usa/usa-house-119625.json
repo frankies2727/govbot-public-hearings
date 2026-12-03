@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "house",
+  "committee": "House Committee on Foreign Affairs · East Asia and Pacific Subcommittee",
+  "details_url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119625",
+  "first_seen": "2026-12-03T09:13:11Z",
+  "id": "usa-house-119625",
+  "jurisdiction": "usa",
+  "location": "2172 · Rayburn House Office Building · Washington, DC",
+  "scheduled_display": "2026-12-09T10:00:00",
+  "scheduled_iso": "2026-12-09T10:00:00",
+  "source": "docs.house.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Turning the Tide: An America First Agenda for Oceans Security and Prosperity",
+  "witness_slip_url": null
+}

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Budget Committee",
+  "details_url": "https://leg.colorado.gov/agenda/committee/2026112711461412",
+  "first_seen": "2026-12-03T09:13:11Z",
+  "id": "co-os-892c89f6e4a2",
+  "jurisdiction": "co",
+  "location": "JBC, 200 E Colfax Ave, Denver, CO 80203",
+  "scheduled_display": "2026-12-18T13:30:00",
+  "scheduled_iso": "2026-12-18T13:30:00",
+  "source": "leg.colorado.gov",
+  "status": "scheduled",
+  "timezone": "America/Denver",
+  "title": "On the agenda: Briefing for Capital Construction (Controlled Maintenance/ Capital Renewal and Recapitalization, and Capital…; Briefing for the Department of Corrections",
+  "witness_slip_url": null
+}

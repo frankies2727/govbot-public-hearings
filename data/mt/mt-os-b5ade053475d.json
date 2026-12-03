@@ -1,5 +1,11 @@
 {
-  "bills": [],
+  "bills": [
+    {
+      "id": "SJ28",
+      "slips": null,
+      "url": "https://bills.legmt.gov/#/laws/bill/2/LC4446?open_tab=sum"
+    }
+  ],
   "chamber": "other",
   "committee": "(S) Ethics",
   "details_url": "https://www.legmt.gov/event/s-ethics-11/",

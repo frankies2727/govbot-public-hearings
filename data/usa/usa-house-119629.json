@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "house",
+  "committee": "House Committee on Education and Workforce · Subcommittee on Health, Employment, Labor, and Pensions",
+  "details_url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119629",
+  "first_seen": "2026-12-03T09:13:11Z",
+  "id": "usa-house-119629",
+  "jurisdiction": "usa",
+  "location": "2175 · Rayburn House Office Building · Washington, DC",
+  "scheduled_display": "2026-12-09T10:15:00",
+  "scheduled_iso": "2026-12-09T10:15:00",
+  "source": "docs.house.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "\"The Perfect Child: Big Bills, Bigger Questions\"",
+  "witness_slip_url": null
+}

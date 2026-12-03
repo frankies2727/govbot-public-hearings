@@ -7,19 +7,6 @@ X-WR-CALNAME:Hawaii hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hi-os-ca1e7c53a9e3@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261202T220000Z
-SUMMARY:Joint hearing of committees CPC\, JUD and TRN
-DESCRIPTION:Informational briefing (the hearing notice has the agenda)\nhtt
- ps://www.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEARING_CP
- C-JUD-TRN_12-02-26_INFO_.HTM
-LOCATION:Room 329\, Hawaii State Capitol\, Honolulu · also by videoconfere
- nce
-URL:https://www.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEAR
- ING_CPC-JUD-TRN_12-02-26_INFO_.HTM
-END:VEVENT
-BEGIN:VEVENT
 UID:hi-os-669c2d2a8941@govbot-public-hearings
 DTSTAMP:20261202T043915Z
 DTSTART:20261209T190000Z

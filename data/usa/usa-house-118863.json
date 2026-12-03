@@ -23,6 +23,16 @@
       "slips": null,
       "title": "American Franchise Act",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/5267"
+    },
+    {
+      "id": "HRES1678",
+      "slips": null,
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1678"
+    },
+    {
+      "id": "HRES1679",
+      "slips": null,
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1679"
     }
   ],
   "chamber": "house",

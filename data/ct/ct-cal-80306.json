@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
   "chamber": "joint",
   "committee": "Regulation Review Committee Meeting",
+  "details_url": "https://www.cga.ct.gov/2026/RRdata/ca/pdf/2026ca-01215-R001100RR-ca.pdf",
   "first_seen": "2026-11-28T23:57:35Z",
   "id": "ct-cal-80306",
   "jurisdiction": "ct",

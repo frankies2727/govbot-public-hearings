@@ -1,9 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://apps.legislature.ky.gov/legislativecalendar",
   "chamber": "joint",
   "committee": "Interim Joint Committee on Health Services",
-  "details_url": null,
+  "details_url": "https://apps.legislature.ky.gov/CommitteeDocuments/45957/12%2002%202026%201.%20IJC%20HS%20Agenda.pdf",
   "first_seen": "2026-11-28T05:50:20Z",
   "id": "ky-os-799636e6ac4a",
   "jurisdiction": "ky",

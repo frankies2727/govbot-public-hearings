@@ -7,17 +7,6 @@ X-WR-CALNAME:District of Columbia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:dc-3490@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261202T190000Z
-SUMMARY:Committee of the Whole
-DESCRIPTION:Roundtable\nBills: PR260707\, PR260709\, PR260806\, PR260807\nh
- ttps://lims.dccouncil.gov/Hearings/hearings/3490
-LOCATION:Room 412 (Track B)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
- 4
-URL:https://lims.dccouncil.gov/Hearings/hearings/3490
-END:VEVENT
-BEGIN:VEVENT
 UID:dc-3466@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261203T180000Z

@@ -7,15 +7,13 @@ X-WR-CALNAME:Puerto Rico hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:pr-senado-734@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261202T130000Z
-SUMMARY:Comisión de Gobierno
-DESCRIPTION:Public hearing (Vista Pública)\nBills: RCC428\nhttps://senado.
- pr.gov/calendariolegislativo?id=734
-LOCATION:Salón María Martínez de Pérez Almiroty\, El Capitolio\, San Ju
- an
-URL:https://senado.pr.gov/calendariolegislativo?id=734
-STATUS:CANCELLED
+UID:pr-senado-735@govbot-public-hearings
+DTSTAMP:20261203T091311Z
+DTSTART:20261207T133000Z
+SUMMARY:Comisión de Asuntos Municipales
+DESCRIPTION:Public hearing (Vista Pública)\nBills: PS1497\, PS1539\nhttps:
+ //senado.pr.gov/calendariolegislativo?id=735
+LOCATION:Salón Miguel A. García Méndez\, El Capitolio\, San Juan
+URL:https://senado.pr.gov/calendariolegislativo?id=735
 END:VEVENT
 END:VCALENDAR

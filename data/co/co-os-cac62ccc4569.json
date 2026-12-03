@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Budget Committee",
+  "details_url": "https://leg.colorado.gov/agenda/committee/2026112711455819",
+  "first_seen": "2026-12-03T09:13:11Z",
+  "id": "co-os-cac62ccc4569",
+  "jurisdiction": "co",
+  "location": "LSB B, 200 E Colfax Ave, Denver, CO 80203",
+  "scheduled_display": "2026-12-18T09:00:00",
+  "scheduled_iso": "2026-12-18T09:00:00",
+  "source": "leg.colorado.gov",
+  "status": "scheduled",
+  "timezone": "America/Denver",
+  "title": "On the agenda: Presentation of the December Economic and Revenue Forecast by Legislative Council Staff & Office of State…",
+  "witness_slip_url": null
+}

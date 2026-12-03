@@ -7,35 +7,6 @@ X-WR-CALNAME:Washington hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wa-other-33489@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261202T180000Z
-SUMMARY:JLARC - Joint Legislative Audit & Review Committee
-DESCRIPTION:Meeting materials available at: https://jlarc.azureedge.net/doc
- uments/Agendas/JLARC/2026/December_2_JLARC_Agenda.pdf\n\nView meeting vide
- o at: https://www.tvw.org/watch/?clientID=9375922947&eventID=2026121060\nh
- ttps://app.leg.wa.gov/committeeschedules/Home/Agenda/33489
-LOCATION:Senate Hearing Rm 4 and Virtual · J.A. Cherberg Building · Olymp
- ia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/33489
-END:VEVENT
-BEGIN:VEVENT
-UID:wa-other-33501@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261202T210000Z
-SUMMARY:Committee to Hear SAO Performance Audits
-DESCRIPTION:Meeting materials available at: https://jlarc.azureedge.net/doc
- uments/Agendas/I-900/2026/December_2_2026_CHSPA_Agenda.pdf\n\nView meeting
-  video at: https://www.tvw.org/watch/?clientID=9375922947&eventID=20261210
- 61\n\nInformation on how to register to testify: https://app.leg.wa.gov/cs
- i/Agency\n\nWritten public testimony can be submitted to: PO Box 40910\, O
- lympia\, WA 98504 or jlarc@leg.wa.gov\nhttps://app.leg.wa.gov/committeesch
- edules/Home/Agenda/33501
-LOCATION:Senate Hearing Rm 4 and Virtual · J.A. Cherberg Building · Olymp
- ia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/33501
-END:VEVENT
-BEGIN:VEVENT
 UID:wa-other-34311@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261204T180000Z
@@ -108,10 +79,11 @@ UID:wa-senate-34300@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261207T213000Z
 SUMMARY:Human Services
-DESCRIPTION:Possible other business. To view committee meetings or access t
- he committee meeting documents\, visit the Legislature's committee schedul
- es\, agendas\, and documents website:  https://app.leg.wa.gov/committeesch
- edules\nhttps://app.leg.wa.gov/committeeschedules/Home/Agenda/34300
+DESCRIPTION:Possible other business. Meeting is scheduled to end at 3:30 PM
+ . To view committee meetings or access the committee meeting documents\, v
+ isit the Legislature's committee schedules\, agendas\, and documents websi
+ te:  https://app.leg.wa.gov/committeeschedules\nhttps://app.leg.wa.gov/com
+ mitteeschedules/Home/Agenda/34300
 LOCATION:Senate Hearing Rm 4 and Virtual · J.A. Cherberg Building · Olymp
  ia
 URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34300
@@ -441,7 +413,7 @@ DESCRIPTION:To view committee meetings or access the committee meeting docu
  ments\, visit the Legislature's committee schedules\, agendas\, and docume
  nts website:  https://app.leg.wa.gov/committeeschedules\nhttps://app.leg.w
  a.gov/committeeschedules/Home/Agenda/34304
-LOCATION:House Hearing Rm B and Virtual · John L. O'Brien Building · Olym
+LOCATION:House Hearing Rm C and Virtual · John L. O'Brien Building · Olym
  pia
 URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34304
 END:VEVENT

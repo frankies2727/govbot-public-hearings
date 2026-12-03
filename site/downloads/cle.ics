@@ -7,44 +7,13 @@ X-WR-CALNAME:Cleveland City Council hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:cle-lg-3978@govbot-public-hearings
-DTSTAMP:20261129T181048Z
-DTSTART:20261202T143000Z
-SUMMARY:Transportation and Mobility Committee
-DESCRIPTION:In addition to legislation\, The Port Control Dept will provide
-  an update on the Terminal Modernization Development Program at CHIA.\nBil
- ls: 1318-2026\, 1366-2026\, 1367-2026\, 1368-2026\, 1370-2026\, 1372-2026\
- , 1390-2026\, 1436-2026\nhttps://cityofcleveland.legistar.com/MeetingDetai
- l.aspx?LEGID=3978&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
-LOCATION:Mercedes Cotner Committee Room 217\, Cleveland City Hall\, 601 Lak
- eside Ave E
-URL:https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3978&GID=
- 635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
-END:VEVENT
-BEGIN:VEVENT
-UID:cle-lg-3971@govbot-public-hearings
-DTSTAMP:20261129T181048Z
-DTSTART:20261202T180000Z
-SUMMARY:Safety Committee
-DESCRIPTION:On the agenda: Safety Comm Notice 12/2/2026 Not available Not a
- vailable 1231-2026 1 Emergency Ordinance AN EMERGENCY…\nBills: 1231-2026
- \, 1242-2026\, 1361-2026\, 1363-2026\, 1369-2026\, 1439-2026\, 1444-2026\n
- https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3971&GID=635
- &G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
-LOCATION:Mercedes Cotner Committee Room 217\, Cleveland City Hall\, 601 Lak
- eside Ave E
-URL:https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3971&GID=
- 635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
-END:VEVENT
-BEGIN:VEVENT
 UID:cle-lg-3972@govbot-public-hearings
 DTSTAMP:20261129T181048Z
 DTSTART:20261203T180000Z
 SUMMARY:Safety Committee
-DESCRIPTION:On the agenda: Safety Comm Notice 12/3/2026 Not available Not a
- vailable 1378-2026 1 Emergency Ordinance AN EMERGENCY…\nBills: 1378-2026
- \nhttps://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3972&GID=6
- 35&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
+DESCRIPTION:ADDENDUM\nBills: 1231-2026\, 1361-2026\, 1444-2026\, 1378-2026\
+ nhttps://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3972&GID=63
+ 5&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
 LOCATION:Mercedes Cotner Committee Room 217\, Cleveland City Hall\, 601 Lak
  eside Ave E
 URL:https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3972&GID=
