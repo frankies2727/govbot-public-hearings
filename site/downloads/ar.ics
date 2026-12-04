@@ -7,76 +7,6 @@ X-WR-CALNAME:Arkansas hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ar-os-7067122ce1a4@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T163000Z
-SUMMARY:Agriculture\, Forestry & Economic Development-Senate & House
-DESCRIPTION:On the agenda: Drought Conditions and Weather in Arkansas Burea
- u of Legislative Research\; James Bryant\, Meteorologist\, Arkansas Weathe
- r Network\nhttps://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembl
- y%2FMeeting+Attachments%2F470%2F28081%2F28081.pdf
-LOCATION:Hot Springs Convention Center\, 134 Convention Blvd\, Rooms 208-20
- 9\, Hot Springs
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F470%2F28081%2F28081.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-101e4d54e616@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T173000Z
-SUMMARY:Legislative Joint Auditing - Executive Committee
-DESCRIPTION:On the agenda: Status of Special Reports\nhttps://www.arkleg.st
- ate.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F906%2F
- 28085%2F28085.pdf
-LOCATION:Room 104\, Arkansas State Capitol\, 500 Woodlane St\, Little Rock\
- , AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F906%2F28085%2F28085.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-8d20123feb1a@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T193000Z
-SUMMARY:Legislative Joint Auditing - Educational Institutions
-DESCRIPTION:On the agenda: Review of Reports\nhttps://www.arkleg.state.ar.u
- s/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F930%2F28088%2F
- 28088.pdf
-LOCATION:Room 149\, Arkansas State Capitol\, 500 Woodlane St\, Little Rock\
- , AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F930%2F28088%2F28088.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-e65017e7cf99@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T193000Z
-SUMMARY:Legislative Joint Auditing - State Agencies
-DESCRIPTION:On the agenda: Review of reports\nhttps://www.arkleg.state.ar.u
- s/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F920%2F28087%2F
- 28087.pdf
-LOCATION:Room 171\, Arkansas State Capitol\, 500 Woodlane St\, Little Rock\
- , AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F920%2F28087%2F28087.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-f6cf89cf9e94@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T193000Z
-SUMMARY:Legislative Joint Auditing - Counties and Municipalities
-DESCRIPTION:On the agenda: Update on Private Reports – Delinquent Decembe
- r 31\, 2023 and 2024\, Water and Sewer Reports\; Update on Private Reports
-  – Delinquent December 31\, 2024\, City Reports – Bauxite\; Discussion
-  of Noncompliance will Municipal Accounting Law – Fargo\, Lead Hill\; Di
- scussion of Noncompliance will A.C.A. § 27-70-207 Misuse of Street Funds 
- – Jericho …\nhttps://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FA
- ssembly%2FMeeting+Attachments%2F910%2F28086%2F28086.pdf
-LOCATION:Room 151\, Arkansas State Capitol\, 500 Woodlane St\, Little Rock\
- , AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F910%2F28086%2F28086.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:ar-os-0a92b29cc130@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261204T150000Z
@@ -248,9 +178,16 @@ UID:ar-os-a669a4690cc0@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261217T160000Z
 SUMMARY:ALC - Administrative Rules
-DESCRIPTION:
+DESCRIPTION:On the agenda: Reports from ALC Subcommittees Concerning the Re
+ view of Rules\; Rules Filed Pursuant to Arkansas Code § 10-3-309\; Arkans
+ as Unclaimed Property Administrative Rules\, 18 CAR § 21-404\; Arkansas E
+ gg Marketing Rule\, 2 CAR pt. 157 …\nhttps://www.arkleg.state.ar.us/Home
+ /FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F040%2F28078%2F28078.
+ pdf
 LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
  ock\, AR 72201
+URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
+ ing+Attachments%2F040%2F28078%2F28078.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-os-7db874aa4f88@govbot-public-hearings

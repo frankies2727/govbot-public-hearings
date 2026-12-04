@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.azleg.gov/Alis-Today/",
+  "chamber": "other",
+  "committee": "2027 Policy on the Plaza",
+  "first_seen": "2026-12-04T10:08:47Z",
+  "id": "az-os-339bfab519c5",
+  "jurisdiction": "az",
+  "location": "Wesley Bolin Plaza",
+  "scheduled_display": "2027-02-02T11:30:00",
+  "scheduled_iso": "2027-02-02T11:30:00",
+  "source": "www.azleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Phoenix",
+  "title": "",
+  "witness_slip_url": null
+}

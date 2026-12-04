@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Legislative Commission on Pensions and Retirement - Work Group on Vesting and Emergency Medical Providers in Relief Associations and the SVF Plan",
+  "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2340",
+  "first_seen": "2026-12-04T10:08:47Z",
+  "id": "mn-os-0fb80a1e0dc9",
+  "jurisdiction": "mn",
+  "location": "",
+  "scheduled_display": "2026-12-09T10:00:00",
+  "scheduled_iso": "2026-12-09T10:00:00",
+  "source": "www.leg.mn.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

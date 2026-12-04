@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Committee on Workforce Development",
+  "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=983C0AD7-64EF-F111-84E9-001DD80AA3CC",
+  "first_seen": "2026-12-04T10:08:47Z",
+  "id": "chi-983c0ad7-64ef-f111-84e9-001dd80aa3cc",
+  "jurisdiction": "chi",
+  "location": "201A, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+  "scheduled_display": "2026-12-15T10:30:00",
+  "scheduled_iso": "2026-12-15T10:30:00",
+  "source": "chicityclerkelms.chicago.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "Written Public Comment Deadline: December 14th at 10:30AM",
+  "witness_slip_url": null
+}

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.azleg.gov/Alis-Today/",
+  "chamber": "other",
+  "committee": "Inauguration",
+  "first_seen": "2026-12-04T10:08:47Z",
+  "id": "az-os-b166ba10c706",
+  "jurisdiction": "az",
+  "location": "Capitol Courtyard",
+  "scheduled_display": "2027-01-04T09:00:00",
+  "scheduled_iso": "2027-01-04T09:00:00",
+  "source": "www.azleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Phoenix",
+  "title": "",
+  "witness_slip_url": null
+}

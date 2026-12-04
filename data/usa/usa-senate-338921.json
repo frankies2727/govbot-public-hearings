@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Health, Education, Labor, and Pensions",
+  "details_url": "https://www.senate.gov/isvp/?comm=help&filename=help121026",
+  "first_seen": "2026-12-04T10:08:47Z",
+  "id": "usa-senate-338921",
+  "jurisdiction": "usa",
+  "location": "SD-430 · U.S. Capitol complex, Washington, DC",
+  "scheduled_display": "2026-12-10T10:00:00",
+  "scheduled_iso": "2026-12-10T10:00:00",
+  "source": "senate.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Open Business Meeting: Business meeting to consider the nominations of Matthew Zandi, of California, to be a Member of the Equal Employment Opportunity Commission, and Walter Darr, of Texas, to be Federal Mediation and Conciliation Director.",
+  "witness_slip_url": null
+}

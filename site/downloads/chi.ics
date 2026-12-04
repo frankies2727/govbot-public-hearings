@@ -7,46 +7,12 @@ X-WR-CALNAME:Chicago City Council hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:chi-cadc36ce-69e7-f111-84e9-001dd80aa3cc@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T163000Z
-SUMMARY:Committee on Education and Child Development
-DESCRIPTION:Cancelled\nhttps://chicityclerkelms.chicago.gov/Meeting/?meetin
- gId=CADC36CE-69E7-F111-84E9-001DD80AA3CC
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=CADC36CE-69E7-F
- 111-84E9-001DD80AA3CC
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-UID:chi-3a60cfe5-9bdf-f111-84ea-001dd80b58e5@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T183000Z
-SUMMARY:Committee on Pedestrian and Traffic Safety
-DESCRIPTION:Votes may be taken.\nBills: O2026-0028871\, SO2025-0021022\, O2
- 026-0029742\, O2026-0030348\, O2026-0030349\, O2026-0030350\, O2026-003035
- 1\, O2026-0030352\, O2026-0030353\, O2026-0029745\, O2026-0029747\, O2026-
- 0029748\, O2026-0029749\, O2026-0029750\, O2026-0029751\, O2026-0029752\, 
- O2026-0030346\, O2026-0029744\, O2026-0029898\, O2026-0029735\, O2026-0029
- 736\, O2026-0029737\, O2026-0030338\, O2026-0030340\, O2026-0030341\, O202
- 6-0030342\, O2026-0030355\, O2026-0030359\, O2026-0030343\, O2026-0030345\
- , O2026-0029734\, O2026-0030337\, O2026-0029733\, O2026-0029739\, Or2026-0
- 029740\, O2026-0029754\, O2026-0029365\, O2026-0029463\, O2026-0029466\, O
- 2026-0026371\nhttps://chicityclerkelms.chicago.gov/Meeting/?meetingId=3A60
- CFE5-9BDF-F111-84EA-001DD80B58E5
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=3A60CFE5-9BDF-F
- 111-84EA-001DD80B58E5
-END:VEVENT
-BEGIN:VEVENT
 UID:chi-f8691f79-75df-f111-84ea-001dd80efcf5@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261207T160000Z
 SUMMARY:Committee on Finance
-DESCRIPTION:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=F8691F7
- 9-75DF-F111-84EA-001DD80EFCF5
+DESCRIPTION:Bills: SO2026-0026039\nhttps://chicityclerkelms.chicago.gov/Mee
+ ting/?meetingId=F8691F79-75DF-F111-84EA-001DD80EFCF5
 LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=F8691F79-75DF-F
@@ -103,6 +69,18 @@ URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=0220DEF4-DDE1-F
  111-84EA-001DD80AA3CC
 END:VEVENT
 BEGIN:VEVENT
+UID:chi-64546a00-58ef-f111-84e9-001dd80b58e5@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261210T163000Z
+SUMMARY:Committee on Housing and Real Estate
+DESCRIPTION:Votes Will Be Taken.\nhttps://chicityclerkelms.chicago.gov/Meet
+ ing/?meetingId=64546A00-58EF-F111-84E9-001DD80B58E5
+LOCATION:201A\, 2nd Floor\, City Hall\, 121 North LaSalle Street - Chicago\
+ , IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=64546A00-58EF-F
+ 111-84E9-001DD80B58E5
+END:VEVENT
+BEGIN:VEVENT
 UID:chi-de8de804-76df-f111-84ea-001dd80efcf5@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261214T160000Z
@@ -125,6 +103,19 @@ LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=E47D115D-3DE4-F
  111-84EA-001DD80AA3CC
+END:VEVENT
+BEGIN:VEVENT
+UID:chi-983c0ad7-64ef-f111-84e9-001dd80aa3cc@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261215T163000Z
+SUMMARY:Committee on Workforce Development
+DESCRIPTION:Written Public Comment Deadline: December 14th at 10:30AM\nhttp
+ s://chicityclerkelms.chicago.gov/Meeting/?meetingId=983C0AD7-64EF-F111-84E
+ 9-001DD80AA3CC
+LOCATION:201A\, 2nd Floor\, City Hall\, 121 North LaSalle Street - Chicago\
+ , IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=983C0AD7-64EF-F
+ 111-84E9-001DD80AA3CC
 END:VEVENT
 BEGIN:VEVENT
 UID:chi-5d0b2052-6eee-f111-84e9-001dd80aa3cc@govbot-public-hearings

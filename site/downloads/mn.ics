@@ -7,15 +7,6 @@ X-WR-CALNAME:Minnesota hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:mn-os-2416f1ec15b5@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T190000Z
-SUMMARY:Senate Legislative Commission on Pensions and Retirement - Work Gro
- up on Duty Disability and the Public Safety Officer's Benefit Account
-DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2342
-URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2342
-END:VEVENT
-BEGIN:VEVENT
 UID:mn-os-787e44b01acb@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261204T160000Z
@@ -32,16 +23,6 @@ DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2346
 URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2346
 END:VEVENT
 BEGIN:VEVENT
-UID:mn-os-642671251717@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T160000Z
-SUMMARY:Senate Legislative Commission on Pensions and Retirement - Work Gro
- up on Vesting and Emergency Medical Providers in Relief Associations and t
- he SVF Plan
-DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2340
-URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2340
-END:VEVENT
-BEGIN:VEVENT
 UID:mn-os-8de3376c11d6@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261208T143000Z
@@ -54,6 +35,16 @@ DESCRIPTION:On the agenda: Presentation/Discussion : November 2026 Fiscal F
  ovement Update Melissa Kuskie\, Director… …\nhttps://www.leg.mn.gov/ca
  l?type=single&mtgid=c_2245
 URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2245
+END:VEVENT
+BEGIN:VEVENT
+UID:mn-os-0fb80a1e0dc9@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261209T160000Z
+SUMMARY:Senate Legislative Commission on Pensions and Retirement - Work Gro
+ up on Vesting and Emergency Medical Providers in Relief Associations and t
+ he SVF Plan
+DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2340
+URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2340
 END:VEVENT
 BEGIN:VEVENT
 UID:mn-os-9daf9302d5b3@govbot-public-hearings

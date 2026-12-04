@@ -7,202 +7,6 @@ X-WR-CALNAME:New Jersey hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:nj-os-0562067f6442@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART;VALUE=DATE:20261203
-SUMMARY:Senate Budget and Appropriations Committee
-DESCRIPTION:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-00:00
- :00/SBA/Meeting
-LOCATION:New Jersey Statehouse\, 125 W State St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-00:00:00/SBA/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
-UID:nj-os-1f15a42e0f43@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART;VALUE=DATE:20261203
-SUMMARY:Assembly Appropriations Committee
-DESCRIPTION:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-00:00
- :00/AAP/Meeting
-LOCATION:New Jersey Statehouse\, 125 W State St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-00:00:00/AAP/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
-UID:nj-os-2ce65ce0f88b@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART;VALUE=DATE:20261203
-SUMMARY:Assembly Agriculture and Natural Resources Committee
-DESCRIPTION:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-00:00
- :00/AAN/Meeting
-LOCATION:New Jersey Statehouse\, 125 W State St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-00:00:00/AAN/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
-UID:nj-os-82254a570bc1@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART;VALUE=DATE:20261203
-SUMMARY:Assembly Oversight\, Reform and Federal Relations Committee
-DESCRIPTION:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-00:00
- :00/AOF/Meeting
-LOCATION:New Jersey Statehouse\, 125 W State St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-00:00:00/AOF/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
-UID:nj-os-900db00347bb@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART;VALUE=DATE:20261203
-SUMMARY:Assembly Community Development and Women's Affairs Committee
-DESCRIPTION:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-00:00
- :00/ACW/Meeting
-LOCATION:New Jersey Statehouse\, 125 W State St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-00:00:00/ACW/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
-UID:nj-os-f382c992164f@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART;VALUE=DATE:20261203
-SUMMARY:Assembly Consumer Affairs Committee
-DESCRIPTION:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-00:00
- :00/ACO/Meeting
-LOCATION:New Jersey Statehouse\, 125 W State St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-00:00:00/ACO/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
-UID:nj-os-2d48f64e2c74@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T150000Z
-SUMMARY:Assembly Higher Education Committee
-DESCRIPTION:Bills: A3218\, A4723\, A5049\, A5382\, A5552\, A5608\, S2216\, 
- S2243\, S4128\nhttps://www.njleg.state.nj.us/live-proceedings/2026-12-03-1
- 0:00:00/AHI/Meeting
-LOCATION:Committee Room 9\, 3rd Floor\, State House Annex\, 131-137 W State
-  St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-10:00:00/AHI/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
-UID:nj-os-60f83beb3cc5@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T150000Z
-SUMMARY:Senate Health\, Human Services and Senior Citizens Committee
-DESCRIPTION:Bills: S4033\, S2975\, S1576\, A425\, S2866\, S3661\, S4294\, S
- 4395\, S4583\, S4682\, S4820\, S4857\, S4893\, SJR14\nhttps://www.njleg.st
- ate.nj.us/live-proceedings/2026-12-03-10:00:00/SHH/Meeting
-LOCATION:Committee Room 4\, First Floor\, State House Annex\, 131-137 W Sta
- te St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-10:00:00/SHH/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
-UID:nj-os-95b34b19df56@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T150000Z
-SUMMARY:Assembly Telecommunications and Utilities Committee
-DESCRIPTION:Bills: A1054\, A5396\, A5602\, A5621\, A5636\, S4677\, S4729\nh
- ttps://www.njleg.state.nj.us/live-proceedings/2026-12-03-10:00:00/ATU/Meet
- ing
-LOCATION:Committee Room 15\, 4th Floor\, State House Annex\, 131-137 W Stat
- e St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-10:00:00/ATU/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
-UID:nj-os-9dc80137a07a@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T150000Z
-SUMMARY:Assembly Financial Institutions and Insurance Committee
-DESCRIPTION:Bills: A1486\, A3257\, A3596\, A5209\, A5633\, A5737\, A5775\nh
- ttps://www.njleg.state.nj.us/live-proceedings/2026-12-03-10:00:00/AFI/Meet
- ing
-LOCATION:Committee Room 11\, 4th Floor\, State House Annex\, 131-137 W Stat
- e St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-10:00:00/AFI/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
-UID:nj-os-ce164be6285d@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T150000Z
-SUMMARY:Senate Labor Committee
-DESCRIPTION:Bills: S1188\, S1753\, S2372\, S3604\, S4085\, S4526\, S4564\nh
- ttps://www.njleg.state.nj.us/live-proceedings/2026-12-03-10:00:00/SLA/Meet
- ing
-LOCATION:Committee Room 1\, 1st Floor\, State House Annex\, 131-137 W State
-  St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-10:00:00/SLA/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
-UID:nj-os-e9c786d16993@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T150000Z
-SUMMARY:Assembly Health Committee
-DESCRIPTION:Bills: A920\, A1155\, A3723\, A4240\, A4676\, A5375\, A5677\, A
- 5705\, S1403\, S2250\nhttps://www.njleg.state.nj.us/live-proceedings/2026-
- 12-03-10:00:00/AHE/Meeting
-LOCATION:Committee Room 16\, Fourth Floor\, State House Annex\, 131-137 W S
- tate St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-10:00:00/AHE/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
-UID:nj-os-d686e4c551b9@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T180000Z
-SUMMARY:Assembly Housing Committee
-DESCRIPTION:Bills: A1607\, A1766\, A2627\, A5603\, A5704\, A5733\, S219\nht
- tps://www.njleg.state.nj.us/live-proceedings/2026-12-03-13:00:00/AHO/Meeti
- ng
-LOCATION:Committee Room 9\, 3rd Floor\, State House Annex\, 131-137 W State
-  St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-13:00:00/AHO/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
-UID:nj-os-dbf63bdc7419@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T180000Z
-SUMMARY:Assembly Public Safety and Preparedness Committee
-DESCRIPTION:Bills: A1948\, A2291\, A3278\, A3866\, A5311\, A5510\, A5827\nh
- ttps://www.njleg.state.nj.us/live-proceedings/2026-12-03-13:00:00/APS/Meet
- ing
-LOCATION:Committee Room 16\, 4th Floor\, State House Annex\, 131-137 W Stat
- e St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-13:00:00/APS/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
-UID:nj-os-182f7015e5e5@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T190000Z
-SUMMARY:Assembly Commerce and Economic Development Committee
-DESCRIPTION:Bills: A5693\, A5694\, A1077\, A1651\, A5110\, A5335\, A5517\, 
- S4107\nhttps://www.njleg.state.nj.us/live-proceedings/2026-12-03-14:00:00/
- ACE/Meeting
-LOCATION:Committee Room 15\, 4th Floor\, State House Annex\, 131-137 W Stat
- e St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-14:00:00/ACE/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
-UID:nj-os-4d27b22e6414@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T190000Z
-SUMMARY:Assembly Regulated Professions Committee
-DESCRIPTION:Bills: A1653\, A4783\, A4848\, A4952\, A5448\, A5817\, S3445\nh
- ttps://www.njleg.state.nj.us/live-proceedings/2026-12-03-14:00:00/ARP/Meet
- ing
-LOCATION:Committee Room 12\, 4th Floor\, State House Annex\, 131-137 W Stat
- e St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-03-14:00:00/ARP/
- Meeting
-END:VEVENT
-BEGIN:VEVENT
 UID:nj-os-0cd10265c84f@govbot-public-hearings
 DTSTAMP:20261203T091311Z
 DTSTART;VALUE=DATE:20261207
@@ -287,6 +91,19 @@ URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-07-10:00:00/ALA/
  Meeting
 END:VEVENT
 BEGIN:VEVENT
+UID:nj-os-4d5a73778aea@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261207T150000Z
+SUMMARY:Senate Environment and Energy Committee
+DESCRIPTION:Bills: S5032\, S4226\, S4578\, S4656\, S4821\, S4836\, S5007\, 
+ S5008\, S5009\, S5010\, S5040\, S5041\, S5042\, SR101\nhttps://www.njleg.s
+ tate.nj.us/live-proceedings/2026-12-07-10:00:00/SEN/Meeting
+LOCATION:Committee Room 10\, 3rd Floor\, State House Annex\, 131-137 W Stat
+ e St\, Trenton\, NJ 08608
+URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-07-10:00:00/SEN/
+ Meeting
+END:VEVENT
+BEGIN:VEVENT
 UID:nj-os-6973ab7499a2@govbot-public-hearings
 DTSTAMP:20261203T091311Z
 DTSTART:20261207T150000Z
@@ -299,6 +116,19 @@ URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-07-10:00:00/AMV/
  Meeting
 END:VEVENT
 BEGIN:VEVENT
+UID:nj-os-813ba54f8c9a@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261207T150000Z
+SUMMARY:Senate Commerce Committee
+DESCRIPTION:Bills: S428\, S1387\, S3421\, S4295\, S4380\, S4396\, S4799\, S
+ 4943\, S5045\nhttps://www.njleg.state.nj.us/live-proceedings/2026-12-07-10
+ :00:00/SCM/Meeting
+LOCATION:Committee Room 6\, 1st Floor\, State House Annex\, 131-137 W State
+  St\, Trenton\, NJ 08608
+URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-07-10:00:00/SCM/
+ Meeting
+END:VEVENT
+BEGIN:VEVENT
 UID:nj-os-b33386c042d7@govbot-public-hearings
 DTSTAMP:20261203T091311Z
 DTSTART:20261207T150000Z
@@ -307,6 +137,19 @@ DESCRIPTION:Bills: A2236\, A3304\, A5670\nhttps://www.njleg.state.nj.us/liv
  e-proceedings/2026-12-07-10:00:00/AHN/Meeting
 LOCATION:Committee Room 14\, 4th Floor\, State House Annex\, Trenton NJ
 URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-07-10:00:00/AHN/
+ Meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:nj-os-316c0d655f10@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261207T153000Z
+SUMMARY:Senate Economic Growth Committee
+DESCRIPTION:Bills: S4728\, S325\, S1083\, S2611\, S4161\, S4650\, S4822\, S
+ 4828\nhttps://www.njleg.state.nj.us/live-proceedings/2026-12-07-10:30:00/S
+ EG/Meeting
+LOCATION:Committee Room 4\, 1st Floor\, State House Annex\, 131-137 W State
+  St\, Trenton\, NJ 08608
+URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-07-10:30:00/SEG/
  Meeting
 END:VEVENT
 BEGIN:VEVENT
@@ -343,6 +186,18 @@ DESCRIPTION:Bills: A3078\, A3080\, A3081\, A3087\, A5042\, A5852\nhttps://w
 LOCATION:Committee Room 9\, 3rd Floor\, State House Annex\, 131-137 W State
   St\, Trenton\, NJ 08608
 URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-07-13:00:00/AEN/
+ Meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:nj-os-f77d0b801466@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261207T180000Z
+SUMMARY:Senate Higher Education Committee
+DESCRIPTION:Bills: S2223\, S4829\, S4894\, S4983\, S4984\, S5006\nhttps://w
+ ww.njleg.state.nj.us/live-proceedings/2026-12-07-13:00:00/SHI/Meeting
+LOCATION:Committee Room 1\, 1st Floor\, State House Annex\, 131-137 W State
+  St\, Trenton\, NJ 08608
+URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-07-13:00:00/SHI/
  Meeting
 END:VEVENT
 BEGIN:VEVENT

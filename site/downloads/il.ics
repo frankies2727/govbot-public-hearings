@@ -6,13 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Illinois hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:il-senate-3071-23239@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T150000Z
-SUMMARY:Executive Appointments
-DESCRIPTION:https://ilga.gov/Senate/hearings/details/3071/23239
-LOCATION:212 · Capitol · Springfield\, IL
-URL:https://ilga.gov/Senate/hearings/details/3071/23239
-END:VEVENT
 END:VCALENDAR

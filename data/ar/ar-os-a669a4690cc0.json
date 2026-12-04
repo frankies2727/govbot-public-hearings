@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://www.arkleg.state.ar.us/Calendars/Meetings",
   "chamber": "other",
   "committee": "ALC - Administrative Rules",
+  "details_url": "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F040%2F28078%2F28078.pdf",
   "first_seen": "2026-11-28T05:04:21Z",
   "id": "ar-os-a669a4690cc0",
   "jurisdiction": "ar",
@@ -12,6 +12,6 @@
   "source": "www.arkleg.state.ar.us",
   "status": "scheduled",
   "timezone": "America/Chicago",
-  "title": "",
+  "title": "On the agenda: Reports from ALC Subcommittees Concerning the Review of Rules; Rules Filed Pursuant to Arkansas Code § 10-3-309; Arkansas Unclaimed Property Administrative Rules, 18 CAR § 21-404; Arkansas Egg Marketing Rule, 2 CAR pt. 157 …",
   "witness_slip_url": null
 }

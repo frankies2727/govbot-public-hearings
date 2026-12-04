@@ -6,4 +6,28 @@ METHOD:PUBLISH
 X-WR-CALNAME:Ohio hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:oh-cmte_h_tech_innovation_1_2026-12-08-1000_1580@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261208T143000Z
+SUMMARY:Technology and Innovation
+DESCRIPTION:Bills: HCR31\, HB524\, HB480\, HB392\nhttps://www.ohiohouse.gov
+ /committees/technology-and-innovation/meetings/cmte_h_tech_innovation_1_20
+ 26-12-08-1000_1580
+LOCATION:Room 116\, Ohio Statehouse\, Columbus
+URL:https://www.ohiohouse.gov/committees/technology-and-innovation/meetings
+ /cmte_h_tech_innovation_1_2026-12-08-1000_1580
+END:VEVENT
+BEGIN:VEVENT
+UID:oh-cmte_h_trans_1_2026-12-08-0800_1579@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261208T153000Z
+SUMMARY:Transportation
+DESCRIPTION:Bills: SB281\, HB753\, SB419\, SB119\, HB864\, HB894\, SB85\nht
+ tps://www.ohiohouse.gov/committees/transportation/meetings/cmte_h_trans_1_
+ 2026-12-08-0800_1579
+LOCATION:Room 122\, Ohio Statehouse\, Columbus
+URL:https://www.ohiohouse.gov/committees/transportation/meetings/cmte_h_tra
+ ns_1_2026-12-08-0800_1579
+END:VEVENT
 END:VCALENDAR

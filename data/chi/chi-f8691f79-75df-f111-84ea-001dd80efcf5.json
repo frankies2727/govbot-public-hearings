@@ -1,5 +1,10 @@
 {
-  "bills": [],
+  "bills": [
+    {
+      "id": "SO2026-0026039",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=ADD9507B-6C63-F111-A823-001DD80EA58E"
+    }
+  ],
   "chamber": "other",
   "comment_deadline": "2026-12-04T10:00:00",
   "committee": "Committee on Finance",

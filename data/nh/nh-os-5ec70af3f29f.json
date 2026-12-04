@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "New Hampshire Drinking Water and Groundwater Advisory Commission",
+  "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3226&et=2",
+  "first_seen": "2026-12-04T10:08:47Z",
+  "id": "nh-os-5ec70af3f29f",
+  "jurisdiction": "nh",
+  "location": "NHDES 29 Hazen Dr Concord NH",
+  "scheduled_display": "2027-02-08T10:00:00",
+  "scheduled_iso": "2027-02-08T10:00:00",
+  "source": "gencourt.state.nh.us",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

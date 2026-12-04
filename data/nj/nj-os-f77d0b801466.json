@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "S2223",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S2223"
+    },
+    {
+      "id": "S4829",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4829"
+    },
+    {
+      "id": "S4894",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4894"
+    },
+    {
+      "id": "S4983",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4983"
+    },
+    {
+      "id": "S4984",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4984"
+    },
+    {
+      "id": "S5006",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5006"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Higher Education Committee",
+  "details_url": "https://www.njleg.state.nj.us/live-proceedings/2026-12-07-13:00:00/SHI/Meeting",
+  "first_seen": "2026-12-04T10:08:47Z",
+  "id": "nj-os-f77d0b801466",
+  "jurisdiction": "nj",
+  "location": "Committee Room 1, 1st Floor, State House Annex, 131-137 W State St, Trenton, NJ 08608",
+  "scheduled_display": "2026-12-07T13:00:00",
+  "scheduled_iso": "2026-12-07T13:00:00",
+  "source": "www.njleg.state.nj.us",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

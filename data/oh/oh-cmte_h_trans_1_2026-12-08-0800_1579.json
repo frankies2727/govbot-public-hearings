@@ -1,0 +1,60 @@
+{
+  "bills": [
+    {
+      "id": "SB281",
+      "slips": null,
+      "title": "Allow county comm to award a franchise for public transit system",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb281"
+    },
+    {
+      "id": "HB753",
+      "slips": null,
+      "title": "Require all drivers exams to be administered in English",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb753"
+    },
+    {
+      "id": "SB419",
+      "slips": null,
+      "title": "Revise temporary instruction permit eligibility, requirements",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb419"
+    },
+    {
+      "id": "SB119",
+      "slips": null,
+      "title": "Designate the Freedom Parkway",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb119"
+    },
+    {
+      "id": "HB864",
+      "slips": null,
+      "title": "Require driver’s license disability identifier, if requested",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb864"
+    },
+    {
+      "id": "HB894",
+      "slips": null,
+      "title": "Regards financial responsibility, debt-related license suspension",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb894"
+    },
+    {
+      "id": "SB85",
+      "slips": null,
+      "title": "Create the Ohio NAACP license plate",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb85"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Transportation",
+  "details_url": "https://www.ohiohouse.gov/committees/transportation/meetings/cmte_h_trans_1_2026-12-08-0800_1579",
+  "first_seen": "2026-12-04T10:08:47Z",
+  "id": "oh-cmte_h_trans_1_2026-12-08-0800_1579",
+  "jurisdiction": "oh",
+  "location": "Room 122, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-08T10:30:00",
+  "scheduled_iso": "2026-12-08T10:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

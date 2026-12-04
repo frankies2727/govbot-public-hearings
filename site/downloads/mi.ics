@@ -6,35 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Michigan hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:mi-6213@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261203T140000Z
-SUMMARY:Government Operations
-DESCRIPTION:Bills: SB839\nhttps://www.legislature.mi.gov/Committees/Meeting
- ?meetingID=6213
-LOCATION:Room 307\, House Office Building
-URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6213
-END:VEVENT
-BEGIN:VEVENT
-UID:mi-6219@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261203T153000Z
-SUMMARY:Economic Competitiveness
-DESCRIPTION:Bills: HB6311\, HB6312\, HB6313\, HB6314\, HB6315\, HB6316\, HB
- 6420\nhttps://www.legislature.mi.gov/Committees/Meeting?meetingID=6219
-LOCATION:Room 521\, House Office Building
-URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6219
-END:VEVENT
-BEGIN:VEVENT
-UID:mi-6221@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261203T153000Z
-SUMMARY:Rules
-DESCRIPTION:Bills: HB4894\, HB5206\, HB5729\, HB5731\, HB5737\, HB5738\, HB
- 5943\, HB6303\, HB6304\, SB1029\, SB1027\, HB5103\nhttps://www.legislature
- .mi.gov/Committees/Meeting?meetingID=6221
-LOCATION:Room 428\, State Capitol Building
-URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6221
-END:VEVENT
 END:VCALENDAR

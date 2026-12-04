@@ -1,0 +1,132 @@
+{
+  "bills": [
+    {
+      "id": "HR1665",
+      "slips": null,
+      "title": "To require the Department of the Interior and the Department of Agriculture to establish online portals to accept, process, and dispose of certain Form 299s",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1665"
+    },
+    {
+      "id": "HR3015",
+      "slips": null,
+      "title": "To reestablish the National Coal Council in the Department of Energy to provide advice and recommendations to the Secretary of Energy on matters related to coal and the coal industry",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3015"
+    },
+    {
+      "id": "HR528",
+      "slips": null,
+      "title": "To require the Secretary of the Interior to carry out a program for Post-Disaster Reforestation and Restoration Program, an original bill to promote fish habitat through the enhancement of certain offshore oil and gas platforms and pipelines as artificial reefs, an original bill to authorize restoration and water-management projects in the Great Salt Lake Basin, to direct the evaluation of Federal reclamation projects in the State of Utah for efficiency and rediversion opportunities, to authorize installation of operable gates along the Great Salt Lake causeway, to authorize appropriations therefor, to deauthorize uncommenced or nonredirected Federal reclamation authorizations in the State of Utah",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/528"
+    },
+    {
+      "id": "S157",
+      "slips": null,
+      "title": "To authorize certain States to take certain actions on certain Federal land to secure an international border of the United States",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/157"
+    },
+    {
+      "id": "S941",
+      "slips": null,
+      "title": "To prohibit natural asset companies from entering into any agreement with respect to land in the State of Utah or natural assets on or in land in the State of Utah",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/941"
+    },
+    {
+      "id": "S1052",
+      "slips": null,
+      "title": "To amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to reauthorize the National Volcano Early Warning and Monitoring System",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1052"
+    },
+    {
+      "id": "S3719",
+      "slips": null,
+      "title": "To authorize the Secretary of the Interior to provide funding for the National Law Enforcement Museum",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3719"
+    },
+    {
+      "id": "S4005",
+      "slips": null,
+      "title": "To amend the Uranium Mill Tailings Radiation Control Act of 1978 to extend the authorization of a disposal site in Mesa County, Colorado, until the site is filled to designed capacity",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4005"
+    },
+    {
+      "id": "S4282",
+      "slips": null,
+      "title": "To designate the POW/MIA Memorial and Museum in Jacksonville, Florida, as the National POW/MIA Memorial and Museum",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4282"
+    },
+    {
+      "id": "S5422",
+      "slips": null,
+      "title": "To amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to designate as a component of the National Heritage Area System the Arkansas Delta National Heritage Area in the State of Arkansas",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5422"
+    },
+    {
+      "id": "S5587",
+      "slips": null,
+      "title": "To establish a National Critical Minerals Council within the Executive Office of the President to develop and coordinate the implementation of a national critical mineral and material strategy for the United States",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5587"
+    },
+    {
+      "id": "S5607",
+      "slips": null,
+      "title": "To amend the Secure Rural Schools and Community Self-Determination Act of 2000 to restore the full 75-percent payment to counties from the Oregon and California land-grant fund",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5607"
+    },
+    {
+      "id": "S5608",
+      "slips": null,
+      "title": "To extend the Secure Rural Schools and Community Self-Determination Act of 2000",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5608"
+    },
+    {
+      "id": "S5647",
+      "slips": null,
+      "title": "To amend the Wild and Scenic Rivers Act to designate certain river segments in the State of Oregon as components of the National Wild and Scenic Rivers System",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5647"
+    },
+    {
+      "id": "S5649",
+      "slips": null,
+      "title": "To make additional Federal public land available for selection under the Alaska Native Vietnam era veterans land allotment program",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5649"
+    },
+    {
+      "id": "S5677",
+      "slips": null,
+      "title": "To establish the Lone Star Coastal National Recreation Area to conserve, protect, and promote the economic benefits of the natural, cultural, and recreational resources of the Upper and Middle Texas Gulf Coast as a unit of the National Park System",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5677"
+    },
+    {
+      "id": "S5688",
+      "slips": null,
+      "title": "To amend the Mineral Leasing Act for Acquired Lands and the Mineral Leasing Act to increase the State share of oil and gas leasing revenue from acquired lands",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5688"
+    },
+    {
+      "id": "S5690",
+      "slips": null,
+      "title": "To provide for the replacement of the plaque at Lincoln Memorial commemorating the \"I Have a Dream\" speech of Martin Luther King, Jr",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5690"
+    },
+    {
+      "id": "S5759",
+      "slips": null,
+      "title": "To amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to update the local coordinating entity for the Southern Maryland National Heritage Area",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5759"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Energy and Natural Resources",
+  "details_url": "https://www.senate.gov/isvp/?comm=energy&filename=energy120926",
+  "first_seen": "2026-12-04T10:08:47Z",
+  "id": "usa-senate-338919",
+  "jurisdiction": "usa",
+  "location": "SD-366 · U.S. Capitol complex, Washington, DC",
+  "scheduled_display": "2026-12-09T09:30:00",
+  "scheduled_iso": "2026-12-09T09:30:00",
+  "source": "senate.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Open Hearing: Hearings to examine , and",
+  "witness_slip_url": null
+}

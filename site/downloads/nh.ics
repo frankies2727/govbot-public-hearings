@@ -7,28 +7,6 @@ X-WR-CALNAME:New Hampshire hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:nh-os-33baa440774b@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T190000Z
-SUMMARY:Commission on the Interdisciplinary Primary Care Workforce
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3246&et=2
-LOCATION:NH Hospital Association\, 125 Airport Road\, Concord\, NH 03301
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=324
- 6&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-7c7f9d675324@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T190000Z
-SUMMARY:Commission on the Interdisciplinary Primary Care Workforce
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3246&et=2
-LOCATION:NH Hospital Association\, 125 Airport Road\, Concord\, NH 03301
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 46&et=2
-END:VEVENT
-BEGIN:VEVENT
 UID:nh-os-2747aa3d812d@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261207T140000Z
@@ -219,6 +197,18 @@ URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
  34&et=2
 END:VEVENT
 BEGIN:VEVENT
+UID:nh-os-da8657aaae8d@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261215T150000Z
+SUMMARY:Rules
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=3252&et=2
+LOCATION:Legislative Office Building\, 33 North State Street\, Concord\, NH
+  03301\, Room 202-204
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=325
+ 2&et=2
+END:VEVENT
+BEGIN:VEVENT
 UID:nh-os-903f8b2f2d1e@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261217T140000Z
@@ -405,6 +395,52 @@ URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
  40&et=2
 END:VEVENT
 BEGIN:VEVENT
+UID:nh-os-2240fa764731@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20270203T160000Z
+SUMMARY:Workers' Compensation Advisory Council
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=3253&et=2
+LOCATION:Spaulding Building\, NH Department of Labor 95 Pleasant St Concord
+ \, NH 03301
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=325
+ 3&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-d5a61a8e4b54@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20270203T160000Z
+SUMMARY:Workers' Compensation Advisory Council
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=3253&et=2
+LOCATION:Spaulding Building\, NH Department of Labor 95 Pleasant St Concord
+ \, NH 03301
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
+ 53&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-5ec70af3f29f@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20270208T150000Z
+SUMMARY:New Hampshire Drinking Water and Groundwater Advisory Commission
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=3226&et=2
+LOCATION:NHDES 29 Hazen Dr Concord NH
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
+ 26&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-cb3271dff2ef@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20270208T150000Z
+SUMMARY:New Hampshire Drinking Water and Groundwater Advisory Commission
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=3226&et=2
+LOCATION:NHDES 29 Hazen Dr Concord NH
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=322
+ 6&et=2
+END:VEVENT
+BEGIN:VEVENT
 UID:nh-os-bfb00a5021fb@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20270312T150000Z
@@ -425,5 +461,29 @@ DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
 LOCATION:Remote
 URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=322
  8&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-38b53a526890@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20270505T150000Z
+SUMMARY:Workers' Compensation Advisory Council
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=3254&et=2
+LOCATION:Spaulding Building\, NH Department of Labor 95 Pleasant St Concord
+ \, NH 03301
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=325
+ 4&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-d52ba3b0a8e9@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20270505T150000Z
+SUMMARY:Workers' Compensation Advisory Council
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=3254&et=2
+LOCATION:Spaulding Building\, NH Department of Labor 95 Pleasant St Concord
+ \, NH 03301
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
+ 54&et=2
 END:VEVENT
 END:VCALENDAR

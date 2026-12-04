@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Workers' Compensation Advisory Council",
+  "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3254&et=2",
+  "first_seen": "2026-12-04T10:08:47Z",
+  "id": "nh-os-38b53a526890",
+  "jurisdiction": "nh",
+  "location": "Spaulding Building, NH Department of Labor 95 Pleasant St Concord, NH 03301",
+  "scheduled_display": "2027-05-05T11:00:00",
+  "scheduled_iso": "2027-05-05T11:00:00",
+  "source": "gencourt.state.nh.us",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

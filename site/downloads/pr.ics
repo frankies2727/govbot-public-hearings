@@ -7,6 +7,18 @@ X-WR-CALNAME:Puerto Rico hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:pr-senado-736@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261204T143000Z
+SUMMARY:Comisión de Planificación\, Permisos\, Infraestructura y Urbanism
+ o
+DESCRIPTION:Site inspection (Inspección Ocular)\nBills: RS67\nhttps://sena
+ do.pr.gov/calendariolegislativo?id=736
+LOCATION:Instalaciones del Pozo\, ubicado en el Sector Bajadero\, Calle Aca
+ cia Núm. 24 en Arecibo\, El Capitolio\, San Juan
+URL:https://senado.pr.gov/calendariolegislativo?id=736
+END:VEVENT
+BEGIN:VEVENT
 UID:pr-senado-735@govbot-public-hearings
 DTSTAMP:20261203T091311Z
 DTSTART:20261207T133000Z

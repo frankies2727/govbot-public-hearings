@@ -7,41 +7,6 @@ X-WR-CALNAME:Colorado hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:co-os-b1742e63dc9a@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T150000Z
-SUMMARY:New Legislator Orientation
-DESCRIPTION:https://leg.colorado.gov/agenda/committee/202681013192607
-LOCATION:Old State Library\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/202681013192607
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-9fd05f9e39a1@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T160000Z
-SUMMARY:Joint Budget Committee
-DESCRIPTION:On the agenda: Briefing for the Department of Human Services {B
- ehavioral Health Admin./ Office of Civil and Forensic Mental…\; Hearing 
- for the Department of Education [Colorado School for the Deaf and Blind (C
- SDB) only]\; Hearing for the Department of Early Childhood\; Briefing for 
- the Department of Education [Assistance to Public Schools (Public School F
- inance/ Categorical…\nhttps://leg.colorado.gov/agenda/committee/20261015
- 15314309
-LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026101515314309
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-ccda7e3cd04f@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T200000Z
-SUMMARY:Committee on Legal Services
-DESCRIPTION:On the agenda: Review of New Rules concerning sales tax filing 
- schedules\; Retention of Counsel Issues\nhttps://leg.colorado.gov/agenda/c
- ommittee/202611510263418
-LOCATION:HCR 0112\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/202611510263418
-END:VEVENT
-BEGIN:VEVENT
 UID:co-os-48fe6ecb3969@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261207T160000Z

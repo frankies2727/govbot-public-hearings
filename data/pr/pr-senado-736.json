@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "RS67",
+      "slips": null,
+      "title": "Para ordenar a la Comisión de Planificación, Permisos, Infraestructura y Urbanismo del Senado de Puerto Rico, realizar una investigación exhaustiva sobre el estado actual de la infraestructura, el desarrollo urbano, la…",
+      "url": null
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Comisión de Planificación, Permisos, Infraestructura y Urbanismo",
+  "details_url": "https://senado.pr.gov/calendariolegislativo?id=736",
+  "first_seen": "2026-12-04T10:08:47Z",
+  "id": "pr-senado-736",
+  "jurisdiction": "pr",
+  "location": "Instalaciones del Pozo, ubicado en el Sector Bajadero, Calle Acacia Núm. 24 en Arecibo, El Capitolio, San Juan",
+  "scheduled_display": "2026-12-04T10:30:00",
+  "scheduled_iso": "2026-12-04T10:30:00",
+  "source": "senado.pr.gov",
+  "status": "scheduled",
+  "timezone": "America/Puerto_Rico",
+  "title": "Site inspection (Inspección Ocular)",
+  "witness_slip_url": null
+}

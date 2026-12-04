@@ -7,39 +7,6 @@ X-WR-CALNAME:U.S. Congress hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:usa-house-119622@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261203T140000Z
-SUMMARY:House Committee on Education and Workforce · Subcommittee on Healt
- h\, Employment\, Labor\, and Pensions
-DESCRIPTION:“The PRO Act: Less Freedom\, Fewer Choices”\nhttps://docs.h
- ouse.gov/Committee/Calendar/ByEvent.aspx?EventID=119622
-LOCATION:2175 · Rayburn House Office Building · Washington\, DC
-URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119622
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338900@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261203T150000Z
-SUMMARY:Senate Banking\, Housing\, and Urban Affairs
-DESCRIPTION:Open Hearing: Oversight hearings to examine United States expor
- t controls.\nhttps://www.senate.gov/isvp/?comm=banking&filename=banking120
- 326
-LOCATION:SH-216 · U.S. Capitol complex\, Washington\, DC
-URL:https://www.senate.gov/isvp/?comm=banking&filename=banking120326
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338906@govbot-public-hearings
-DTSTAMP:20261128T055020Z
-DTSTART:20261203T160000Z
-SUMMARY:Senate Commission on Security and Cooperation in Europe
-DESCRIPTION:Open Hearing: To receive a briefing on saving lives on the fron
- tlines\, focusing on Ukraine's military medical needs and innovations.\nht
- tps://www.senate.gov/isvp/?comm=csce&filename=csce120326
-LOCATION:CHOB-210 · U.S. Capitol complex\, Washington\, DC
-URL:https://www.senate.gov/isvp/?comm=csce&filename=csce120326
-END:VEVENT
-BEGIN:VEVENT
 UID:usa-senate-338917@govbot-public-hearings
 DTSTAMP:20261203T091311Z
 DTSTART:20261207T170000Z
@@ -89,6 +56,18 @@ DESCRIPTION:Open Business Meeting: Business meeting to consider the nominat
  ate.gov/isvp/?comm=commerce&filename=commerce120826
 LOCATION:SR-253 · U.S. Capitol complex\, Washington\, DC
 URL:https://www.senate.gov/isvp/?comm=commerce&filename=commerce120826
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338919@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261209T143000Z
+SUMMARY:Senate Energy and Natural Resources
+DESCRIPTION:Open Hearing: Hearings to examine \, and\nBills: HR1665\, HR301
+ 5\, HR528\, S157\, S941\, S1052\, S3719\, S4005\, S4282\, S5422\, S5587\, 
+ S5607\, S5608\, S5647\, S5649\, S5677\, S5688\, S5690\, S5759\nhttps://www
+ .senate.gov/isvp/?comm=energy&filename=energy120926
+LOCATION:SD-366 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=energy&filename=energy120926
 END:VEVENT
 BEGIN:VEVENT
 UID:usa-house-119625@govbot-public-hearings
@@ -191,5 +170,93 @@ DESCRIPTION:Open Hearing: Hearings to examine the nominations of Lieutenant
  e.\nhttps://www.senate.gov/isvp/?comm=armed&filename=armedA120326
 LOCATION:SD-G50 · U.S. Capitol complex\, Washington\, DC
 URL:https://www.senate.gov/isvp/?comm=armed&filename=armedA120326
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338920@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261210T144500Z
+SUMMARY:Senate Homeland Security and Governmental Affairs
+DESCRIPTION:Open Hearing: Hearings to examine the nomination of Kirsten Dav
+ ies\, of Tennessee\, to be National Cyber Director.\nhttps://www.senate.go
+ v/isvp/?comm=govtaff&filename=govtaff121026
+LOCATION:SD-342 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=govtaff&filename=govtaff121026
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119606@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261210T150000Z
+SUMMARY:House Committee on Foreign Affairs · East Asia and Pacific Subcomm
+ ittee
+DESCRIPTION:The Hidden Chokepoint: China’s Dominance in Pharmaceuticals\n
+ https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119606
+LOCATION:2172 · Rayburn House Office Building · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119606
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119613@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261210T150000Z
+SUMMARY:House Committee on Homeland Security · Subcommittee on Cybersecuri
+ ty and Infrastructure Protection
+DESCRIPTION:“Not If\, But When: Frontier AI\, Encryption Risks\, and Amer
+ ica’s Readiness for a Major Incident”\nhttps://docs.house.gov/Committe
+ e/Calendar/ByEvent.aspx?EventID=119613
+LOCATION:310 · Cannon House Office Building · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119613
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119634@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261210T150000Z
+SUMMARY:House Committee on Education and Workforce
+DESCRIPTION:"From Red Tape to Results: Reforming College Accreditation"\nht
+ tps://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119634
+LOCATION:2175 · Rayburn House Office Building · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119634
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119635@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261210T150000Z
+SUMMARY:House Committee on the Judiciary · Subcommittee on Courts\, Intell
+ ectual Property\, Artificial Intelligence\, and the Internet
+DESCRIPTION:“Agents of Change: The Current State of Artificial Intelligen
+ ce Policy”\nhttps://docs.house.gov/Committee/Calendar/ByEvent.aspx?Event
+ ID=119635
+LOCATION:2141 · Rayburn House Office Building · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119635
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119637@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261210T150000Z
+SUMMARY:House Committee on Ways and Means
+DESCRIPTION:Tax Policy and the American Film and Television Industries\nhtt
+ ps://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119637
+LOCATION:1100 · Longworth House Office Building · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119637
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338921@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261210T150000Z
+SUMMARY:Senate Health\, Education\, Labor\, and Pensions
+DESCRIPTION:Open Business Meeting: Business meeting to consider the nominat
+ ions of Matthew Zandi\, of California\, to be a Member of the Equal Employ
+ ment Opportunity Commission\, and Walter Darr\, of Texas\, to be Federal M
+ ediation and Conciliation Director.\nhttps://www.senate.gov/isvp/?comm=hel
+ p&filename=help121026
+LOCATION:SD-430 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=help&filename=help121026
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338940@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261210T170000Z
+SUMMARY:Senate Intelligence
+DESCRIPTION:Closed Business Meeting: Closed business meeting to consider ce
+ rtain intelligence matters.
+LOCATION:S-216 · U.S. Capitol complex\, Washington\, DC
 END:VEVENT
 END:VCALENDAR

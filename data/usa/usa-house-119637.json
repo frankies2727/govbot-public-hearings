@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "house",
+  "committee": "House Committee on Ways and Means",
+  "details_url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119637",
+  "first_seen": "2026-12-04T10:08:47Z",
+  "id": "usa-house-119637",
+  "jurisdiction": "usa",
+  "location": "1100 · Longworth House Office Building · Washington, DC",
+  "scheduled_display": "2026-12-10T10:00:00",
+  "scheduled_iso": "2026-12-10T10:00:00",
+  "source": "docs.house.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Tax Policy and the American Film and Television Industries",
+  "witness_slip_url": null
+}

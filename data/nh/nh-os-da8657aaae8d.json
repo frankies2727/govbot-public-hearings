@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Rules",
+  "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3252&et=2",
+  "first_seen": "2026-12-04T10:08:47Z",
+  "id": "nh-os-da8657aaae8d",
+  "jurisdiction": "nh",
+  "location": "Legislative Office Building, 33 North State Street, Concord, NH 03301, Room 202-204",
+  "scheduled_display": "2026-12-15T10:00:00",
+  "scheduled_iso": "2026-12-15T10:00:00",
+  "source": "gencourt.state.nh.us",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

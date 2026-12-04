@@ -7,15 +7,15 @@ X-WR-CALNAME:Cook County Board hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:cook-lg-9632@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261203T160000Z
-SUMMARY:Cook County Land Bank Authority Board of Directors
-DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9632&
+UID:cook-lg-9640@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261210T160000Z
+SUMMARY:Finance Committee of the Board of Directors of the Cook County Heal
+ th and Hospitals System
+DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9640&
  GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
-LOCATION:69 West Washington\, Chicago\, IL 60602 Floor 22\, Conference Room
-  B & C
-URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9632&GID=301&
+LOCATION:1950 West Polk Street\, Room 5301\, Chicago Illinois
+URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9640&GID=301&
  G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
 END:VEVENT
 END:VCALENDAR

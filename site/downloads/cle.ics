@@ -6,17 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Cleveland City Council hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:cle-lg-3972@govbot-public-hearings
-DTSTAMP:20261129T181048Z
-DTSTART:20261203T180000Z
-SUMMARY:Safety Committee
-DESCRIPTION:ADDENDUM\nBills: 1231-2026\, 1361-2026\, 1444-2026\, 1378-2026\
- nhttps://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3972&GID=63
- 5&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
-LOCATION:Mercedes Cotner Committee Room 217\, Cleveland City Hall\, 601 Lak
- eside Ave E
-URL:https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3972&GID=
- 635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
-END:VEVENT
 END:VCALENDAR

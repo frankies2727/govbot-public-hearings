@@ -7,39 +7,6 @@ X-WR-CALNAME:Chicago Board of Education hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:cps-committees-5486@govbot-public-hearings
-DTSTAMP:20261129T181048Z
-DTSTART:20261203T163000Z
-SUMMARY:Board of Education: Student Success Committee
-DESCRIPTION:Sign up to speak from Tuesday\, December 1 at 10:30 a.m. until 
- Wednesday\, December 2 at 10:30 a.m.\; a lottery then picks the speakers\n
- https://www.cpsboe.org/committees/details/5486
-LOCATION:CPS Loop Office\, 42 W. Madison Street\, Chicago\, IL 60602
-URL:https://www.cpsboe.org/committees/details/5486
-END:VEVENT
-BEGIN:VEVENT
-UID:cps-committees-5487@govbot-public-hearings
-DTSTAMP:20261129T181048Z
-DTSTART:20261203T183000Z
-SUMMARY:Board of Education: Finance and Audit Committee
-DESCRIPTION:Sign up to speak from Tuesday\, December 1 at 10:30 a.m. until 
- Wednesday\, December 2 at 10:30 a.m.\; a lottery then picks the speakers\n
- https://www.cpsboe.org/committees/details/5487
-LOCATION:CPS Loop Office\, 42 W. Madison Street\, Chicago\, IL 60602
-URL:https://www.cpsboe.org/committees/details/5487
-END:VEVENT
-BEGIN:VEVENT
-UID:cps-committees-5488@govbot-public-hearings
-DTSTAMP:20261129T181048Z
-DTSTART:20261203T213000Z
-SUMMARY:Board of Education: Operations Committee
-DESCRIPTION:Sign up to speak from Tuesday\, December 1 at 10:30 a.m. until 
- Wednesday\, December 2 at 10:30 a.m.\; a lottery then picks the speakers\n
- https://www.cpsboe.org/committees/details/5488
-LOCATION:CPS Loop Office\, 42 W. Madison Street\, Chicago\, IL 60602
-URL:https://www.cpsboe.org/committees/details/5488
-END:VEVENT
-BEGIN:VEVENT
 UID:cps-meetings-4463@govbot-public-hearings
 DTSTAMP:20261129T181048Z
 DTSTART:20261217T163000Z

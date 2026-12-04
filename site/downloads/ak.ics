@@ -17,4 +17,15 @@ LOCATION:Anchorage Legislative Information Office DENALI Room
 URL:https://www.akleg.gov/basis/Meeting/Detail?Meeting=HENE%202026-12-04%20
  09:00:00
 END:VEVENT
+BEGIN:VEVENT
+UID:ak-joint-BUD-2026-12-07-141500@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261207T231500Z
+SUMMARY:Legislative Budget & Audit
+DESCRIPTION:https://www.akleg.gov/basis/Meeting/Detail?Meeting=HBUD%202026-
+ 12-07%2014:15:00
+LOCATION:ADAMS 519
+URL:https://www.akleg.gov/basis/Meeting/Detail?Meeting=HBUD%202026-12-07%20
+ 14:15:00
+END:VEVENT
 END:VCALENDAR

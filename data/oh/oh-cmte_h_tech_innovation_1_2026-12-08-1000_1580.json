@@ -1,0 +1,42 @@
+{
+  "bills": [
+    {
+      "id": "HCR31",
+      "slips": null,
+      "title": "Urge Congress to reject any moratorium on state AI laws",
+      "url": "https://www.ohiohouse.gov/legislation/136/hcr31"
+    },
+    {
+      "id": "HB524",
+      "slips": null,
+      "title": "Impose penalties for AI models suggesting harming self or another",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb524"
+    },
+    {
+      "id": "HB480",
+      "slips": null,
+      "title": "Revise the Unclaimed Funds Law",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb480"
+    },
+    {
+      "id": "HB392",
+      "slips": null,
+      "title": "Enact the Ohio Right to Compute Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb392"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Technology and Innovation",
+  "details_url": "https://www.ohiohouse.gov/committees/technology-and-innovation/meetings/cmte_h_tech_innovation_1_2026-12-08-1000_1580",
+  "first_seen": "2026-12-04T10:08:47Z",
+  "id": "oh-cmte_h_tech_innovation_1_2026-12-08-1000_1580",
+  "jurisdiction": "oh",
+  "location": "Room 116, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-08T09:30:00",
+  "scheduled_iso": "2026-12-08T09:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

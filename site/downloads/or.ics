@@ -7,89 +7,16 @@ X-WR-CALNAME:Oregon hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:or-2025i1-eb-202612030830@govbot-public-hearings
-DTSTAMP:20261128T190617Z
-DTSTART:20261203T163000Z
-SUMMARY:Emergency Board
-DESCRIPTION:Representative Fahey\, Presiding Co-Chair\; Consent Grants - Na
- tural Resources Subcommittee (Senator Golden\, carrier)\; Consent Grants -
-  Public Safety Subcommittee (Representative Evans\, carrier)\; Individual 
- Items …\nhttps://olis.oregonlegislature.gov/liz/2025I1/Downloads/Committ
- eeAgenda/EB/2026-12-03-08-30
-LOCATION:HR 40 · Oregon State Capitol\, Salem
+UID:or-2025i1-jtfmsw-202612111300@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261211T210000Z
+SUMMARY:Municipal Solid Waste in the Willamette Valley
+DESCRIPTION:This is a virtual meeting. A livestream can be watched at the S
+ tate Capitol.\; Task Force Report Overview\; Adoption of Task Force Report
+ \; Task Force Member Reflections …\nhttps://olis.oregonlegislature.gov/l
+ iz/2025I1/Downloads/CommitteeAgenda/JTFMSW/2026-12-11-13-00
+LOCATION:Virtual HR 50 · Oregon State Capitol\, Salem
 URL:https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda
- /EB/2026-12-03-08-30
-END:VEVENT
-BEGIN:VEVENT
-UID:or-2025i1-jlcimt-202612030830@govbot-public-hearings
-DTSTAMP:20261128T190617Z
-DTSTART:20261203T163000Z
-SUMMARY:Information Management and Technology
-DESCRIPTION:Representative Chotzen\, Presiding Co-Chair\; Introduction of C
- ommittee Legislative Concepts\; Cybersecurity Briefing - Local Government 
- Ransomware Attack (2023)\; Data Centers in Oregon …\nhttps://olis.oregon
- legislature.gov/liz/2025I1/Downloads/CommitteeAgenda/JLCIMT/2026-12-03-08-
- 30
-LOCATION:HR G · Oregon State Capitol\, Salem
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda
- /JLCIMT/2026-12-03-08-30
-END:VEVENT
-BEGIN:VEVENT
-UID:or-2025i1-hbh-202612031230@govbot-public-hearings
-DTSTAMP:20261128T190617Z
-DTSTART:20261203T203000Z
-SUMMARY:Behavioral Health
-DESCRIPTION:HB 2015 (2025) Residential Behavioral Health Recommendations\; 
- Inpatient Geriatric Psychiatric Care\; School-Based Medicaid Billing\; Pre
- view of Member Bills … (invited speakers only)\nhttps://olis.oregonlegis
- lature.gov/liz/2025I1/Downloads/CommitteeAgenda/HBH/2026-12-03-12-30
-LOCATION:HR 40 · Oregon State Capitol\, Salem
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda
- /HBH/2026-12-03-12-30
-END:VEVENT
-BEGIN:VEVENT
-UID:or-2025i1-hhed-202612031230@govbot-public-hearings
-DTSTAMP:20261128T190617Z
-DTSTART:20261203T203000Z
-SUMMARY:Higher Education
-DESCRIPTION:State Attainment Goal\; House Bill 4124 Preliminary Findings\; 
- House Bill 4124 Advisory Group Process\; Public University and Community C
- ollege Funding … (invited speakers only)\nhttps://olis.oregonlegislature
- .gov/liz/2025I1/Downloads/CommitteeAgenda/HHED/2026-12-03-12-30
-LOCATION:HR 60 · Oregon State Capitol\, Salem
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda
- /HHED/2026-12-03-12-30
-END:VEVENT
-BEGIN:VEVENT
-UID:or-2025i1-jlaud-202612031230@govbot-public-hearings
-DTSTAMP:20261128T190617Z
-DTSTART:20261203T203000Z
-SUMMARY:Legislative Audits
-DESCRIPTION:Senator Lieber\, Presiding Co-Chair\; Secretary of State / Oreg
- on Health Authority - Medicaid Duplicate IDs Put Federal Funding at Risk (
- Report No. 2026-26)\; Secretary of State / Department of Corrections / Ore
- gon Youth Authority - Youth and Adults in Close-Custody Correctional Facil
- ities Need Better Language Supports (Report No. 2026-20)\; Secretary of St
- ate / Department of Education - Improved Oversight and Processes are Neede
- d to Achieve High School Success Objectives (Report No. 2026-27)\nhttps://
- olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/JLAUD/2026
- -12-03-12-30
-LOCATION:HR 30 · Oregon State Capitol\, Salem
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda
- /JLAUD/2026-12-03-12-30
-END:VEVENT
-BEGIN:VEVENT
-UID:or-2025i1-jto-202612031230@govbot-public-hearings
-DTSTAMP:20261128T190617Z
-DTSTART:20261203T203000Z
-SUMMARY:Transportation Oversight
-DESCRIPTION:Fiscal Benefits of Investments in Road Preservation\; Interstat
- e Bridge Replacement Program Update\; Advancing Safer Streets Statewide\; 
- The Role of Data in Transportation Decision-Making and Investments … (in
- vited speakers only)\nhttps://olis.oregonlegislature.gov/liz/2025I1/Downlo
- ads/CommitteeAgenda/JTO/2026-12-03-12-30
-LOCATION:HR 50 · Oregon State Capitol\, Salem
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda
- /JTO/2026-12-03-12-30
+ /JTFMSW/2026-12-11-13-00
 END:VEVENT
 END:VCALENDAR

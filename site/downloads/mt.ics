@@ -54,6 +54,15 @@ URL:https://www.legmt.gov/event/general-government-interim-budget-committee
  -5/
 END:VEVENT
 BEGIN:VEVENT
+UID:mt-os-78026dc5b8e5@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261215T150000Z
+SUMMARY:(H) Ethics
+DESCRIPTION:https://www.legmt.gov/event/h-ethics/
+LOCATION:Room 154\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/h-ethics/
+END:VEVENT
+BEGIN:VEVENT
 UID:mt-os-a3185a84dc46@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261215T150000Z

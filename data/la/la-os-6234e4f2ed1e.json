@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Committee on Senate and Governmental Affairs",
+  "details_url": "https://www.legis.la.gov/legis/Agenda.aspx?m=26184",
+  "first_seen": "2026-12-04T10:08:47Z",
+  "id": "la-os-6234e4f2ed1e",
+  "jurisdiction": "la",
+  "location": "Room F",
+  "scheduled_display": "2026-12-10T09:00:00",
+  "scheduled_iso": "2026-12-10T09:00:00",
+  "source": "www.legis.la.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "Meeting on December 10, 2026 of the Senate Committee on Senate and Governmental Affairs",
+  "witness_slip_url": null
+}

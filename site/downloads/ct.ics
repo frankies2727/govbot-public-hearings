@@ -7,23 +7,6 @@ X-WR-CALNAME:Connecticut hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ct-cal-83299@govbot-public-hearings
-DTSTAMP:20261128T235735Z
-DTSTART:20261203T150000Z
-SUMMARY:Voter Participation Task Force Meeting
-DESCRIPTION:
-LOCATION:Room 1B · Legislative Office Building\, Hartford · Zoom and YouT
- ube Live
-END:VEVENT
-BEGIN:VEVENT
-UID:ct-cal-83302@govbot-public-hearings
-DTSTAMP:20261128T235735Z
-DTSTART:20261203T180000Z
-SUMMARY:Unconsolidated Boroughs Absentee Ballot Task Force Meeting
-DESCRIPTION:
-LOCATION:Zoom and YouTube Live
-END:VEVENT
-BEGIN:VEVENT
 UID:ct-cal-83282@govbot-public-hearings
 DTSTAMP:20261128T235735Z
 DTSTART:20261204T180000Z
@@ -41,6 +24,15 @@ UID:ct-cal-82821@govbot-public-hearings
 DTSTAMP:20261130T202548Z
 DTSTART:20261207T160000Z
 SUMMARY:AI Working Group
+DESCRIPTION:
+LOCATION:Room 2B · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-cal-82744@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261209T180000Z
+SUMMARY:Domestic Violence Criminal Justice Advisory Council Meeting
 DESCRIPTION:
 LOCATION:Room 2B · Legislative Office Building\, Hartford · Zoom and YouT
  ube Live
@@ -93,6 +85,14 @@ SUMMARY:CT Council for Advancing Nuclear Energy Development
 DESCRIPTION:
 LOCATION:Room 1D · Legislative Office Building\, Hartford · Zoom and YouT
  ube Live
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-cal-83365@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261217T203000Z
+SUMMARY:DCF Dashboard Working Group Meeting
+DESCRIPTION:
+LOCATION:Zoom and YouTube Live
 END:VEVENT
 BEGIN:VEVENT
 UID:ct-cal-83350@govbot-public-hearings

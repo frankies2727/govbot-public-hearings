@@ -7,28 +7,6 @@ X-WR-CALNAME:Oklahoma hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ok-os-5634f831460d@govbot-public-hearings
-DTSTAMP:20261203T091311Z
-DTSTART:20261203T160000Z
-SUMMARY:Senate Incentive Evaluation Commission -IEC-
-DESCRIPTION:https://accessible.oksenate.gov/committees/meeting-notices/ince
- ntive-evaluation-commission-iec-14
-LOCATION:2300 N Lincoln Blvd.\, Oklahoma City\, OK 73105 Room 4S.9
-URL:https://accessible.oksenate.gov/committees/meeting-notices/incentive-ev
- aluation-commission-iec-14
-END:VEVENT
-BEGIN:VEVENT
-UID:ok-os-8fc15b1c49e3@govbot-public-hearings
-DTSTAMP:20261203T091311Z
-DTSTART:20261203T190000Z
-SUMMARY:Senate Oklahoma 911 Management Authority
-DESCRIPTION:https://accessible.oksenate.gov/committees/meeting-notices/okla
- homa-911-management-authority-2
-LOCATION:2300 N Lincoln Blvd.\, Oklahoma City\, OK 73105 Room 230
-URL:https://accessible.oksenate.gov/committees/meeting-notices/oklahoma-911
- -management-authority-2
-END:VEVENT
-BEGIN:VEVENT
 UID:ok-os-110d1b41f8f0@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261207T190000Z

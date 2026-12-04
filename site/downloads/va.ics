@@ -7,53 +7,12 @@ X-WR-CALNAME:Virginia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:va-os-4d74fe2de6ad@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T190000Z
-SUMMARY:Joint Meeting of House and Senate Committees for Courts of Justice 
- - Addressing Virginia's
-DESCRIPTION:https://lis.blob.core.windows.net/files/1232214.PDF
-LOCATION:Legal Deserts: Workforce Challenges and Access to Justice in the C
- ommonwealth House Room A\, Room 008\, General Assembly Building
-URL:https://lis.blob.core.windows.net/files/1232214.PDF
-END:VEVENT
-BEGIN:VEVENT
-UID:va-os-ea3817d1d7ad@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T190000Z
-SUMMARY:Joint Meeting of Senate and House Committees for Courts of Justice 
- - Addressing Virginia's
-DESCRIPTION:https://lis.blob.core.windows.net/files/1232215.PDF
-LOCATION:Legal Deserts: Workforce Challenges and Access to Justice in the C
- ommonwealth House Room A\, Room 008\, General Assembly Building
-URL:https://lis.blob.core.windows.net/files/1232215.PDF
-END:VEVENT
-BEGIN:VEVENT
-UID:va-os-598acef03531@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261203T230000Z
-SUMMARY:Northern Virginia Transportation Commission - Executive Committee
-DESCRIPTION:
-LOCATION:Navy League Building\, Suite 230\, 2300 Wilson Boulevard\, Arlingt
- on
-END:VEVENT
-BEGIN:VEVENT
-UID:va-os-56db1bba6ef7@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261204T000000Z
-SUMMARY:Northern Virginia Transportation Commission
-DESCRIPTION:
-LOCATION:Navy League Building\, First Floor Main Conference Room\, 2300 Wil
- son Boulevard\, Arlington
-END:VEVENT
-BEGIN:VEVENT
 UID:va-os-2451ef5982e3@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261204T140000Z
 SUMMARY:Joint Meeting of House and Senate Committees for Courts of Justice 
  - Judicial Interviews
-DESCRIPTION:Register to speak: (Register)-closes at 12:00 p.m. on Thursday\
- , December 3\, 2026\nhttps://lis.blob.core.windows.net/files/1232293.PDF
+DESCRIPTION:https://lis.blob.core.windows.net/files/1232293.PDF
 LOCATION:House Room A\, Room 008\, General Assembly Building
 URL:https://lis.blob.core.windows.net/files/1232293.PDF
 END:VEVENT
@@ -63,8 +22,7 @@ DTSTAMP:20261128T050421Z
 DTSTART:20261204T140000Z
 SUMMARY:Joint Meeting of Senate and House Committees for Courts of Justice 
  - Judicial Interviews
-DESCRIPTION:Register to speak: (Register)-closes at 12:00 p.m. on Thursday\
- , December 3\, 2026\nhttps://lis.blob.core.windows.net/files/1232294.PDF
+DESCRIPTION:https://lis.blob.core.windows.net/files/1232294.PDF
 LOCATION:House Room A\, Room 008\, General Assembly Building
 URL:https://lis.blob.core.windows.net/files/1232294.PDF
 END:VEVENT
@@ -75,6 +33,14 @@ DTSTART:20261208T143000Z
 SUMMARY:Senator Frank M. Ruff\, Jr. Center for Rural Virginia
 DESCRIPTION:
 LOCATION:Virtual Meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-001854005ce5@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261208T150000Z
+SUMMARY:Press Conference: Replace the 2023 Model Policies
+DESCRIPTION:
+LOCATION:House Briefing Room\, Room 209\, General Assembly Building
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-b9965e01e925@govbot-public-hearings
@@ -143,6 +109,14 @@ DTSTART:20261216T180000Z
 SUMMARY:Joint Subcommittee on Tax Policy
 DESCRIPTION:
 LOCATION:House Appropriations Room\, Room 1200\, General Assembly Building
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-b3f5772b5411@govbot-public-hearings
+DTSTAMP:20261204T100847Z
+DTSTART:20261217T133000Z
+SUMMARY:Joint Rules Committee
+DESCRIPTION:
+LOCATION:House Room B\, Room 205\, General Assembly Building
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-2188f6a62f8e@govbot-public-hearings
