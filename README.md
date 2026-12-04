@@ -1,7 +1,7 @@
 # 🏛️ Govbot Public Hearings
 
 **Govbot Public Hearings lists upcoming state legislative hearings, Chicago City Council meetings and federal rules open for comment, each with the official way to testify or comment.** Every hearing comes from the government's own website, refreshed every 12 hours, and the data is free to download (CC BY 4.0).
-Free, open source, nonpartisan. Built on [Govbot](https://chihacknight.github.io/govbot/), Chi Hack Night's open civic data.
+Free, open source, nonpartisan. Built on [Govbot](https://getgovbot.org/), Chi Hack Night's open civic data.
 
 [![Live site](https://img.shields.io/badge/live_site-govbot--public--hearings.vercel.app-0B7D45?style=flat-square)](https://govbot-public-hearings.vercel.app/)
 [![Refreshed](https://img.shields.io/badge/refreshed-every_12_hours-E5B94E?style=flat-square)](.github/workflows/refresh.yml)
@@ -87,7 +87,7 @@ spreadsheets and calendars at [`/downloads/`](https://govbot-public-hearings.ver
 | One bill | `/hearings/<state>-<bill>.xml`, for example `il-HB1643.xml` |
 | One hearing | `/hearings/hearing-<id>.xml` |
 
-Open a feed in a browser and it shows as a readable page. Old Govbot addresses (`chihacknight.github.io/govbot/dashboard/hearings.xml` and `/hearings/…`) keep working: Govbot publishes copies.
+Open a feed in a browser and it shows as a readable page. Old Govbot addresses (`getgovbot.org/dashboard/hearings.xml` and `/hearings/…`) keep working: Govbot publishes copies.
 
 <img src="docs/readme/feed.jpg" alt="A feed opened in a browser: a readable page with the feed address to copy and the list of hearings" width="100%">
 

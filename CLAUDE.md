@@ -39,7 +39,7 @@ you found when you report back:
 - **Feed addresses are public promises.** `site/hearings.xml` and `site/hearings/<name>.xml`
   are followed in people's readers; keep their names (`hearing_feed_name`,
   `bill_feed_name` in `scraper/main.py`). Govbot republishes copies of these files at
-  `chihacknight.github.io/govbot/dashboard/hearings.xml` and `.../hearings/`, and its
+  `getgovbot.org/dashboard/hearings.xml` and `.../hearings/`, and its
   homepage, search and elections pages read `hearings.json` the same way, so keep the
   JSON shape (`schemas/govbot.hearings.schema.json`) backward compatible.
 - `SITE_URL` in `scraper/main.py` is this site's address; feeds' links point there.

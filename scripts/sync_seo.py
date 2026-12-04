@@ -43,7 +43,7 @@ def places():
 
 def ld(page):
     org = {"@type": "Organization", "@id": SITE + "#org", "name": "Govbot (Chi Hack Night)",
-           "url": "https://chihacknight.github.io/govbot/",
+           "url": "https://getgovbot.org/",
            "sameAs": ["https://github.com/chihacknight/govbot",
                       "https://github.com/frankies2727/govbot-public-hearings"]}
     graph = [

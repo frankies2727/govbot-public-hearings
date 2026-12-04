@@ -18,7 +18,7 @@ import urllib.request
 
 PAGE = pathlib.Path(__file__).resolve().parents[1] / "site/index.html"
 RAW = "https://raw.githubusercontent.com/chihacknight/govbot/main/docs/theme/"
-GOVBOT = "https://chihacknight.github.io/govbot/"
+GOVBOT = "https://getgovbot.org/"
 HERE = "https://govbot-public-hearings.vercel.app/"
 
 BLOCKS = [
@@ -29,7 +29,8 @@ BLOCKS = [
 
 
 def block_re(open_tag, close):
-    return re.compile(r"^([ \t]*)" + re.escape(open_tag) + r".*?^\1" + re.escape(close), re.S | re.M)
+    # The opening tag may gain attributes upstream (role, aria-label), so match up to its ">".
+    return re.compile(r"^([ \t]*)" + re.escape(open_tag[:-1]) + r"[^>]*>.*?^\1" + re.escape(close), re.S | re.M)
 
 
 def load(name, local):

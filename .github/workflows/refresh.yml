@@ -84,7 +84,7 @@ jobs:
           more=$(grep -l '"entity_type": "bill"' "$RUNNER_TEMP"/os/*/event_*.json 2>/dev/null | xargs -r -n1 dirname | xargs -r -n1 basename | sort -u | tr '\n' ' ')
           for s in il wa ma ak chi chi_aux $more; do
             curl -fsSL --retry 3 -o "$RUNNER_TEMP/bills/$s.json" \
-              "https://chihacknight.github.io/govbot/dashboard/bills/$s.json" \
+              "https://getgovbot.org/dashboard/bills/$s.json" \
               || echo "::warning::no Govbot bills for $s"
           done
           python3 - "$RUNNER_TEMP/bills" <<'PY'
