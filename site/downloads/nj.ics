@@ -201,13 +201,111 @@ URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-07-13:00:00/SHI/
  Meeting
 END:VEVENT
 BEGIN:VEVENT
+UID:nj-os-c453702dca82@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261210T150000Z
+SUMMARY:Assembly Children\, Families and Food Security Committee
+DESCRIPTION:Bills: A2158\, A5535\, A5658\, A5702\, A5763\, A5867\, A5868\, 
+ A5869\nhttps://www.njleg.state.nj.us/live-proceedings/2026-12-10-10:00:00/
+ ACF/Meeting
+LOCATION:Committee Room 9\, 3rd Floor\, State House Annex\, Trenton NJ
+URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-10-10:00:00/ACF/
+ Meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:nj-os-d898f7b86ae8@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261210T150000Z
+SUMMARY:Assembly Oversight\, Reform and Federal Relations Committee
+DESCRIPTION:Bills: A5588\, A5776\, A5829\, A5915\nhttps://www.njleg.state.n
+ j.us/live-proceedings/2026-12-10-10:00:00/AOF/Meeting
+LOCATION:Committee Room 12\, 4th Floor\, State House Annex\, 131-137 W Stat
+ e St\, Trenton\, NJ 08608
+URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-10-10:00:00/AOF/
+ Meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:nj-os-f3e9fee0331a@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261210T150000Z
+SUMMARY:Assembly Consumer Affairs Committee
+DESCRIPTION:Bills: A2244\, A3165\, A5355\, A5664\, S2275\nhttps://www.njleg
+ .state.nj.us/live-proceedings/2026-12-10-10:00:00/ACO/Meeting
+LOCATION:Committee Room 13\, 4th Floor\, State House Annex\, 131-137 W Stat
+ e St\, Trenton\, NJ 08608
+URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-10-10:00:00/ACO/
+ Meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:nj-os-1beca42b756c@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261210T153000Z
+SUMMARY:Assembly Community Development and Women's Affairs Committee
+DESCRIPTION:Bills: A1732\, A4564\, AJR58\nhttps://www.njleg.state.nj.us/liv
+ e-proceedings/2026-12-10-10:30:00/ACW/Meeting
+LOCATION:Committee Room 15\, 4th Floor\, State House Annex\, 131-137 W Stat
+ e St\, Trenton\, NJ 08608
+URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-10-10:30:00/ACW/
+ Meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:nj-os-5b85da8a9bb4@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261210T153000Z
+SUMMARY:Assembly Transportation and Independent Authorities Committee
+DESCRIPTION:Bills: A2047\, A3164\, A5453\, A5562\, A5634\, A5750\, A5863\, 
+ A5866\, S1312\nhttps://www.njleg.state.nj.us/live-proceedings/2026-12-10-1
+ 0:30:00/ATR/Meeting
+LOCATION:Committee Room 11\, 4th Floor\, State House Annex\, 131-137 W Stat
+ e St\, Trenton\, NJ 08608
+URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-10-10:30:00/ATR/
+ Meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:nj-os-2f8d23e3721e@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261210T180000Z
+SUMMARY:Assembly Science\, Innovation and Technology Committee
+DESCRIPTION:Bills: A3244\, A3980\, A5090\, A5864\, S2141\nhttps://www.njleg
+ .state.nj.us/live-proceedings/2026-12-10-13:00:00/AST/Meeting
+LOCATION:Committee Room 11\, 4th Floor\, State House Annex\, 131-137 W Stat
+ e St\, Trenton\, NJ 08608
+URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-10-13:00:00/AST/
+ Meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:nj-os-ceebe1a49611@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261210T180000Z
+SUMMARY:Assembly State and Local Government Committee
+DESCRIPTION:Bills: A5828\, A3329\, A3492\, A4677\, A5376\, A5703\, A5865\nh
+ ttps://www.njleg.state.nj.us/live-proceedings/2026-12-10-13:00:00/ASL/Meet
+ ing
+LOCATION:Committee Room 16\, 4th Floor\, State House Annex\, 131-137 W Stat
+ e St\, Trenton\, NJ 08608
+URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-10-13:00:00/ASL/
+ Meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:nj-os-67522cc3e3b8@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261210T190000Z
+SUMMARY:Assembly Agriculture and Natural Resources Committee
+DESCRIPTION:Bills: A5740\, A5826\nhttps://www.njleg.state.nj.us/live-procee
+ dings/2026-12-10-14:00:00/AAN/Meeting
+LOCATION:Committee Room 14\, 4th Floor\, State House Annex\, 131-137 W Stat
+ e St\, Trenton\, NJ 08608
+URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-10-14:00:00/AAN/
+ Meeting
+END:VEVENT
+BEGIN:VEVENT
 UID:nj-os-ddfc15efe639@govbot-public-hearings
 DTSTAMP:20261203T091311Z
 DTSTART:20261216T150000Z
 SUMMARY:Joint Committee on the Public Schools
 DESCRIPTION:https://www.njleg.state.nj.us/live-proceedings/2026-12-16-10:00
  :00/JPS/Meeting
-LOCATION:viz Zoom
+LOCATION:via Zoom
 URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-16-10:00:00/JPS/
  Meeting
 END:VEVENT

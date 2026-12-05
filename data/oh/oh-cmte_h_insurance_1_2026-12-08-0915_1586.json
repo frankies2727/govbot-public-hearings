@@ -1,0 +1,42 @@
+{
+  "bills": [
+    {
+      "id": "HB192",
+      "slips": null,
+      "title": "Enact the Community Pharmacy Protection Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb192"
+    },
+    {
+      "id": "SB160",
+      "slips": null,
+      "title": "Regards prescription drugs and medication switching",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb160"
+    },
+    {
+      "id": "HB891",
+      "slips": null,
+      "title": "Enact the Fair Health Claims Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb891"
+    },
+    {
+      "id": "HB904",
+      "slips": null,
+      "title": "Establish a reinsurance program",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb904"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Insurance",
+  "details_url": "https://www.ohiohouse.gov/committees/insurance/meetings/cmte_h_insurance_1_2026-12-08-0915_1586",
+  "first_seen": "2026-12-05T01:59:21Z",
+  "id": "oh-cmte_h_insurance_1_2026-12-08-0915_1586",
+  "jurisdiction": "oh",
+  "location": "Room 122, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-08T09:15:00",
+  "scheduled_iso": "2026-12-08T09:15:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

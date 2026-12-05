@@ -1,0 +1,66 @@
+{
+  "bills": [
+    {
+      "id": "SB290",
+      "slips": null,
+      "title": "Require school building to have an exterior secure master key box",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb290"
+    },
+    {
+      "id": "SB311",
+      "slips": null,
+      "title": "Regards the operation of public and chartered nonpublic schools",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb311"
+    },
+    {
+      "id": "HB369",
+      "slips": null,
+      "title": "Change diagnostic assessments for grades kindergarten through 3",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb369"
+    },
+    {
+      "id": "HB684",
+      "slips": null,
+      "title": "Regards educational service center territory, operations",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb684"
+    },
+    {
+      "id": "HB623",
+      "slips": null,
+      "title": "Require religious dietary food options in certain facilities",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb623"
+    },
+    {
+      "id": "HB868",
+      "slips": null,
+      "title": "Regards high school instruction on peace officer interactions",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb868"
+    },
+    {
+      "id": "HB1012",
+      "slips": null,
+      "title": "Regards certain school district special education costs",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb1012"
+    },
+    {
+      "id": "SB113",
+      "slips": null,
+      "title": "Prohibit diversity, equity, and inclusion in public schools",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb113"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Education",
+  "details_url": "https://www.ohiohouse.gov/committees/education/meetings/cmte_h_education_1_2026-12-08-1000_1581",
+  "first_seen": "2026-12-05T01:59:21Z",
+  "id": "oh-cmte_h_education_1_2026-12-08-1000_1581",
+  "jurisdiction": "oh",
+  "location": "Room 017, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-08T09:00:00",
+  "scheduled_iso": "2026-12-08T09:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

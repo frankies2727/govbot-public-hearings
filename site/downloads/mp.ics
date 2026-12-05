@@ -7,35 +7,6 @@ X-WR-CALNAME:Northern Mariana Islands hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:mp-9489@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261203T230000Z
-SUMMARY:Senate Standing Committee on Executive Appointments & Government In
- vestigations Public Hearing [Commonwealth Utilities Corporation Board of D
- irectors]
-DESCRIPTION:Public hearing\nhttps://www.cnmileg.net/resources/files/24th%20
- Senate/EAGI%20OGA%20FOR%20ALLEN%20PEREZ%20CUC%20-%20FRIDAY%20-%20DEC.04.20
- 26%20(1).pdf
-LOCATION:Senate Chamber at the Vice Speaker Jesus P. Mafnas Memorial Buildi
- ng\, Capitol Hill\, Saipan
-URL:https://www.cnmileg.net/resources/files/24th%20Senate/EAGI%20OGA%20FOR%
- 20ALLEN%20PEREZ%20CUC%20-%20FRIDAY%20-%20DEC.04.2026%20(1).pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:mp-9488@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261204T030000Z
-SUMMARY:Senate Standing Committee on Executive Appointments & Government In
- vestigations Public Hearing [CNMI Scholarhship Board of Directors]
-DESCRIPTION:Public hearing\nhttps://www.cnmileg.net/resources/files/24th%20
- Senate/EAGI%20OGA%20FOR%20DIANA%20B.%20HOCOG%20-%20FRIDAY%20-%20DEC.04.202
- 6.pdf
-LOCATION:Senate Chamber at the Vice Speaker Jesus P. Mafnas Memorial Buildi
- ng\, Capitol Hill\, Saipan
-URL:https://www.cnmileg.net/resources/files/24th%20Senate/EAGI%20OGA%20FOR%
- 20DIANA%20B.%20HOCOG%20-%20FRIDAY%20-%20DEC.04.2026.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:mp-9491@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261208T233000Z

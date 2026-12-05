@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "27-0220",
+      "slips": null,
+      "title": "PROPOSED RESOLUTION APPOINTMENT OF PRESIDENT PRO TEMPORE, CHAIRS AND VICE-CHAIRS OF THE STANDING COMMITTEES AND SUBCOMMITTEES AND MEMBERS OF STANDINGCOMMITTEES AND SUB COMMITTEES FOR THE TERM BEGINNING ON DECEMBER 7…",
+      "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81726&GUID=2D87A184-3AA3-4154-B357-76FE4A5E8BFD"
+    },
+    {
+      "id": "27-0231",
+      "slips": null,
+      "title": "PROPOSED ORDINANCE AMENDMENT RULES OF ORGANIZATION AND PROCEDURE BE IT ORDAINED, by the Cook County Board of Commissioners, that Chapter 2 Administration, Article III County Board, Division 1 Generally, Section 2-71…",
+      "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81732&GUID=3967168A-D048-4D6E-9275-39B7466DCCAF"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Board of Commissioners",
+  "details_url": "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9639&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A",
+  "first_seen": "2026-12-05T01:59:21Z",
+  "id": "cook-lg-9639",
+  "jurisdiction": "cook",
+  "location": "Cook County Building, Board Room, 118 North Clark Street, Chicago, Illinois",
+  "scheduled_display": "2026-12-07T09:00:00",
+  "scheduled_iso": "2026-12-07T09:00:00",
+  "source": "cook-county.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "Special Meeting Installation Ceremony and Rules of Organization.",
+  "witness_slip_url": null
+}

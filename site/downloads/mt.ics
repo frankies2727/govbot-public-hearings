@@ -43,6 +43,15 @@ LOCATION:Room 335\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
 URL:https://www.legmt.gov/event/s-ethics-11/
 END:VEVENT
 BEGIN:VEVENT
+UID:mt-os-0028f4c2dd14@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261209T170000Z
+SUMMARY:Legislative Consumer Committee
+DESCRIPTION:https://www.legmt.gov/event/legislative-consumer-committee-7/
+LOCATION:Room 472\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/legislative-consumer-committee-7/
+END:VEVENT
+BEGIN:VEVENT
 UID:mt-os-09bd6cd4be62@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261215T150000Z
@@ -187,18 +196,9 @@ LOCATION:Room 317\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
 URL:https://www.legmt.gov/event/legislative-finance-committee-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:mt-os-40de813eb51f@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261217T160000Z
-SUMMARY:Legislative Audit Committee
-DESCRIPTION:https://www.legmt.gov/event/legislative-audit-committee-11/
-LOCATION:Room 154\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
-URL:https://www.legmt.gov/event/legislative-audit-committee-11/
-END:VEVENT
-BEGIN:VEVENT
 UID:mt-os-28cb771e728b@govbot-public-hearings
 DTSTAMP:20261128T050421Z
-DTSTART:20261218T200000Z
+DTSTART:20261218T160000Z
 SUMMARY:Legislative Audit Committee
 DESCRIPTION:https://www.legmt.gov/event/legislative-audit-committee-12/
 LOCATION:Room 154\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601

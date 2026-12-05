@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Legislative Consumer Committee",
+  "details_url": "https://www.legmt.gov/event/legislative-consumer-committee-7/",
+  "first_seen": "2026-12-05T01:59:21Z",
+  "id": "mt-os-0028f4c2dd14",
+  "jurisdiction": "mt",
+  "location": "Room 472, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+  "scheduled_display": "2026-12-09T10:00:00",
+  "scheduled_iso": "2026-12-09T10:00:00",
+  "source": "www.legmt.gov",
+  "status": "scheduled",
+  "timezone": "America/Denver",
+  "title": "",
+  "witness_slip_url": null
+}

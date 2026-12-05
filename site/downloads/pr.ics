@@ -7,18 +7,6 @@ X-WR-CALNAME:Puerto Rico hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:pr-senado-736@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20261204T143000Z
-SUMMARY:Comisión de Planificación\, Permisos\, Infraestructura y Urbanism
- o
-DESCRIPTION:Site inspection (Inspección Ocular)\nBills: RS67\nhttps://sena
- do.pr.gov/calendariolegislativo?id=736
-LOCATION:Instalaciones del Pozo\, ubicado en el Sector Bajadero\, Calle Aca
- cia Núm. 24 en Arecibo\, El Capitolio\, San Juan
-URL:https://senado.pr.gov/calendariolegislativo?id=736
-END:VEVENT
-BEGIN:VEVENT
 UID:pr-senado-735@govbot-public-hearings
 DTSTAMP:20261203T091311Z
 DTSTART:20261207T133000Z
@@ -27,5 +15,27 @@ DESCRIPTION:Public hearing (Vista Pública)\nBills: PS1497\, PS1539\nhttps:
  //senado.pr.gov/calendariolegislativo?id=735
 LOCATION:Salón Miguel A. García Méndez\, El Capitolio\, San Juan
 URL:https://senado.pr.gov/calendariolegislativo?id=735
+END:VEVENT
+BEGIN:VEVENT
+UID:pr-senado-737@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261214T140000Z
+SUMMARY:Comisión de Salud
+DESCRIPTION:Public hearing (Vista Pública)\nBills: RS107\nhttps://senado.p
+ r.gov/calendariolegislativo?id=737
+LOCATION:Salón María Martínez de Pérez Almiroty\, El Capitolio\, San Ju
+ an
+URL:https://senado.pr.gov/calendariolegislativo?id=737
+END:VEVENT
+BEGIN:VEVENT
+UID:pr-senado-738@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261221T140000Z
+SUMMARY:Comisión de Salud
+DESCRIPTION:Public hearing (Vista Pública)\nBills: PS1525\nhttps://senado.
+ pr.gov/calendariolegislativo?id=738
+LOCATION:Salón María Martínez de Pérez Almiroty\, El Capitolio\, San Ju
+ an
+URL:https://senado.pr.gov/calendariolegislativo?id=738
 END:VEVENT
 END:VCALENDAR

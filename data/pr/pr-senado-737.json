@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "RS107",
+      "slips": null,
+      "title": "Para ordenar a la Comisión de Salud del Senado de Puerto Rico, realizar una investigación sobre todo asunto relacionado con la elaboración e implantación de la política pública de todos los servicios públicos y…",
+      "url": null
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Comisión de Salud",
+  "details_url": "https://senado.pr.gov/calendariolegislativo?id=737",
+  "first_seen": "2026-12-05T01:59:21Z",
+  "id": "pr-senado-737",
+  "jurisdiction": "pr",
+  "location": "Salón María Martínez de Pérez Almiroty, El Capitolio, San Juan",
+  "scheduled_display": "2026-12-14T10:00:00",
+  "scheduled_iso": "2026-12-14T10:00:00",
+  "source": "senado.pr.gov",
+  "status": "scheduled",
+  "timezone": "America/Puerto_Rico",
+  "title": "Public hearing (Vista Pública)",
+  "witness_slip_url": null
+}

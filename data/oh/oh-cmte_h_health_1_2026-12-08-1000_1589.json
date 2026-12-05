@@ -1,0 +1,102 @@
+{
+  "bills": [
+    {
+      "id": "SB149",
+      "slips": null,
+      "title": "Enter into the Respiratory Care Interstate Compact",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb149"
+    },
+    {
+      "id": "SB230",
+      "slips": null,
+      "title": "Authorize pharmacists to test, treat certain health conditions",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb230"
+    },
+    {
+      "id": "SB249",
+      "slips": null,
+      "title": "Authorize dispensing of ivermectin without a prescription",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb249"
+    },
+    {
+      "id": "HB300",
+      "slips": null,
+      "title": "Prohibit conversion therapy for minors by certain professionals",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb300"
+    },
+    {
+      "id": "HB521",
+      "slips": null,
+      "title": "Enact the Ohio Nurse Workforce and Safe Patient Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb521"
+    },
+    {
+      "id": "HB573",
+      "slips": null,
+      "title": "Create the Pediatric Cancer Research Fund",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb573"
+    },
+    {
+      "id": "HB809",
+      "slips": null,
+      "title": "Regards electronic monitoring in long-term care facility",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb809"
+    },
+    {
+      "id": "HB835",
+      "slips": null,
+      "title": "Enact the Ohio Medical Aid in Dying (MAID) Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb835"
+    },
+    {
+      "id": "HB841",
+      "slips": null,
+      "title": "Enact the Healthy Homes Program Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb841"
+    },
+    {
+      "id": "HB856",
+      "slips": null,
+      "title": "Require health plans, Medicaid cover mental health well checks",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb856"
+    },
+    {
+      "id": "HB870",
+      "slips": null,
+      "title": "Enact Mental Health Systems Coord., Crisis Prevention Comm. Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb870"
+    },
+    {
+      "id": "HB892",
+      "slips": null,
+      "title": "Enact the Ohio-Made Prescription Drug Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb892"
+    },
+    {
+      "id": "HB906",
+      "slips": null,
+      "title": "Establish the Healthy Aging Task Force",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb906"
+    },
+    {
+      "id": "HCR50",
+      "slips": null,
+      "title": "Rescind certain Director of Health Journal Entries",
+      "url": "https://www.ohiohouse.gov/legislation/136/hcr50"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Health",
+  "details_url": "https://www.ohiohouse.gov/committees/health/meetings/cmte_h_health_1_2026-12-08-1000_1589",
+  "first_seen": "2026-12-05T01:59:21Z",
+  "id": "oh-cmte_h_health_1_2026-12-08-1000_1589",
+  "jurisdiction": "oh",
+  "location": "Room 313, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-08T10:00:00",
+  "scheduled_iso": "2026-12-08T10:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

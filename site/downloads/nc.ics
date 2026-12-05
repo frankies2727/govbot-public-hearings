@@ -7,13 +7,13 @@ X-WR-CALNAME:North Carolina hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:nc-cal-134626@govbot-public-hearings
-DTSTAMP:20261130T202548Z
-DTSTART:20261204T150000Z
-SUMMARY:General Statutes Commission
-DESCRIPTION:https://www.ncleg.gov/LegislativeCalendarEvent/134626
-LOCATION:1228/1327 LB
-URL:https://www.ncleg.gov/LegislativeCalendarEvent/134626
+UID:nc-cal-134630@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261207T180000Z
+SUMMARY:PRESS CONFERENCE: Senator Todd Johnson
+DESCRIPTION:https://www.ncleg.gov/LegislativeCalendarEvent/134630
+LOCATION:Press Room LB
+URL:https://www.ncleg.gov/LegislativeCalendarEvent/134630
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-cal-134383@govbot-public-hearings

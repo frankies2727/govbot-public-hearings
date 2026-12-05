@@ -49,6 +49,16 @@ LOCATION:Room 5
 URL:https://www.legis.la.gov/legis/Agenda.aspx?m=26186
 END:VEVENT
 BEGIN:VEVENT
+UID:la-os-fbee0f9e414e@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261210T170000Z
+SUMMARY:House Committee on House and Governmental Affairs
+DESCRIPTION:Meeting on December 10\, 2026 of the House Committee on House a
+ nd Governmental Affairs\nhttps://www.legis.la.gov/legis/Agenda.aspx?m=26189
+LOCATION:Room 2
+URL:https://www.legis.la.gov/legis/Agenda.aspx?m=26189
+END:VEVENT
+BEGIN:VEVENT
 UID:la-os-bfa44b2980dd@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261210T210000Z

@@ -11,9 +11,8 @@ UID:mo-os-4ca4f37b49af@govbot-public-hearings
 DTSTAMP:20261202T043915Z
 DTSTART:20261209T170000Z
 SUMMARY:Joint Committee on Public Employee Retirement
-DESCRIPTION:https://house.mo.gov/HearingsTimeOrder.aspx
+DESCRIPTION:
 LOCATION:Joint Hearing Room (117)
-URL:https://house.mo.gov/HearingsTimeOrder.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:mo-os-78a00f3be10b@govbot-public-hearings
@@ -23,5 +22,21 @@ SUMMARY:Joint Committee on Public Employee Retirement
 DESCRIPTION:
 LOCATION:Joint Committee Room - 117\, 201 W Capitol Ave\, Jefferson City\, 
  MO 65101
+END:VEVENT
+BEGIN:VEVENT
+UID:mo-os-a1ffcb3cc6af@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261210T160000Z
+SUMMARY:Joint Committee on Administrative Rules
+DESCRIPTION:
+LOCATION:Joint Hearing Room (117)
+END:VEVENT
+BEGIN:VEVENT
+UID:mo-os-db5a39759a0b@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261210T160000Z
+SUMMARY:Joint Committee on Administrative Rules
+DESCRIPTION:
+LOCATION:JCR-117\, 201 W Capitol Ave\, Jefferson City\, MO 65101
 END:VEVENT
 END:VCALENDAR

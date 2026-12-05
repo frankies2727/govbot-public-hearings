@@ -7,19 +7,6 @@ X-WR-CALNAME:Washington hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wa-other-34311@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261204T180000Z
-SUMMARY:Joint Legislative Committee on Water Supply During Drought
-DESCRIPTION:Meeting is scheduled to end at 12:00 PM.  To view committee mee
- tings or access the committee meeting documents\, visit the Legislature's 
- committee schedules\, agendas\, and documents website: https://app.leg.wa.
- gov/committeeschedules\nhttps://app.leg.wa.gov/committeeschedules/Home/Age
- nda/34311
-LOCATION:Virtual
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34311
-END:VEVENT
-BEGIN:VEVENT
 UID:wa-other-34327@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261207T173000Z

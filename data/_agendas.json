@@ -34,12 +34,26 @@
     ],
     "2026-12-03"
   ],
+  "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3981&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD": [
+    [
+      "Committee of the Whole Agenda Notice 12/7/2026 Not available Not available 915-2026 1 Emergency Ordinance AN…",
+      false
+    ],
+    "2026-12-05"
+  ],
   "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9640&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A": [
     [
       "",
       false
     ],
     "2026-12-04"
+  ],
+  "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9641&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2086&et=2": [
     [
@@ -53,7 +67,7 @@
       "",
       false
     ],
-    "2026-11-29"
+    "2026-12-05"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3153&et=2": [
     [
@@ -88,21 +102,28 @@
       "",
       false
     ],
-    "2026-11-29"
+    "2026-12-05"
+  ],
+  "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3226&et=2": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3228&et=2": [
     [
       "",
       false
     ],
-    "2026-11-29"
+    "2026-12-05"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3229&et=2": [
     [
       "",
       false
     ],
-    "2026-11-29"
+    "2026-12-05"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3232&et=2": [
     [
@@ -130,14 +151,14 @@
       "",
       false
     ],
-    "2026-11-29"
+    "2026-12-05"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3243&et=2": [
     [
       "",
       false
     ],
-    "2026-11-29"
+    "2026-12-05"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3245&et=2": [
     [
@@ -151,7 +172,7 @@
       "",
       false
     ],
-    "2026-11-30"
+    "2026-12-05"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3251&et=2": [
     [
@@ -166,6 +187,20 @@
       false
     ],
     "2026-12-04"
+  ],
+  "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3253&et=2": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
+  ],
+  "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3254&et=2": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
   ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2086&et=2": [
     [
@@ -307,26 +342,12 @@
     ],
     "2026-12-04"
   ],
-  "https://house.mo.gov/HearingsTimeOrder.aspx": [
-    [
-      "",
-      false
-    ],
-    "2026-12-03"
-  ],
   "https://le.utah.gov/Interim/2026/html/00002131.htm": [
     [
       "",
       false
     ],
     "2026-12-04"
-  ],
-  "https://le.utah.gov/Interim/2026/html/00003552.htm": [
-    [
-      "",
-      false
-    ],
-    "2026-12-03"
   ],
   "https://le.utah.gov/Interim/2026/html/00004260.htm": [
     [
@@ -342,13 +363,6 @@
     ],
     "2026-12-02"
   ],
-  "https://le.utah.gov/Interim/2026/html/00004271.htm": [
-    [
-      "",
-      false
-    ],
-    "2026-12-03"
-  ],
   "https://le.utah.gov/Interim/2026/html/00004272.htm": [
     [
       "",
@@ -362,6 +376,13 @@
       false
     ],
     "2026-12-04"
+  ],
+  "https://le.utah.gov/Interim/2026/html/00004289.htm": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
   ],
   "https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEJC": [
     [
@@ -454,6 +475,13 @@
     ],
     "2026-12-03"
   ],
+  "https://leg.colorado.gov/agenda/committee/202612416083609": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
+  ],
   "https://leg.colorado.gov/agenda/committee/202632712434018": [
     [
       "Department of Public Health and Environment, Air Pollution Control Division, Performance Audit, November 2026; Colorado Community College System (CCCS), Information Security, Information Technology (IT) Performance…; Executive Session Pursuant to Section 24-6-402(3)(a)(IV): Colorado Community College System (CMMC),…; End Executive Session …",
@@ -538,20 +566,6 @@
     ],
     "2026-12-02"
   ],
-  "https://lis.blob.core.windows.net/files/1232293.PDF": [
-    [
-      "",
-      false
-    ],
-    "2026-12-04"
-  ],
-  "https://lis.blob.core.windows.net/files/1232294.PDF": [
-    [
-      "",
-      false
-    ],
-    "2026-12-04"
-  ],
   "https://sdlegislature.gov/Interim/Committee/496/Detail": [
     [
       "",
@@ -567,13 +581,6 @@
     "2026-12-03"
   ],
   "https://www.akleg.gov/basis/Meeting/Detail?Meeting=HBUD%202026-12-07%2014:15:00": [
-    [
-      "",
-      false
-    ],
-    "2026-12-04"
-  ],
-  "https://www.akleg.gov/basis/Meeting/Detail?Meeting=HENE%202026-12-04%2009:00:00": [
     [
       "",
       false
@@ -615,26 +622,12 @@
     ],
     "2026-12-02"
   ],
-  "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F550%2F28075%2F28075.pdf": [
+  "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F430%2F28142%2F28142.pdf": [
     [
-      "Department of Human Services – Division of Provider Services and Quality Assurance (DPSQA); Department of Human Services, Division of Children and Family Services (DCFS) – Tiffany Wright, Director, DCFS",
+      "Consideration for Adoption of Interim Study Proposals (ISP); ISP 2025-115 by Representative Ennett – To Expand Healthcare Providers Who Can Diagnose Autism Spectrum…; ISP 2025-116 by Representative Wooldridge – To Authorize Licensed Psychological Practitioners and Certain…; ISP 2025-117 by Senator Irvin – To Authorize Healthcare Providers to Sell or Dispense Drugs and Medicine…",
       false
     ],
-    "2026-12-03"
-  ],
-  "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F905%2F28089%2F28089.pdf": [
-    [
-      "Reports of Executive and Standing Committees; Review of Reports",
-      false
-    ],
-    "2026-12-03"
-  ],
-  "https://www.cga.ct.gov/2026/APPdata/oa/pdf/2026oa-01204-R001300APP-oa.pdf": [
-    [
-      "Fiscal Accountability Report Presentations",
-      false
-    ],
-    "2026-12-03"
+    "2026-12-05"
   ],
   "https://www.cga.ct.gov/2026/RRdata/ca/pdf/2026ca-01215-R001100RR-ca.pdf": [
     [
@@ -706,13 +699,6 @@
     ],
     "2026-12-03"
   ],
-  "https://www.leg.mn.gov/cal?type=single&mtgid=c_2338": [
-    [
-      "",
-      false
-    ],
-    "2026-12-03"
-  ],
   "https://www.leg.mn.gov/cal?type=single&mtgid=c_2340": [
     [
       "",
@@ -734,12 +720,12 @@
     ],
     "2026-12-03"
   ],
-  "https://www.leg.mn.gov/cal?type=single&mtgid=c_2346": [
+  "https://www.leg.mn.gov/cal?type=single&mtgid=c_2347": [
     [
       "",
       false
     ],
-    "2026-12-04"
+    "2026-12-05"
   ],
   "https://www.legis.ga.gov/api/document/agendas/house/Appropriations%2FJoint%20House%20and%20Senate%20Appropriations%20Committe%20Meeting%2012-17-26.pdf": [
     [
@@ -825,19 +811,19 @@
     ],
     "2026-12-03"
   ],
-  "https://www.legmt.gov/event/legislative-audit-committee-11/": [
-    [
-      "",
-      false
-    ],
-    "2026-12-03"
-  ],
   "https://www.legmt.gov/event/legislative-audit-committee-12/": [
     [
       "",
       false
     ],
     "2026-12-03"
+  ],
+  "https://www.legmt.gov/event/legislative-consumer-committee-7/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
   ],
   "https://www.legmt.gov/event/legislative-finance-committee-11/": [
     [
@@ -923,12 +909,12 @@
     ],
     "2026-12-03"
   ],
-  "https://www.ncleg.gov/LegislativeCalendarEvent/134626": [
+  "https://www.ncleg.gov/LegislativeCalendarEvent/134630": [
     [
       "",
       false
     ],
-    "2026-12-04"
+    "2026-12-05"
   ],
   "https://www.njleg.state.nj.us/live-proceedings/2026-12-07-10:00:00/AED/Meeting": [
     [
@@ -1014,12 +1000,103 @@
     ],
     "2026-12-04"
   ],
+  "https://www.njleg.state.nj.us/live-proceedings/2026-12-10-10:00:00/ACF/Meeting": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
+  ],
+  "https://www.njleg.state.nj.us/live-proceedings/2026-12-10-10:00:00/ACO/Meeting": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
+  ],
+  "https://www.njleg.state.nj.us/live-proceedings/2026-12-10-10:00:00/AOF/Meeting": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
+  ],
+  "https://www.njleg.state.nj.us/live-proceedings/2026-12-10-10:30:00/ACW/Meeting": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
+  ],
+  "https://www.njleg.state.nj.us/live-proceedings/2026-12-10-10:30:00/ATR/Meeting": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
+  ],
+  "https://www.njleg.state.nj.us/live-proceedings/2026-12-10-13:00:00/ASL/Meeting": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
+  ],
+  "https://www.njleg.state.nj.us/live-proceedings/2026-12-10-13:00:00/AST/Meeting": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
+  ],
+  "https://www.njleg.state.nj.us/live-proceedings/2026-12-10-14:00:00/AAN/Meeting": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
+  ],
   "https://www.njleg.state.nj.us/live-proceedings/2026-12-16-10:00:00/JPS/Meeting": [
     [
       "",
       false
     ],
     "2026-12-03"
+  ],
+  "https://www.ohiohouse.gov/committees/education/meetings/cmte_h_education_1_2026-12-08-1000_1581": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
+  ],
+  "https://www.ohiohouse.gov/committees/general-government/meetings/cmte_h_gen_govt_1_2026-12-08-1030_1583": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
+  ],
+  "https://www.ohiohouse.gov/committees/health/meetings/cmte_h_health_1_2026-12-08-1000_1589": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
+  ],
+  "https://www.ohiohouse.gov/committees/insurance/meetings/cmte_h_insurance_1_2026-12-08-0915_1586": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
+  ],
+  "https://www.ohiohouse.gov/committees/judiciary/meetings/cmte_h_judiciary_1_2026-12-08-0915_1584": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
   ],
   "https://www.ohiohouse.gov/committees/technology-and-innovation/meetings/cmte_h_tech_innovation_1_2026-12-08-1000_1580": [
     [
@@ -1034,6 +1111,13 @@
       false
     ],
     "2026-12-04"
+  ],
+  "https://www.ohiohouse.gov/committees/ways-and-means/meetings/cmte_h_wm_1_2026-12-08-1030_1585": [
+    [
+      "",
+      false
+    ],
+    "2026-12-05"
   ],
   "https://www.okhouse.gov/events/jointrethinkh-20261207-13000000": [
     [

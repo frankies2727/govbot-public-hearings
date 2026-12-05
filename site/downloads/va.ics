@@ -7,26 +7,6 @@ X-WR-CALNAME:Virginia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:va-os-2451ef5982e3@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261204T140000Z
-SUMMARY:Joint Meeting of House and Senate Committees for Courts of Justice 
- - Judicial Interviews
-DESCRIPTION:https://lis.blob.core.windows.net/files/1232293.PDF
-LOCATION:House Room A\, Room 008\, General Assembly Building
-URL:https://lis.blob.core.windows.net/files/1232293.PDF
-END:VEVENT
-BEGIN:VEVENT
-UID:va-os-6ae60eb662b2@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261204T140000Z
-SUMMARY:Joint Meeting of Senate and House Committees for Courts of Justice 
- - Judicial Interviews
-DESCRIPTION:https://lis.blob.core.windows.net/files/1232294.PDF
-LOCATION:House Room A\, Room 008\, General Assembly Building
-URL:https://lis.blob.core.windows.net/files/1232294.PDF
-END:VEVENT
-BEGIN:VEVENT
 UID:va-os-3a8d3f4eb931@govbot-public-hearings
 DTSTAMP:20261130T202548Z
 DTSTART:20261208T143000Z
@@ -49,6 +29,15 @@ DTSTART:20261208T160000Z
 SUMMARY:Virginia Indigent Defense Commission
 DESCRIPTION:
 LOCATION:1604 Santa Rosa Road\, Suite 200\, Richmond
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-203e9e4b34b9@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261208T170000Z
+SUMMARY:Secure and Resilient Commonwealth Panel
+DESCRIPTION:
+LOCATION:Commonwealth Logistics Support and Coordination Center\, 3310 Deep
+ water Terminal Road\, Suite 102\, Richmond
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-81417080b4e3@govbot-public-hearings
@@ -117,6 +106,14 @@ DTSTART:20261217T133000Z
 SUMMARY:Joint Rules Committee
 DESCRIPTION:
 LOCATION:House Room B\, Room 205\, General Assembly Building
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-e1685e3bd37e@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261217T140000Z
+SUMMARY:Booker T. Washington Joint Commemorative Commission
+DESCRIPTION:
+LOCATION:Senate Room C\, Room 311\, General Assembly Building
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-2188f6a62f8e@govbot-public-hearings

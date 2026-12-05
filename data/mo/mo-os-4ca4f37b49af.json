@@ -1,8 +1,8 @@
 {
   "bills": [],
+  "calendar_url": "https://house.mo.gov/HearingsTimeOrder.aspx",
   "chamber": "joint",
   "committee": "Joint Committee on Public Employee Retirement",
-  "details_url": "https://house.mo.gov/HearingsTimeOrder.aspx",
   "first_seen": "2026-12-02T04:39:15Z",
   "id": "mo-os-4ca4f37b49af",
   "jurisdiction": "mo",

@@ -75,6 +75,18 @@ LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
 URL:https://lims.dccouncil.gov/Hearings/hearings/3475
 END:VEVENT
 BEGIN:VEVENT
+UID:dc-3498@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261210T150000Z
+SUMMARY:Executive Administration and Labor
+DESCRIPTION:Roundtable: Board of Elections : Update on the Handling of Accu
+ sations of Fraudulent Petitioning\nhttps://lims.dccouncil.gov/Hearings/hea
+ rings/3498
+LOCATION:Room 120 (Track D)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
+ 4
+URL:https://lims.dccouncil.gov/Hearings/hearings/3498
+END:VEVENT
+BEGIN:VEVENT
 UID:dc-3488@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261210T180000Z

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Quality and Patient Safety Committee of the Board of Directors of the Cook County Health and Hospitals System",
+  "details_url": "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9641&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A",
+  "first_seen": "2026-12-05T01:59:21Z",
+  "id": "cook-lg-9641",
+  "jurisdiction": "cook",
+  "location": "1950 West Polk Street, Room 5301, Chicago Illinois",
+  "scheduled_display": "2026-12-11T09:00:00",
+  "scheduled_iso": "2026-12-11T09:00:00",
+  "source": "cook-county.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

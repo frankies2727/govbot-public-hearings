@@ -7,22 +7,6 @@ X-WR-CALNAME:Minnesota hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:mn-os-787e44b01acb@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261204T160000Z
-SUMMARY:Senate Legislative Commission on Human Services Systems
-DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2338
-URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2338
-END:VEVENT
-BEGIN:VEVENT
-UID:mn-os-3619e972bf0a@govbot-public-hearings
-DTSTAMP:20261130T202548Z
-DTSTART:20261204T210000Z
-SUMMARY:Senate Advisory Committee on Capitol Area Security
-DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2346
-URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2346
-END:VEVENT
-BEGIN:VEVENT
 UID:mn-os-8de3376c11d6@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261208T143000Z
@@ -53,6 +37,15 @@ DTSTART:20261210T190000Z
 SUMMARY:Senate Legislative Inspector General Advisory Commission
 DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2344
 URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2344
+END:VEVENT
+BEGIN:VEVENT
+UID:mn-os-e38807ec4854@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261210T190000Z
+SUMMARY:Senate Legislative Commission on Pensions and Retirement - Work Gro
+ up on Duty Disability and the Public Safety Officer's Benefit Account
+DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2347
+URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2347
 END:VEVENT
 BEGIN:VEVENT
 UID:mn-os-bffa58c754d8@govbot-public-hearings

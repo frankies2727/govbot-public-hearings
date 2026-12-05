@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.azleg.gov/Alis-Today/",
+  "chamber": "other",
+  "committee": "Western Rivers Day at the Capitol",
+  "first_seen": "2026-12-05T01:59:21Z",
+  "id": "az-os-6cb7d0100c17",
+  "jurisdiction": "az",
+  "location": "Historic Senate Chamber",
+  "scheduled_display": "2027-02-03T09:15:00",
+  "scheduled_iso": "2027-02-03T09:15:00",
+  "source": "www.azleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Phoenix",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,0 +1,58 @@
+{
+  "bills": [
+    {
+      "id": "A2158",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A2158"
+    },
+    {
+      "id": "A5535",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5535"
+    },
+    {
+      "id": "A5658",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5658"
+    },
+    {
+      "id": "A5702",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5702"
+    },
+    {
+      "id": "A5763",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5763"
+    },
+    {
+      "id": "A5867",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5867"
+    },
+    {
+      "id": "A5868",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5868"
+    },
+    {
+      "id": "A5869",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5869"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Assembly Children, Families and Food Security Committee",
+  "details_url": "https://www.njleg.state.nj.us/live-proceedings/2026-12-10-10:00:00/ACF/Meeting",
+  "first_seen": "2026-12-05T01:59:21Z",
+  "id": "nj-os-c453702dca82",
+  "jurisdiction": "nj",
+  "location": "Committee Room 9, 3rd Floor, State House Annex, Trenton NJ",
+  "scheduled_display": "2026-12-10T10:00:00",
+  "scheduled_iso": "2026-12-10T10:00:00",
+  "source": "www.njleg.state.nj.us",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

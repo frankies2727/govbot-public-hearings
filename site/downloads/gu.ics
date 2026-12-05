@@ -7,39 +7,6 @@ X-WR-CALNAME:Guam hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:gu-os-7b3ea36df0e9@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20261203T223000Z
-SUMMARY:SESSION – Speaker Frank F. Blas Jr.
-DESCRIPTION:ARCHIVE: https://youtube.com/live/svfzRYoiQbk Håfa Adai\, I Li
- heslaturan Guåhan will resume Session on Friday\, December 4\, 2026\, at 
- 8:30 A.M. in the Speaker Antonio R. Unpingco Legislative Session Hall in t
- he Guam Congress Building. The placement of bills\, resolutions\, and appo
- intments on the session agenda will be pursuant to our standing rules. A c
- opy of the session agenda can be viewed at\; https://drive.google.com/file
- / d/1s2g4p43ofCexZZpgN- jy69rDy04fNWPv/view?usp= sharing The Session will 
- be broadcast on GTA Channel 21\, Docomo Channel 117 or 112-4 and at heep:/
- / www.guamlegislature. gov/l…\nhttps://youtube.com/live/svfzRYoiQbk
-LOCATION:Speaker Antonio R. Unpingco Legislative Session Hall in the Guam C
- ongress Building.
-URL:https://youtube.com/live/svfzRYoiQbk
-END:VEVENT
-BEGIN:VEVENT
-UID:gu-os-6343c84f84ec@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261204T080000Z
-SUMMARY:* Presentation of Certificate No. 495-38 (COR) -Senator Tina Rose M
- uña-Barnes
-DESCRIPTION:Buenas yan Håfa Adai! Please join me in presenting Certificate
-  No. 495-38 (COR)\, recognizing Pauline Cing on her thirty-three (33) year
- s of service to the Government of Guam at the Guam Memorial Hospital Autho
- rity Labor and Delivery Department\, and congratulating her on her retirem
- ent. Presentation is scheduled during Pauline Cing’s retirement celebrat
- ion on Friday\, December 4\, 2026 beginning at 6pm at Nikko Hotel. Si Yu
- ’os Ma’åse’! 12.2.26 10:44AM (FN)
-LOCATION:Nikko Hotel.
-END:VEVENT
-BEGIN:VEVENT
 UID:gu-os-037bfbfddd1d@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261204T233000Z
@@ -61,17 +28,18 @@ UID:gu-os-49574823c58d@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261205T010000Z
 SUMMARY:SESSION – Speaker Frank F. Blas Jr.
-DESCRIPTION:Håfa Adai\, I Liheslaturan Guåhan will resume Session on Satu
- rday\, December 5\, 2026\, at 11:00 A.M. in the Speaker Antonio R. Unpingc
- o Legislative Session Hall in the Guam Congress Building. The placement of
-  bills\, resolutions\, and appointments on the session agenda will be purs
- uant to our standing rules. A copy of the session agenda can be viewed at\
- ; https://drive.google.com/file/ d/1s2g4p43ofCexZZpgN- jy69rDy04fNWPv/view
- ?usp= sharing The Session will be broadcast on GTA Channel 21\, Docomo Cha
- nnel 117 or 112-4 and at heep:// www.guamlegislature. gov/live_feed.htm . 
- A recording of the session w…
+DESCRIPTION:ARCHIVE: AM https://youtube.com/live/qnktYzQs5_4 Håfa Adai\, I
+  Liheslaturan Guåhan will resume Session on Saturday\, December 5\, 2026\
+ , at 11:00 A.M. in the Speaker Antonio R. Unpingco Legislative Session Hal
+ l in the Guam Congress Building. The placement of bills\, resolutions\, an
+ d appointments on the session agenda will be pursuant to our standing rule
+ s. A copy of the session agenda can be viewed at\; https://drive.google.co
+ m/file/ d/1s2g4p43ofCexZZpgN- jy69rDy04fNWPv/view?usp= sharing The Session
+  will be broadcast on GTA Channel 21\, Docomo Channel 117 or 112-4 and at 
+ heep:// www.guamlegislature.…\nhttps://youtube.com/live/qnktYzQs5_4
 LOCATION:Speaker Antonio R. Unpingco Legislative Session Hall in the Guam C
  ongress Building
+URL:https://youtube.com/live/qnktYzQs5_4
 END:VEVENT
 BEGIN:VEVENT
 UID:gu-os-1638ba4b0eea@govbot-public-hearings

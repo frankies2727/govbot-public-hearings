@@ -1,0 +1,42 @@
+{
+  "bills": [
+    {
+      "id": "HB642",
+      "slips": null,
+      "title": "Remove limit on certain tax net operating loss carry-forwards",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb642"
+    },
+    {
+      "id": "HB1001",
+      "slips": null,
+      "title": "Enact the Private Property Protection Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb1001"
+    },
+    {
+      "id": "HB1022",
+      "slips": null,
+      "title": "Modify the rules governing property tax refunds",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb1022"
+    },
+    {
+      "id": "HB1026",
+      "slips": null,
+      "title": "Increase and expand the research and development tax credit",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb1026"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Ways and Means",
+  "details_url": "https://www.ohiohouse.gov/committees/ways-and-means/meetings/cmte_h_wm_1_2026-12-08-1030_1585",
+  "first_seen": "2026-12-05T01:59:21Z",
+  "id": "oh-cmte_h_wm_1_2026-12-08-1030_1585",
+  "jurisdiction": "oh",
+  "location": "Room 115, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-08T10:30:00",
+  "scheduled_iso": "2026-12-08T10:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

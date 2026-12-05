@@ -1,0 +1,33 @@
+{
+  "bills": [
+    {
+      "id": "A1732",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A1732"
+    },
+    {
+      "id": "A4564",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A4564"
+    },
+    {
+      "id": "AJR58",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/AJR58"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Assembly Community Development and Women's Affairs Committee",
+  "details_url": "https://www.njleg.state.nj.us/live-proceedings/2026-12-10-10:30:00/ACW/Meeting",
+  "first_seen": "2026-12-05T01:59:21Z",
+  "id": "nj-os-1beca42b756c",
+  "jurisdiction": "nj",
+  "location": "Committee Room 15, 4th Floor, State House Annex, 131-137 W State St, Trenton, NJ 08608",
+  "scheduled_display": "2026-12-10T10:30:00",
+  "scheduled_iso": "2026-12-10T10:30:00",
+  "source": "www.njleg.state.nj.us",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

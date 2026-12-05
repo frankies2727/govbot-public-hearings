@@ -104,16 +104,6 @@ LOCATION:1300 · Longworth House Office Building · Washington\, DC
 URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119630
 END:VEVENT
 BEGIN:VEVENT
-UID:usa-house-119632@govbot-public-hearings
-DTSTAMP:20261203T091311Z
-DTSTART:20261209T150000Z
-SUMMARY:House Permanent Select Committee on Intelligence
-DESCRIPTION:Foreign CI Threats to Advanced U.S. Technology Companies (CLOSE
- D)\nhttps://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632
-LOCATION:----- · U.S. Capitol · Washington\, DC
-URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632
-END:VEVENT
-BEGIN:VEVENT
 UID:usa-house-119629@govbot-public-hearings
 DTSTAMP:20261203T091311Z
 DTSTART:20261209T151500Z
@@ -258,5 +248,41 @@ SUMMARY:Senate Intelligence
 DESCRIPTION:Closed Business Meeting: Closed business meeting to consider ce
  rtain intelligence matters.
 LOCATION:S-216 · U.S. Capitol complex\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119632@govbot-public-hearings
+DTSTAMP:20261203T091311Z
+DTSTART:20261210T190000Z
+SUMMARY:House Permanent Select Committee on Intelligence
+DESCRIPTION:Foreign CI Threats to Advanced U.S. Technology Companies (CLOSE
+ D)\nhttps://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632
+LOCATION:----- · U.S. Capitol · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338941@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261211T143000Z
+SUMMARY:Senate Homeland Security and Governmental Affairs
+DESCRIPTION:Open Business Meeting: Business meeting to consider the nominat
+ ions of Michael Chamberlain\, of Virginia\, to be Director of the Office o
+ f Government Ethics\, Kirsten Davies\, of Tennessee\, to be National Cyber
+  Director\, and Michael LoSapio\, of New Jersey\, to be Director of the Cy
+ bersecurity and Infrastructure Security Agency\, Department of Homeland Se
+ curity.\nhttps://www.senate.gov/isvp/?comm=govtaff&filename=govtaff121126
+LOCATION:SD-342 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=govtaff&filename=govtaff121126
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338942@govbot-public-hearings
+DTSTAMP:20261205T015921Z
+DTSTART:20261211T163000Z
+SUMMARY:Senate Commission on Security and Cooperation in Europe
+DESCRIPTION:Open Hearing: Hearings to examine governing after Orban\, focus
+ ing on how Hungary's new leadership is reforming\, rebuilding\, and naviga
+ ting foreign relationships.\nhttps://www.senate.gov/isvp/?comm=csce&filena
+ me=csce121126
+LOCATION:CHOB-210 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=csce&filename=csce121126
 END:VEVENT
 END:VCALENDAR

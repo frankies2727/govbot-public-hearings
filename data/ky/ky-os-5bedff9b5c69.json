@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://apps.legislature.ky.gov/legislativecalendar",
+  "chamber": "other",
+  "committee": "Government Contract Review Committee",
+  "first_seen": "2026-12-05T01:59:21Z",
+  "id": "ky-os-5bedff9b5c69",
+  "jurisdiction": "ky",
+  "location": "Annex Room 131",
+  "scheduled_display": "2026-12-10T09:00:00",
+  "scheduled_iso": "2026-12-10T09:00:00",
+  "source": "apps.legislature.ky.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

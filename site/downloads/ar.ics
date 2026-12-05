@@ -7,42 +7,22 @@ X-WR-CALNAME:Arkansas hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ar-os-0a92b29cc130@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261204T150000Z
-SUMMARY:Legislative Joint Auditing
-DESCRIPTION:On the agenda: Reports of Executive and Standing Committees\; R
- eview of Reports\nhttps://www.arkleg.state.ar.us/Home/FTPDocument?path=%2F
- Assembly%2FMeeting+Attachments%2F905%2F28089%2F28089.pdf
-LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F905%2F28089%2F28089.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-e542237dda87@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261204T190000Z
-SUMMARY:Children and Youth Committee - Senate & Aging\, Children and Youth\
- , & Legislative Affairs - House
-DESCRIPTION:On the agenda: Department of Human Services – Division of Pro
- vider Services and Quality Assurance (DPSQA)\; Department of Human Service
- s\, Division of Children and Family Services (DCFS) – Tiffany Wright\, D
- irector\, DCFS\nhttps://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAs
- sembly%2FMeeting+Attachments%2F550%2F28075%2F28075.pdf
-LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F550%2F28075%2F28075.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:ar-os-b5aab757e12d@govbot-public-hearings
 DTSTAMP:20261203T091311Z
 DTSTART:20261211T170000Z
 SUMMARY:Public Health\, Welfare and Labor Committee - Senate and House
-DESCRIPTION:
+DESCRIPTION:On the agenda: Consideration for Adoption of Interim Study Prop
+ osals (ISP)\; ISP 2025-115 by Representative Ennett – To Expand Healthca
+ re Providers Who Can Diagnose Autism Spectrum…\; ISP 2025-116 by Represe
+ ntative Wooldridge – To Authorize Licensed Psychological Practitioners a
+ nd Certain…\; ISP 2025-117 by Senator Irvin – To Authorize Healthcare 
+ Providers to Sell or Dispense Drugs and Medicine…\nhttps://www.arkleg.st
+ ate.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F430%2F
+ 28142%2F28142.pdf
 LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
  ock\, AR 72201
+URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
+ ing+Attachments%2F430%2F28142%2F28142.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-os-95c868910847@govbot-public-hearings

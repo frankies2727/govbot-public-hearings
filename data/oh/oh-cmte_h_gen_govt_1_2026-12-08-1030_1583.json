@@ -1,0 +1,78 @@
+{
+  "bills": [
+    {
+      "id": "HCR45",
+      "slips": null,
+      "title": "Recognizing the National Black Caucus of State Legislators",
+      "url": "https://www.ohiohouse.gov/legislation/136/hcr45"
+    },
+    {
+      "id": "HB752",
+      "slips": null,
+      "title": "Prohibit board of elections member from state central comm.",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb752"
+    },
+    {
+      "id": "HCR11",
+      "slips": null,
+      "title": "Condemn, apologize for displacement of Randolph Freedpeople",
+      "url": "https://www.ohiohouse.gov/legislation/136/hcr11"
+    },
+    {
+      "id": "HB362",
+      "slips": null,
+      "title": "Regulate fraudulent synthetic media for influencing elections",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb362"
+    },
+    {
+      "id": "HB400",
+      "slips": null,
+      "title": "Create a permanent absent voter list",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb400"
+    },
+    {
+      "id": "HB470",
+      "slips": null,
+      "title": "Create an automatic voter registration system",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb470"
+    },
+    {
+      "id": "HB743",
+      "slips": null,
+      "title": "Prohibit the use of intentionally added PFAS in various products",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb743"
+    },
+    {
+      "id": "HB761",
+      "slips": null,
+      "title": "Allow absent voter’s ballot return to any county polling place",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb761"
+    },
+    {
+      "id": "HR211",
+      "slips": null,
+      "title": "Support CA to abolish corporate personhood, money as speech",
+      "url": "https://www.ohiohouse.gov/legislation/136/hr211"
+    },
+    {
+      "id": "HB871",
+      "slips": null,
+      "title": "Designate Gun Violence Awareness Month",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb871"
+    }
+  ],
+  "chamber": "house",
+  "committee": "General Government",
+  "details_url": "https://www.ohiohouse.gov/committees/general-government/meetings/cmte_h_gen_govt_1_2026-12-08-1030_1583",
+  "first_seen": "2026-12-05T01:59:21Z",
+  "id": "oh-cmte_h_gen_govt_1_2026-12-08-1030_1583",
+  "jurisdiction": "oh",
+  "location": "Room 114, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-08T10:30:00",
+  "scheduled_iso": "2026-12-08T10:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

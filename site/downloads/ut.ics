@@ -7,22 +7,13 @@ X-WR-CALNAME:Utah hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ut-os-f9b081fd4acb@govbot-public-hearings
-DTSTAMP:20261203T091311Z
-DTSTART:20261204T200000Z
-SUMMARY:Legislative Process Committee
-DESCRIPTION:https://le.utah.gov/Interim/2026/html/00004271.htm
-LOCATION:445 State Capitol\, 350 State St\, Salt Lake City\, UT 84103
-URL:https://le.utah.gov/Interim/2026/html/00004271.htm
-END:VEVENT
-BEGIN:VEVENT
 UID:ut-os-e1ac3fe3427c@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261208T200000Z
 SUMMARY:Legislative Management Committee
-DESCRIPTION:https://le.utah.gov/Interim/2026/html/00003552.htm
+DESCRIPTION:https://le.utah.gov/Interim/2026/html/00004289.htm
 LOCATION:445 State Capitol\, 350 State St\, Salt Lake City\, UT 84103
-URL:https://le.utah.gov/Interim/2026/html/00003552.htm
+URL:https://le.utah.gov/Interim/2026/html/00004289.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:ut-os-87605a79e5f1@govbot-public-hearings

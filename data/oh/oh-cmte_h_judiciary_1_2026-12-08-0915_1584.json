@@ -1,0 +1,102 @@
+{
+  "bills": [
+    {
+      "id": "HB211",
+      "slips": null,
+      "title": "Require consideration of caretaker status in criminal cases",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb211"
+    },
+    {
+      "id": "SB55",
+      "slips": null,
+      "title": "Regards operating under the influence of marihuana, OVI evidence",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb55"
+    },
+    {
+      "id": "HB571",
+      "slips": null,
+      "title": "Eliminate certain juvenile court transfer proceeding",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb571"
+    },
+    {
+      "id": "HB194",
+      "slips": null,
+      "title": "Revise the Alcohol Franchise Law",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb194"
+    },
+    {
+      "id": "HB659",
+      "slips": null,
+      "title": "Regards childhood sexual abuse and student sexual abuse",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb659"
+    },
+    {
+      "id": "HB837",
+      "slips": null,
+      "title": "Protect certain mental health professional, social worker info",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb837"
+    },
+    {
+      "id": "HB914",
+      "slips": null,
+      "title": "Regards rape, sexual battery definition for parental rights law",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb914"
+    },
+    {
+      "id": "HB370",
+      "slips": null,
+      "title": "Enact the Ohio Prenatal Equal Protection Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb370"
+    },
+    {
+      "id": "HB177",
+      "slips": null,
+      "title": "Allow motion for new trial, other relief based on new evidence",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb177"
+    },
+    {
+      "id": "HJR4",
+      "slips": null,
+      "title": "CA:Reconcile same sex marriage law; right to interracial marriage",
+      "url": "https://www.ohiohouse.gov/legislation/136/hjr4"
+    },
+    {
+      "id": "HB728",
+      "slips": null,
+      "title": "Eliminate informal hearings in certain juvenile delinquency cases",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb728"
+    },
+    {
+      "id": "SB422",
+      "slips": null,
+      "title": "Prohibit certain offenders from school or child care premises",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb422"
+    },
+    {
+      "id": "SB146",
+      "slips": null,
+      "title": "Codify the common law action for piercing the corporate veil",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb146"
+    },
+    {
+      "id": "SB421",
+      "slips": null,
+      "title": "Increase time period to bring civil action for sex offense victim",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb421"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Judiciary",
+  "details_url": "https://www.ohiohouse.gov/committees/judiciary/meetings/cmte_h_judiciary_1_2026-12-08-0915_1584",
+  "first_seen": "2026-12-05T01:59:21Z",
+  "id": "oh-cmte_h_judiciary_1_2026-12-08-0915_1584",
+  "jurisdiction": "oh",
+  "location": "Room 018, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-08T09:15:00",
+  "scheduled_iso": "2026-12-08T09:15:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}
