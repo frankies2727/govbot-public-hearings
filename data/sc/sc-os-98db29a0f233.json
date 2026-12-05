@@ -1,19 +1,9 @@
 {
   "bills": [
     {
-      "id": "H163",
+      "id": "H4101",
       "slips": null,
-      "url": null
-    },
-    {
-      "id": "H470",
-      "slips": null,
-      "url": null
-    },
-    {
-      "id": "H1",
-      "slips": null,
-      "url": null
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4101&session=126&summary=B"
     },
     {
       "id": "S20",
@@ -21,9 +11,9 @@
       "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=20&session=126&summary=B"
     },
     {
-      "id": "H4026",
+      "id": "H4951",
       "slips": null,
-      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4026&session=126&summary=B"
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4951&session=126&summary=B"
     },
     {
       "id": "H27",
@@ -31,12 +21,12 @@
       "url": null
     },
     {
-      "id": "H4101",
+      "id": "H3",
       "slips": null,
-      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4101&session=126&summary=B"
+      "url": null
     },
     {
-      "id": "H3",
+      "id": "H270",
       "slips": null,
       "url": null
     },
@@ -46,22 +36,22 @@
       "url": null
     },
     {
-      "id": "H590",
-      "slips": null,
-      "url": null
-    },
-    {
       "id": "H3504",
       "slips": null,
       "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3504&session=126&summary=B"
     },
     {
-      "id": "H5151",
+      "id": "H24",
       "slips": null,
-      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5151&session=126&summary=B"
+      "url": null
     },
     {
-      "id": "H170",
+      "id": "H1",
+      "slips": null,
+      "url": null
+    },
+    {
+      "id": "H150",
       "slips": null,
       "url": null
     },
@@ -71,24 +61,14 @@
       "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=2&session=126&summary=B"
     },
     {
-      "id": "H150",
+      "id": "H4026",
+      "slips": null,
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4026&session=126&summary=B"
+    },
+    {
+      "id": "H163",
       "slips": null,
       "url": null
-    },
-    {
-      "id": "H4001",
-      "slips": null,
-      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4001&session=126&summary=B"
-    },
-    {
-      "id": "H24",
-      "slips": null,
-      "url": null
-    },
-    {
-      "id": "H4951",
-      "slips": null,
-      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4951&session=126&summary=B"
     },
     {
       "id": "H4300",
@@ -96,7 +76,27 @@
       "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4300&session=126&summary=B"
     },
     {
-      "id": "H270",
+      "id": "H590",
+      "slips": null,
+      "url": null
+    },
+    {
+      "id": "H170",
+      "slips": null,
+      "url": null
+    },
+    {
+      "id": "H5151",
+      "slips": null,
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5151&session=126&summary=B"
+    },
+    {
+      "id": "H4001",
+      "slips": null,
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4001&session=126&summary=B"
+    },
+    {
+      "id": "H470",
       "slips": null,
       "url": null
     }
