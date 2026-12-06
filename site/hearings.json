@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:10:43Z",
+  "generated_at": "2026-12-06T16:34:17Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -315,7 +315,8 @@
       "code": "wi",
       "name": "Wisconsin",
       "participation": "written_testimony",
-      "portal_url": "https://docs.legis.wisconsin.gov/"
+      "portal_url": "https://docs.legis.wisconsin.gov/",
+      "last_confirmed": "2026-12-06T01:10:43Z"
     },
     {
       "code": "wy",
@@ -10222,20 +10223,20 @@
       "source": "leg.wa.gov"
     },
     {
-      "id": "wi-os-9fdd300b8e77",
-      "jurisdiction": "wi",
+      "bills": [],
       "chamber": "other",
       "committee": "2026 Floodplain Restoration (Legislative Council)",
-      "title": "Study Meeting",
-      "scheduled_iso": "2026-12-08T10:30:00",
-      "scheduled_display": "2026-12-08T10:30:00",
-      "timezone": "America/Chicago",
+      "details_url": "https://docs.legis.wisconsin.gov/raw/cid/2018579",
+      "id": "wi-os-9fdd300b8e77",
+      "jurisdiction": "wi",
       "location": "225 Northwest, 2 E Main St, Madison, WI 53703",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-08T10:30:00",
+      "scheduled_iso": "2026-12-08T10:30:00",
       "source": "docs.legis.wisconsin.gov",
-      "details_url": "https://docs.legis.wisconsin.gov/raw/cid/2018579"
+      "status": "scheduled",
+      "timezone": "America/Chicago",
+      "title": "Study Meeting",
+      "witness_slip_url": null
     },
     {
       "id": "wy-os-4d8708fa059e",
