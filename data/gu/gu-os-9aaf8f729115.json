@@ -1,11 +1,6 @@
 {
   "bills": [
     {
-      "id": "B27138",
-      "slips": null,
-      "url": "https://guamlegislature.gov/bills-page3/"
-    },
-    {
       "id": "B24938",
       "slips": null,
       "url": "https://guamlegislature.gov/bills-page3/"
@@ -14,6 +9,11 @@
       "id": "B29238",
       "slips": null,
       "url": null
+    },
+    {
+      "id": "B27138",
+      "slips": null,
+      "url": "https://guamlegislature.gov/bills-page3/"
     }
   ],
   "chamber": "other",

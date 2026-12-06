@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.azleg.gov/Alis-Today/",
+  "chamber": "other",
+  "committee": "Arizona Maternal Health Policy Coalition",
+  "first_seen": "2026-12-06T01:10:43Z",
+  "id": "az-os-8c776272fd5e",
+  "jurisdiction": "az",
+  "location": "Historic Senate Chamber",
+  "scheduled_display": "2027-02-04T09:30:00",
+  "scheduled_iso": "2027-02-04T09:30:00",
+  "source": "www.azleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Phoenix",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -7,41 +7,6 @@ X-WR-CALNAME:Guam hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:gu-os-037bfbfddd1d@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20261204T233000Z
-SUMMARY:*Presentation-Certificate No. 494-38 (COR)-Senator William A. Parki
- nson
-DESCRIPTION:Håfa Adai! Please join us for the presentation of Certificate 
- No. 494-38 (COR) - William A. Parkinson. Relative to recognizing: Principa
- l Gloria M. Baguinon and the volunteer teachers of Eskwelahang Munti for t
- heir dedication to cultural stewardship from September to November 2026\, 
- and for their commitment to preserving and promoting Filipino culture and 
- traditions for our youth. The Officers of the Filipino Cultural Center for
-  their service and contributions to Eskwelahang Munti from September to No
- vember 2026\, and for their efforts to preserve and promote Filipino cultu
- re and traditions for…
-LOCATION:Room 5 of the Tamondong Building on Fatima Street in Dededo
-END:VEVENT
-BEGIN:VEVENT
-UID:gu-os-49574823c58d@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20261205T010000Z
-SUMMARY:SESSION – Speaker Frank F. Blas Jr.
-DESCRIPTION:ARCHIVE: AM https://youtube.com/live/qnktYzQs5_4 Håfa Adai\, I
-  Liheslaturan Guåhan will resume Session on Saturday\, December 5\, 2026\
- , at 11:00 A.M. in the Speaker Antonio R. Unpingco Legislative Session Hal
- l in the Guam Congress Building. The placement of bills\, resolutions\, an
- d appointments on the session agenda will be pursuant to our standing rule
- s. A copy of the session agenda can be viewed at\; https://drive.google.co
- m/file/ d/1s2g4p43ofCexZZpgN- jy69rDy04fNWPv/view?usp= sharing The Session
-  will be broadcast on GTA Channel 21\, Docomo Channel 117 or 112-4 and at 
- heep:// www.guamlegislature.…\nhttps://youtube.com/live/qnktYzQs5_4
-LOCATION:Speaker Antonio R. Unpingco Legislative Session Hall in the Guam C
- ongress Building
-URL:https://youtube.com/live/qnktYzQs5_4
-END:VEVENT
-BEGIN:VEVENT
 UID:gu-os-1638ba4b0eea@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261214T040000Z

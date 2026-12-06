@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:33:41Z",
+  "generated_at": "2026-12-06T01:10:43Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -8,8 +8,8 @@
       "participation": "public_comment",
       "portal_url": "https://www.regulations.gov/",
       "open_total": 224,
-      "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F05%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
-      "notice_total": 729,
+      "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F06%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
+      "notice_total": 728,
       "notice_categories": [
         {
           "key": "rfi",
@@ -44,10 +44,10 @@
         {
           "key": "other",
           "label": "Other notices",
-          "total": 93
+          "total": 92
         }
       ],
-      "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F05%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
+      "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F06%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
     },
     {
       "code": "usa",
@@ -297,8 +297,7 @@
       "code": "ut",
       "name": "Utah",
       "participation": "public_comment",
-      "portal_url": "https://le.utah.gov/",
-      "last_confirmed": "2026-12-05T01:59:21Z"
+      "portal_url": "https://le.utah.gov/"
     },
     {
       "code": "va",
@@ -341,7 +340,7 @@
     "cta": 1,
     "dc": 14,
     "ga": 3,
-    "gu": 4,
+    "gu": 2,
     "hi": 2,
     "ia": 4,
     "ky": 4,
@@ -371,30 +370,6 @@
     "wy": 7
   },
   "hearings": [
-    {
-      "id": "us-2026-22572",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Committee for Purchase From People Who Are Blind or Severely Disabled",
-      "title": "Procurement List; Proposed Deletions",
-      "scheduled_iso": "2026-12-05",
-      "scheduled_display": "Comments due Dec 5, 2026",
-      "timezone": null,
-      "location": "Online · Regulations.gov",
-      "status": "open",
-      "bills": [
-        {
-          "id": "CPPBSD_FRDOC_0001-0509",
-          "title": "Procurement List; Proposed Deletions",
-          "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22572/procurement-list-proposed-deletions",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22572/procurement-list-proposed-deletions",
-      "witness_slip_url": "https://www.regulations.gov/commenton/CPPBSD_FRDOC_0001-0509",
-      "source": "federalregister.gov",
-      "category": "other"
-    },
     {
       "id": "us-2026-20720",
       "jurisdiction": "us",
@@ -723,6 +698,30 @@
       "witness_slip_url": "https://www.regulations.gov/commenton/NSF-2026-OTR-0067-0001",
       "source": "federalregister.gov",
       "category": "privacy"
+    },
+    {
+      "id": "us-2026-22548",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Environmental Protection Agency",
+      "title": "Proposed Consent Decree",
+      "scheduled_iso": "2026-12-07",
+      "scheduled_display": "Comments due Dec 7, 2026",
+      "timezone": null,
+      "location": "Online · Regulations.gov",
+      "status": "open",
+      "bills": [
+        {
+          "id": "EPA-HQ-OGC-2026-9242-0001",
+          "title": "Proposed Consent Decree",
+          "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22548/proposed-consent-decree",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22548/proposed-consent-decree",
+      "witness_slip_url": "https://www.regulations.gov/commenton/EPA-HQ-OGC-2026-9242-0001",
+      "source": "federalregister.gov",
+      "category": "other"
     },
     {
       "id": "us-2026-22837",
@@ -1622,38 +1621,6 @@
       "witness_slip_url": null,
       "source": "www.arkleg.state.ar.us",
       "calendar_url": "https://www.arkleg.state.ar.us/Calendars/Meetings"
-    },
-    {
-      "id": "az-os-f86d9004b486",
-      "jurisdiction": "az",
-      "chamber": "other",
-      "committee": "Pearl Harbor Day Commemoration",
-      "title": "",
-      "scheduled_iso": "2026-12-05T11:00:00",
-      "scheduled_display": "2026-12-05T11:00:00",
-      "timezone": "America/Phoenix",
-      "location": "Wesley Bolin Plaza",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
-    },
-    {
-      "id": "az-os-d96fde5b9339",
-      "jurisdiction": "az",
-      "chamber": "other",
-      "committee": "YMCA Youth and Gov Impact Lunch",
-      "title": "",
-      "scheduled_iso": "2026-12-05T12:00:00",
-      "scheduled_display": "2026-12-05T12:00:00",
-      "timezone": "America/Phoenix",
-      "location": "Senate lawn",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
     },
     {
       "id": "az-os-4863d437a975",
@@ -2559,6 +2526,38 @@
       "title": "",
       "scheduled_iso": "2027-02-03T11:30:00",
       "scheduled_display": "2027-02-03T11:30:00",
+      "timezone": "America/Phoenix",
+      "location": "Wesley Bolin Plaza",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.azleg.gov",
+      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+    },
+    {
+      "id": "az-os-8c776272fd5e",
+      "jurisdiction": "az",
+      "chamber": "other",
+      "committee": "Arizona Maternal Health Policy Coalition",
+      "title": "",
+      "scheduled_iso": "2027-02-04T09:30:00",
+      "scheduled_display": "2027-02-04T09:30:00",
+      "timezone": "America/Phoenix",
+      "location": "Historic Senate Chamber",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.azleg.gov",
+      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+    },
+    {
+      "id": "az-os-bc01b1b4c514",
+      "jurisdiction": "az",
+      "chamber": "other",
+      "committee": "ACS CAN Cancer Action Day at the Capitol",
+      "title": "",
+      "scheduled_iso": "2027-02-04T10:00:00",
+      "scheduled_display": "2027-02-04T10:00:00",
       "timezone": "America/Phoenix",
       "location": "Wesley Bolin Plaza",
       "status": "scheduled",
@@ -4403,38 +4402,6 @@
       "details_url": "https://www.legis.ga.gov/api/document/agendas/house/Appropriations%2FJoint%20House%20and%20Senate%20Appropriations%20Committe%20Meeting%2012-17-26.pdf"
     },
     {
-      "id": "gu-os-037bfbfddd1d",
-      "jurisdiction": "gu",
-      "chamber": "other",
-      "committee": "*Presentation-Certificate No. 494-38 (COR)-Senator William A. Parkinson",
-      "title": "Håfa Adai! Please join us for the presentation of Certificate No. 494-38 (COR) - William A. Parkinson. Relative to recognizing: Principal Gloria M. Baguinon and the volunteer teachers of Eskwelahang Munti for their dedication to cultural stewardship from September to November 2026, and for their commitment to preserving and promoting Filipino culture and traditions for our youth. The Officers of the Filipino Cultural Center for their service and contributions to Eskwelahang Munti from September to November 2026, and for their efforts to preserve and promote Filipino culture and traditions for…",
-      "scheduled_iso": "2026-12-05T09:30:00",
-      "scheduled_display": "2026-12-05T09:30:00",
-      "timezone": "Pacific/Guam",
-      "location": "Room 5 of the Tamondong Building on Fatima Street in Dededo",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "guamlegislature.com",
-      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/"
-    },
-    {
-      "id": "gu-os-49574823c58d",
-      "jurisdiction": "gu",
-      "chamber": "other",
-      "committee": "SESSION – Speaker Frank F. Blas Jr.",
-      "title": "ARCHIVE: AM https://youtube.com/live/qnktYzQs5_4 Håfa Adai, I Liheslaturan Guåhan will resume Session on Saturday, December 5, 2026, at 11:00 A.M. in the Speaker Antonio R. Unpingco Legislative Session Hall in the Guam Congress Building. The placement of bills, resolutions, and appointments on the session agenda will be pursuant to our standing rules. A copy of the session agenda can be viewed at; https://drive.google.com/file/ d/1s2g4p43ofCexZZpgN- jy69rDy04fNWPv/view?usp= sharing The Session will be broadcast on GTA Channel 21, Docomo Channel 117 or 112-4 and at heep:// www.guamlegislature.…",
-      "scheduled_iso": "2026-12-05T11:00:00",
-      "scheduled_display": "2026-12-05T11:00:00",
-      "timezone": "Pacific/Guam",
-      "location": "Speaker Antonio R. Unpingco Legislative Session Hall in the Guam Congress Building",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "guamlegislature.com",
-      "details_url": "https://youtube.com/live/qnktYzQs5_4"
-    },
-    {
       "id": "gu-os-1638ba4b0eea",
       "jurisdiction": "gu",
       "chamber": "other",
@@ -4499,7 +4466,7 @@
       "details_url": "https://www.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEARING_CPC-EEP_12-10-26_INFO_.HTM"
     },
     {
-      "id": "ia-os-4e9030659d4d",
+      "id": "ia-os-40f4bf638ec0",
       "jurisdiction": "ia",
       "chamber": "other",
       "committee": "Administrative Rules Review Committee",
@@ -4512,10 +4479,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/25/2026&eDate=12/15/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/26/2026&eDate=12/16/2026"
     },
     {
-      "id": "ia-os-e573743f4b67",
+      "id": "ia-os-a9c9d6f336c2",
       "jurisdiction": "ia",
       "chamber": "other",
       "committee": "Administrative Rules Review Committee",
@@ -4528,10 +4495,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/25/2026&eDate=12/15/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/26/2026&eDate=12/16/2026"
     },
     {
-      "id": "ia-os-81920a70f0c0",
+      "id": "ia-os-6ca9ea089d75",
       "jurisdiction": "ia",
       "chamber": "joint",
       "committee": "Revenue Estimating Conference",
@@ -4544,10 +4511,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/25/2026&eDate=12/15/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/26/2026&eDate=12/16/2026"
     },
     {
-      "id": "ia-os-ce1c7e1f9ce9",
+      "id": "ia-os-ed2dbaa17ac7",
       "jurisdiction": "ia",
       "chamber": "joint",
       "committee": "Revenue Estimating Conference",
@@ -4560,7 +4527,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/25/2026&eDate=12/15/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/26/2026&eDate=12/16/2026"
     },
     {
       "id": "ky-os-5bedff9b5c69",
@@ -7056,7 +7023,7 @@
         },
         {
           "id": "A5852",
-          "url": "https://pub.njleg.state.nj.us/leg-databases/",
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/A5852",
           "slips": null,
           "govbot_title": "Amends FY2027 appropriations act to revise language concerning appropriations from Hazardous Discharge Site Cleanup Fund.",
           "govbot_tags": [
@@ -7246,13 +7213,21 @@
         },
         {
           "id": "A5829",
-          "url": null,
-          "slips": null
+          "url": "https://pub.njleg.state.nj.us/leg-databases/",
+          "slips": null,
+          "govbot_title": "Amends certain cannabis statutes concerning sales, product handling, and employee practices; establishes retailer trade credit compliance system.",
+          "govbot_tags": [
+            "labor & workers"
+          ]
         },
         {
           "id": "A5915",
-          "url": null,
-          "slips": null
+          "url": "https://pub.njleg.state.nj.us/leg-databases/",
+          "slips": null,
+          "govbot_title": "Establishes Office of Ombudsperson for Local Government Opioid Settlement Fund Expenditures in DHS; appropriates funds from \"Opioid Recovery and Remediation Fund.\"",
+          "govbot_tags": [
+            "budget & taxes"
+          ]
         }
       ],
       "witness_slip_url": null,
@@ -7428,13 +7403,13 @@
         },
         {
           "id": "A5863",
-          "url": "https://pub.njleg.state.nj.us/leg-databases/",
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/A5863",
           "slips": null,
           "govbot_title": "Establishes NJ Maritime Strategy Board."
         },
         {
           "id": "A5866",
-          "url": "https://pub.njleg.state.nj.us/leg-databases/",
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/A5866",
           "slips": null,
           "govbot_title": "Establishes certain mentoring programs for small businesses and disabled veterans' businesses within NJTA and NJT."
         },
@@ -7494,7 +7469,7 @@
         },
         {
           "id": "A5864",
-          "url": "https://pub.njleg.state.nj.us/leg-databases/",
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/A5864",
           "slips": null,
           "govbot_title": "\"Frontier AI Safety Act\"; requires certain artificial intelligence developers to follow certain safety standards.",
           "govbot_tags": [
@@ -7529,8 +7504,9 @@
       "bills": [
         {
           "id": "A5828",
-          "url": null,
-          "slips": null
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/A5828",
+          "slips": null,
+          "govbot_title": "Revises law on data brokers and disclosure of personal information."
         },
         {
           "id": "A3329",
@@ -7573,7 +7549,7 @@
         },
         {
           "id": "A5865",
-          "url": "https://pub.njleg.state.nj.us/leg-databases/",
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/A5865",
           "slips": null,
           "govbot_title": "Establishes pilot program to rotate candidate names on primary election ballots for certain elected offices in certain counties.",
           "govbot_tags": [
@@ -7609,7 +7585,7 @@
         },
         {
           "id": "A5826",
-          "url": "https://pub.njleg.state.nj.us/leg-databases/",
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/A5826",
           "slips": null,
           "govbot_title": "Allows farm breweries to operate commercial kitchen and sell food on licensed premises."
         }
@@ -8538,7 +8514,7 @@
       "jurisdiction": "sc",
       "chamber": "other",
       "committee": "SC Education Oversight Full Committee",
-      "title": "On the agenda: Special Presentation: Presentation from the 2026 Middle School Data Trailblazer Award Winners, Rebecca…; Academic Standards & Assessments Subcommittee; EIA & Improvement Mechanisms Subcommittee; Executive Director’s Update",
+      "title": "On the agenda: Special Presentation: Presentation from the 2026 Middle School Data Trailblazer Award Winner, Rebecca…; Academic Standards & Assessments Subcommittee; EIA & Improvement Mechanisms Subcommittee; Executive Director’s Update",
       "scheduled_iso": "2026-12-14T13:00:00",
       "scheduled_display": "2026-12-14T13:00:00",
       "timezone": "America/New_York",
@@ -8582,7 +8558,7 @@
       "details_url": "https://sdlegislature.gov/Session/Committee/None/Detail"
     },
     {
-      "id": "tn-os-3d9cfc782c22",
+      "id": "tn-os-a34a9c9c8087",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Fiscal Review",
@@ -8595,10 +8571,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/12/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/13/2026"
     },
     {
-      "id": "tn-os-8e8c50ab33a7",
+      "id": "tn-os-821111782310",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "CLTA Joint Sub of Gov Op",
@@ -8611,10 +8587,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/19/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
     },
     {
-      "id": "tn-os-57c3676ce8a8",
+      "id": "tn-os-23449a41b483",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Jud & Gov Joint Sub of Gov Op",
@@ -8627,26 +8603,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/19/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
     },
     {
-      "id": "tn-os-3bf8aa2409f6",
-      "jurisdiction": "tn",
-      "chamber": "other",
-      "committee": "Advisory Task Force on Solid Waste",
-      "title": "",
-      "scheduled_iso": "2026-12-16T09:00:00",
-      "scheduled_display": "2026-12-16T09:00:00",
-      "timezone": "America/Chicago",
-      "location": "House Hearing Room III, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/19/2026"
-    },
-    {
-      "id": "tn-os-bbc493b78552",
+      "id": "tn-os-1e65955d8219",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Ed., Health & GW Joint Sub of Gov Op",
@@ -8659,10 +8619,26 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/19/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
     },
     {
-      "id": "tn-os-d8c3c176e2c2",
+      "id": "tn-os-aeacbc5d298e",
+      "jurisdiction": "tn",
+      "chamber": "other",
+      "committee": "Advisory Task Force on Solid Waste",
+      "title": "",
+      "scheduled_iso": "2026-12-16T09:00:00",
+      "scheduled_display": "2026-12-16T09:00:00",
+      "timezone": "America/Chicago",
+      "location": "House Hearing Room III, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "wapp.capitol.tn.gov",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
+    },
+    {
+      "id": "tn-os-e82371e87c95",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Government Operations - Rule Review",
@@ -8675,10 +8651,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/19/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
     },
     {
-      "id": "tn-os-71092ab9c2c9",
+      "id": "tn-os-e895a2251057",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Joint Miscellaneous",
@@ -8691,10 +8667,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/19/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
     },
     {
-      "id": "tn-os-2e9202123544",
+      "id": "tn-os-c1610a039b1d",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission",
@@ -8707,10 +8683,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/19/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
     },
     {
-      "id": "tn-os-39991143473b",
+      "id": "tn-os-d9c3375ef3d0",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission Executive Subcommittee",
@@ -8723,10 +8699,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/19/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
     },
     {
-      "id": "tn-os-b056269dc324",
+      "id": "tn-os-2643b93a4b06",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "TACIR",
@@ -8739,119 +8715,119 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/30/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/31/2027"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Legislative Management Committee",
-      "details_url": "https://le.utah.gov/Interim/2026/html/00004289.htm",
       "id": "ut-os-e1ac3fe3427c",
       "jurisdiction": "ut",
-      "location": "445 State Capitol, 350 State St, Salt Lake City, UT 84103",
-      "scheduled_display": "2026-12-08T13:00:00",
-      "scheduled_iso": "2026-12-08T13:00:00",
-      "source": "le.utah.gov",
-      "status": "scheduled",
-      "timezone": "America/Denver",
+      "chamber": "other",
+      "committee": "Legislative Management Committee",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-08T13:00:00",
+      "scheduled_display": "2026-12-08T13:00:00",
+      "timezone": "America/Denver",
+      "location": "445 State Capitol, 350 State St, Salt Lake City, UT 84103",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "le.utah.gov",
+      "details_url": "https://le.utah.gov/Interim/2026/html/00004289.htm"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Executive Appropriations Committee",
-      "details_url": "https://le.utah.gov/Interim/2026/html/00004272.htm",
       "id": "ut-os-87605a79e5f1",
       "jurisdiction": "ut",
-      "location": "445 State Capitol, 350 State St, Salt Lake City, UT 84103",
-      "scheduled_display": "2026-12-08T13:30:00",
-      "scheduled_iso": "2026-12-08T13:30:00",
-      "source": "le.utah.gov",
-      "status": "scheduled",
-      "timezone": "America/Denver",
+      "chamber": "other",
+      "committee": "Executive Appropriations Committee",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-08T13:30:00",
+      "scheduled_display": "2026-12-08T13:30:00",
+      "timezone": "America/Denver",
+      "location": "445 State Capitol, 350 State St, Salt Lake City, UT 84103",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "le.utah.gov",
+      "details_url": "https://le.utah.gov/Interim/2026/html/00004272.htm"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Legislative Audit Subcommittee",
-      "details_url": "https://le.utah.gov/Interim/2026/html/00004287.htm",
       "id": "ut-os-24eb24c09b57",
       "jurisdiction": "ut",
-      "location": "445 State Capitol, 350 State St, Salt Lake City, UT 84103",
-      "scheduled_display": "2026-12-08T15:00:00",
-      "scheduled_iso": "2026-12-08T15:00:00",
-      "source": "le.utah.gov",
-      "status": "scheduled",
-      "timezone": "America/Denver",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "Legislative Audit Subcommittee",
-      "details_url": "https://le.utah.gov/Interim/2026/html/00002131.htm",
+      "title": "",
+      "scheduled_iso": "2026-12-08T15:00:00",
+      "scheduled_display": "2026-12-08T15:00:00",
+      "timezone": "America/Denver",
+      "location": "445 State Capitol, 350 State St, Salt Lake City, UT 84103",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "le.utah.gov",
+      "details_url": "https://le.utah.gov/Interim/2026/html/00004287.htm"
+    },
+    {
       "id": "ut-os-6911126130b5",
       "jurisdiction": "ut",
-      "location": "445 State Capitol, 350 State St, Salt Lake City, UT 84103",
-      "scheduled_display": "2026-12-08T15:30:00",
-      "scheduled_iso": "2026-12-08T15:30:00",
-      "source": "le.utah.gov",
-      "status": "canceled",
-      "timezone": "America/Denver",
+      "chamber": "other",
+      "committee": "Legislative Audit Subcommittee",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-08T15:30:00",
+      "scheduled_display": "2026-12-08T15:30:00",
+      "timezone": "America/Denver",
+      "location": "445 State Capitol, 350 State St, Salt Lake City, UT 84103",
+      "status": "canceled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "le.utah.gov",
+      "details_url": "https://le.utah.gov/Interim/2026/html/00002131.htm"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "Elected Officials and Judicial Compensation Commission",
-      "details_url": "https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEJC",
       "id": "ut-os-7e8e9f3c9914",
       "jurisdiction": "ut",
-      "location": "110 Senate Building, Utah State Capitol, 350 State St, Salt Lake City, UT 84103",
-      "scheduled_display": "2026-12-09T12:00:00",
-      "scheduled_iso": "2026-12-09T12:00:00",
-      "source": "le.utah.gov",
-      "status": "scheduled",
-      "timezone": "America/Denver",
+      "chamber": "other",
+      "committee": "Elected Officials and Judicial Compensation Commission",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-09T12:00:00",
+      "scheduled_display": "2026-12-09T12:00:00",
+      "timezone": "America/Denver",
+      "location": "110 Senate Building, Utah State Capitol, 350 State St, Salt Lake City, UT 84103",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "le.utah.gov",
+      "details_url": "https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEJC"
     },
     {
-      "bills": [],
-      "chamber": "senate",
-      "committee": "Senate Judicial Confirmation Committee",
-      "details_url": "https://le.utah.gov/Interim/2026/html/00004260.htm",
       "id": "ut-os-19d71de4b132",
       "jurisdiction": "ut",
-      "location": "120 Senate Building, Utah State Capitol, 350 State St, Salt Lake City, UT 84103",
-      "scheduled_display": "2026-12-15T13:00:00",
-      "scheduled_iso": "2026-12-15T13:00:00",
-      "source": "le.utah.gov",
-      "status": "scheduled",
-      "timezone": "America/Denver",
+      "chamber": "senate",
+      "committee": "Senate Judicial Confirmation Committee",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-15T13:00:00",
+      "scheduled_display": "2026-12-15T13:00:00",
+      "timezone": "America/Denver",
+      "location": "120 Senate Building, Utah State Capitol, 350 State St, Salt Lake City, UT 84103",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "le.utah.gov",
+      "details_url": "https://le.utah.gov/Interim/2026/html/00004260.htm"
     },
     {
-      "bills": [],
-      "chamber": "senate",
-      "committee": "Senate Natural Resources, Agriculture, and Environment Confirmation Committee",
-      "details_url": "https://le.utah.gov/Interim/2026/html/00004263.htm",
       "id": "ut-os-2580a6469460",
       "jurisdiction": "ut",
-      "location": "110 Senate Building, Utah State Capitol, 350 State St, Salt Lake City, UT 84103",
-      "scheduled_display": "2026-12-16T14:00:00",
-      "scheduled_iso": "2026-12-16T14:00:00",
-      "source": "le.utah.gov",
-      "status": "scheduled",
-      "timezone": "America/Denver",
+      "chamber": "senate",
+      "committee": "Senate Natural Resources, Agriculture, and Environment Confirmation Committee",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-16T14:00:00",
+      "scheduled_display": "2026-12-16T14:00:00",
+      "timezone": "America/Denver",
+      "location": "110 Senate Building, Utah State Capitol, 350 State St, Salt Lake City, UT 84103",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "le.utah.gov",
+      "details_url": "https://le.utah.gov/Interim/2026/html/00004263.htm"
     },
     {
       "id": "va-os-3a8d3f4eb931",
