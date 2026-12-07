@@ -3730,6 +3730,12 @@ PART_LABEL = {"witness_slip": "File a witness slip", "committee_sign_in": "Sign 
               "position_letter": "Send a position letter"}
 
 
+def a_an(name):
+    """'an Illinois', 'an Ohio', 'a Utah', 'a U.S. ...': by the first sound, which for these
+    place names is the first letter (U sounds like "you")."""
+    return "an" if name[:1].upper() in "AEIO" else "a"
+
+
 def place_page(p, hearings, generated_at, has_downloads, tips=()):
     """One place's page as HTML (pure). p: {code, name, participation, portal_url, how_to}."""
     import html as H
@@ -3766,9 +3772,9 @@ def place_page(p, hearings, generated_at, has_downloads, tips=()):
     else:
         local = code in LOCAL_ACTION
         body = "meeting" if local else "legislative hearing"
-        q1 = f"How do I take part in a {name} {body}?"
+        q1 = f"How do I take part in {a_an(name)} {name} {body}?"
         action = LOCAL_ACTION.get(code) or ACTION.get(kind, ACTION["contact_only"])
-        lead = f"To weigh in at a {name} {body}, {action}."
+        lead = f"To weigh in at {a_an(name)} {name} {body}, {action}."
         where = (f"Open {name}'s official form for taking part: {p['participate_url']}" if p.get("participate_url")
                  else f"Follow the meeting notice; {name}'s official meetings calendar is {p.get('portal_url')}" if local
                  else f"Follow the hearing notice; {name}'s official legislature site is {p.get('portal_url')}")
@@ -3776,8 +3782,8 @@ def place_page(p, hearings, generated_at, has_downloads, tips=()):
                  where,
                  STEP.get(kind, STEP["contact_only"]),
                  "Check the hearing notice for its exact rules and deadline."]
-        title = f"How to testify at a {name} hearing · Govbot Public Hearings"
-        h1 = f"How to take part in a {name} {body}"
+        title = f"How to testify at {a_an(name)} {name} hearing · Govbot Public Hearings"
+        h1 = f"How to take part in {a_an(name)} {name} {body}"
         what = "hearings"
     if up:
         first = up[0]
@@ -3844,6 +3850,7 @@ def place_page(p, hearings, generated_at, has_downloads, tips=()):
 <meta property="og:description" content="{e(lead)}">
 <meta property="og:url" content="{e(url)}">
 <meta property="og:image" content="{e(SITE_URL)}assets/og-hearings.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="{e(name)} hearings" href="../hearings/{e(code)}.xml">
 <style>
 :root {{ --paper: #FBFAF5; --ink: #1B1A17; --line: #8E8B82; --link: #1747C9; color-scheme: light dark; }}
