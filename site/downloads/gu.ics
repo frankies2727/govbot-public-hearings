@@ -7,21 +7,34 @@ X-WR-CALNAME:Guam hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:gu-os-83e6634877e6@govbot-public-hearings
-DTSTAMP:20261207T012437Z
-DTSTART:20261209T010000Z
-SUMMARY:* Presentation of Certificate No. 493-38 (COR) - Senator Jesse Luja
- n
+UID:gu-os-e48ec37ba3d8@govbot-public-hearings
+DTSTAMP:20261207T205745Z
+DTSTART:20261209T060000Z
+SUMMARY:Presentation of Certificate No. 497-38 (LS) - Senator Jesse Lujan
 DESCRIPTION:Buenas yan Håfa Adai! Please join me in presenting Certificate
-  No. 493-38 (COR) – Jesse A. Lujan relative to recognizing the participa
- nts in the “Pacific Leadership Programme 2026” held on Guam from Febru
- ary through December 2026 by the Oceania Customs Organization and the New 
- Zealand Customs Service\; and to commend participants for their dedication
-  and commitment to strengthening regional security and economic growth. Pr
- esentation of Certificate 493-38 (COR) will take place on Wednesday\, Dece
- mber 9\, 2026\, at 11:00 a.m. at the Tasi Room\, Crowne Plaza Resort Guam 
- in Tumon. We look forward to y…
-LOCATION:Tasi Room\, Crowne Plaza Resort Guam in Tumon
+  No. 497-38 (LS) – Jesse A. Lujan relative to recognizing the Guam Footb
+ all Association for their dedication to the sport of Soccer\; and to comme
+ nd the Team Guam at the FIFA U15 World Cup Competition in Bali \, Baku\, A
+ zerbaijan. Presentation of Certificate 497-38 (LS) will take place on Wedn
+ esday\, December 9\, 2026\, at 4:00 p.m. in the Public Hearing Room\, Guam
+  Congress Bldg. in Hagatna . We look forward to your attendance and partic
+ ipation. Si Yu’os Ma’åse’.
+LOCATION:Public Hearing Room\, Guam Congress Bldg. in Hagatna
+END:VEVENT
+BEGIN:VEVENT
+UID:gu-os-da16bc2bcda3@govbot-public-hearings
+DTSTAMP:20261207T205745Z
+DTSTART:20261209T080000Z
+SUMMARY:* Presentation - Resolution No. 234-38 (COR) - Senator William A. P
+ arkinson
+DESCRIPTION:Håfa Adai! Please join us for the presentation of Resolution N
+ o. 234-38 (COR) - William A. Parkinson. Relative to recognizing: Mrs. Lore
+ to J. Dizon\, R.N.\, for thirty (30) years of nursing service to the peopl
+ e of Guam\; and congratulating her on her retirement from Guam Regional Me
+ dical City. The presentation will take place on Wednesday\, December 9\, 2
+ 026 at 6:00PM at the Westin Resort. We look forward to your attendance and
+  participation. 12.7.26 11:08am (FN)\nBills: R23438
+LOCATION:Westin Resort.
 END:VEVENT
 BEGIN:VEVENT
 UID:gu-os-b807b9b10528@govbot-public-hearings
@@ -37,6 +50,19 @@ DESCRIPTION:Hafa Adai Colleagues\, I am ask all of you to join me in raisin
  th Laying Ceremony across the street at Plaza de Espana. Best Regards\, FR
  ANK F. BLAS\, JR. Speaker
 LOCATION:Guam Congress Building
+END:VEVENT
+BEGIN:VEVENT
+UID:gu-os-2e3fdb53f5f6@govbot-public-hearings
+DTSTAMP:20261207T205745Z
+DTSTART:20261210T041500Z
+SUMMARY:* PRESENTATION NOTICE for Certificate No. 485-38 (COR) - Senator Da
+ rrel Christopher Barnett
+DESCRIPTION:Buenas yan Håfa Adai\, The presentation of Certificate No. 485
+ -38 (COR) relative to recognizing the Tiyan High School’s AFJROTC Drill 
+ Team will take place on Thursday\, December 10\, 2026\, at 2:15 p.m. at Ti
+ yan High School in the Main Office. We look forward to your attendance and
+  participation. 12/7/26 4:15 PM (fn)
+LOCATION:Tiyan High School in the Main Office
 END:VEVENT
 BEGIN:VEVENT
 UID:gu-os-1638ba4b0eea@govbot-public-hearings

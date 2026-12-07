@@ -132,7 +132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dc-3494@govbot-public-hearings
 DTSTAMP:20261202T043915Z
-DTSTART:20270104T170000Z
+DTSTART:20270104T180000Z
 SUMMARY:Legislative Meeting
 DESCRIPTION:Organizational Meeting\nhttps://lims.dccouncil.gov/Hearings/hea
  rings/3494
@@ -153,10 +153,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dc-3496@govbot-public-hearings
 DTSTAMP:20261202T043915Z
-DTSTART:20270119T160000Z
+DTSTART:20270202T160000Z
 SUMMARY:Legislative Meeting
-DESCRIPTION:Committee of the Whole\nhttps://lims.dccouncil.gov/Hearings/hea
- rings/3496
+DESCRIPTION:https://lims.dccouncil.gov/Hearings/hearings/3496
 LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
  4
 URL:https://lims.dccouncil.gov/Hearings/hearings/3496

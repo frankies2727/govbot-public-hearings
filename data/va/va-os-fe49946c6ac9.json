@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://lis.virginia.gov/schedule",
+  "chamber": "other",
+  "committee": "Virginia Foundation for Healthy Youth - Program Committee",
+  "first_seen": "2026-12-07T20:57:45Z",
+  "id": "va-os-fe49946c6ac9",
+  "jurisdiction": "va",
+  "location": "Delta Hotels Richmond Downtown, Rocketts Landing Conference Room, 1st Floor, 555 East Canal Street, Richmond",
+  "scheduled_display": "2026-12-08T11:00:00",
+  "scheduled_iso": "2026-12-08T11:00:00",
+  "source": "lis.virginia.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

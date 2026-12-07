@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:24:37Z",
+  "generated_at": "2026-12-07T20:57:45Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -62,6 +62,12 @@
       "name": "Alaska",
       "participation": "public_comment",
       "portal_url": "https://www.akleg.gov/poms/"
+    },
+    {
+      "code": "al",
+      "name": "Alabama",
+      "participation": "contact_only",
+      "portal_url": "https://alison.legislature.state.al.us/"
     },
     {
       "code": "ar",
@@ -184,8 +190,7 @@
       "code": "ms",
       "name": "Mississippi",
       "participation": "contact_only",
-      "portal_url": "https://www.legislature.ms.gov/",
-      "last_confirmed": "2026-12-02T04:39:15Z"
+      "portal_url": "https://www.legislature.ms.gov/"
     },
     {
       "code": "mt",
@@ -269,7 +274,8 @@
       "code": "ut",
       "name": "Utah",
       "participation": "public_comment",
-      "portal_url": "https://le.utah.gov/"
+      "portal_url": "https://le.utah.gov/",
+      "last_confirmed": "2026-12-07T01:24:37Z"
     },
     {
       "code": "va",
@@ -300,8 +306,9 @@
     "us": 21,
     "usa": 23,
     "ak": 1,
+    "al": 2,
     "ar": 16,
-    "az": 58,
+    "az": 59,
     "chi": 10,
     "co": 19,
     "cps": 1,
@@ -309,7 +316,7 @@
     "cta": 1,
     "dc": 14,
     "ga": 3,
-    "gu": 4,
+    "gu": 6,
     "hi": 2,
     "ia": 4,
     "ky": 4,
@@ -322,18 +329,18 @@
     "mt": 20,
     "nc": 4,
     "nh": 41,
-    "nj": 26,
+    "nj": 27,
     "ny": 2,
-    "oh": 8,
-    "ok": 1,
+    "oh": 9,
+    "ok": 2,
     "or": 1,
     "pa": 4,
     "pr": 3,
-    "sc": 12,
+    "sc": 15,
     "sd": 2,
-    "tn": 9,
+    "tn": 10,
     "ut": 7,
-    "va": 48,
+    "va": 55,
     "wa": 39,
     "wi": 1,
     "wy": 7
@@ -1336,6 +1343,38 @@
       "source": "akleg.gov"
     },
     {
+      "id": "al-os-0b7ccc730393",
+      "jurisdiction": "al",
+      "chamber": "other",
+      "committee": "Contract Review Permanent Legislative Oversight Committee Meeting",
+      "title": "",
+      "scheduled_iso": "2027-01-07T13:30:00",
+      "scheduled_display": "2027-01-07T13:30:00",
+      "timezone": "America/Chicago",
+      "location": "",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "alaleg.gov",
+      "calendar_url": "https://alaleg.gov/schedule/meetings"
+    },
+    {
+      "id": "al-os-8547ab5501a5",
+      "jurisdiction": "al",
+      "chamber": "other",
+      "committee": "Contract Review Permanent Legislative Oversight Committee Meeting",
+      "title": "",
+      "scheduled_iso": "2027-02-04T08:30:00",
+      "scheduled_display": "2027-02-04T08:30:00",
+      "timezone": "America/Chicago",
+      "location": "",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "alaleg.gov",
+      "calendar_url": "https://alaleg.gov/schedule/meetings"
+    },
+    {
       "id": "ar-os-b5aab757e12d",
       "jurisdiction": "ar",
       "chamber": "senate",
@@ -2072,6 +2111,22 @@
       "calendar_url": "https://www.azleg.gov/Alis-Today/"
     },
     {
+      "id": "az-os-7378862f5507",
+      "jurisdiction": "az",
+      "chamber": "other",
+      "committee": "Midwifery Advocacy Day",
+      "title": "",
+      "scheduled_iso": "2027-01-20T11:30:00",
+      "scheduled_display": "2027-01-20T11:30:00",
+      "timezone": "America/Phoenix",
+      "location": "Senate Lawn",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.azleg.gov",
+      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+    },
+    {
       "id": "az-os-a59489c63d68",
       "jurisdiction": "az",
       "chamber": "other",
@@ -2663,7 +2718,7 @@
       "jurisdiction": "chi",
       "chamber": "other",
       "committee": "Committee on Workforce Development",
-      "title": "Written Public Comment Deadline: December 14th at 10:30AM",
+      "title": "Written Public Comment Deadline: December 14th at 10:30 AM",
       "scheduled_iso": "2026-12-15T10:30:00",
       "scheduled_display": "2026-12-15T10:30:00",
       "timezone": "America/Chicago",
@@ -2739,11 +2794,11 @@
       "details_url": "https://leg.colorado.gov/agenda/committee/2026111615162012"
     },
     {
-      "id": "co-os-e314589dc7ac",
+      "id": "co-os-4a6e18d31ffe",
       "jurisdiction": "co",
       "chamber": "other",
       "committee": "Commission on Medicaid",
-      "title": "On the agenda: Commission Final Report",
+      "title": "On the agenda: Final Report Review; Next Steps and Final Vote",
       "scheduled_iso": "2026-12-09T09:00:00",
       "scheduled_display": "2026-12-09T09:00:00",
       "timezone": "America/Denver",
@@ -2752,7 +2807,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "leg.colorado.gov",
-      "details_url": "https://leg.colorado.gov/agenda/committee/2026101915383912"
+      "details_url": "https://leg.colorado.gov/agenda/committee/202612712104608"
     },
     {
       "id": "co-os-d8c3033c586d",
@@ -3072,7 +3127,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "details_url": "https://www.cga.ct.gov/2026/APPdata/pha/pdf/2026pha01214-R001300APP-pha.pdf"
     },
     {
       "id": "ct-cal-80306",
@@ -3602,8 +3657,8 @@
       "chamber": "other",
       "committee": "Legislative Meeting",
       "title": "Organizational Meeting",
-      "scheduled_iso": "2027-01-04T12:00:00",
-      "scheduled_display": "2027-01-04T12:00:00",
+      "scheduled_iso": "2027-01-04T13:00:00",
+      "scheduled_display": "2027-01-04T13:00:00",
       "timezone": "America/New_York",
       "location": "Room 500 (Track A), 1350 Pennsylvania Ave NW, Washington DC 20004",
       "status": "scheduled",
@@ -3633,9 +3688,9 @@
       "jurisdiction": "dc",
       "chamber": "other",
       "committee": "Legislative Meeting",
-      "title": "Committee of the Whole",
-      "scheduled_iso": "2027-01-19T11:00:00",
-      "scheduled_display": "2027-01-19T11:00:00",
+      "title": "",
+      "scheduled_iso": "2027-02-02T11:00:00",
+      "scheduled_display": "2027-02-02T11:00:00",
       "timezone": "America/New_York",
       "location": "Room 500 (Track A), 1350 Pennsylvania Ave NW, Washington DC 20004",
       "status": "scheduled",
@@ -3645,13 +3700,13 @@
       "source": "lims.dccouncil.gov"
     },
     {
-      "id": "ga-os-d2b1d1f60a70",
+      "id": "ga-os-56a97fe46f01",
       "jurisdiction": "ga",
       "chamber": "senate",
       "committee": "Senate Urban Affairs Committee",
       "title": "On the agenda: Community Forum on the Impact of AI on Film and TV The chairman reserves the right to alter agenda at his…",
-      "scheduled_iso": "2026-12-14T12:00:00",
-      "scheduled_display": "2026-12-14T12:00:00",
+      "scheduled_iso": "2026-12-15T12:00:00",
+      "scheduled_display": "2026-12-15T12:00:00",
       "timezone": "America/New_York",
       "location": "State Capitol, Douglasville, GA, 206 Washington St SW, Atlanta, GA 30334",
       "status": "scheduled",
@@ -3693,17 +3748,39 @@
       "details_url": "https://www.legis.ga.gov/api/document/agendas/house/Appropriations%2FJoint%20House%20and%20Senate%20Appropriations%20Committe%20Meeting%2012-17-26.pdf"
     },
     {
-      "id": "gu-os-83e6634877e6",
+      "id": "gu-os-e48ec37ba3d8",
       "jurisdiction": "gu",
       "chamber": "other",
-      "committee": "* Presentation of Certificate No. 493-38 (COR) - Senator Jesse Lujan",
-      "title": "Buenas yan Håfa Adai! Please join me in presenting Certificate No. 493-38 (COR) – Jesse A. Lujan relative to recognizing the participants in the “Pacific Leadership Programme 2026” held on Guam from February through December 2026 by the Oceania Customs Organization and the New Zealand Customs Service; and to commend participants for their dedication and commitment to strengthening regional security and economic growth. Presentation of Certificate 493-38 (COR) will take place on Wednesday, December 9, 2026, at 11:00 a.m. at the Tasi Room, Crowne Plaza Resort Guam in Tumon. We look forward to y…",
-      "scheduled_iso": "2026-12-09T11:00:00",
-      "scheduled_display": "2026-12-09T11:00:00",
+      "committee": "Presentation of Certificate No. 497-38 (LS) - Senator Jesse Lujan",
+      "title": "Buenas yan Håfa Adai! Please join me in presenting Certificate No. 497-38 (LS) – Jesse A. Lujan relative to recognizing the Guam Football Association for their dedication to the sport of Soccer; and to commend the Team Guam at the FIFA U15 World Cup Competition in Bali , Baku, Azerbaijan. Presentation of Certificate 497-38 (LS) will take place on Wednesday, December 9, 2026, at 4:00 p.m. in the Public Hearing Room, Guam Congress Bldg. in Hagatna . We look forward to your attendance and participation. Si Yu’os Ma’åse’.",
+      "scheduled_iso": "2026-12-09T16:00:00",
+      "scheduled_display": "2026-12-09T16:00:00",
       "timezone": "Pacific/Guam",
-      "location": "Tasi Room, Crowne Plaza Resort Guam in Tumon",
+      "location": "Public Hearing Room, Guam Congress Bldg. in Hagatna",
       "status": "scheduled",
       "bills": [],
+      "witness_slip_url": null,
+      "source": "guamlegislature.com",
+      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/"
+    },
+    {
+      "id": "gu-os-da16bc2bcda3",
+      "jurisdiction": "gu",
+      "chamber": "other",
+      "committee": "* Presentation - Resolution No. 234-38 (COR) - Senator William A. Parkinson",
+      "title": "Håfa Adai! Please join us for the presentation of Resolution No. 234-38 (COR) - William A. Parkinson. Relative to recognizing: Mrs. Loreto J. Dizon, R.N., for thirty (30) years of nursing service to the people of Guam; and congratulating her on her retirement from Guam Regional Medical City. The presentation will take place on Wednesday, December 9, 2026 at 6:00PM at the Westin Resort. We look forward to your attendance and participation. 12.7.26 11:08am (FN)",
+      "scheduled_iso": "2026-12-09T18:00:00",
+      "scheduled_display": "2026-12-09T18:00:00",
+      "timezone": "Pacific/Guam",
+      "location": "Westin Resort.",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "R23438",
+          "url": null,
+          "slips": null
+        }
+      ],
       "witness_slip_url": null,
       "source": "guamlegislature.com",
       "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/"
@@ -3718,6 +3795,22 @@
       "scheduled_display": "2026-12-10T08:15:00",
       "timezone": "Pacific/Guam",
       "location": "Guam Congress Building",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "guamlegislature.com",
+      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/"
+    },
+    {
+      "id": "gu-os-2e3fdb53f5f6",
+      "jurisdiction": "gu",
+      "chamber": "other",
+      "committee": "* PRESENTATION NOTICE for Certificate No. 485-38 (COR) - Senator Darrel Christopher Barnett",
+      "title": "Buenas yan Håfa Adai, The presentation of Certificate No. 485-38 (COR) relative to recognizing the Tiyan High School’s AFJROTC Drill Team will take place on Thursday, December 10, 2026, at 2:15 p.m. at Tiyan High School in the Main Office. We look forward to your attendance and participation. 12/7/26 4:15 PM (fn)",
+      "scheduled_iso": "2026-12-10T14:15:00",
+      "scheduled_display": "2026-12-10T14:15:00",
+      "timezone": "Pacific/Guam",
+      "location": "Tiyan High School in the Main Office",
       "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,
@@ -4435,20 +4528,20 @@
       "source": "cnmileg.net"
     },
     {
-      "bills": [],
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
-      "chamber": "other",
-      "committee": "Management",
-      "id": "ms-os-02f7412d4afa",
+      "id": "ms-os-bb78b9fb260b",
       "jurisdiction": "ms",
-      "location": "400 High St, Jackson, MS 39201, 302",
-      "scheduled_display": "2026-12-08T10:00:00",
-      "scheduled_iso": "2026-12-08T10:00:00",
-      "source": "billstatus.ls.state.ms.us",
-      "status": "scheduled",
-      "timezone": "America/Chicago",
+      "chamber": "other",
+      "committee": "Ways and Means Sales Tax Diversion Study Committee",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-08T14:30:00",
+      "scheduled_display": "2026-12-08T14:30:00",
+      "timezone": "America/Chicago",
+      "location": "400 High St, Jackson, MS 39201, 216",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "billstatus.ls.state.ms.us",
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
     },
     {
       "id": "mt-os-25992bfa55a4",
@@ -4788,22 +4881,6 @@
       "details_url": "https://www.legmt.gov/event/legislative-audit-committee-12/"
     },
     {
-      "id": "nc-cal-134630",
-      "jurisdiction": "nc",
-      "chamber": "joint",
-      "committee": "PRESS CONFERENCE: Senator Todd Johnson",
-      "title": "",
-      "scheduled_iso": "2026-12-07T13:00:00",
-      "scheduled_display": "2026-12-07T13:00:00",
-      "timezone": "America/New_York",
-      "location": "Press Room LB",
-      "status": "scheduled",
-      "bills": [],
-      "details_url": "https://www.ncleg.gov/LegislativeCalendarEvent/134630",
-      "witness_slip_url": null,
-      "source": "ncleg.gov"
-    },
-    {
       "id": "nc-cal-134383",
       "jurisdiction": "nc",
       "chamber": "other",
@@ -4816,6 +4893,22 @@
       "status": "scheduled",
       "bills": [],
       "details_url": "https://www.ncleg.gov/LegislativeCalendarEvent/134383",
+      "witness_slip_url": null,
+      "source": "ncleg.gov"
+    },
+    {
+      "id": "nc-cal-135632",
+      "jurisdiction": "nc",
+      "chamber": "other",
+      "committee": "North Carolina Child Fatality Task Force",
+      "title": "",
+      "scheduled_iso": "2026-12-14T12:00:00",
+      "scheduled_display": "2026-12-14T12:00:00",
+      "timezone": "America/New_York",
+      "location": "1915 Health Services Way, Raleigh; livestream link on meeting schedule on committee website",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://www.ncleg.gov/LegislativeCalendarEvent/135632",
       "witness_slip_url": null,
       "source": "ncleg.gov"
     },
@@ -6933,6 +7026,22 @@
       "details_url": "https://www.njleg.state.nj.us/live-proceedings/2026-12-16-10:00:00/JPS/Meeting"
     },
     {
+      "id": "nj-os-bdd317329546",
+      "jurisdiction": "nj",
+      "chamber": "other",
+      "committee": "New Jersey Law Revision Commission",
+      "title": "",
+      "scheduled_iso": "2026-12-17T16:30:00",
+      "scheduled_display": "2026-12-17T16:30:00",
+      "timezone": "America/New_York",
+      "location": "New Jersey Statehouse, 125 W State St, Trenton, NJ 08608",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.njleg.state.nj.us",
+      "details_url": "https://www.njleg.state.nj.us/live-proceedings/2026-12-17-16:30:00/LRC/Meeting"
+    },
+    {
       "id": "ny-hearing-1527",
       "jurisdiction": "ny",
       "chamber": "house",
@@ -7005,12 +7114,6 @@
           "slips": null,
           "title": "Require religious dietary food options in certain facilities",
           "url": "https://www.ohiohouse.gov/legislation/136/hb623"
-        },
-        {
-          "id": "HB868",
-          "slips": null,
-          "title": "Regards high school instruction on peace officer interactions",
-          "url": "https://www.ohiohouse.gov/legislation/136/hb868"
         },
         {
           "id": "HB1012",
@@ -7172,6 +7275,53 @@
       "source": "legislature.ohio.gov"
     },
     {
+      "id": "oh-cmte_h_children_human_services_1_2026-12-08-0930_1587",
+      "jurisdiction": "oh",
+      "chamber": "house",
+      "committee": "Children and Human Services",
+      "title": "",
+      "scheduled_iso": "2026-12-08T09:30:00",
+      "scheduled_display": "2026-12-08T09:30:00",
+      "timezone": "America/New_York",
+      "location": "Room 121, Ohio Statehouse, Columbus",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "HB1043",
+          "slips": null,
+          "title": "Measure the performance of public children services agencies",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb1043"
+        },
+        {
+          "id": "HB537",
+          "slips": null,
+          "title": "Regulate midwifery, birth centers; designate Day of the Midwife",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb537"
+        },
+        {
+          "id": "HB781",
+          "slips": null,
+          "title": "Regards procedures for inspecting child care providers",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb781"
+        },
+        {
+          "id": "HB782",
+          "slips": null,
+          "title": "Enact the At-Home Infant Care Program Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb782"
+        },
+        {
+          "id": "HB885",
+          "slips": null,
+          "title": "Enact the Family Home Visits Act",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb885"
+        }
+      ],
+      "details_url": "https://www.ohiohouse.gov/committees/children-and-human-services/meetings/cmte_h_children_human_services_1_2026-12-08-0930_1587",
+      "witness_slip_url": null,
+      "source": "legislature.ohio.gov"
+    },
+    {
       "id": "oh-cmte_h_tech_innovation_1_2026-12-08-1000_1580",
       "jurisdiction": "oh",
       "chamber": "house",
@@ -7307,6 +7457,18 @@
           "slips": null,
           "title": "Rescind certain Director of Health Journal Entries",
           "url": "https://www.ohiohouse.gov/legislation/136/hcr50"
+        },
+        {
+          "id": "HB1038",
+          "slips": null,
+          "title": "Revise GA authority to rescind Director of Health actions, orders",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb1038"
+        },
+        {
+          "id": "HB783",
+          "slips": null,
+          "title": "Regards notice of possibility of reversing a chemical abortion",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb783"
         }
       ],
       "details_url": "https://www.ohiohouse.gov/committees/health/meetings/cmte_h_health_1_2026-12-08-1000_1589",
@@ -7384,6 +7546,12 @@
           "slips": null,
           "title": "Designate Gun Violence Awareness Month",
           "url": "https://www.ohiohouse.gov/legislation/136/hb871"
+        },
+        {
+          "id": "HB1000",
+          "slips": null,
+          "title": "Regulate deceptive synthetic media with intent to affect election",
+          "url": "https://www.ohiohouse.gov/legislation/136/hb1000"
         }
       ],
       "details_url": "https://www.ohiohouse.gov/committees/general-government/meetings/cmte_h_gen_govt_1_2026-12-08-1030_1583",
@@ -7499,6 +7667,22 @@
       "witness_slip_url": null,
       "source": "www.okhouse.gov",
       "details_url": "https://www.okhouse.gov/events/jointrethinkh-20261207-13000000"
+    },
+    {
+      "id": "ok-os-108288d1fab2",
+      "jurisdiction": "ok",
+      "chamber": "senate",
+      "committee": "Senate Oklahoma Medical Marijuana Authority -OMMA-",
+      "title": "",
+      "scheduled_iso": "2026-12-08T09:00:00",
+      "scheduled_display": "2026-12-08T09:00:00",
+      "timezone": "America/Chicago",
+      "location": "2300 N Lincoln Blvd., Oklahoma City, OK 73105 Room 535",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "accessible.oksenate.gov",
+      "details_url": "https://accessible.oksenate.gov/committees/meeting-notices/oklahoma-medical-marijuana-authority-omma-5"
     },
     {
       "id": "or-2025i1-jtfmsw-202612111300",
@@ -7656,6 +7840,22 @@
       "source": "senado.pr.gov"
     },
     {
+      "id": "sc-os-3dad09c81d6b",
+      "jurisdiction": "sc",
+      "chamber": "house",
+      "committee": "House Operations and Management Committee",
+      "title": "On the agenda: Election of Officers; Chairman; 1st Vice-Chairman; 2nd Vice-Chairman …",
+      "scheduled_iso": "2026-12-08T00:00:00",
+      "scheduled_display": "Dec 8, 2026 · time not posted",
+      "timezone": "America/New_York",
+      "location": "Blatt Building, 1105 Pendleton St, Columbia, SC 29201 Room 501",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.scstatehouse.gov",
+      "details_url": "https://www.scstatehouse.gov/agendas/126h16701.pdf"
+    },
+    {
       "id": "sc-os-d3d10b925767",
       "jurisdiction": "sc",
       "chamber": "house",
@@ -7670,6 +7870,22 @@
       "witness_slip_url": null,
       "source": "www.scstatehouse.gov",
       "details_url": "https://www.scstatehouse.gov/agendas/126h16698.pdf"
+    },
+    {
+      "id": "sc-os-18a3a55ceff0",
+      "jurisdiction": "sc",
+      "chamber": "senate",
+      "committee": "Senate Chaplain Committee Meeting",
+      "title": "",
+      "scheduled_iso": "2026-12-08T10:00:00",
+      "scheduled_display": "2026-12-08T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Gressette Building, 1101 Pendleton St, Columbia, SC 29201 Room 207",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.scstatehouse.gov",
+      "calendar_url": "https://www.scstatehouse.gov/meetings.php?chamber=S"
     },
     {
       "id": "sc-os-02b11168f595",
@@ -7816,6 +8032,22 @@
       "details_url": "https://www.scstatehouse.gov/agendas/126h16689.pdf"
     },
     {
+      "id": "sc-os-7560eaf87213",
+      "jurisdiction": "sc",
+      "chamber": "other",
+      "committee": "Interstate Cooperation Committee",
+      "title": "On the agenda: Election of Officers; Chairman; 1st Vice-Chairman; 2nd Vice-Chairman",
+      "scheduled_iso": "2026-12-09T00:00:00",
+      "scheduled_display": "Dec 9, 2026 · time not posted",
+      "timezone": "America/New_York",
+      "location": "Blatt Building, 1105 Pendleton St, Columbia, SC 29201 Room 501",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.scstatehouse.gov",
+      "details_url": "https://www.scstatehouse.gov/agendas/126h16702.pdf"
+    },
+    {
       "id": "sc-os-e8617e435cf0",
       "jurisdiction": "sc",
       "chamber": "other",
@@ -7878,6 +8110,22 @@
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
       "details_url": "https://sdlegislature.gov/Session/Committee/None/Detail"
+    },
+    {
+      "id": "tn-os-99933b6b51d6",
+      "jurisdiction": "tn",
+      "chamber": "other",
+      "committee": "Fiscal Review",
+      "title": "",
+      "scheduled_iso": "2026-12-09T10:00:00",
+      "scheduled_display": "2026-12-09T10:00:00",
+      "timezone": "America/Chicago",
+      "location": "House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "wapp.capitol.tn.gov",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx"
     },
     {
       "id": "tn-os-cc40650ebf25",
@@ -7960,10 +8208,10 @@
       "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
     },
     {
-      "id": "tn-os-95b1192f9a83",
+      "id": "tn-os-95e8e6ee57e8",
       "jurisdiction": "tn",
-      "chamber": "joint",
-      "committee": "Joint Miscellaneous",
+      "chamber": "other",
+      "committee": "TACIR",
       "title": "",
       "scheduled_iso": "2026-12-17T08:30:00",
       "scheduled_display": "2026-12-17T08:30:00",
@@ -8024,116 +8272,116 @@
       "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/25/2027"
     },
     {
-      "id": "ut-os-e1ac3fe3427c",
-      "jurisdiction": "ut",
+      "bills": [],
       "chamber": "other",
       "committee": "Legislative Management Committee",
-      "title": "",
-      "scheduled_iso": "2026-12-08T13:00:00",
-      "scheduled_display": "2026-12-08T13:00:00",
-      "timezone": "America/Denver",
+      "details_url": "https://le.utah.gov/Interim/2026/html/00004289.htm",
+      "id": "ut-os-e1ac3fe3427c",
+      "jurisdiction": "ut",
       "location": "445 State Capitol, 350 State St, Salt Lake City, UT 84103",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-08T13:00:00",
+      "scheduled_iso": "2026-12-08T13:00:00",
       "source": "le.utah.gov",
-      "details_url": "https://le.utah.gov/Interim/2026/html/00004289.htm"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "",
+      "witness_slip_url": null
     },
     {
-      "id": "ut-os-87605a79e5f1",
-      "jurisdiction": "ut",
+      "bills": [],
       "chamber": "other",
       "committee": "Executive Appropriations Committee",
-      "title": "",
-      "scheduled_iso": "2026-12-08T13:30:00",
-      "scheduled_display": "2026-12-08T13:30:00",
-      "timezone": "America/Denver",
+      "details_url": "https://le.utah.gov/Interim/2026/html/00004272.htm",
+      "id": "ut-os-87605a79e5f1",
+      "jurisdiction": "ut",
       "location": "445 State Capitol, 350 State St, Salt Lake City, UT 84103",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-08T13:30:00",
+      "scheduled_iso": "2026-12-08T13:30:00",
       "source": "le.utah.gov",
-      "details_url": "https://le.utah.gov/Interim/2026/html/00004272.htm"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "",
+      "witness_slip_url": null
     },
     {
+      "bills": [],
+      "chamber": "other",
+      "committee": "Legislative Audit Subcommittee",
+      "details_url": "https://le.utah.gov/Interim/2026/html/00004287.htm",
       "id": "ut-os-24eb24c09b57",
       "jurisdiction": "ut",
-      "chamber": "other",
-      "committee": "Legislative Audit Subcommittee",
-      "title": "",
-      "scheduled_iso": "2026-12-08T15:00:00",
-      "scheduled_display": "2026-12-08T15:00:00",
-      "timezone": "America/Denver",
       "location": "445 State Capitol, 350 State St, Salt Lake City, UT 84103",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-08T15:00:00",
+      "scheduled_iso": "2026-12-08T15:00:00",
       "source": "le.utah.gov",
-      "details_url": "https://le.utah.gov/Interim/2026/html/00004287.htm"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "",
+      "witness_slip_url": null
     },
     {
+      "bills": [],
+      "chamber": "other",
+      "committee": "Legislative Audit Subcommittee",
+      "details_url": "https://le.utah.gov/Interim/2026/html/00002131.htm",
       "id": "ut-os-6911126130b5",
       "jurisdiction": "ut",
-      "chamber": "other",
-      "committee": "Legislative Audit Subcommittee",
-      "title": "",
-      "scheduled_iso": "2026-12-08T15:30:00",
-      "scheduled_display": "2026-12-08T15:30:00",
-      "timezone": "America/Denver",
       "location": "445 State Capitol, 350 State St, Salt Lake City, UT 84103",
-      "status": "canceled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-08T15:30:00",
+      "scheduled_iso": "2026-12-08T15:30:00",
       "source": "le.utah.gov",
-      "details_url": "https://le.utah.gov/Interim/2026/html/00002131.htm"
+      "status": "canceled",
+      "timezone": "America/Denver",
+      "title": "",
+      "witness_slip_url": null
     },
     {
-      "id": "ut-os-7e8e9f3c9914",
-      "jurisdiction": "ut",
+      "bills": [],
       "chamber": "other",
       "committee": "Elected Officials and Judicial Compensation Commission",
-      "title": "",
-      "scheduled_iso": "2026-12-09T12:00:00",
-      "scheduled_display": "2026-12-09T12:00:00",
-      "timezone": "America/Denver",
+      "details_url": "https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEJC",
+      "id": "ut-os-7e8e9f3c9914",
+      "jurisdiction": "ut",
       "location": "110 Senate Building, Utah State Capitol, 350 State St, Salt Lake City, UT 84103",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-09T12:00:00",
+      "scheduled_iso": "2026-12-09T12:00:00",
       "source": "le.utah.gov",
-      "details_url": "https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEJC"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "",
+      "witness_slip_url": null
     },
     {
-      "id": "ut-os-19d71de4b132",
-      "jurisdiction": "ut",
+      "bills": [],
       "chamber": "senate",
       "committee": "Senate Judicial Confirmation Committee",
-      "title": "",
-      "scheduled_iso": "2026-12-15T13:00:00",
-      "scheduled_display": "2026-12-15T13:00:00",
-      "timezone": "America/Denver",
+      "details_url": "https://le.utah.gov/Interim/2026/html/00004260.htm",
+      "id": "ut-os-19d71de4b132",
+      "jurisdiction": "ut",
       "location": "120 Senate Building, Utah State Capitol, 350 State St, Salt Lake City, UT 84103",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-15T13:00:00",
+      "scheduled_iso": "2026-12-15T13:00:00",
       "source": "le.utah.gov",
-      "details_url": "https://le.utah.gov/Interim/2026/html/00004260.htm"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "",
+      "witness_slip_url": null
     },
     {
-      "id": "ut-os-2580a6469460",
-      "jurisdiction": "ut",
+      "bills": [],
       "chamber": "senate",
       "committee": "Senate Natural Resources, Agriculture, and Environment Confirmation Committee",
-      "title": "",
-      "scheduled_iso": "2026-12-16T14:00:00",
-      "scheduled_display": "2026-12-16T14:00:00",
-      "timezone": "America/Denver",
+      "details_url": "https://le.utah.gov/Interim/2026/html/00004263.htm",
+      "id": "ut-os-2580a6469460",
+      "jurisdiction": "ut",
       "location": "110 Senate Building, Utah State Capitol, 350 State St, Salt Lake City, UT 84103",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-16T14:00:00",
+      "scheduled_iso": "2026-12-16T14:00:00",
       "source": "le.utah.gov",
-      "details_url": "https://le.utah.gov/Interim/2026/html/00004263.htm"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "",
+      "witness_slip_url": null
     },
     {
       "id": "va-os-3a8d3f4eb931",
@@ -8145,6 +8393,22 @@
       "scheduled_display": "2026-12-08T09:30:00",
       "timezone": "America/New_York",
       "location": "Virtual Meeting",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "lis.virginia.gov",
+      "calendar_url": "https://lis.virginia.gov/schedule"
+    },
+    {
+      "id": "va-os-66652aec0a48",
+      "jurisdiction": "va",
+      "chamber": "other",
+      "committee": "Virginia Foundation for Healthy Youth - Marketing Committee",
+      "title": "",
+      "scheduled_iso": "2026-12-08T09:30:00",
+      "scheduled_display": "2026-12-08T09:30:00",
+      "timezone": "America/New_York",
+      "location": "Delta Hotels Richmond Downtown, Rocketts Landing Conference Room, 1st Floor, 555 East Canal Street, Richmond",
       "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,
@@ -8168,6 +8432,22 @@
       "calendar_url": "https://lis.virginia.gov/schedule"
     },
     {
+      "id": "va-os-d344854f967c",
+      "jurisdiction": "va",
+      "chamber": "other",
+      "committee": "Virginia Foundation for Healthy Youth - Research Committee",
+      "title": "",
+      "scheduled_iso": "2026-12-08T10:15:00",
+      "scheduled_display": "2026-12-08T10:15:00",
+      "timezone": "America/New_York",
+      "location": "Delta Hotels Richmond Downtown, Rocketts Landing Conference Room, 1st Floor, 555 East Canal Street, Richmond",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "lis.virginia.gov",
+      "calendar_url": "https://lis.virginia.gov/schedule"
+    },
+    {
       "id": "va-os-b9965e01e925",
       "jurisdiction": "va",
       "chamber": "other",
@@ -8184,6 +8464,22 @@
       "calendar_url": "https://lis.virginia.gov/schedule"
     },
     {
+      "id": "va-os-fe49946c6ac9",
+      "jurisdiction": "va",
+      "chamber": "other",
+      "committee": "Virginia Foundation for Healthy Youth - Program Committee",
+      "title": "",
+      "scheduled_iso": "2026-12-08T11:00:00",
+      "scheduled_display": "2026-12-08T11:00:00",
+      "timezone": "America/New_York",
+      "location": "Delta Hotels Richmond Downtown, Rocketts Landing Conference Room, 1st Floor, 555 East Canal Street, Richmond",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "lis.virginia.gov",
+      "calendar_url": "https://lis.virginia.gov/schedule"
+    },
+    {
       "id": "va-os-203e9e4b34b9",
       "jurisdiction": "va",
       "chamber": "other",
@@ -8193,6 +8489,22 @@
       "scheduled_display": "2026-12-08T12:00:00",
       "timezone": "America/New_York",
       "location": "Commonwealth Logistics Support and Coordination Center, 3310 Deepwater Terminal Road, Suite 102, Richmond",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "lis.virginia.gov",
+      "calendar_url": "https://lis.virginia.gov/schedule"
+    },
+    {
+      "id": "va-os-f8bdba40ae6f",
+      "jurisdiction": "va",
+      "chamber": "other",
+      "committee": "Virginia Foundation for Healthy Youth - Board of Trustees",
+      "title": "",
+      "scheduled_iso": "2026-12-08T12:00:00",
+      "scheduled_display": "2026-12-08T12:00:00",
+      "timezone": "America/New_York",
+      "location": "Delta Hotels Richmond Downtown, Rocketts Landing Conference Room, 1st Floor, 555 East Canal Street, Richmond",
       "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,
@@ -8325,7 +8637,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "details_url": "https://lis.blob.core.windows.net/files/1232319.PDF"
     },
     {
       "id": "va-os-e1685e3bd37e",
@@ -8481,6 +8793,22 @@
       "scheduled_display": "2027-01-21T07:30:00",
       "timezone": "America/New_York",
       "location": "House South Conference Room, Room 700-A, General Assembly Building",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "lis.virginia.gov",
+      "calendar_url": "https://lis.virginia.gov/schedule"
+    },
+    {
+      "id": "va-os-410450c01967",
+      "jurisdiction": "va",
+      "chamber": "other",
+      "committee": "Rural Caucus",
+      "title": "",
+      "scheduled_iso": "2027-01-21T16:45:00",
+      "scheduled_display": "2027-01-21T16:45:00",
+      "timezone": "America/New_York",
+      "location": "House South Subcommittee Room, Room 210, General Assembly Building",
       "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,
@@ -8744,6 +9072,22 @@
       "calendar_url": "https://lis.virginia.gov/schedule"
     },
     {
+      "id": "va-os-9653c8841e95",
+      "jurisdiction": "va",
+      "chamber": "other",
+      "committee": "Rural Caucus",
+      "title": "",
+      "scheduled_iso": "2027-02-11T16:45:00",
+      "scheduled_display": "2027-02-11T16:45:00",
+      "timezone": "America/New_York",
+      "location": "House South Subcommittee Room, Room 210, General Assembly Building",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "lis.virginia.gov",
+      "calendar_url": "https://lis.virginia.gov/schedule"
+    },
+    {
       "id": "va-os-76c09b67479b",
       "jurisdiction": "va",
       "chamber": "other",
@@ -8817,6 +9161,22 @@
       "scheduled_display": "2027-02-18T07:30:00",
       "timezone": "America/New_York",
       "location": "House South Conference Room, Room 700-A, General Assembly Building",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "lis.virginia.gov",
+      "calendar_url": "https://lis.virginia.gov/schedule"
+    },
+    {
+      "id": "va-os-8a672520b621",
+      "jurisdiction": "va",
+      "chamber": "other",
+      "committee": "Rural Caucus",
+      "title": "",
+      "scheduled_iso": "2027-02-18T08:00:00",
+      "scheduled_display": "2027-02-18T08:00:00",
+      "timezone": "America/New_York",
+      "location": "House South Subcommittee Room, Room 210, General Assembly Building",
       "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,
@@ -9612,7 +9972,7 @@
       "jurisdiction": "wy",
       "chamber": "joint",
       "committee": "Joint Capitol Square Governance Committee",
-      "title": "",
+      "title": "The purpose of this meeting is to discuss and receive updates on visitor services, Capitol curation, exhibit and wayfinding projects, grounds and landscaping, acoustics project, Capitol Extension work, and future Governance Committee work. The meeting will be held in-person in Cheyenne and remotely with a live video stream available on the Legislature's Website (www.wyoleg.gov). A limited number of participants can sign up to provide public comment virtually for a specified agenda item during the Committee's upcoming meeting. The total amount of time dedicated to virtual public comment is set…",
       "scheduled_iso": "2026-12-15T08:30:00",
       "scheduled_display": "2026-12-15T08:30:00",
       "timezone": "America/Denver",

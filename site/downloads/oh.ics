@@ -11,9 +11,9 @@ UID:oh-cmte_h_education_1_2026-12-08-1000_1581@govbot-public-hearings
 DTSTAMP:20261205T015921Z
 DTSTART:20261208T140000Z
 SUMMARY:Education
-DESCRIPTION:Bills: SB290\, SB311\, HB369\, HB684\, HB623\, HB868\, HB1012\,
-  SB113\nhttps://www.ohiohouse.gov/committees/education/meetings/cmte_h_edu
- cation_1_2026-12-08-1000_1581
+DESCRIPTION:Bills: SB290\, SB311\, HB369\, HB684\, HB623\, HB1012\, SB113\n
+ https://www.ohiohouse.gov/committees/education/meetings/cmte_h_education_1
+ _2026-12-08-1000_1581
 LOCATION:Room 017\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/education/meetings/cmte_h_educatio
  n_1_2026-12-08-1000_1581
@@ -42,6 +42,19 @@ URL:https://www.ohiohouse.gov/committees/judiciary/meetings/cmte_h_judiciar
  y_1_2026-12-08-0915_1584
 END:VEVENT
 BEGIN:VEVENT
+UID:oh-cmte_h_children_human_services_1_2026-12-08-0930_1587@govbot-public-
+ hearings
+DTSTAMP:20261207T205745Z
+DTSTART:20261208T143000Z
+SUMMARY:Children and Human Services
+DESCRIPTION:Bills: HB1043\, HB537\, HB781\, HB782\, HB885\nhttps://www.ohio
+ house.gov/committees/children-and-human-services/meetings/cmte_h_children_
+ human_services_1_2026-12-08-0930_1587
+LOCATION:Room 121\, Ohio Statehouse\, Columbus
+URL:https://www.ohiohouse.gov/committees/children-and-human-services/meetin
+ gs/cmte_h_children_human_services_1_2026-12-08-0930_1587
+END:VEVENT
+BEGIN:VEVENT
 UID:oh-cmte_h_tech_innovation_1_2026-12-08-1000_1580@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261208T143000Z
@@ -59,8 +72,9 @@ DTSTAMP:20261205T015921Z
 DTSTART:20261208T150000Z
 SUMMARY:Health
 DESCRIPTION:Bills: SB149\, SB230\, SB249\, HB300\, HB521\, HB573\, HB809\, 
- HB835\, HB841\, HB856\, HB870\, HB892\, HB906\, HCR50\nhttps://www.ohiohou
- se.gov/committees/health/meetings/cmte_h_health_1_2026-12-08-1000_1589
+ HB835\, HB841\, HB856\, HB870\, HB892\, HB906\, HCR50\, HB1038\, HB783\nht
+ tps://www.ohiohouse.gov/committees/health/meetings/cmte_h_health_1_2026-12
+ -08-1000_1589
 LOCATION:Room 313\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/health/meetings/cmte_h_health_1_20
  26-12-08-1000_1589
@@ -71,8 +85,8 @@ DTSTAMP:20261205T015921Z
 DTSTART:20261208T153000Z
 SUMMARY:General Government
 DESCRIPTION:Bills: HCR45\, HB752\, HCR11\, HB362\, HB400\, HB470\, HB743\, 
- HB761\, HR211\, HB871\nhttps://www.ohiohouse.gov/committees/general-govern
- ment/meetings/cmte_h_gen_govt_1_2026-12-08-1030_1583
+ HB761\, HR211\, HB871\, HB1000\nhttps://www.ohiohouse.gov/committees/gener
+ al-government/meetings/cmte_h_gen_govt_1_2026-12-08-1030_1583
 LOCATION:Room 114\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/general-government/meetings/cmte_h
  _gen_govt_1_2026-12-08-1030_1583

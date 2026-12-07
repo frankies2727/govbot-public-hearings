@@ -7,6 +7,15 @@ X-WR-CALNAME:Tennessee hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:tn-os-99933b6b51d6@govbot-public-hearings
+DTSTAMP:20261207T205745Z
+DTSTART:20261209T160000Z
+SUMMARY:Fiscal Review
+DESCRIPTION:
+LOCATION:House Hearing Room I\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvill
+ e\, TN 37243
+END:VEVENT
+BEGIN:VEVENT
 UID:tn-os-cc40650ebf25@govbot-public-hearings
 DTSTAMP:20261207T012437Z
 DTSTART:20261215T150000Z
@@ -52,10 +61,10 @@ LOCATION:House Hearing Room I\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvill
  e\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-95b1192f9a83@govbot-public-hearings
-DTSTAMP:20261207T012437Z
+UID:tn-os-95e8e6ee57e8@govbot-public-hearings
+DTSTAMP:20261207T205745Z
 DTSTART:20261217T143000Z
-SUMMARY:Joint Miscellaneous
+SUMMARY:TACIR
 DESCRIPTION:
 LOCATION:House Hearing Room I\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvill
  e\, TN 37243

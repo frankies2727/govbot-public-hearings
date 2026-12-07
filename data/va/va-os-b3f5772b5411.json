@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://lis.virginia.gov/schedule",
   "chamber": "joint",
   "committee": "Joint Rules Committee",
+  "details_url": "https://lis.blob.core.windows.net/files/1232319.PDF",
   "first_seen": "2026-12-04T10:08:47Z",
   "id": "va-os-b3f5772b5411",
   "jurisdiction": "va",

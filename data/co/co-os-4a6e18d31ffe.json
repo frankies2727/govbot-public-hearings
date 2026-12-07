@@ -2,9 +2,9 @@
   "bills": [],
   "chamber": "other",
   "committee": "Commission on Medicaid",
-  "details_url": "https://leg.colorado.gov/agenda/committee/2026101915383912",
-  "first_seen": "2026-11-28T05:04:21Z",
-  "id": "co-os-e314589dc7ac",
+  "details_url": "https://leg.colorado.gov/agenda/committee/202612712104608",
+  "first_seen": "2026-12-07T20:57:45Z",
+  "id": "co-os-4a6e18d31ffe",
   "jurisdiction": "co",
   "location": "LSB A, 200 E Colfax Ave, Denver, CO 80203",
   "scheduled_display": "2026-12-09T09:00:00",
@@ -12,6 +12,6 @@
   "source": "leg.colorado.gov",
   "status": "scheduled",
   "timezone": "America/Denver",
-  "title": "On the agenda: Commission Final Report",
+  "title": "On the agenda: Final Report Review; Next Steps and Final Vote",
   "witness_slip_url": null
 }

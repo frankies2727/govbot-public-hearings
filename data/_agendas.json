@@ -1,4 +1,11 @@
 {
+  "https://accessible.oksenate.gov/committees/meeting-notices/oklahoma-medical-marijuana-authority-omma-5": [
+    [
+      "",
+      false
+    ],
+    "2026-12-07"
+  ],
   "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=898BAF5A-97C8-F111-AAAE-001DD803847B": [
     [
       "",
@@ -370,13 +377,6 @@
     ],
     "2026-12-04"
   ],
-  "https://leg.colorado.gov/agenda/committee/2026101915383912": [
-    [
-      "Commission Final Report",
-      true
-    ],
-    "2026-12-07"
-  ],
   "https://leg.colorado.gov/agenda/committee/2026102909570519": [
     [
       "Unif. Guardianship, Conservatorship, & Other Protective Arrangements Act (2017); Uniform Consumer Debt Default Judgments Act (2023); Uniform Health-Care Decisions Act (2023); Uniform Occupational Licenses of Servicemembers and Military Spouses Act …",
@@ -461,6 +461,13 @@
     ],
     "2026-12-05"
   ],
+  "https://leg.colorado.gov/agenda/committee/202612712104608": [
+    [
+      "Final Report Review; Next Steps and Final Vote",
+      false
+    ],
+    "2026-12-07"
+  ],
   "https://leg.colorado.gov/agenda/committee/202632712434018": [
     [
       "Department of Public Health and Environment, Air Pollution Control Division, Performance Audit, November 2026; Colorado Community College System (CCCS), Information Security, Information Technology (IT) Performance…; Executive Session Pursuant to Section 24-6-402(3)(a)(IV): Colorado Community College System (CCCS),…; End Executive Session …",
@@ -531,6 +538,13 @@
     ],
     "2026-12-06"
   ],
+  "https://lims.dccouncil.gov/Hearings/hearings/3496": [
+    [
+      "",
+      false
+    ],
+    "2026-12-07"
+  ],
   "https://lis.blob.core.windows.net/files/1232212.PDF": [
     [
       "",
@@ -544,6 +558,13 @@
       false
     ],
     "2026-12-06"
+  ],
+  "https://lis.blob.core.windows.net/files/1232319.PDF": [
+    [
+      "",
+      false
+    ],
+    "2026-12-07"
   ],
   "https://sdlegislature.gov/Interim/Committee/496/Detail": [
     [
@@ -888,12 +909,12 @@
     ],
     "2026-12-07"
   ],
-  "https://www.ncleg.gov/LegislativeCalendarEvent/134630": [
+  "https://www.ncleg.gov/LegislativeCalendarEvent/135632": [
     [
       "",
       false
     ],
-    "2026-12-05"
+    "2026-12-07"
   ],
   "https://www.njleg.state.nj.us/live-proceedings/2026-12-07-00:00:00/ABU/Meeting": [
     [
@@ -1077,6 +1098,20 @@
     ],
     "2026-12-07"
   ],
+  "https://www.njleg.state.nj.us/live-proceedings/2026-12-17-16:30:00/LRC/Meeting": [
+    [
+      "",
+      false
+    ],
+    "2026-12-07"
+  ],
+  "https://www.ohiohouse.gov/committees/children-and-human-services/meetings/cmte_h_children_human_services_1_2026-12-08-0930_1587": [
+    [
+      "",
+      false
+    ],
+    "2026-12-07"
+  ],
   "https://www.ohiohouse.gov/committees/education/meetings/cmte_h_education_1_2026-12-08-1000_1581": [
     [
       "",
@@ -1210,6 +1245,20 @@
     ],
     "2026-12-07"
   ],
+  "https://www.scstatehouse.gov/agendas/126h16701.pdf": [
+    [
+      "Election of Officers; Chairman; 1st Vice-Chairman; 2nd Vice-Chairman …",
+      false
+    ],
+    "2026-12-07"
+  ],
+  "https://www.scstatehouse.gov/agendas/126h16702.pdf": [
+    [
+      "Election of Officers; Chairman; 1st Vice-Chairman; 2nd Vice-Chairman",
+      false
+    ],
+    "2026-12-07"
+  ],
   "https://www.scstatehouse.gov/agendas/126j16697.pdf": [
     [
       "Special Presentation: Presentation from the 2026 Middle School Data Trailblazer Award Winner, Rebecca…; Academic Standards & Assessments Subcommittee; EIA & Improvement Mechanisms Subcommittee; Executive Director’s Update",
@@ -1218,13 +1267,6 @@
     "2026-12-06"
   ],
   "https://www.transitchicago.com/assets/1/21/ChangeofDate_TimePublication_-Dec2026.pdf?44755": [
-    [
-      "",
-      false
-    ],
-    "2026-12-04"
-  ],
-  "https://www.wyoleg.gov/Calendar/20261201/Meeting?type=committee&id=15192": [
     [
       "",
       false

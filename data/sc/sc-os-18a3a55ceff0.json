@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.scstatehouse.gov/meetings.php?chamber=S",
+  "chamber": "senate",
+  "committee": "Senate Chaplain Committee Meeting",
+  "first_seen": "2026-12-07T20:57:45Z",
+  "id": "sc-os-18a3a55ceff0",
+  "jurisdiction": "sc",
+  "location": "Gressette Building, 1101 Pendleton St, Columbia, SC 29201 Room 207",
+  "scheduled_display": "2026-12-08T10:00:00",
+  "scheduled_iso": "2026-12-08T10:00:00",
+  "source": "www.scstatehouse.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "HB1043",
+      "slips": null,
+      "title": "Measure the performance of public children services agencies",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb1043"
+    },
+    {
+      "id": "HB537",
+      "slips": null,
+      "title": "Regulate midwifery, birth centers; designate Day of the Midwife",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb537"
+    },
+    {
+      "id": "HB781",
+      "slips": null,
+      "title": "Regards procedures for inspecting child care providers",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb781"
+    },
+    {
+      "id": "HB782",
+      "slips": null,
+      "title": "Enact the At-Home Infant Care Program Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb782"
+    },
+    {
+      "id": "HB885",
+      "slips": null,
+      "title": "Enact the Family Home Visits Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb885"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Children and Human Services",
+  "details_url": "https://www.ohiohouse.gov/committees/children-and-human-services/meetings/cmte_h_children_human_services_1_2026-12-08-0930_1587",
+  "first_seen": "2026-12-07T20:57:45Z",
+  "id": "oh-cmte_h_children_human_services_1_2026-12-08-0930_1587",
+  "jurisdiction": "oh",
+  "location": "Room 121, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-08T09:30:00",
+  "scheduled_iso": "2026-12-08T09:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

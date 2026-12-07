@@ -15,12 +15,30 @@ DESCRIPTION:
 LOCATION:Virtual Meeting
 END:VEVENT
 BEGIN:VEVENT
+UID:va-os-66652aec0a48@govbot-public-hearings
+DTSTAMP:20261207T205745Z
+DTSTART:20261208T143000Z
+SUMMARY:Virginia Foundation for Healthy Youth - Marketing Committee
+DESCRIPTION:
+LOCATION:Delta Hotels Richmond Downtown\, Rocketts Landing Conference Room\
+ , 1st Floor\, 555 East Canal Street\, Richmond
+END:VEVENT
+BEGIN:VEVENT
 UID:va-os-001854005ce5@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261208T150000Z
 SUMMARY:Press Conference: Replace the 2023 Model Policies
 DESCRIPTION:
 LOCATION:House Briefing Room\, Room 209\, General Assembly Building
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-d344854f967c@govbot-public-hearings
+DTSTAMP:20261207T205745Z
+DTSTART:20261208T151500Z
+SUMMARY:Virginia Foundation for Healthy Youth - Research Committee
+DESCRIPTION:
+LOCATION:Delta Hotels Richmond Downtown\, Rocketts Landing Conference Room\
+ , 1st Floor\, 555 East Canal Street\, Richmond
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-b9965e01e925@govbot-public-hearings
@@ -31,6 +49,15 @@ DESCRIPTION:
 LOCATION:1604 Santa Rosa Road\, Suite 200\, Richmond
 END:VEVENT
 BEGIN:VEVENT
+UID:va-os-fe49946c6ac9@govbot-public-hearings
+DTSTAMP:20261207T205745Z
+DTSTART:20261208T160000Z
+SUMMARY:Virginia Foundation for Healthy Youth - Program Committee
+DESCRIPTION:
+LOCATION:Delta Hotels Richmond Downtown\, Rocketts Landing Conference Room\
+ , 1st Floor\, 555 East Canal Street\, Richmond
+END:VEVENT
+BEGIN:VEVENT
 UID:va-os-203e9e4b34b9@govbot-public-hearings
 DTSTAMP:20261205T015921Z
 DTSTART:20261208T170000Z
@@ -38,6 +65,15 @@ SUMMARY:Secure and Resilient Commonwealth Panel
 DESCRIPTION:
 LOCATION:Commonwealth Logistics Support and Coordination Center\, 3310 Deep
  water Terminal Road\, Suite 102\, Richmond
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-f8bdba40ae6f@govbot-public-hearings
+DTSTAMP:20261207T205745Z
+DTSTART:20261208T170000Z
+SUMMARY:Virginia Foundation for Healthy Youth - Board of Trustees
+DESCRIPTION:
+LOCATION:Delta Hotels Richmond Downtown\, Rocketts Landing Conference Room\
+ , 1st Floor\, 555 East Canal Street\, Richmond
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-81417080b4e3@govbot-public-hearings
@@ -104,8 +140,9 @@ UID:va-os-b3f5772b5411@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261217T133000Z
 SUMMARY:Joint Rules Committee
-DESCRIPTION:
+DESCRIPTION:https://lis.blob.core.windows.net/files/1232319.PDF
 LOCATION:House Room B\, Room 205\, General Assembly Building
+URL:https://lis.blob.core.windows.net/files/1232319.PDF
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-e1685e3bd37e@govbot-public-hearings
@@ -195,6 +232,15 @@ DTSTART:20270121T123000Z
 SUMMARY:Hampton Roads Caucus
 DESCRIPTION:
 LOCATION:House South Conference Room\, Room 700-A\, General Assembly Buildi
+ ng
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-410450c01967@govbot-public-hearings
+DTSTAMP:20261207T205745Z
+DTSTART:20270121T214500Z
+SUMMARY:Rural Caucus
+DESCRIPTION:
+LOCATION:House South Subcommittee Room\, Room 210\, General Assembly Buildi
  ng
 END:VEVENT
 BEGIN:VEVENT
@@ -341,6 +387,15 @@ LOCATION:House South Conference Room\, Room 700-A\, General Assembly Buildi
  ng
 END:VEVENT
 BEGIN:VEVENT
+UID:va-os-9653c8841e95@govbot-public-hearings
+DTSTAMP:20261207T205745Z
+DTSTART:20270211T214500Z
+SUMMARY:Rural Caucus
+DESCRIPTION:
+LOCATION:House South Subcommittee Room\, Room 210\, General Assembly Buildi
+ ng
+END:VEVENT
+BEGIN:VEVENT
 UID:va-os-76c09b67479b@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20270217T123000Z
@@ -383,6 +438,15 @@ DTSTART:20270218T123000Z
 SUMMARY:Hampton Roads Caucus
 DESCRIPTION:
 LOCATION:House South Conference Room\, Room 700-A\, General Assembly Buildi
+ ng
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-8a672520b621@govbot-public-hearings
+DTSTAMP:20261207T205745Z
+DTSTART:20270218T130000Z
+SUMMARY:Rural Caucus
+DESCRIPTION:
+LOCATION:House South Subcommittee Room\, Room 210\, General Assembly Buildi
  ng
 END:VEVENT
 BEGIN:VEVENT

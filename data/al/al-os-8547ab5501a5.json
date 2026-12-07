@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://alaleg.gov/schedule/meetings",
+  "chamber": "other",
+  "committee": "Contract Review Permanent Legislative Oversight Committee Meeting",
+  "first_seen": "2026-12-07T20:57:45Z",
+  "id": "al-os-8547ab5501a5",
+  "jurisdiction": "al",
+  "location": "",
+  "scheduled_display": "2027-02-04T08:30:00",
+  "scheduled_iso": "2027-02-04T08:30:00",
+  "source": "alaleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

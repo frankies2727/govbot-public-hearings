@@ -25,6 +25,16 @@ LOCATION:Friday Institute for Educational Innovation
 URL:https://www.ncleg.gov/LegislativeCalendarEvent/134383
 END:VEVENT
 BEGIN:VEVENT
+UID:nc-cal-135632@govbot-public-hearings
+DTSTAMP:20261207T205745Z
+DTSTART:20261214T170000Z
+SUMMARY:North Carolina Child Fatality Task Force
+DESCRIPTION:https://www.ncleg.gov/LegislativeCalendarEvent/135632
+LOCATION:1915 Health Services Way\, Raleigh\; livestream link on meeting sc
+ hedule on committee website
+URL:https://www.ncleg.gov/LegislativeCalendarEvent/135632
+END:VEVENT
+BEGIN:VEVENT
 UID:nc-cal-134384@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20270125T150000Z
