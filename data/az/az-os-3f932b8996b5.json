@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.azleg.gov/Alis-Today/",
+  "chamber": "other",
+  "committee": "Inaugural MCMS Day at the Capitol",
+  "first_seen": "2026-12-07T01:24:37Z",
+  "id": "az-os-3f932b8996b5",
+  "jurisdiction": "az",
+  "location": "Historic Senate Chamber",
+  "scheduled_display": "2027-02-05T10:00:00",
+  "scheduled_iso": "2027-02-05T10:00:00",
+  "source": "www.azleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Phoenix",
+  "title": "",
+  "witness_slip_url": null
+}

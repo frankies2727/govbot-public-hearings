@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:34:17Z",
+  "generated_at": "2026-12-07T01:24:37Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -7,9 +7,9 @@
       "name": "USA (Federal)",
       "participation": "public_comment",
       "portal_url": "https://www.regulations.gov/",
-      "open_total": 224,
-      "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F06%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
-      "notice_total": 728,
+      "open_total": 229,
+      "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F07%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
+      "notice_total": 750,
       "notice_categories": [
         {
           "key": "rfi",
@@ -29,7 +29,7 @@
         {
           "key": "meetings",
           "label": "Meetings & listening sessions",
-          "total": 5
+          "total": 4
         },
         {
           "key": "privacy",
@@ -39,15 +39,15 @@
         {
           "key": "paperwork",
           "label": "Forms & paperwork reviews",
-          "total": 487
+          "total": 507
         },
         {
           "key": "other",
           "label": "Other notices",
-          "total": 92
+          "total": 95
         }
       ],
-      "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F06%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
+      "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F07%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
     },
     {
       "code": "usa",
@@ -83,38 +83,10 @@
       "full_list_url": "https://chicityclerkelms.chicago.gov/Meetings/"
     },
     {
-      "code": "cle",
-      "name": "Cleveland City Council",
-      "participation": "public_comment",
-      "portal_url": "https://www.clevelandcitycouncil.gov/public-comment",
-      "participate_url": "https://www.clevelandcitycouncil.gov/public-comment",
-      "participate_label": "Register to speak",
-      "how_to": "To speak at a regular Monday evening Cleveland City Council meeting, register between noon the Wednesday before and 2 p.m. that Monday: online, in person at City Hall Room 220, or by emailing the form to publiccomment@clevelandcitycouncil.gov. The first 10 people to register speak, for three minutes each, and Council tells you by email or phone if you're one of them. Registrations and comments are public records.",
-      "full_list_url": "https://cityofcleveland.legistar.com/Calendar.aspx"
-    },
-    {
       "code": "co",
       "name": "Colorado",
       "participation": "written_testimony",
       "portal_url": "https://sites.coleg.gov/public-testimony/about"
-    },
-    {
-      "code": "cook",
-      "name": "Cook County Board",
-      "participation": "public_comment",
-      "portal_url": "https://cook-county.legistar.com/Calendar.aspx",
-      "how_to": "To speak at a Cook County Board or committee meeting, register with the Board Secretary at least 24 hours before it (each meeting's notice links its sign-up form), then speak for up to three minutes in person or remotely on an item on that meeting's agenda. You can instead email written comments to cookcounty.board@cookcountyil.gov; those sent at least 24 hours ahead go to every commissioner and are posted with the meeting. Or file a Record of Committee Witness form to say you support or oppose an item without speaking.",
-      "full_list_url": "https://cook-county.legistar.com/Calendar.aspx"
-    },
-    {
-      "code": "cpd",
-      "name": "Chicago Park District Board",
-      "participation": "public_comment",
-      "portal_url": "https://chicagoparkdistrict.legistar.com/Calendar.aspx",
-      "participate_url": "https://www.chicagoparkdistrict.com/speaking-board-meetings",
-      "participate_label": "How to sign up to speak",
-      "how_to": "To speak at a Chicago Park District Board of Commissioners meeting, register in advance: sign-up opens at noon the Friday before the meeting and closes at noon Monday, online or in person at the Park District's headquarters, 4830 S. Western Ave. Each speaker has two minutes, within a 30-minute public comment period. If you can't speak, write to the Board at commissioners@chicagoparkdistrict.com. Public hearings and committee meetings follow the same rules, with their own sign-up days.",
-      "full_list_url": "https://chicagoparkdistrict.legistar.com/Calendar.aspx"
     },
     {
       "code": "cps",
@@ -315,8 +287,7 @@
       "code": "wi",
       "name": "Wisconsin",
       "participation": "written_testimony",
-      "portal_url": "https://docs.legis.wisconsin.gov/",
-      "last_confirmed": "2026-12-06T01:10:43Z"
+      "portal_url": "https://docs.legis.wisconsin.gov/"
     },
     {
       "code": "wy",
@@ -330,18 +301,15 @@
     "usa": 23,
     "ak": 1,
     "ar": 16,
-    "az": 59,
+    "az": 58,
     "chi": 10,
-    "cle": 2,
     "co": 19,
-    "cook": 3,
-    "cpd": 2,
     "cps": 1,
     "ct": 23,
     "cta": 1,
     "dc": 14,
     "ga": 3,
-    "gu": 2,
+    "gu": 4,
     "hi": 2,
     "ia": 4,
     "ky": 4,
@@ -363,7 +331,7 @@
     "pr": 3,
     "sc": 12,
     "sd": 2,
-    "tn": 10,
+    "tn": 9,
     "ut": 7,
     "va": 48,
     "wa": 39,
@@ -371,30 +339,6 @@
     "wy": 7
   },
   "hearings": [
-    {
-      "id": "us-2026-20720",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Food and Drug Administration",
-      "title": "Challenges and Solutions in Lot-Level Food Traceability; Public Meeting",
-      "scheduled_iso": "2026-12-06",
-      "scheduled_display": "Comments due Dec 6, 2026",
-      "timezone": null,
-      "location": "Online · Regulations.gov",
-      "status": "open",
-      "bills": [
-        {
-          "id": "FDA-2014-N-0053-1398",
-          "title": "Challenges and Solutions in Lot-Level Food Traceability; Public Meeting",
-          "url": "https://www.federalregister.gov/documents/2026/10/09/2026-20720/challenges-and-solutions-in-lot-level-food-traceability-public-meeting",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20720/challenges-and-solutions-in-lot-level-food-traceability-public-meeting",
-      "witness_slip_url": "https://www.regulations.gov/commenton/FDA-2014-N-0053-1398",
-      "source": "federalregister.gov",
-      "category": "meetings"
-    },
     {
       "id": "us-2026-18282",
       "jurisdiction": "us",
@@ -867,6 +811,30 @@
       "witness_slip_url": "https://www.regulations.gov/commenton/FWS-R7-ES-2026-4357-0002",
       "source": "federalregister.gov",
       "category": "environment"
+    },
+    {
+      "id": "us-2026-19340",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Land Management Bureau",
+      "title": "Application for Withdrawal and Opportunity for a Public Meeting; Comanche County, Oklahoma",
+      "scheduled_iso": "2026-12-21",
+      "scheduled_display": "Comments due Dec 21, 2026",
+      "timezone": null,
+      "location": "Online · Federal Register",
+      "status": "open",
+      "bills": [
+        {
+          "id": "2026-19340",
+          "title": "Application for Withdrawal and Opportunity for a Public Meeting; Comanche County, Oklahoma",
+          "url": "https://www.federalregister.gov/documents/2026/09/22/2026-19340/application-for-withdrawal-and-opportunity-for-a-public-meeting-comanche-county-oklahoma",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/09/22/2026-19340/application-for-withdrawal-and-opportunity-for-a-public-meeting-comanche-county-oklahoma",
+      "witness_slip_url": "https://www.federalregister.gov/documents/2026/09/22/2026-19340/application-for-withdrawal-and-opportunity-for-a-public-meeting-comanche-county-oklahoma",
+      "source": "federalregister.gov",
+      "category": "meetings"
     },
     {
       "id": "usa-senate-338917",
@@ -1622,38 +1590,6 @@
       "witness_slip_url": null,
       "source": "www.arkleg.state.ar.us",
       "calendar_url": "https://www.arkleg.state.ar.us/Calendars/Meetings"
-    },
-    {
-      "id": "az-os-4863d437a975",
-      "jurisdiction": "az",
-      "chamber": "other",
-      "committee": "Skechers Hot Chocolate Run",
-      "title": "",
-      "scheduled_iso": "2026-12-06T07:00:00",
-      "scheduled_display": "2026-12-06T07:00:00",
-      "timezone": "America/Phoenix",
-      "location": "Wesley Bolin Plaza",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
-    },
-    {
-      "id": "az-os-9a62539bec2d",
-      "jurisdiction": "az",
-      "chamber": "other",
-      "committee": "YMCA Youth and Gov Impact Lunch",
-      "title": "",
-      "scheduled_iso": "2026-12-06T12:00:00",
-      "scheduled_display": "2026-12-06T12:00:00",
-      "timezone": "America/Phoenix",
-      "location": "Senate lawn",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
     },
     {
       "id": "az-os-5ad7882cf6e3",
@@ -2568,6 +2504,22 @@
       "calendar_url": "https://www.azleg.gov/Alis-Today/"
     },
     {
+      "id": "az-os-3f932b8996b5",
+      "jurisdiction": "az",
+      "chamber": "other",
+      "committee": "Inaugural MCMS Day at the Capitol",
+      "title": "",
+      "scheduled_iso": "2027-02-05T10:00:00",
+      "scheduled_display": "2027-02-05T10:00:00",
+      "timezone": "America/Phoenix",
+      "location": "Historic Senate Chamber",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.azleg.gov",
+      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+    },
+    {
       "id": "chi-f8691f79-75df-f111-84ea-001dd80efcf5",
       "jurisdiction": "chi",
       "chamber": "other",
@@ -2739,519 +2691,11 @@
       "source": "chicityclerkelms.chicago.gov"
     },
     {
-      "id": "cle-lg-3981",
-      "jurisdiction": "cle",
-      "chamber": "other",
-      "committee": "Committee of the Whole",
-      "title": "On the agenda: Committee of the Whole Agenda Notice 12/7/2026 Not available Not available 915-2026 1 Emergency Ordinance AN…",
-      "scheduled_iso": "2026-12-07T09:00:00",
-      "scheduled_display": "2026-12-07T09:00:00",
-      "timezone": "America/New_York",
-      "location": "Mercedes Cotner Committee Room 217, Cleveland City Hall, 601 Lakeside Ave E",
-      "status": "scheduled",
-      "bills": [
-        {
-          "id": "915-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37260&GUID=B3EA8A3F-069C-4DF4-ABFB-2D4808F2EDD0",
-          "title": "AN EMERGENCY ORDINANCE To amend Sections 457.02, 457.03, 457.10, and 457.99 of the Codified Ordinances of Cleveland, Ohio, 1976, as amended by various ordinances, relating to public garages and parking lots."
-        },
-        {
-          "id": "1231-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37598&GUID=DDB38495-6741-4DB1-8200-69A62967B5EB",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Directors of Development and/or Public Safety, to enter into one or more agreements with the Board of Education of the Cleveland Municipal School District for the exchange of…"
-        },
-        {
-          "id": "1242-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37616&GUID=1A4361E7-CF0C-4B39-9C09-C0B8B93AAFAC",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Public Safety to enter into an agreement with the Cleveland Municipal School district also known as Cleveland Metropolitan School District relating to the purchase…"
-        },
-        {
-          "id": "1283-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37662&GUID=B73372E4-AA5E-4FB8-AB15-C7F99B32068D",
-          "title": "AN EMERGENCY ORDINANCE To authorize the Director of Parks and Recreation to enter into an amendment to Lease Agreement No. CT-4501-LA2025*0026 with the Cavaliers D-League, LLC to change certain terms of the lease."
-        },
-        {
-          "id": "1318-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37704&GUID=E7838C1C-82A4-4379-A9D0-22B17154D6F8",
-          "title": "AN EMERGENCY ORDINANCE Determining the method of making the public improvement of maintaining, repairing and modifying two Central Detention Basin structure outlets; and authorizing the Director of Port Control to…"
-        },
-        {
-          "id": "1323-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37717&GUID=C98F678C-9ECD-468C-BDB7-C51A5C1536AD",
-          "title": "AN EMERGENCY ORDINANCE Determining the method of making the public improvement of constructing, rehabilitating and renovating 2001 Payne Avenue; authorizing the Director of Capital Projects to enter into one or more…"
-        },
-        {
-          "id": "1366-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37763&GUID=7F4D11F4-956D-4C04-9F2C-899E7A9E177D",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Port Control to exercise the option to renew Contract No. CT-3002-PS2022-0102 with SP Plus Corporation to provide maintenance, operation and management services for…"
-        },
-        {
-          "id": "1367-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37764&GUID=02DC4DC7-0017-4CB6-8EF4-FB65951EF0D0",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Port Control to exercise the second option to renew Contract No. PS2025-65 with Downtown Cleveland Alliance to maintain, manage, secure, and promote City-owned…"
-        },
-        {
-          "id": "1368-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37765&GUID=34E7DEC0-B123-4AE1-8316-51D9F93B6187",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Port Control to enter into an amendment to the Lease by Way of Concession No. CT 3001-LS 2019*015 with Alclear LLC, dba CLEAR for the operation and maintenance of up…"
-        },
-        {
-          "id": "1370-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37767&GUID=1C27C247-F40A-469C-AFB2-353DD2235E6E",
-          "title": "AN EMERGENCY ORDINANCE To amend the title and Sections 1, 2, 3, and 8 of Ordinance No. 692-2021, passed October 11, 2021, as amended, relating to contracts and licenses necessary for ongoing mandatory environmental…"
-        },
-        {
-          "id": "1372-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37769&GUID=0BEC74E0-A8FF-484F-92F0-71326A7D9499",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Port Control to enter into one or more contracts with Sightline, Inc. for Airfield Marking Assessment services, for the Division of Airports, Department of Port…"
-        },
-        {
-          "id": "1375-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37772&GUID=3F4F6B45-7E30-4E52-AAAE-5D185EAA400A",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Development to enter into an Enterprise Zone Agreement with Reserve Premier, LLC, and/or its designee, to provide for tax abatement for certain real property…"
-        },
-        {
-          "id": "1378-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37775&GUID=63390C1D-1D47-4FE4-A1D4-9A6066BD9DAB",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Public Safety to enter into contract with Axon Enterprises, Inc. for professional services necessary to install, design, implement and test an automated license plate…"
-        },
-        {
-          "id": "1381-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37778&GUID=B8DC6A7B-AB5B-4382-8198-231071253EEB",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Capital Projects to renew the lease with John L. Textoris, Jr. and Sara Textoris for certain property located under the Superior Viaduct Arch Number 4, for a term of…"
-        },
-        {
-          "id": "1382-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37779&GUID=FEC3459F-72EB-4A1C-9B26-A9BDCD595269",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Port Control to enter into various written standard purchase and requirement contracts needed for materials, equipment, supplies, and services necessary for general…"
-        },
-        {
-          "id": "1385-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37782&GUID=361AAA58-9DA0-4FD2-BF1E-565D3EC403A2",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Directors of Parks and Recreation and/or Capital Projects to enter into an agreement with the Cleveland Browns Stadium Company LLC to reimburse the Cleveland Browns for the…"
-        },
-        {
-          "id": "1390-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37787&GUID=2A60A6A0-49B7-4F06-831B-D991A6DB0F73",
-          "title": "AN EMERGENCY ORDINANCE Determining the method of making the public improvement of constructing a new terminal headhouse, new Concourse D, and all associated demolition and infrastructure at Cleveland Hopkins…"
-        },
-        {
-          "id": "1391-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37788&GUID=12047A77-DB3E-4CC9-9EE6-FFF38FFD8E0E",
-          "title": "AN EMERGENCY ORDINANCE Giving consent of the City of Cleveland to the Director of Transportation of the State of Ohio to replace the Martin Luther King Jr. Drive bridge over Doan Brook; authorizing agreements; and…"
-        },
-        {
-          "id": "1392-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37789&GUID=A4431F24-D899-4205-80C4-F24084AF0A15",
-          "title": "AN EMERGENCY ORDINANCE Giving consent of the City of Cleveland to the Director of Transportation of the State of Ohio to improve Martin Luther King Jr. Drive from East 116th Street to Kinsman Avenue; authorizing…"
-        },
-        {
-          "id": "1393-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37790&GUID=89F235E0-C767-4A4B-B9D8-F890F45DBDEF",
-          "title": "AN EMERGENCY ORDINANCE Establishing a Neighborhood Development Subfund for various neighborhood development activities properly benefiting the public by improving the quality of life for residents and businesses."
-        },
-        {
-          "id": "1398-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37795&GUID=C8A9A218-E6CC-4277-B46D-BB938D2D70A5",
-          "title": "AN EMERGENCY RESOLUTION Declaring the intent to vacate a portion of East 81st Street."
-        },
-        {
-          "id": "1435-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37839&GUID=995E75BF-36EF-429F-8025-7909BDE08622",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Finance, on behalf of the Mayor’s Office of Prevention, Intervention and Opportunity, to enter into one or more contracts with Bridgeport Group, LLC for the purpose of…"
-        },
-        {
-          "id": "1436-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37840&GUID=CC207042-4D51-41B5-A814-8ECA6398979E",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Port Control to enter into one or more contracts with AEM Commercial, Inc., to provide the Earth Networks Sferics Siren system and related equipment, services and…"
-        },
-        {
-          "id": "1437-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37845&GUID=E3C4E664-BFDA-4123-835E-5F743A7FFE22",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Development and the Commissioner of Purchases and Supplies to enter into an agreement(s) with the Cleveland Metropolitan School District providing for the exchange of…"
-        },
-        {
-          "id": "1438-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37846&GUID=D33C89EA-68AA-469D-B2D2-AD5452CE048B",
-          "title": "AN EMERGENCY ORDINANCE Approving the Tax Incentive Review Council’s Year 2025 recommendations."
-        },
-        {
-          "id": "1439-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37847&GUID=278FB4BB-9DED-474A-B210-1FBA5F58E615",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Public Safety to enter into one or more contracts without competitive bidding with CompX Security Products and/or CompX Fort for the purchase of narcotics lock boxes…"
-        },
-        {
-          "id": "1440-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37848&GUID=6972353E-E5A6-4212-8E5F-C604961D0BD7",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Development to enter into a non-forgivable loan agreement with Reese Consumer Health Corporation, or its designee, to provide economic development assistance to…"
-        },
-        {
-          "id": "1444-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37852&GUID=870855F7-DD18-44EB-A291-32FF3A5E8B80",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Public Safety to amend Contract No. CT-6002-PS2024-0393 with Axon Enterprise, Inc. to add two additional one-year options to renew exercisable by the Director of…"
-        },
-        {
-          "id": "1471-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37879&GUID=12D168BA-6E0E-4F12-8BD6-23D44B77C41B",
-          "title": "AN EMERGENCY ORDINANCE To authorize the Director of Parks and Recreation to enter into one or more agreements for property operations and/or programing at various locations in the City, for the Department of Parks and…"
-        },
-        {
-          "id": "1478-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37886&GUID=9C9C699C-4CC8-4744-881C-3C3F82FE737D",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Community Development to lease certain property located at 1550 Superior Avenue to the Northeast Ohio Coalition for the Homeless for the public purpose of operating a…"
-        },
-        {
-          "id": "1481-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37889&GUID=756CEC71-5B58-4EF1-97FD-008D99F7F12E",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Port Control to employ one or more professional consultants to provide marketing and advertising services to promote and advertise Cleveland Hopkins International and…"
-        },
-        {
-          "id": "1483-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37891&GUID=9AFCCCB1-298E-4AB1-B2F2-E3EB42E5EAD0",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the purchase by one or more requirement contracts of asphalt for runways, taxiways, ramps, and roadways, including labor and materials for repair and installation, if necessary, for…"
-        },
-        {
-          "id": "1484-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37892&GUID=F997B780-1CEB-4408-942D-BC7FBF249406",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the purchase by one or more requirement contracts of FAA-approved deicing chemicals, for the various divisions of the Department of Port Control, for a period of one year, with three…"
-        },
-        {
-          "id": "1485-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37893&GUID=7B58DC47-E65C-488F-8FED-1F656BAB810E",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the purchase or rental by one or more requirement contracts of machines, equipment, and supplies needed for airport operations, and for materials, equipment, supplies, and services…"
-        },
-        {
-          "id": "1487-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37895&GUID=513BE9C5-4B39-402D-9D6F-F6989B20A667",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Community Development to enter into one or more agreements with the Cleveland Development Foundation, or its designee, to implement a window replacement pilot program…"
-        },
-        {
-          "id": "1488-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37896&GUID=D679D13B-2374-4001-8F86-1833A116D43A",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Mayor and the Commissioner of Purchases and Supplies to sell certain City-owned property no longer needed for the City’s public use located immediately south of 13105 Tyler Avenue…"
-        },
-        {
-          "id": "1490-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37898&GUID=7FABAEB2-6B2D-45DA-9CD2-DCF4B114B51D",
-          "title": "AN EMERGENCY ORDINANCE To make additional appropriations of Six Million One Hundred Thousand Dollars ($6,100,000) within the Special Revenue Fund, Five Hundred Fifty Thousand Dollars ($550,000) within the Sinking Fund…"
-        },
-        {
-          "id": "1491-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37899&GUID=440C6D52-450B-4645-8FD9-921A7054791A",
-          "title": "AN EMERGENCY ORDINANCE To provide for the transfer and amendment to the General Fund appropriations in the amount of Twenty-Eight Million Four Hundred Forty Thousand Dollars ($28,440,000), and One Hundred Forty…"
-        },
-        {
-          "id": "1521-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37934&GUID=7BF2A864-ED4C-4D04-AFF2-A887B78742DB",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Development to enter into a Tax Increment Financing Agreement with HOVR Holdings, LLC, and/or its designee, to assist with the financing of the MMY US, Inc. project to…"
-        }
-      ],
-      "details_url": "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3981&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD",
-      "witness_slip_url": null,
-      "source": "cityofcleveland.legistar.com"
-    },
-    {
-      "id": "cle-lg-3965",
-      "jurisdiction": "cle",
-      "chamber": "other",
-      "committee": "City Council",
-      "title": "Council Meeting starting time may be subject to change.",
-      "scheduled_iso": "2026-12-07T19:00:00",
-      "scheduled_display": "2026-12-07T19:00:00",
-      "timezone": "America/New_York",
-      "location": "Council Chambers, Cleveland City Hall, 601 Lakeside Ave E",
-      "status": "scheduled",
-      "bills": [
-        {
-          "id": "1560-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37984&GUID=B0414E8E-116B-4E2C-81FB-75DECFFB4A0A",
-          "title": "#10021992-1. Transfer of Ownership Application, D3 D2x, D2 D3A. Caminos Cantina 1300 W.9th St. (Ward 7)."
-        },
-        {
-          "id": "1561-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37985&GUID=A27D3408-F2A0-4D40-A588-F80829BA8675",
-          "title": "Condolence Resolution for Petro Mahlay"
-        },
-        {
-          "id": "1562-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37986&GUID=3AA33E13-7462-4E01-AB9D-20431D5E4C4A",
-          "title": "Condolence Resolution for Jeannette G. Anderson"
-        },
-        {
-          "id": "1563-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37987&GUID=0AA79813-9B61-4DDE-842E-3108784B858C",
-          "title": "Condolence Resolution for Kathleen F. Sheehan"
-        },
-        {
-          "id": "1564-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37988&GUID=270E80A2-3610-42EA-86B1-C53A65C7222B",
-          "title": "Condolence Resolution for Eva Mae Torbert"
-        },
-        {
-          "id": "1565-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37989&GUID=2563C3F9-3239-4903-AB62-FBD6EF62CB2D",
-          "title": "Condolence Resolution for Willie “Mr. Hall” Grant"
-        },
-        {
-          "id": "1566-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37990&GUID=BF808A58-C179-4769-9F61-3FF8535BDBB9",
-          "title": "Congratulations Resolution for Rob Falls"
-        },
-        {
-          "id": "1567-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37991&GUID=836AA8BA-9EBF-4246-BCED-969125A78207",
-          "title": "Congratulations Resolution for Reverend Carlton Willis"
-        },
-        {
-          "id": "1568-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37992&GUID=DD5491ED-10A5-4F2D-A203-396C18E887B2",
-          "title": "Congratulations Resolution for St. Andrew’s Episcopal Church 100th Anniversary"
-        },
-        {
-          "id": "1569-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37993&GUID=7F8B20B8-2BE6-4D2F-9C15-074EB71629D1",
-          "title": "Congratulations Resolution for City View Rehabilitation"
-        },
-        {
-          "id": "1570-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37994&GUID=0C31770F-3521-4087-9E7F-BE40D81A6371",
-          "title": "Recognition Resolution for Kate Berk / Ohio Social Prescribing Collaborative"
-        },
-        {
-          "id": "1554-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37976&GUID=5FFD183F-83C1-47F8-A69F-D6790CDA75B0",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Community Development to transfer Permanent Parcel No. 003-30-008 for the control, possession, and use of the Department of Development Industrial-Commercial Land Bank…"
-        },
-        {
-          "id": "1555-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37977&GUID=0419FC87-3E56-4654-A32C-4294D234064F",
-          "title": "AN EMERGENCY ORDINANCE To amend Section 605.14 of the Codified Ordinances of Cleveland, Ohio, 1976, as amended by Ordinance No. 860-2023, passed October 2, 2023, relating to minor’s curfew."
-        },
-        {
-          "id": "1556-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37978&GUID=F97A038C-5AD4-425E-BEEA-DC060FC29482",
-          "title": "AN EMERGENCY ORDINANCE Giving consent of the City of Cleveland to the Director of Transportation of the State of Ohio to repair the Hope Memorial Bridge; and authorizing agreements."
-        },
-        {
-          "id": "1557-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37979&GUID=C62E2363-0D9F-4FA5-9FEF-4561FE1C4E7D",
-          "title": "AN EMERGENCY ORDINANCE Giving consent of the City of Cleveland to the Director of Transportation of the State of Ohio to construct pedestrian improvements along a portion of Euclid Avenue; authorizing agreements; and…"
-        },
-        {
-          "id": "1558-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37982&GUID=74540432-1223-4097-92D2-B2D3287D7A4E",
-          "title": "AN EMERGENCY ORDINANCE Giving consent of the City of Cleveland to the Director of Transportation of the State of Ohio to construct pedestrian improvements along a portion of Central Avenue in front of the Central…"
-        },
-        {
-          "id": "1572-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37996&GUID=EED9219E-CCD9-4847-A6F1-7BB171DC0C25",
-          "title": "AN EMERGENCY ORDINANCE To supplement the Codified Ordinances of Cleveland, Ohio, 1976, by enacting new Section 615.20 thereof, relating to Use of Automated License Plate Reader Systems."
-        },
-        {
-          "id": "1559-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37983&GUID=08BF9F80-8058-44C4-A607-41EB4FAC1D92",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Capital Projects to accept one or more donations in the form of either gifts or grants from the Leonard C Hanna Jr Cleveland Mall Beautification Fund to be used…"
-        },
-        {
-          "id": "1571-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37995&GUID=1D04752E-C620-4C29-91C5-1AFC261363C0",
-          "title": "AN EMERGENCY ORDINANCE To amend Section 1 of Ordinance 1428-2026, passed November 16, 2026 relating to the agreement with Downtown Cleveland Alliance for the Vincent Avenue Compactor Solution project."
-        },
-        {
-          "id": "1545-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37967&GUID=515831DB-AA03-4353-826F-0BE964463021",
-          "title": "AN EMERGENCY RESOLUTION Objecting to a New C1 Liquor Permit at 4058 St. Clair Avenue."
-        },
-        {
-          "id": "1546-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37968&GUID=519B6830-5A59-412C-9203-17CB5A5DD22E",
-          "title": "AN EMERGENCY RESOLUTION Objecting to a New C2 and C2X Liquor Permit at 6029 Superior Avenue."
-        },
-        {
-          "id": "1547-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37969&GUID=A9F8F07B-5702-4F39-BEA5-E64D395309A1",
-          "title": "AN EMERGENCY RESOLUTION Withdrawing objection to the transfer of ownership of a D5 Liquor Permit at 3995 Jennings Road and repealing Resolution No. 1315-2026 objecting to said permit."
-        },
-        {
-          "id": "1548-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37970&GUID=59E3C067-35A1-473B-A75D-1C5C17BF9716",
-          "title": "AN EMERGENCY RESOLUTION Approving the appointment of Samuel Dickerson II to the Community Police Commission."
-        },
-        {
-          "id": "1549-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37971&GUID=44B8284F-9829-40B5-8FFC-A03330D71F89",
-          "title": "AN EMERGENCY RESOLUTION Approving the appointment of Marsita Ferguson to the Community Police Commission."
-        },
-        {
-          "id": "1550-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37972&GUID=EB8E2F5C-822F-482C-85D3-FDBA8F7D46F2",
-          "title": "AN EMERGENCY RESOLUTION Approving the appointment of Michael Jones to the Community Police Commission."
-        },
-        {
-          "id": "1551-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37973&GUID=EE8665D6-9764-4059-B302-299B6555AE4E",
-          "title": "AN EMERGENCY RESOLUTION Approving the appointment of Frederica Mayes-Gates to the Community Police Commission."
-        },
-        {
-          "id": "1552-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37974&GUID=00DF16D5-DA91-4681-8151-4B8F218A03DF",
-          "title": "AN EMERGENCY RESOLUTION Approving the appointment of Untaya Miller to the Community Police Commission."
-        },
-        {
-          "id": "1553-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37975&GUID=FB629592-E310-4595-B970-BE6656898F36",
-          "title": "AN EMERGENCY RESOLUTION Approving the appointment of Keith Walker to the Community Police Commission."
-        },
-        {
-          "id": "915-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37260&GUID=B3EA8A3F-069C-4DF4-ABFB-2D4808F2EDD0",
-          "title": "AN EMERGENCY ORDINANCE To amend Sections 457.02, 457.03, 457.10, and 457.99 of the Codified Ordinances of Cleveland, Ohio, 1976, as amended by various ordinances, relating to public garages and parking lots."
-        },
-        {
-          "id": "1231-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37598&GUID=DDB38495-6741-4DB1-8200-69A62967B5EB",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Directors of Development and/or Public Safety, to enter into one or more agreements with the Board of Education of the Cleveland Municipal School District for the exchange of…"
-        },
-        {
-          "id": "1242-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37616&GUID=1A4361E7-CF0C-4B39-9C09-C0B8B93AAFAC",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Public Safety to enter into an agreement with the Cleveland Municipal School district also known as Cleveland Metropolitan School District relating to the purchase…"
-        },
-        {
-          "id": "1283-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37662&GUID=B73372E4-AA5E-4FB8-AB15-C7F99B32068D",
-          "title": "AN EMERGENCY ORDINANCE To authorize the Director of Parks and Recreation to enter into an amendment to Lease Agreement No. CT-4501-LA2025*0026 with the Cavaliers D-League, LLC to change certain terms of the lease."
-        },
-        {
-          "id": "1318-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37704&GUID=E7838C1C-82A4-4379-A9D0-22B17154D6F8",
-          "title": "AN EMERGENCY ORDINANCE Determining the method of making the public improvement of maintaining, repairing and modifying two Central Detention Basin structure outlets; and authorizing the Director of Port Control to…"
-        },
-        {
-          "id": "1323-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37717&GUID=C98F678C-9ECD-468C-BDB7-C51A5C1536AD",
-          "title": "AN EMERGENCY ORDINANCE Determining the method of making the public improvement of constructing, rehabilitating and renovating 2001 Payne Avenue; authorizing the Director of Capital Projects to enter into one or more…"
-        },
-        {
-          "id": "1366-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37763&GUID=7F4D11F4-956D-4C04-9F2C-899E7A9E177D",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Port Control to exercise the option to renew Contract No. CT-3002-PS2022-0102 with SP Plus Corporation to provide maintenance, operation and management services for…"
-        },
-        {
-          "id": "1367-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37764&GUID=02DC4DC7-0017-4CB6-8EF4-FB65951EF0D0",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Port Control to exercise the second option to renew Contract No. PS2025-65 with Downtown Cleveland Alliance to maintain, manage, secure, and promote City-owned…"
-        },
-        {
-          "id": "1368-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37765&GUID=34E7DEC0-B123-4AE1-8316-51D9F93B6187",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Port Control to enter into an amendment to the Lease by Way of Concession No. CT 3001-LS 2019*015 with Alclear LLC, dba CLEAR for the operation and maintenance of up…"
-        },
-        {
-          "id": "1370-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37767&GUID=1C27C247-F40A-469C-AFB2-353DD2235E6E",
-          "title": "AN EMERGENCY ORDINANCE To amend the title and Sections 1, 2, 3, and 8 of Ordinance No. 692-2021, passed October 11, 2021, as amended, relating to contracts and licenses necessary for ongoing mandatory environmental…"
-        },
-        {
-          "id": "1372-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37769&GUID=0BEC74E0-A8FF-484F-92F0-71326A7D9499",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Port Control to enter into one or more contracts with Sightline, Inc. for Airfield Marking Assessment services, for the Division of Airports, Department of Port…"
-        },
-        {
-          "id": "1375-2026",
-          "slips": null,
-          "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=37772&GUID=3F4F6B45-7E30-4E52-AAAE-5D185EAA400A",
-          "title": "AN EMERGENCY ORDINANCE Authorizing the Director of Development to enter into an Enterprise Zone Agreement with Reserve Premier, LLC, and/or its designee, to provide for tax abatement for certain real property…"
-        }
-      ],
-      "details_url": "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3965&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD",
-      "witness_slip_url": null,
-      "source": "cityofcleveland.legistar.com"
-    },
-    {
       "id": "co-os-48fe6ecb3969",
       "jurisdiction": "co",
       "chamber": "other",
       "committee": "Legislative Audit Committee",
-      "title": "On the agenda: Department of Public Health and Environment, Air Pollution Control Division, Performance Audit, November 2026; Colorado Community College System (CCCS), Information Security, Information Technology (IT) Performance…; Executive Session Pursuant to Section 24-6-402(3)(a)(IV): Colorado Community College System (CMMC),…; End Executive Session …",
+      "title": "On the agenda: Department of Public Health and Environment, Air Pollution Control Division, Performance Audit, November 2026; Colorado Community College System (CCCS), Information Security, Information Technology (IT) Performance…; Executive Session Pursuant to Section 24-6-402(3)(a)(IV): Colorado Community College System (CCCS),…; End Executive Session …",
       "scheduled_iso": "2026-12-07T09:00:00",
       "scheduled_display": "2026-12-07T09:00:00",
       "timezone": "America/Denver",
@@ -3395,7 +2839,7 @@
       "jurisdiction": "co",
       "chamber": "other",
       "committee": "Capital Development Committee",
-      "title": "On the agenda: Day 1 of FY 27-28 Capital Request Hearings",
+      "title": "On the agenda: Election of Chair and Vice-Chair; Capital Development Committee Staff Overview of FY 2027-28 Capital Requests; Office of State Planning and Budgeting FY 2027-28 Capital Recommendations; Department of Higher Education FY 2027-28 Capital Recommendations …",
       "scheduled_iso": "2026-12-15T09:00:00",
       "scheduled_display": "2026-12-15T09:00:00",
       "timezone": "America/Denver",
@@ -3443,7 +2887,7 @@
       "jurisdiction": "co",
       "chamber": "other",
       "committee": "Capital Development Committee",
-      "title": "On the agenda: Day 2 of FY 27-28 Capital Request Hearings",
+      "title": "On the agenda: University of Northern Colorado FY 27-28 Requests; Department of Corrections FY 27-28 Requests; Adams State University FY 27-28 Requests; Colorado Community Colleges System FY 27-28 Requests …",
       "scheduled_iso": "2026-12-16T09:00:00",
       "scheduled_display": "2026-12-16T09:00:00",
       "timezone": "America/Denver",
@@ -3475,7 +2919,7 @@
       "jurisdiction": "co",
       "chamber": "other",
       "committee": "Capital Development Committee",
-      "title": "On the agenda: Day 3 of FY 27-28 Capital Request Hearings",
+      "title": "On the agenda: Department of Human Services FY 27-28 Requests; Department of Natural Resources FY 27-28 Requests; Colorado Parks & Wildlife Property Transaction Proposal Requests; History Colorado FY 27-28 Requests …",
       "scheduled_iso": "2026-12-17T09:00:00",
       "scheduled_display": "2026-12-17T09:00:00",
       "timezone": "America/Denver",
@@ -3549,160 +2993,6 @@
       "witness_slip_url": null,
       "source": "leg.colorado.gov",
       "details_url": "https://leg.colorado.gov/agenda/committee/202612416083609"
-    },
-    {
-      "id": "cook-lg-9639",
-      "jurisdiction": "cook",
-      "chamber": "other",
-      "committee": "Board of Commissioners",
-      "title": "Special Meeting Installation Ceremony and Rules of Organization.",
-      "scheduled_iso": "2026-12-07T09:00:00",
-      "scheduled_display": "2026-12-07T09:00:00",
-      "timezone": "America/Chicago",
-      "location": "Cook County Building, Board Room, 118 North Clark Street, Chicago, Illinois",
-      "status": "scheduled",
-      "bills": [
-        {
-          "id": "27-0220",
-          "slips": null,
-          "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81726&GUID=2D87A184-3AA3-4154-B357-76FE4A5E8BFD",
-          "title": "PROPOSED RESOLUTION APPOINTMENT OF PRESIDENT PRO TEMPORE, CHAIRS AND VICE-CHAIRS OF THE STANDING COMMITTEES AND SUBCOMMITTEES AND MEMBERS OF STANDINGCOMMITTEES AND SUB COMMITTEES FOR THE TERM BEGINNING ON DECEMBER 7…"
-        },
-        {
-          "id": "27-0231",
-          "slips": null,
-          "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81732&GUID=3967168A-D048-4D6E-9275-39B7466DCCAF",
-          "title": "PROPOSED ORDINANCE AMENDMENT RULES OF ORGANIZATION AND PROCEDURE BE IT ORDAINED, by the Cook County Board of Commissioners, that Chapter 2 Administration, Article III County Board, Division 1 Generally, Section 2-71…"
-        }
-      ],
-      "details_url": "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9639&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A",
-      "witness_slip_url": null,
-      "source": "cook-county.legistar.com"
-    },
-    {
-      "id": "cook-lg-9640",
-      "jurisdiction": "cook",
-      "chamber": "other",
-      "committee": "Finance Committee of the Board of Directors of the Cook County Health and Hospitals System",
-      "title": "",
-      "scheduled_iso": "2026-12-10T10:00:00",
-      "scheduled_display": "2026-12-10T10:00:00",
-      "timezone": "America/Chicago",
-      "location": "1950 West Polk Street, Room 5301, Chicago Illinois",
-      "status": "scheduled",
-      "bills": [],
-      "details_url": "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9640&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A",
-      "witness_slip_url": null,
-      "source": "cook-county.legistar.com"
-    },
-    {
-      "id": "cook-lg-9641",
-      "jurisdiction": "cook",
-      "chamber": "other",
-      "committee": "Quality and Patient Safety Committee of the Board of Directors of the Cook County Health and Hospitals System",
-      "title": "",
-      "scheduled_iso": "2026-12-11T09:00:00",
-      "scheduled_display": "2026-12-11T09:00:00",
-      "timezone": "America/Chicago",
-      "location": "1950 West Polk Street, Room 5301, Chicago Illinois",
-      "status": "scheduled",
-      "bills": [],
-      "details_url": "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9641&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A",
-      "witness_slip_url": null,
-      "source": "cook-county.legistar.com"
-    },
-    {
-      "id": "cpd-lg-1339",
-      "jurisdiction": "cpd",
-      "chamber": "other",
-      "committee": "Public Hearing",
-      "title": "PUBLIC HEARING",
-      "scheduled_iso": "2026-12-09T08:50:00",
-      "scheduled_display": "2026-12-09T08:50:00",
-      "timezone": "America/Chicago",
-      "location": "Chicago Park District Administration Building 4830 South Western Avenue, Chicago, IL 60609",
-      "status": "scheduled",
-      "bills": [],
-      "details_url": "https://chicagoparkdistrict.legistar.com/MeetingDetail.aspx?LEGID=1339&GID=377&G=BDF7FB30-9B25-45F4-805F-0F6A7DE36D14",
-      "witness_slip_url": null,
-      "source": "chicagoparkdistrict.legistar.com"
-    },
-    {
-      "id": "cpd-lg-1323",
-      "jurisdiction": "cpd",
-      "chamber": "other",
-      "committee": "Board of Commissioners",
-      "title": "REGULAR BOARD MEETING Chicago Park District Administration Building 4830 South Western Avenue, Chicago, IL 60609",
-      "scheduled_iso": "2026-12-09T09:00:00",
-      "scheduled_display": "2026-12-09T09:00:00",
-      "timezone": "America/Chicago",
-      "location": "",
-      "status": "scheduled",
-      "bills": [
-        {
-          "id": "26-1456-1209",
-          "slips": null,
-          "url": "https://chicagoparkdistrict.legistar.com/LegislationDetail.aspx?ID=6483&GUID=266CF3AA-756F-48A2-B7FC-15F98F4A4069",
-          "title": "ORDINANCE AUTHORIZING DELEGATION OF AUTHORITY TO THE GENERAL SUPERINTENDENT FOR CALENDAR YEAR 2027"
-        },
-        {
-          "id": "26-1457-1209",
-          "slips": null,
-          "url": "https://chicagoparkdistrict.legistar.com/LegislationDetail.aspx?ID=6484&GUID=888E5EE2-B609-4C3A-BB2B-360DF95CB2C5",
-          "title": "AUTHORIZATION TO ENTER INTO A CONTRACT WITH RSM US LLP FOR ANNUAL FINANCIAL AUDIT AND REPORT ON FEDERAL AWARDS DISTRICTWIDE SPECIFICATION NO. P-26003"
-        },
-        {
-          "id": "26-1458-1209",
-          "slips": null,
-          "url": "https://chicagoparkdistrict.legistar.com/LegislationDetail.aspx?ID=6485&GUID=22D7F4AB-92DD-4F45-ACA7-C6F00DD15FC8",
-          "title": "AMENDMENT TO CHAPTER V OF THE CODE OF THE CHICAGO PARK DISTRICT"
-        },
-        {
-          "id": "26-1462-1209",
-          "slips": null,
-          "url": "https://chicagoparkdistrict.legistar.com/LegislationDetail.aspx?ID=6489&GUID=7B1F7DAD-1598-4339-8C3C-9F643B3B2623",
-          "title": "ADOPTION OF AN ORDINANCE AUTHORIZING THE ISSUANCE OF GENERAL OBLIGATION BONDS (ALTERNATE REVENUE SOURCE) OF THE CHICAGO PARK DISTRICT IN AN AGGREGATE PRINCIPAL AMOUNT NOT TO EXCEED $10,000,000 PURSUANT TO THE LOCAL…"
-        },
-        {
-          "id": "26-1452-1209",
-          "slips": null,
-          "url": "https://chicagoparkdistrict.legistar.com/LegislationDetail.aspx?ID=6479&GUID=2998948D-1B08-4C11-AC17-960A66DC2195",
-          "title": "ADOPTION OF THE 2026 ANNUAL TAX LEVY ORDINANCE"
-        },
-        {
-          "id": "26-1453-1209",
-          "slips": null,
-          "url": "https://chicagoparkdistrict.legistar.com/LegislationDetail.aspx?ID=6480&GUID=D02BB95E-C046-4641-8B97-8EFD25EE7BDA",
-          "title": "ORDINANCE AUTHORIZING TRANSFERS AMONG OPERATING FUNDS FOR FISCAL YEAR 2026"
-        },
-        {
-          "id": "26-1454-1209",
-          "slips": null,
-          "url": "https://chicagoparkdistrict.legistar.com/LegislationDetail.aspx?ID=6481&GUID=AF10978B-38C5-4805-A8D4-E15E9B04B51A",
-          "title": "2027 APPROPRIATION ORDINANCE AND 2027 BUDGET RECOMMENDATIONS"
-        },
-        {
-          "id": "26-1467-1209",
-          "slips": null,
-          "url": "https://chicagoparkdistrict.legistar.com/LegislationDetail.aspx?ID=6494&GUID=66CEA801-88FD-41F1-9B90-94A8FBA405E4",
-          "title": "REQUEST TO INITIATE 45-DAY NOTICE PERIOD TO REMOVE THE PREVIOUSLY APPROVED NAME OF JACKSON (ANDREW) PARK AND TO RENAME THE PARK AS JACKSON (JESSE, SR.) PARK"
-        },
-        {
-          "id": "26-1459-1209",
-          "slips": null,
-          "url": "https://chicagoparkdistrict.legistar.com/LegislationDetail.aspx?ID=6486&GUID=D913BFBA-A0E2-4A1D-B82E-21862EC7E091",
-          "title": "SETTLEMENT OF PAUL HINOJOSA V. CHICAGO PARK DISTRICT 24 WC 006843"
-        },
-        {
-          "id": "26-1461-1209",
-          "slips": null,
-          "url": "https://chicagoparkdistrict.legistar.com/LegislationDetail.aspx?ID=6488&GUID=ECAFE6FE-C28E-4AD5-9527-02252D0406A0",
-          "title": "Leading Employer RESOLUTION HONORING RETIREES"
-        }
-      ],
-      "details_url": "https://chicagoparkdistrict.legistar.com/MeetingDetail.aspx?LEGID=1323&GID=377&G=BDF7FB30-9B25-45F4-805F-0F6A7DE36D14",
-      "witness_slip_url": null,
-      "source": "chicagoparkdistrict.legistar.com"
     },
     {
       "id": "cps-meetings-4463",
@@ -4403,6 +3693,38 @@
       "details_url": "https://www.legis.ga.gov/api/document/agendas/house/Appropriations%2FJoint%20House%20and%20Senate%20Appropriations%20Committe%20Meeting%2012-17-26.pdf"
     },
     {
+      "id": "gu-os-83e6634877e6",
+      "jurisdiction": "gu",
+      "chamber": "other",
+      "committee": "* Presentation of Certificate No. 493-38 (COR) - Senator Jesse Lujan",
+      "title": "Buenas yan Håfa Adai! Please join me in presenting Certificate No. 493-38 (COR) – Jesse A. Lujan relative to recognizing the participants in the “Pacific Leadership Programme 2026” held on Guam from February through December 2026 by the Oceania Customs Organization and the New Zealand Customs Service; and to commend participants for their dedication and commitment to strengthening regional security and economic growth. Presentation of Certificate 493-38 (COR) will take place on Wednesday, December 9, 2026, at 11:00 a.m. at the Tasi Room, Crowne Plaza Resort Guam in Tumon. We look forward to y…",
+      "scheduled_iso": "2026-12-09T11:00:00",
+      "scheduled_display": "2026-12-09T11:00:00",
+      "timezone": "Pacific/Guam",
+      "location": "Tasi Room, Crowne Plaza Resort Guam in Tumon",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "guamlegislature.com",
+      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/"
+    },
+    {
+      "id": "gu-os-b807b9b10528",
+      "jurisdiction": "gu",
+      "chamber": "other",
+      "committee": "Flag Raising- Second Annual Insular Force Guard and Guam Combat Patrol Memorial Day.",
+      "title": "Hafa Adai Colleagues, I am ask all of you to join me in raising the flag at the Guam Congress Building on Thursday morning, December 10, 2026, at 8:15 a.m. in honor of the Second Annual Insular Force Guard and Guam Combat Patrol Memorial Day. As a reminder, immediately following the flag raising ceremony, Senator Chris Barnett will be leading the Wreath Laying Ceremony across the street at Plaza de Espana. Best Regards, FRANK F. BLAS, JR. Speaker",
+      "scheduled_iso": "2026-12-10T08:15:00",
+      "scheduled_display": "2026-12-10T08:15:00",
+      "timezone": "Pacific/Guam",
+      "location": "Guam Congress Building",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "guamlegislature.com",
+      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/"
+    },
+    {
       "id": "gu-os-1638ba4b0eea",
       "jurisdiction": "gu",
       "chamber": "other",
@@ -4467,7 +3789,7 @@
       "details_url": "https://www.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEARING_CPC-EEP_12-10-26_INFO_.HTM"
     },
     {
-      "id": "ia-os-40f4bf638ec0",
+      "id": "ia-os-36f0fb17d18c",
       "jurisdiction": "ia",
       "chamber": "other",
       "committee": "Administrative Rules Review Committee",
@@ -4480,10 +3802,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/26/2026&eDate=12/16/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/27/2026&eDate=12/17/2026"
     },
     {
-      "id": "ia-os-a9c9d6f336c2",
+      "id": "ia-os-7a7ee72de881",
       "jurisdiction": "ia",
       "chamber": "other",
       "committee": "Administrative Rules Review Committee",
@@ -4496,10 +3818,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/26/2026&eDate=12/16/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/27/2026&eDate=12/17/2026"
     },
     {
-      "id": "ia-os-6ca9ea089d75",
+      "id": "ia-os-182cec7804e8",
       "jurisdiction": "ia",
       "chamber": "joint",
       "committee": "Revenue Estimating Conference",
@@ -4512,10 +3834,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/26/2026&eDate=12/16/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/27/2026&eDate=12/17/2026"
     },
     {
-      "id": "ia-os-ed2dbaa17ac7",
+      "id": "ia-os-2f57d664a441",
       "jurisdiction": "ia",
       "chamber": "joint",
       "committee": "Revenue Estimating Conference",
@@ -4528,7 +3850,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/26/2026&eDate=12/16/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=11/27/2026&eDate=12/17/2026"
     },
     {
       "id": "ky-os-5bedff9b5c69",
@@ -4801,8 +4123,7 @@
           "id": "S3042",
           "slips": null,
           "url": "https://malegislature.gov/Bills/194/S3042",
-          "title": "An Act authorizing the state board of retirement to grant creditable service to Joseph D. Ryan",
-          "govbot_title": "An Act authorizing the state board of retirement to grant creditable service to Joseph D. Ryan"
+          "title": "An Act authorizing the state board of retirement to grant creditable service to Joseph D. Ryan"
         }
       ],
       "details_url": "https://malegislature.gov/Events/Hearings/Detail/5826",
@@ -4862,7 +4183,7 @@
       "jurisdiction": "mn",
       "chamber": "senate",
       "committee": "Senate Legislative Inspector General Advisory Commission",
-      "title": "",
+      "title": "On the agenda: Update on Inspector General Recruitment and Screening Process; Merging the Financial Crimes and Fraud Section of DPS into the OIG Office of the Legislative Auditor…; Commission Discussion; Other Items as Determined by the Chair",
       "scheduled_iso": "2026-12-10T13:00:00",
       "scheduled_display": "2026-12-10T13:00:00",
       "timezone": "America/Chicago",
@@ -6196,11 +5517,11 @@
       "scheduled_display": "Dec 7, 2026 · time not posted",
       "timezone": "America/New_York",
       "location": "New Jersey Statehouse, 125 W State St, Trenton, NJ 08608",
-      "status": "canceled",
+      "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,
       "source": "www.njleg.state.nj.us",
-      "calendar_url": "https://www.njleg.state.nj.us/legislative-calendar"
+      "details_url": "https://www.njleg.state.nj.us/live-proceedings/2026-12-07-00:00:00/ABU/Meeting"
     },
     {
       "id": "nj-os-1bf9cf59cabb",
@@ -6212,11 +5533,11 @@
       "scheduled_display": "Dec 7, 2026 · time not posted",
       "timezone": "America/New_York",
       "location": "New Jersey Statehouse, 125 W State St, Trenton, NJ 08608",
-      "status": "canceled",
+      "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,
       "source": "www.njleg.state.nj.us",
-      "calendar_url": "https://www.njleg.state.nj.us/legislative-calendar"
+      "details_url": "https://www.njleg.state.nj.us/live-proceedings/2026-12-07-00:00:00/ASL/Meeting"
     },
     {
       "id": "nj-os-63ea1b6d74bc",
@@ -6228,11 +5549,11 @@
       "scheduled_display": "Dec 7, 2026 · time not posted",
       "timezone": "America/New_York",
       "location": "New Jersey Statehouse, 125 W State St, Trenton, NJ 08608",
-      "status": "canceled",
+      "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,
       "source": "www.njleg.state.nj.us",
-      "calendar_url": "https://www.njleg.state.nj.us/legislative-calendar"
+      "details_url": "https://www.njleg.state.nj.us/live-proceedings/2026-12-07-00:00:00/ATR/Meeting"
     },
     {
       "id": "nj-os-7b4c2b341e32",
@@ -6244,11 +5565,11 @@
       "scheduled_display": "Dec 7, 2026 · time not posted",
       "timezone": "America/New_York",
       "location": "New Jersey Statehouse, 125 W State St, Trenton, NJ 08608",
-      "status": "canceled",
+      "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,
       "source": "www.njleg.state.nj.us",
-      "calendar_url": "https://www.njleg.state.nj.us/legislative-calendar"
+      "details_url": "https://www.njleg.state.nj.us/live-proceedings/2026-12-07-00:00:00/AST/Meeting"
     },
     {
       "id": "nj-os-fa3f3ad845ed",
@@ -6260,11 +5581,11 @@
       "scheduled_display": "Dec 7, 2026 · time not posted",
       "timezone": "America/New_York",
       "location": "New Jersey Statehouse, 125 W State St, Trenton, NJ 08608",
-      "status": "canceled",
+      "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,
       "source": "www.njleg.state.nj.us",
-      "calendar_url": "https://www.njleg.state.nj.us/legislative-calendar"
+      "details_url": "https://www.njleg.state.nj.us/live-proceedings/2026-12-07-00:00:00/ACF/Meeting"
     },
     {
       "id": "nj-os-04db8944b4a1",
@@ -8559,23 +7880,7 @@
       "details_url": "https://sdlegislature.gov/Session/Committee/None/Detail"
     },
     {
-      "id": "tn-os-a34a9c9c8087",
-      "jurisdiction": "tn",
-      "chamber": "other",
-      "committee": "Fiscal Review",
-      "title": "",
-      "scheduled_iso": "2026-12-09T10:00:00",
-      "scheduled_display": "2026-12-09T10:00:00",
-      "timezone": "America/Chicago",
-      "location": "House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/13/2026"
-    },
-    {
-      "id": "tn-os-821111782310",
+      "id": "tn-os-cc40650ebf25",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "CLTA Joint Sub of Gov Op",
@@ -8588,10 +7893,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
     },
     {
-      "id": "tn-os-23449a41b483",
+      "id": "tn-os-96f02dc8e480",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Jud & Gov Joint Sub of Gov Op",
@@ -8604,26 +7909,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
     },
     {
-      "id": "tn-os-1e65955d8219",
-      "jurisdiction": "tn",
-      "chamber": "joint",
-      "committee": "Ed., Health & GW Joint Sub of Gov Op",
-      "title": "",
-      "scheduled_iso": "2026-12-16T09:00:00",
-      "scheduled_display": "2026-12-16T09:00:00",
-      "timezone": "America/Chicago",
-      "location": "House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
-    },
-    {
-      "id": "tn-os-aeacbc5d298e",
+      "id": "tn-os-217a92b1cb4f",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Advisory Task Force on Solid Waste",
@@ -8636,10 +7925,26 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
     },
     {
-      "id": "tn-os-e82371e87c95",
+      "id": "tn-os-c525c87f08cb",
+      "jurisdiction": "tn",
+      "chamber": "joint",
+      "committee": "Ed., Health & GW Joint Sub of Gov Op",
+      "title": "",
+      "scheduled_iso": "2026-12-16T09:00:00",
+      "scheduled_display": "2026-12-16T09:00:00",
+      "timezone": "America/Chicago",
+      "location": "House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "wapp.capitol.tn.gov",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
+    },
+    {
+      "id": "tn-os-416309602d16",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Government Operations - Rule Review",
@@ -8652,10 +7957,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
     },
     {
-      "id": "tn-os-e895a2251057",
+      "id": "tn-os-95b1192f9a83",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Joint Miscellaneous",
@@ -8668,10 +7973,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
     },
     {
-      "id": "tn-os-c1610a039b1d",
+      "id": "tn-os-8ea352aea134",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission",
@@ -8684,10 +7989,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
     },
     {
-      "id": "tn-os-d9c3375ef3d0",
+      "id": "tn-os-0b1b881cc531",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission Executive Subcommittee",
@@ -8700,10 +8005,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/20/2026"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/14/2026"
     },
     {
-      "id": "tn-os-2643b93a4b06",
+      "id": "tn-os-f3568100e642",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "TACIR",
@@ -8716,7 +8021,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/31/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/25/2027"
     },
     {
       "id": "ut-os-e1ac3fe3427c",
@@ -8963,11 +8268,11 @@
       "jurisdiction": "va",
       "chamber": "senate",
       "committee": "Senate Finance and Appropriations Committee",
-      "title": "",
+      "title": "Committee Info",
       "scheduled_iso": "2026-12-14T13:00:00",
       "scheduled_display": "2026-12-14T13:00:00",
       "timezone": "America/New_York",
-      "location": "Committee Info Location in Richmond to be determined",
+      "location": "Senate Room A, Room 305, General Assembly Building",
       "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,
@@ -10223,20 +9528,20 @@
       "source": "leg.wa.gov"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "2026 Floodplain Restoration (Legislative Council)",
-      "details_url": "https://docs.legis.wisconsin.gov/raw/cid/2018579",
       "id": "wi-os-9fdd300b8e77",
       "jurisdiction": "wi",
-      "location": "225 Northwest, 2 E Main St, Madison, WI 53703",
-      "scheduled_display": "2026-12-08T10:30:00",
-      "scheduled_iso": "2026-12-08T10:30:00",
-      "source": "docs.legis.wisconsin.gov",
-      "status": "scheduled",
-      "timezone": "America/Chicago",
+      "chamber": "other",
+      "committee": "2026 Floodplain Restoration (Legislative Council)",
       "title": "Study Meeting",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-08T10:30:00",
+      "scheduled_display": "2026-12-08T10:30:00",
+      "timezone": "America/Chicago",
+      "location": "225 Northwest, 2 E Main St, Madison, WI 53703",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "docs.legis.wisconsin.gov",
+      "details_url": "https://docs.legis.wisconsin.gov/raw/cid/2018579"
     },
     {
       "id": "wy-os-4d8708fa059e",

@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (credit Govbot Public Hearings)",
-  "meetings": 4561,
+  "meetings": 4567,
   "places": [
     {
       "code": "ak",
@@ -30,9 +30,9 @@
       "code": "az",
       "csv": "hearings-az.csv",
       "ics": "az.ics",
-      "meetings": 68,
+      "meetings": 69,
       "name": "Arizona",
-      "upcoming": 59
+      "upcoming": 58
     },
     {
       "code": "chi",
@@ -118,9 +118,9 @@
       "code": "gu",
       "csv": "hearings-gu.csv",
       "ics": "gu.ics",
-      "meetings": 585,
+      "meetings": 587,
       "name": "Guam",
-      "upcoming": 2
+      "upcoming": 4
     },
     {
       "code": "hi",
@@ -134,7 +134,7 @@
       "code": "ia",
       "csv": "hearings-ia.csv",
       "ics": "ia.ics",
-      "meetings": 33,
+      "meetings": 37,
       "name": "Iowa",
       "upcoming": 4
     },
@@ -334,9 +334,9 @@
       "code": "tn",
       "csv": "hearings-tn.csv",
       "ics": "tn.ics",
-      "meetings": 11,
+      "meetings": 10,
       "name": "Tennessee",
-      "upcoming": 10
+      "upcoming": 9
     },
     {
       "code": "usa",

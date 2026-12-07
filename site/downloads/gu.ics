@@ -7,6 +7,38 @@ X-WR-CALNAME:Guam hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:gu-os-83e6634877e6@govbot-public-hearings
+DTSTAMP:20261207T012437Z
+DTSTART:20261209T010000Z
+SUMMARY:* Presentation of Certificate No. 493-38 (COR) - Senator Jesse Luja
+ n
+DESCRIPTION:Buenas yan Håfa Adai! Please join me in presenting Certificate
+  No. 493-38 (COR) – Jesse A. Lujan relative to recognizing the participa
+ nts in the “Pacific Leadership Programme 2026” held on Guam from Febru
+ ary through December 2026 by the Oceania Customs Organization and the New 
+ Zealand Customs Service\; and to commend participants for their dedication
+  and commitment to strengthening regional security and economic growth. Pr
+ esentation of Certificate 493-38 (COR) will take place on Wednesday\, Dece
+ mber 9\, 2026\, at 11:00 a.m. at the Tasi Room\, Crowne Plaza Resort Guam 
+ in Tumon. We look forward to y…
+LOCATION:Tasi Room\, Crowne Plaza Resort Guam in Tumon
+END:VEVENT
+BEGIN:VEVENT
+UID:gu-os-b807b9b10528@govbot-public-hearings
+DTSTAMP:20261207T012437Z
+DTSTART:20261209T221500Z
+SUMMARY:Flag Raising- Second Annual Insular Force Guard and Guam Combat Pat
+ rol Memorial Day.
+DESCRIPTION:Hafa Adai Colleagues\, I am ask all of you to join me in raisin
+ g the flag at the Guam Congress Building on Thursday morning\, December 10
+ \, 2026\, at 8:15 a.m. in honor of the Second Annual Insular Force Guard a
+ nd Guam Combat Patrol Memorial Day. As a reminder\, immediately following 
+ the flag raising ceremony\, Senator Chris Barnett will be leading the Wrea
+ th Laying Ceremony across the street at Plaza de Espana. Best Regards\, FR
+ ANK F. BLAS\, JR. Speaker
+LOCATION:Guam Congress Building
+END:VEVENT
+BEGIN:VEVENT
 UID:gu-os-1638ba4b0eea@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261214T040000Z

@@ -78,8 +78,8 @@ UID:va-os-907a3bcf9b51@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261214T180000Z
 SUMMARY:Senate Finance and Appropriations Committee
-DESCRIPTION:
-LOCATION:Committee Info Location in Richmond to be determined
+DESCRIPTION:Committee Info
+LOCATION:Senate Room A\, Room 305\, General Assembly Building
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-4cb24b964871@govbot-public-hearings

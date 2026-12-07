@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=11/27/2026&eDate=12/17/2026",
+  "chamber": "other",
+  "committee": "State Government Efficiency Review Committee",
+  "first_seen": "2026-12-07T01:24:37Z",
+  "id": "ia-os-5b12b4bd9f1d",
+  "jurisdiction": "ia",
+  "location": "RM 103",
+  "scheduled_display": "2026-12-01T10:00:00",
+  "scheduled_iso": "2026-12-01T10:00:00",
+  "source": "www.legis.iowa.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}
