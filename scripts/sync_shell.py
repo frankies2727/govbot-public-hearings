@@ -19,7 +19,7 @@ import urllib.request
 PAGE = pathlib.Path(__file__).resolve().parents[1] / "site/index.html"
 RAW = "https://raw.githubusercontent.com/chihacknight/govbot/main/docs/theme/"
 GOVBOT = "https://getgovbot.org/"
-HERE = "https://govbot-public-hearings.vercel.app/"
+HERE = "https://publichearings.getgovbot.org/"
 
 BLOCKS = [
     ("header.html", '<header class="gb-header">', "</header>"),

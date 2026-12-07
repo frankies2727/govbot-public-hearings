@@ -19,7 +19,7 @@ data/_status.json       each place's last finished scrape, its meeting count, fa
 - **Shape.** The hearing record in `schemas/govbot.hearings.schema.json`, plus `first_seen`
   (when this site first saw it). Times are local wall-clock time in the record's `timezone`.
 - **Ready-made downloads** (rebuilt every refresh) at
-  `https://govbot-public-hearings.vercel.app/downloads/`:
+  `https://publichearings.getgovbot.org/downloads/`:
   `hearings-all.csv`, `hearings-<code>.csv` (every meeting on file, for spreadsheets),
   `<code>.ics` (upcoming meetings; paste its address into Google, Apple or Outlook
   calendar to subscribe) and `manifest.json` (the list of files with counts).

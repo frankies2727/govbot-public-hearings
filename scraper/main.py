@@ -3305,7 +3305,7 @@ def assemble(hearings, jurisdictions, source, now):
 # RSS feed
 # --------------------------------------------------------------------------- #
 # Public URL where the dashboard (and this feed) live, so readers resolve links.
-SITE_URL = "https://govbot-public-hearings.vercel.app/"
+SITE_URL = "https://publichearings.getgovbot.org/"
 FEED_URL = SITE_URL + "hearings.xml"
 
 # Attaching this XSLT makes a browser render the feed as a readable page instead

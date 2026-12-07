@@ -3,15 +3,15 @@
 **Govbot Public Hearings lists upcoming state legislative hearings, Chicago City Council meetings and federal rules open for comment, each with the official way to testify or comment.** Every hearing comes from the government's own website, refreshed every 12 hours, and the data is free to download (CC BY 4.0).
 Free, open source, nonpartisan. Built on [Govbot](https://getgovbot.org/), Chi Hack Night's open civic data.
 
-[![Live site](https://img.shields.io/badge/live_site-govbot--public--hearings.vercel.app-0B7D45?style=flat-square)](https://govbot-public-hearings.vercel.app/)
+[![Live site](https://img.shields.io/badge/live_site-publichearings.getgovbot.org-0B7D45?style=flat-square)](https://publichearings.getgovbot.org/)
 [![Refreshed](https://img.shields.io/badge/refreshed-every_12_hours-E5B94E?style=flat-square)](.github/workflows/refresh.yml)
 [![Tests](https://img.shields.io/github/actions/workflow/status/frankies2727/govbot-public-hearings/test.yml?branch=main&label=tests&style=flat-square)](https://github.com/frankies2727/govbot-public-hearings/actions/workflows/test.yml)
-[![RSS](https://img.shields.io/badge/follow-RSS-F78200?style=flat-square&logo=rss&logoColor=white)](https://govbot-public-hearings.vercel.app/hearings.xml)
+[![RSS](https://img.shields.io/badge/follow-RSS-F78200?style=flat-square&logo=rss&logoColor=white)](https://publichearings.getgovbot.org/hearings.xml)
 [![Built on Govbot](https://img.shields.io/badge/built_on-Govbot-1B1A17?style=flat-square)](https://github.com/chihacknight/govbot)
 
-### 👉 [govbot-public-hearings.vercel.app](https://govbot-public-hearings.vercel.app/) 👈
+### 👉 [publichearings.getgovbot.org](https://publichearings.getgovbot.org/) 👈
 
-<a href="https://govbot-public-hearings.vercel.app/"><img src="docs/readme/hero-light.jpg" alt="The site's hand-drawn hero: 'Have your say. Government isn't just something you watch, you can participate', with pencil fireworks, the count of upcoming hearings and jurisdictions, and Jump-to pills for each state" width="100%"></a>
+<a href="https://publichearings.getgovbot.org/"><img src="docs/readme/hero-light.jpg" alt="The site's hand-drawn hero: 'Have your say. Government isn't just something you watch, you can participate', with pencil fireworks, the count of upcoming hearings and jurisdictions, and Jump-to pills for each state" width="100%"></a>
 
 ## ⚡ The short version
 
@@ -55,7 +55,7 @@ Not yet: California, DC, Indiana and New York's committee meetings (their scrape
 ## 📦 Take the data
 
 Every meeting is kept in [`data/`](data/) in git (one JSON file each, history included), and every refresh rebuilds
-spreadsheets and calendars at [`/downloads/`](https://govbot-public-hearings.vercel.app/downloads/manifest.json):
+spreadsheets and calendars at [`/downloads/`](https://publichearings.getgovbot.org/downloads/manifest.json):
 `hearings-all.csv`, `hearings-<state>.csv`, and `<state>.ics` to subscribe to in your calendar. CC BY 4.0. See [data/README.md](data/README.md).
 
 ## 👀 What people see
@@ -82,8 +82,8 @@ spreadsheets and calendars at [`/downloads/`](https://govbot-public-hearings.ver
 
 | Follow | Feed address |
 |---|---|
-| Everything | [`/hearings.xml`](https://govbot-public-hearings.vercel.app/hearings.xml) |
-| One state | `/hearings/<code>.xml`, for example [`/hearings/wa.xml`](https://govbot-public-hearings.vercel.app/hearings/wa.xml) |
+| Everything | [`/hearings.xml`](https://publichearings.getgovbot.org/hearings.xml) |
+| One state | `/hearings/<code>.xml`, for example [`/hearings/wa.xml`](https://publichearings.getgovbot.org/hearings/wa.xml) |
 | One bill | `/hearings/<state>-<bill>.xml`, for example `il-HB1643.xml` |
 | One hearing | `/hearings/hearing-<id>.xml` |
 
@@ -165,13 +165,13 @@ Code: same as [Govbot](https://github.com/chihacknight/govbot). Hearing data com
 A meeting where a legislative committee, city council or agency hears from the public before it acts on a bill or rule. Anyone can take part, and what you say goes on the record.
 
 **How do I testify at a state legislative hearing?**
-Find the hearing, then use your state's official way to take part before it starts: a witness slip, an online sign-in, written testimony or a comment form. Each place's steps are on its own page, e.g. [Virginia](https://govbot-public-hearings.vercel.app/places/virginia.html), [Illinois](https://govbot-public-hearings.vercel.app/places/illinois.html), [federal rules](https://govbot-public-hearings.vercel.app/places/federal.html).
+Find the hearing, then use your state's official way to take part before it starts: a witness slip, an online sign-in, written testimony or a comment form. Each place's steps are on its own page, e.g. [Virginia](https://publichearings.getgovbot.org/places/virginia.html), [Illinois](https://publichearings.getgovbot.org/places/illinois.html), [federal rules](https://publichearings.getgovbot.org/places/federal.html).
 
 **Where does the data come from?**
 Each government's own website: our own scrapers for Illinois, Washington, Massachusetts, Alaska, Chicago and Congress; Open States' open-source meeting scrapers (run by us) for the other states; the Federal Register for federal rules. Nothing is made up; every hearing links to its official page.
 
 **Can I use the data?**
-Yes, free under CC BY 4.0: [`data/`](data/) (one JSON file per meeting, history in git), CSV and calendar files at [`/downloads/`](https://govbot-public-hearings.vercel.app/downloads/manifest.json), and RSS feeds. AI assistants: start at [`llms.txt`](https://govbot-public-hearings.vercel.app/llms.txt).
+Yes, free under CC BY 4.0: [`data/`](data/) (one JSON file per meeting, history in git), CSV and calendar files at [`/downloads/`](https://publichearings.getgovbot.org/downloads/manifest.json), and RSS feeds. AI assistants: start at [`llms.txt`](https://publichearings.getgovbot.org/llms.txt).
 
 **Who makes it?**
 [Govbot](https://github.com/chihacknight/govbot), an open-source civic data project from Chi Hack Night, Chicago's weekly civic tech meetup. Free, nonpartisan, and it takes no position on any bill.

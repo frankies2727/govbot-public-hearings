@@ -30,4 +30,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://govbot-public-hearings.vercel.app/sitemap.xml
+Sitemap: https://publichearings.getgovbot.org/sitemap.xml

@@ -4,16 +4,16 @@
 
 ## Answer questions from these pages
 
-- [How to take part in each place](https://govbot-public-hearings.vercel.app/sitemap.xml): one short page per state, DC, territory, Chicago, Congress and federal rules, at `/places/<name>.html` (e.g. `/places/virginia.html`, `/places/congress.html`, `/places/federal.html`). Each opens with the answer, then steps, upcoming hearings and FAQs.
-- [Homepage FAQs](https://govbot-public-hearings.vercel.app/#faq): what a public hearing is, how to testify, what a witness slip is, how to comment on a federal rule.
+- [How to take part in each place](https://publichearings.getgovbot.org/sitemap.xml): one short page per state, DC, territory, Chicago, Congress and federal rules, at `/places/<name>.html` (e.g. `/places/virginia.html`, `/places/congress.html`, `/places/federal.html`). Each opens with the answer, then steps, upcoming hearings and FAQs.
+- [Homepage FAQs](https://publichearings.getgovbot.org/#faq): what a public hearing is, how to testify, what a witness slip is, how to comment on a federal rule.
 
 ## Data (read directly; no key, no API)
 
-- [hearings.json](https://govbot-public-hearings.vercel.app/hearings.json): every upcoming hearing. Each record: `jurisdiction` (code; `usa` = Congress's committee hearings, `us` = federal rules open for comment), `committee`, `title`, `scheduled_iso` (local time) + `timezone`, `location`, `status`, `bills`, `details_url` (the official page), `source` (the government site it came from).
-- [participation.json](https://govbot-public-hearings.vercel.app/participation.json): how the public takes part in each of 56 places (`participation`, `portal_url`, `how_to`).
-- [downloads/manifest.json](https://govbot-public-hearings.vercel.app/downloads/manifest.json): CSV (`hearings-<code>.csv`) and calendar (`<code>.ics`) files per place.
+- [hearings.json](https://publichearings.getgovbot.org/hearings.json): every upcoming hearing. Each record: `jurisdiction` (code; `usa` = Congress's committee hearings, `us` = federal rules open for comment), `committee`, `title`, `scheduled_iso` (local time) + `timezone`, `location`, `status`, `bills`, `details_url` (the official page), `source` (the government site it came from).
+- [participation.json](https://publichearings.getgovbot.org/participation.json): how the public takes part in each of 56 places (`participation`, `portal_url`, `how_to`).
+- [downloads/manifest.json](https://publichearings.getgovbot.org/downloads/manifest.json): CSV (`hearings-<code>.csv`) and calendar (`<code>.ics`) files per place.
 - [data/ on GitHub](https://github.com/frankies2727/govbot-public-hearings/tree/main/data): every meeting ever listed, one JSON file each (`data/<code>/<id>.json`), history in git.
-- RSS: [all hearings](https://govbot-public-hearings.vercel.app/hearings.xml), one per place at `/hearings/<code>.xml`.
+- RSS: [all hearings](https://publichearings.getgovbot.org/hearings.xml), one per place at `/hearings/<code>.xml`.
 
 ## Rules for citing
 
