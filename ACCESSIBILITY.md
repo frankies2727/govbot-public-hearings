@@ -10,7 +10,7 @@ We aim to meet [WCAG 2.2](https://www.w3.org/TR/WCAG22/) Level AA. That is a tar
 
 - **Keyboard:** the first stop on every page is a "Skip to content" link past the header and its menus.
 - **Every place without the map:** each state, city and board can be picked from a labelled list as well as from the map. Each map state is also a button you can reach with the keyboard.
-- **Plain pages for every place:** each one has its own page (for example [Illinois](https://govbot-public-hearings.vercel.app/places/illinois.html)) with its steps and upcoming hearings as plain text, readable without JavaScript.
+- **Plain pages for every place:** each one has its own page (for example [Illinois](https://publichearings.getgovbot.org/places/illinois.html)) with its steps and upcoming hearings as plain text, readable without JavaScript.
 - **Your calendar or spreadsheet:** hearings come as calendar files and spreadsheets, so you can use them in tools you already know.
 - **Motion:** the fireworks and the drawing at the top have a "Pause animation" button, and this device remembers your choice. Animations also stop when they're off screen. When your device asks for reduced motion, they show one still picture instead.
 - **Themes:** there are light and dark themes; text is meant to read at full contrast in both, and the sketched textures never sit behind small type.
