@@ -1122,6 +1122,8 @@ class PlacePages(unittest.TestCase):
              "bills": [], "details_url": "https://lis.virginia.gov/x", "source": "lis.virginia.gov"}
         page = self.page([h])
         self.assertIn('<p class="lead">To weigh in at a Virginia legislative hearing,', page)
+        self.assertEqual([main.a_an(n) for n in ("Illinois", "Ohio", "Arizona", "Utah", "Virginia")],
+                         ["an", "an", "an", "a", "a"])
         kinds = [x["@type"] for x in self.ld(page)]
         self.assertEqual(kinds, ["FAQPage", "HowTo", "BreadcrumbList", "ItemList"])
         ev = self.ld(page)[3]["itemListElement"][0]["item"]
