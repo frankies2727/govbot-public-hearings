@@ -763,7 +763,44 @@ class MorePlaces(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             (Path(d) / "tx.json").write_text("{}")                                   # a place with nothing left
             self.assertEqual(main.write_place_data(doc, d), 2)
-            self.assertEqual(sorted(p.name for p in Path(d).glob("*.json")), ["index.json", "oh.json", "us.json"])
+            self.assertEqual(sorted(p.name for p in Path(d).glob("*.json")),
+                             ["index.json", "oh.json", "search.json", "us.json"])
+
+    def test_search_index(self):
+        self.assertEqual(main.fold("U.S. Senate: Café—H.B. 1234"), "us senate cafe hb 1234")
+        self.assertEqual(main.fold_words("HB1234 housing", "Housing B26-0259"), "hb1234 1234 housing b26 26 0259")
+        doc = {"generated_at": "2026-12-08T00:00:00Z",
+               "jurisdictions": [{"code": "il", "name": "Illinois"}, {"code": "us", "name": "USA (Federal)"},
+                                 {"code": "chi", "name": "Chicago City Council"}],
+               "hearings": [
+                   {"id": "il-1", "jurisdiction": "il", "committee": "Housing", "title": "Subject matter: rent",
+                    "scheduled_iso": "2026-12-09T10:00:00", "scheduled_display": "x", "timezone": "America/Chicago",
+                    "location": "Room 114, Capitol", "status": "scheduled", "witness_slip_url": "https://slip",
+                    "bills": [{"id": "HB 1234", "title": "LANDLORD-TENANT", "govbot_title": "Tenant Protections",
+                               "govbot_tags": ["housing"], "url": "https://b"}], "details_url": "https://d"},
+                   {"id": "chi-1", "jurisdiction": "chi", "committee": "Finance", "title": "", "status": "canceled",
+                    "scheduled_iso": "2026-12-10", "scheduled_display": "Dec 10, 2026 (time not posted)",
+                    "timezone": "America/Chicago", "location": "", "bills": [], "witness_slip_url": None,
+                    "comment_deadline": "2026-12-09T17:00:00"},
+                   {"id": "us-2026-1", "jurisdiction": "us", "committee": "EPA", "title": "Clean water rule",
+                    "scheduled_iso": "2026-12-15", "scheduled_display": "Comments due Dec 15, 2026", "timezone": None,
+                    "status": "open", "witness_slip_url": "https://reg", "location": "Online",
+                    "bills": [{"id": "2026-1", "title": "Clean water rule", "url": "https://fr"}]}]}
+        ix = main.search_index(doc)
+        self.assertEqual(ix["places"], {"chi": {"n": "Chicago City Council", "k": "local", "h": "chicago city council chi",
+                                                "z": "America/Chicago"},
+                                        "il": {"n": "Illinois", "k": "state", "h": "illinois il", "z": "America/Chicago"},
+                                        "us": {"n": "USA (Federal)", "k": "federal", "h": "usa federal us"}})
+        il, chi, us = ix["rows"]
+        self.assertEqual(il, {"p": "il", "i": "il-1", "d": "2026-12-09T10:00:00", "w": "Wed Dec 9 · 10:00 AM CST",
+                              "c": "Housing", "s": "Subject matter: rent", "l": "Room 114, Capitol",
+                              "b": [["HB 1234", "Tenant Protections"]], "h": "housing hb 1234 hb1234",
+                              "t": "subject matter rent room 114 capitol tenant protections", "o": 1, "u": "https://d"})
+        self.assertEqual((chi["w"], chi.get("x"), chi.get("o"), chi["k"]), ("Thu Dec 10", 1, None, "2026-12-09T17:00:00"))
+        self.assertEqual((us["w"], us["b"], us["o"]), ("Comments due Tue Dec 15", [["2026-1", ""]], 1))
+        self.assertNotIn("z", us)
+        long = dict(doc["hearings"][0], title="word " * 100)
+        self.assertLessEqual(len(main.search_index({"hearings": [long]})["rows"][0]["s"]), main.SEARCH_SUBJECT_MAX)
 
     def test_legistar_local_governments(self):
         ev = (RAW / "cle_events.json").read_text()

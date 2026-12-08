@@ -1,0 +1,90 @@
+/* Search (assets/search.js): the main page's results dropdown and search.html. Paper, pencil
+   lines and the deck's section colours, from the page's --z-* tokens (index.html defines them;
+   search.html carries a copy). Nothing here moves. */
+.hs-form { position: relative; }
+.hs-form mark, .hs-page mark { background: var(--z-c3); color: var(--z-on-color); border-radius: 3px; padding: 0 1px; }
+.hs-label { display: block; margin: 0 0 8px; font-size: 15px; letter-spacing: .12em; text-transform: uppercase; }
+.hs-hint { margin: 8px 0 0; font-size: 15px; color: var(--z-body); }
+.hs-key { display: inline-block; min-width: 1.6em; padding: 0 6px; border: 1.5px solid var(--z-graphite, var(--z-ink)); border-radius: 5px;
+  font: 500 14px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; text-align: center; }
+
+/* The dropdown under the main page's box: over the page, so nothing below it moves. */
+.hs-drop { position: absolute; z-index: 40; left: 0; right: 0; top: calc(100% + 8px); max-height: min(70vh, 620px); overflow: auto;
+  overscroll-behavior: contain; padding: 14px; background: var(--z-card); color: var(--z-ink); border: var(--z-line);
+  border-radius: 10px; box-shadow: 4px 6px 0 var(--z-press, rgba(0,0,0,.3)); text-align: left; }
+.hs-drop[hidden] { display: none; }
+.hs-count { margin: 0 0 10px; font-size: 15px; }
+.hs-wait, .hs-none { margin: 4px 0 10px; font-size: 17px; }
+
+/* A result. */
+.hs-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.hs-card { display: grid; grid-template-columns: minmax(0, 1fr); gap: 5px; padding: 12px 14px; min-height: 44px; border: var(--z-line); border-radius: 8px; background: var(--z-card);
+  color: var(--z-ink) !important; text-decoration: none; }
+.hs-card:hover { box-shadow: 3px 4px 0 var(--z-press, rgba(0,0,0,.3)); }
+.hs-card:focus-visible, .hs-chip:focus-visible, .hs-own:focus-visible, .hs-all:focus-visible, .hs-group-h:focus-visible {
+  outline: 3px solid var(--z-ink); outline-offset: 3px; }
+.hs-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.hs-when { display: inline-block; padding: 2px 10px; border: 1.5px solid var(--z-ink); border-radius: 999px; font-size: 14px; font-weight: 500; white-space: nowrap; }
+.hs-pill { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 14px; font-weight: 500; color: var(--z-on-color); }
+.hs-pill.is-due { background: var(--z-c3); }
+.hs-pill.is-open { background: var(--z-c2); }
+.hs-pill.is-canceled { background: var(--z-c4); }
+.hs-item.is-canceled .hs-head { text-decoration: line-through; text-decoration-thickness: 1px; }
+.hs-head { font-size: 17px; font-weight: 700; line-height: 1.3; }
+.hs-sub { font-size: 16px; line-height: 1.4; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.hs-loc, .hs-bills { font-size: 15px; line-height: 1.4; color: var(--z-body); }
+.hs-bills { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+/* The official page sits in the card's top corner, beside (not inside) the card's own link. */
+.hs-item { position: relative; }
+.hs-own { position: absolute; top: 0; right: 0; display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px;
+  font-size: 15px; color: var(--z-ink) !important; text-underline-offset: 3px; }
+.hs-item.has-own .hs-top { padding-right: 132px; min-height: 26px; }
+
+/* Chips: filters, suggestions, recent searches, "Show all", jump-to. */
+.hs-chip { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 4px 16px; border: var(--z-line); border-radius: 999px;
+  background: var(--z-card); color: var(--z-ink); font: inherit; font-size: 16px; cursor: pointer; }
+.hs-chip:hover { box-shadow: 3px 4px 0 var(--z-press, rgba(0,0,0,.3)); }
+.hs-chip[aria-pressed="true"] { background: var(--z-c1); color: var(--z-on-color); border-color: var(--z-on-color); }
+.hs-chip.hs-clear { border-style: dashed; }
+.hs-try, .hs-recent { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 8px 0; }
+.hs-try-lbl { font-size: 14px; letter-spacing: .1em; text-transform: uppercase; margin-right: 4px; }
+.hs-dym { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 8px; font-size: 17px; }
+.hs-all { display: flex; align-items: center; min-height: 44px; margin-top: 10px; font-size: 16px; font-weight: 500; color: var(--z-ink) !important; text-underline-offset: 3px; }
+.hs-n { display: inline-block; min-width: 1.8em; padding: 0 7px; border-radius: 999px; background: var(--z-ink); color: var(--z-card);
+  font-size: 14px; font-weight: 500; text-align: center; }
+
+/* search.html */
+.hs-page .hs-form { margin: 22px 0 6px; max-width: 760px; }
+.hs-box { width: 100%; min-height: 52px; padding: 10px 16px 10px 44px; border: 2px solid var(--z-ink); border-radius: 999px; background: var(--z-card);
+  color: var(--z-ink); font: inherit; font-size: 19px; box-shadow: 3px 4px 0 var(--z-press, rgba(0,0,0,.3)); }
+.hs-box:focus { outline: none; box-shadow: 3px 4px 0 var(--z-press, rgba(0,0,0,.3)), 0 0 0 3px var(--z-c1); }
+.hs-boxwrap { position: relative; display: block; }
+.hs-boxwrap svg { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); pointer-events: none; }
+.hs-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0 6px; }
+.hs-sep { flex: none; width: 1.5px; height: 28px; background: var(--z-graphite-2, var(--z-ink)); margin: 0 4px; }
+.hs-status { min-height: 1.5em; margin: 10px 0; font-size: 17px; }
+.hs-jump { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 18px; }
+.hs-jump[hidden] { display: none; }
+.hs-results { min-height: 240px; }
+.hs-group { margin: 0 0 30px; scroll-margin-top: 90px; }
+.hs-group-h { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; padding-bottom: 6px; font-size: 24px; font-weight: 500;
+  border-bottom: 1.5px solid var(--z-graphite, var(--z-ink)); scroll-margin-top: 90px; }
+.hs-more { margin-top: 12px; }
+.hs-note { margin: 10px 0 0; font-size: 15px; color: var(--z-body); }
+.hs-skel { height: 104px; margin: 0 0 10px; border: 1.5px dashed var(--z-graphite-2, var(--z-ink)); border-radius: 8px; background: var(--z-muted-2); }
+.hs-start { margin-top: 6px; }
+/* Keyboard tips only where there's a keyboard. */
+@media (hover: none) { .hs-kbd { display: none; } }
+@media (max-width: 620px) {
+  .hs-drop { max-height: 60vh; padding: 10px; }
+  /* Phones: the filters and the jump-to chips each one swipeable row, so results start sooner. */
+  .hs-filters, .hs-jump { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: calc(-1 * var(--gb-gutter, 16px)); padding-right: 16px; }
+  .hs-filters::-webkit-scrollbar, .hs-jump::-webkit-scrollbar { display: none; }
+  .hs-chip, .hs-try-lbl { flex: none; }
+  /* No room in the top corner: the official page link goes to the card's bottom corner. */
+  .hs-item.has-own .hs-top { padding-right: 0; }
+  .hs-item.has-own .hs-card { padding-bottom: 40px; }
+  .hs-own { top: auto; bottom: 0; }
+  .hs-sub { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .hs-group-h { font-size: 21px; }
+}

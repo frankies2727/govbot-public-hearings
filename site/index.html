@@ -818,6 +818,19 @@
   #witness-slips .z-divider::after { --doodle: url("assets/sketch-pencil.svg"); width: 230px; height: 62px; top: 6px; right: 1%; transform: rotate(-8deg); }
   @media (max-width: 1100px) { #witness-slips .z-divider::after { width: 150px; height: 40px; top: -22px; } }
   @media (max-width: 620px) { #witness-slips .z-divider::after { width: 110px; height: 30px; top: -30px; } }
+
+  /* Search every hearing (the box in the hero). The results and their dropdown are styled by
+     assets/search.css, which loads with assets/search.js the first time the box is used. */
+  .hh-search { position: relative; max-width: 680px; margin: 26px 0 0; }
+  .hh-search .p-search-wrap { display: flex; }
+  .hh-search .p-search { width: 100%; min-width: 0; min-height: 50px; font-size: 18px; }
+  .hh-search-lbl { display: block; margin: 0 0 8px; font-size: 15px; letter-spacing: .12em; text-transform: uppercase; }
+  .hh-search-hint { margin: 8px 0 0; font-size: 15px; color: var(--z-body); }
+  .hh-search-hint kbd { padding: 0 6px; border: 1.5px solid var(--z-graphite); border-radius: 5px; font: 500 14px/1.5 ui-monospace, Menlo, monospace; }
+  /* A hearing opened from search: outlined in yellow (inside its box, which clips anything outside). Still. */
+  .hearing-row.is-found { outline: 3px solid var(--z-c3); outline-offset: -3px; border-radius: 6px; padding-left: 12px; padding-right: 12px; }
+  @media (hover: none) { .hh-search .hs-kbd { display: none; } }
+  .hs-found-h { margin: 0 0 6px; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; }
 </style>
 <script>
   // Apply the theme before first paint (no flash): dark unless the visitor picked
@@ -936,6 +949,18 @@
         <h1 class="hh-title">Have your <span class="hh-circle">say.</span></h1>
         <p class="hh-tagline">Government isn’t just something you watch — you can participate.</p>
         <a class="file-link hh-gh" href="https://github.com/frankies2727/govbot-public-hearings" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>See our data on GitHub ↗</a>
+        <!-- Search every hearing. Nothing loads until the box is used (focus, typing or "/"); Enter, or
+             no JavaScript, opens search.html with ?q=. -->
+        <form class="hh-search hs-form" id="hs-form" role="search" action="search.html" autocomplete="off">
+          <label class="hh-search-lbl" for="hs-q">Search every hearing</label>
+          <span class="p-search-wrap">
+            <svg class="p-search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"></circle><line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line></svg>
+            <input type="search" id="hs-q" name="q" class="p-search" placeholder="Committee, topic, bill number or place" aria-describedby="hs-hint" aria-controls="hs-drop" enterkeyhint="search">
+          </span>
+          <p class="hh-search-hint" id="hs-hint">Try <i>housing</i>, <i>HB 1234</i> or <i>Ohio</i>.<span class="hs-kbd"> Press <kbd>/</kbd> to search, <kbd>&darr;</kbd> to move through results, Enter for all of them.</span></p>
+          <p class="gb-sr" id="hs-live" role="status" aria-live="polite"></p>
+          <div class="hs-drop" id="hs-drop" hidden></div>
+        </form>
       </div>
       <div class="hh-art">
         <!-- Sketched while you watch: a pencil draws the lines, then the colour fills in (drawHearingRoom). -->
@@ -1433,6 +1458,7 @@
 
   function hearingRow(h) {
     const row = eln("div", "hearing-row" + (h.status === "canceled" ? " is-canceled" : ""));
+    row.dataset.hid = h.id;   // a search result finds its hearing by this (#hg-<code>/<id>)
 
     const when = eln("div", "h-when");
     // A meeting with its own written-comment deadline (Chicago's) lists that deadline first, since it
@@ -2060,15 +2086,67 @@
   }
 
   // #hg-<code> links (search results, shared links, Govbot's old addresses) open that place;
+  // #hg-<code>/<hearing id> (a search result) also finds that hearing and outlines it;
   // #witness-slips opens Illinois at its witness slips.
   function openFromHash() {
     const id = decodeURIComponent(location.hash.slice(1));
-    const m = /^hg-([a-z]+)$/.exec(id);
-    if (m && (places[m[1]] || m[1] === "all")) { pick(m[1], false); requestAnimationFrame(() => $("places").scrollIntoView({ block: "start" })); return true; }
+    const m = /^hg-([a-z]+)(?:\/([\w-]+))?$/.exec(id);
+    if (m && (places[m[1]] || m[1] === "all")) {
+      pick(m[1], false);
+      if (m[2] && m[1] !== "all") loadPlace(m[1]).then(() => showHearing(m[1], m[2]));
+      else requestAnimationFrame(() => $("places").scrollIntoView({ block: "start" }));
+      return true;
+    }
     if (id === "witness-slips") { pick("il", false); requestAnimationFrame(() => $("witness-slips").scrollIntoView({ block: "start" })); return true; }
     return false;
   }
   window.addEventListener("hashchange", openFromHash);
+  // A hearing from search, in its place's panel: outlined where it's listed, or (past the first few
+  // the panel lists) shown on its own at the top, then brought into view.
+  function showHearing(code, hid) {
+    const slot = $("mp-panel").querySelector(".mp-hslot");
+    const h = (placeData[code] || []).find((x) => x.id === hid);
+    if (!slot || !h) { $("places").scrollIntoView({ block: "start" }); return; }
+    let row = slot.querySelector('[data-hid="' + CSS.escape(hid) + '"]');
+    if (!row) {
+      row = hearingRow(h);
+      const box = eln("div", "hs-found");
+      box.append(eln("p", "hs-found-h", "From your search"), row);
+      slot.prepend(box);
+    }
+    row.classList.add("is-found");
+    row.tabIndex = -1;
+    requestAnimationFrame(() => {
+      row.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      row.focus({ preventScroll: true });
+    });
+  }
+
+  /* ---------- search every hearing (assets/search.js, loaded the first time the box is used) ---------- */
+  function searchBox() {
+    const input = $("hs-q");
+    if (!input) return;
+    let loading = null;
+    const load = () => loading || (loading = new Promise((ok, fail) => {
+      const css = document.createElement("link");
+      css.rel = "stylesheet"; css.href = "assets/search.css";
+      document.head.append(css);
+      const js = document.createElement("script");
+      js.src = "assets/search.js"; js.onload = ok; js.onerror = () => { loading = null; fail(); };
+      document.head.append(js);
+    }).then(() => window.HearingSearch.dropdown({ input, drop: $("hs-drop"), live: $("hs-live") })).catch(() => {}));
+    input.addEventListener("focus", load);
+    input.addEventListener("input", load);
+    // "/" focuses the box from anywhere but a text field (which also starts the load).
+    document.addEventListener("keydown", (e) => {
+      if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
+      const t = e.target;
+      if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+      e.preventDefault();
+      input.focus();
+    });
+  }
+  searchBox();
 
   /* ---------- per-bill RSS subscribe ---------- */
 

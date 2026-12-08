@@ -56,6 +56,7 @@ import ssl
 import subprocess
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -3170,13 +3171,119 @@ def write_place_data(doc, out_dir):
     out.mkdir(parents=True, exist_ok=True)
     index, files = place_data(doc)
     for old in out.glob("*.json"):              # a place with nothing left loses its file
-        if old.stem != "index" and old.stem not in files:
+        if old.stem not in ("index", "search") and old.stem not in files:
             old.unlink()
     dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")) + "\n"
     (out / "index.json").write_text(dump(index))
     for code, f in files.items():
         (out / f"{code}.json").write_text(dump(f))
+    (out / "search.json").write_text(dump(search_index(doc)))
     return len(files)
+
+
+# --------------------------------------------------------------------------- #
+# The search index (hearings-data/search.json)
+# --------------------------------------------------------------------------- #
+# Search reads this one small file, fetched only once someone uses a search box. One row per
+# hearing with just what a result card shows, plus the words to match, folded the same way as
+# site/assets/search.js folds a query (fold_words / fold): lower case, accents dropped, anything
+# but a-z and 0-9 a space. Two word lists: `h` (place, committee, bill numbers: a match there
+# ranks higher) and `t` (subject, bill titles, room). Each word once, in no order.
+SEARCH_KINDS = {"us": "federal", "usa": "congress", "chi": "local", "cps": "local", "cta": "local",
+                **{c: "local" for c in LEGISTAR}}
+SEARCH_SUBJECT_MAX = 240
+SEARCH_BILL_TITLE_MAX = 140
+_FOLD_DROP = re.compile(r"[^a-z0-9]+")
+_FOLD_DOTS = re.compile(r"\b(?:[A-Za-z]\.){2,}")       # U.S. -> US, H.B. -> HB
+
+
+def fold(text):
+    text = _FOLD_DOTS.sub(lambda m: m.group(0).replace(".", "") + " ", str(text or ""))
+    text = unicodedata.normalize("NFKD", text)
+    text = "".join(c for c in text if not unicodedata.combining(c)).lower()
+    return _FOLD_DROP.sub(" ", text).strip()
+
+
+def fold_words(*texts):
+    """Every folded word of the texts, once; a word mixing letters and digits (hb1234) also
+    gives its digits (1234), so a bare number finds its bill."""
+    out = []
+    for t in texts:
+        for w in fold(t).split():
+            out.append(w)
+            if re.search(r"[a-z]", w) and re.search(r"\d", w):
+                out += re.findall(r"\d+", w)
+    return " ".join(dict.fromkeys(out))
+
+
+def _search_when(h):
+    """The card's date chip: "Tue Dec 9 · 10:00 AM CST" (the place's own wall-clock time, as
+    published), "Tue Dec 9" with no time posted, "Comments due Tue Dec 9" for federal."""
+    iso = h.get("scheduled_iso") or ""
+    try:
+        d = datetime.fromisoformat(iso)
+    except ValueError:
+        return h.get("scheduled_display") or ""
+    day = f"{d:%a %b} {d.day}"
+    if h.get("jurisdiction") == "us":
+        return "Comments due " + day
+    if len(iso) <= 10 or "time not posted" in (h.get("scheduled_display") or "") or not h.get("timezone"):
+        return day
+    from zoneinfo import ZoneInfo
+    zone = d.replace(tzinfo=ZoneInfo(h["timezone"])).tzname() or ""
+    zone = "" if zone[:1] in "+-" else " " + zone          # Guam's "ChST" reads; "+10" doesn't
+    return f"{day} · {(d.hour + 11) % 12 + 1}:{d:%M} {'PM' if d.hour >= 12 else 'AM'}{zone}"
+
+
+def _clip(text, n):
+    text = re.sub(r"\s+", " ", text or "").strip()
+    return text if len(text) <= n else text[:n - 1].rstrip(" ,;:") + "…"
+
+
+def search_index(doc):
+    """hearings.json -> the search index. Pure. Rows keep the feed's order (the page sorts).
+    A place's name, code and usual time zone are said once, in `places`: its words match every
+    one of its rows, and a row names its time zone (`z`) only when it differs."""
+    names = {j["code"]: j.get("name") or j["code"].upper() for j in doc.get("jurisdictions") or []}
+    by = {}
+    for h in doc.get("hearings") or []:
+        by.setdefault(h["jurisdiction"], []).append(h)
+    places, rows = {}, []
+    for code in sorted(by):
+        zones = collections.Counter(h.get("timezone") for h in by[code] if h.get("timezone"))
+        tz = zones.most_common(1)[0][0] if zones else None
+        places[code] = {"n": names.get(code, code.upper()), "k": SEARCH_KINDS.get(code, "state"),
+                        "h": fold_words(names.get(code, code), code)}
+        if tz:
+            places[code]["z"] = tz
+    for h in doc.get("hearings") or []:
+        code = h["jurisdiction"]
+        bills = h.get("bills") or []
+        btitle = lambda b: b.get("govbot_title") or b.get("title") or ""
+        # A federal rule is listed as its own one "bill" (its document number); its title is the subject.
+        shown = [[b["id"], "" if code == "us" else _clip(btitle(b), SEARCH_BILL_TITLE_MAX)] for b in bills]
+        head = fold_words(h.get("committee"), *(b["id"] for b in bills),
+                          *(re.sub(r"[^A-Za-z0-9]", "", b["id"]) for b in bills))
+        known = set(head.split())
+        text = " ".join(w for w in fold_words(h.get("title"), h.get("location"), *map(btitle, bills),
+                                              *(t for b in bills for t in b.get("govbot_tags") or [])).split()
+                        if w not in known)
+        r = {"p": code, "i": h["id"], "d": h.get("scheduled_iso") or "", "w": _search_when(h),
+             "c": h.get("committee") or "", "s": _clip(h.get("title"), SEARCH_SUBJECT_MAX),
+             "l": h.get("location") or "", "b": shown, "h": head, "t": text}
+        if h.get("timezone") and h["timezone"] != places[code].get("z"):
+            r["z"] = h["timezone"]
+        if h.get("status") == "canceled":
+            r["x"] = 1
+        elif h.get("witness_slip_url") or h.get("comment_deadline"):
+            r["o"] = 1                       # open for comment (a federal rule, a sign-up form, a deadline)
+        if h.get("comment_deadline"):
+            r["k"] = h["comment_deadline"]
+        link = h.get("details_url") or h.get("witness_slip_url")
+        if link:
+            r["u"] = link
+        rows.append(r)
+    return {"generated_at": doc.get("generated_at"), "places": places, "rows": rows}
 
 
 def write_downloads(data_dir, out_dir, names, now):
