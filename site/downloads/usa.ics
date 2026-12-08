@@ -7,17 +7,6 @@ X-WR-CALNAME:U.S. Congress hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:usa-senate-338917@govbot-public-hearings
-DTSTAMP:20261203T091311Z
-DTSTART:20261207T170000Z
-SUMMARY:Senate Commission on Security and Cooperation in Europe
-DESCRIPTION:Open Hearing: To receive a briefing on the war spillover into t
- he Baltic States\, focusing on drones\, electronic warfare\, and sabotage.
- \nhttps://www.senate.gov/isvp/?comm=csce&filename=csce120726
-LOCATION:RHOB-2247 · U.S. Capitol complex\, Washington\, DC
-URL:https://www.senate.gov/isvp/?comm=csce&filename=csce120726
-END:VEVENT
-BEGIN:VEVENT
 UID:usa-senate-338913@govbot-public-hearings
 DTSTAMP:20261202T043915Z
 DTSTART:20261208T140000Z
@@ -63,9 +52,9 @@ DTSTAMP:20261204T100847Z
 DTSTART:20261209T143000Z
 SUMMARY:Senate Energy and Natural Resources
 DESCRIPTION:Open Hearing: Hearings to examine \, and\nBills: HR1665\, HR301
- 5\, HR528\, S157\, S941\, S1052\, S3719\, S4005\, S4282\, S5422\, S5587\, 
- S5607\, S5608\, S5647\, S5649\, S5677\, S5688\, S5690\, S5759\nhttps://www
- .senate.gov/isvp/?comm=energy&filename=energy120926
+ 5\, HR3176\, HR528\, S157\, S941\, S1052\, S3719\, S4005\, S4282\, S5422\,
+  S5587\, S5607\, S5608\, S5647\, S5649\, S5677\, S5688\, S5690\, S5759\nht
+ tps://www.senate.gov/isvp/?comm=energy&filename=energy120926
 LOCATION:SD-366 · U.S. Capitol complex\, Washington\, DC
 URL:https://www.senate.gov/isvp/?comm=energy&filename=energy120926
 END:VEVENT
@@ -140,7 +129,7 @@ BEGIN:VEVENT
 UID:usa-senate-338915@govbot-public-hearings
 DTSTAMP:20261203T091311Z
 DTSTART:20261209T210000Z
-SUMMARY:Senate Aging
+SUMMARY:Senate Veterans' Affairs
 DESCRIPTION:Open Hearing: Hearings to examine from blueprint to execution\,
   focusing on examining the management and implementation of VA's RISE init
  iative.\nhttps://www.senate.gov/isvp/?comm=aging&filename=aging120926
@@ -284,5 +273,50 @@ DESCRIPTION:Open Hearing: Hearings to examine governing after Orban\, focus
  me=csce121126
 LOCATION:CHOB-210 · U.S. Capitol complex\, Washington\, DC
 URL:https://www.senate.gov/isvp/?comm=csce&filename=csce121126
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119641@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261215T150000Z
+SUMMARY:House Committee on Oversight and Government Reform · Subcommittee 
+ on Delivering on Government Efficiency
+DESCRIPTION:“Protecting Taxpayer Dollars: Eliminating Waste\, Fraud and A
+ buse in SBA Programs”\nhttps://docs.house.gov/Committee/Calendar/ByEvent
+ .aspx?EventID=119641
+LOCATION:2154 · Rayburn House Office Building · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119641
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119639@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261215T151500Z
+SUMMARY:House Committee on Education and Workforce · Subcommittee on Healt
+ h\, Employment\, Labor\, and Pensions
+DESCRIPTION:"The Power of Employee Ownership"\nhttps://docs.house.gov/Commi
+ ttee/Calendar/ByEvent.aspx?EventID=119639
+LOCATION:2175 · Rayburn House Office Building · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119639
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338960@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261215T190000Z
+SUMMARY:Senate Commission on Security and Cooperation in Europe
+DESCRIPTION:Open Hearing: To receive a briefing on the cold front\, focusin
+ g on deterring Russia in the Artic and defending NATO's northern flank.\nh
+ ttps://www.senate.gov/isvp/?comm=csce&filename=csce121526
+LOCATION:CHOB-360 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=csce&filename=csce121526
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119640@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261216T150000Z
+SUMMARY:House Select Committee on the Strategic Competition Between the Uni
+ ted States and the Chinese Communist Party
+DESCRIPTION:HEARING\nhttps://docs.house.gov/Committee/Calendar/ByEvent.aspx
+ ?EventID=119640
+LOCATION:HVC 210 · U.S. Capitol · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119640
 END:VEVENT
 END:VCALENDAR

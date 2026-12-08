@@ -1,14 +1,14 @@
 {
   "bills": [
     {
-      "id": "B1938",
-      "slips": null,
-      "url": "https://guamlegislature.gov/bills-page1/"
-    },
-    {
       "id": "B12738",
       "slips": null,
       "url": "https://guamlegislature.gov/bills-page2/"
+    },
+    {
+      "id": "B1938",
+      "slips": null,
+      "url": "https://guamlegislature.gov/bills-page1/"
     },
     {
       "id": "B12638",

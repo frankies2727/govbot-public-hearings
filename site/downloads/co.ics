@@ -7,34 +7,6 @@ X-WR-CALNAME:Colorado hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:co-os-48fe6ecb3969@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T160000Z
-SUMMARY:Legislative Audit Committee
-DESCRIPTION:On the agenda: Department of Public Health and Environment\, Ai
- r Pollution Control Division\, Performance Audit\, November 2026\; Colorad
- o Community College System (CCCS)\, Information Security\, Information Tec
- hnology (IT) Performance…\; Executive Session Pursuant to Section 24-6-4
- 02(3)(a)(IV): Colorado Community College System (CCCS)\,…\; End Executiv
- e Session …\nhttps://leg.colorado.gov/agenda/committee/202632712434018
-LOCATION:Old Supreme Court\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/202632712434018
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-ea282486eee5@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T160000Z
-SUMMARY:Joint Budget Committee
-DESCRIPTION:On the agenda: Hearing for the Department of Transportation\; B
- riefing for the Judicial Department Independent Agencies (Office of State 
- Public Defender/ Office of…\; Briefing for the Department of Public Safe
- ty (Executive Director’s Office/ Colorado State Patrol/ Division…\; Br
- iefing for the Department of Revenue\nhttps://leg.colorado.gov/agenda/comm
- ittee/2026111615160812
-LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026111615160812
-END:VEVENT
-BEGIN:VEVENT
 UID:co-os-9f01dc15b55d@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261208T160000Z

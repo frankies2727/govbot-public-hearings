@@ -7,22 +7,19 @@ X-WR-CALNAME:Connecticut hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ct-cal-82821@govbot-public-hearings
-DTSTAMP:20261130T202548Z
-DTSTART:20261207T160000Z
-SUMMARY:AI Working Group
-DESCRIPTION:
-LOCATION:Room 2B · Legislative Office Building\, Hartford · Zoom and YouT
- ube Live
-END:VEVENT
-BEGIN:VEVENT
 UID:ct-cal-82744@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261209T180000Z
 SUMMARY:Domestic Violence Criminal Justice Advisory Council Meeting
-DESCRIPTION:
+DESCRIPTION:On the agenda: Subcommittee Reports\; Court-Based Issues I. Upd
+ ate Ii. VOTE on Recommendations to-DATE\; Police Response to Crimes of Fam
+ ily Violence I. Update Ii. VOTE on Recommendations to-DATE\; Firearms Seiz
+ ure and Compliance Working Group I. Update …\nhttps://www.cga.ct.gov/202
+ 6/JUDdata/oa/pdf/2026oa-01209-R001300JUD-oa.pdf
 LOCATION:Room 2B · Legislative Office Building\, Hartford · Zoom and YouT
  ube Live
+URL:https://www.cga.ct.gov/2026/JUDdata/oa/pdf/2026oa-01209-R001300JUD-oa.p
+ df
 END:VEVENT
 BEGIN:VEVENT
 UID:ct-cal-83341@govbot-public-hearings
@@ -31,6 +28,15 @@ DTSTART:20261209T190000Z
 SUMMARY:Juvenile Justice Policy Oversight Committee
 DESCRIPTION:
 LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-cal-82822@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261214T160000Z
+SUMMARY:AI Working Group
+DESCRIPTION:
+LOCATION:Room 2B · Legislative Office Building\, Hartford · Zoom and YouT
  ube Live
 END:VEVENT
 BEGIN:VEVENT

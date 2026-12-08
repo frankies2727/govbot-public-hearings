@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "house",
+  "committee": "House Invitations and Memorial Resolutions Committee",
+  "details_url": "https://www.scstatehouse.gov/agendas/126h16708.pdf",
+  "first_seen": "2026-12-08T19:43:10Z",
+  "id": "sc-os-388392993bd5",
+  "jurisdiction": "sc",
+  "location": "Blatt Building, 1105 Pendleton St, Columbia, SC 29201 Room 503",
+  "scheduled_display": "Dec 9, 2026 · time not posted",
+  "scheduled_iso": "2026-12-09T00:00:00",
+  "source": "www.scstatehouse.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

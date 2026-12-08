@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Mississippi River Parkway Commission - Executive Committee",
+  "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2348",
+  "first_seen": "2026-12-08T19:43:10Z",
+  "id": "mn-os-f4974aafb0c2",
+  "jurisdiction": "mn",
+  "location": "",
+  "scheduled_display": "2026-12-14T11:00:00",
+  "scheduled_iso": "2026-12-14T11:00:00",
+  "source": "www.leg.mn.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

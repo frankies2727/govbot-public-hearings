@@ -6,4 +6,26 @@ METHOD:PUBLISH
 X-WR-CALNAME:Michigan hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mi-6222@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261209T140000Z
+SUMMARY:Elections and Ethics
+DESCRIPTION:Bills: SB271\, SB1199\nhttps://www.legislature.mi.gov/Committee
+ s/Meeting?meetingID=6222
+LOCATION:Room 1100\, Binsfeld Office Building\, 201 Townsend St\, Lansing\,
+  MI 48933
+URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6222
+END:VEVENT
+BEGIN:VEVENT
+UID:mi-6223@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261209T190000Z
+SUMMARY:Civil Rights\, Judiciary\, and Public Safety
+DESCRIPTION:Bills: HB5510\, HB5511\, HB4840\, HB6033\nhttps://www.legislatu
+ re.mi.gov/Committees/Meeting?meetingID=6223
+LOCATION:Room 1200\, Binsfeld Office Building\, 201 Townsend St\, Lansing\,
+  MI 48933
+URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6223
+END:VEVENT
 END:VCALENDAR

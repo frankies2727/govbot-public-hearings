@@ -7,6 +7,14 @@ X-WR-CALNAME:South Carolina hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:sc-os-1fe55b0d301c@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART;VALUE=DATE:20261208
+SUMMARY:House Minority Caucus
+DESCRIPTION:
+LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 305
+END:VEVENT
+BEGIN:VEVENT
 UID:sc-os-3dad09c81d6b@govbot-public-hearings
 DTSTAMP:20261207T205745Z
 DTSTART;VALUE=DATE:20261208
@@ -16,6 +24,14 @@ DESCRIPTION:On the agenda: Election of Officers\; Chairman\; 1st Vice-Chair
  1.pdf
 LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 501
 URL:https://www.scstatehouse.gov/agendas/126h16701.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-os-7eb573d2bf14@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART;VALUE=DATE:20261208
+SUMMARY:House Majority Caucus
+DESCRIPTION:
+LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 112
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-os-d3d10b925767@govbot-public-hearings
@@ -34,6 +50,22 @@ SUMMARY:Senate Chaplain Committee Meeting
 DESCRIPTION:
 LOCATION:Gressette Building\, 1101 Pendleton St\, Columbia\, SC 29201 Room 
  207
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-os-5654a57d4e8c@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261208T150000Z
+SUMMARY:House Minority Caucus
+DESCRIPTION:
+LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 305
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-os-89841bc4ce42@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261208T150000Z
+SUMMARY:SC Freedom Caucus
+DESCRIPTION:
+LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 318
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-os-02b11168f595@govbot-public-hearings
@@ -94,6 +126,15 @@ SUMMARY:E.P.W. Full Committee
 DESCRIPTION:https://www.scstatehouse.gov/agendas/126h16696.pdf
 LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 433
 URL:https://www.scstatehouse.gov/agendas/126h16696.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-os-388392993bd5@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:House Invitations and Memorial Resolutions Committee
+DESCRIPTION:https://www.scstatehouse.gov/agendas/126h16708.pdf
+LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 503
+URL:https://www.scstatehouse.gov/agendas/126h16708.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-os-45af0a4ded1f@govbot-public-hearings

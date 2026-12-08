@@ -7,29 +7,6 @@ X-WR-CALNAME:District of Columbia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:dc-3483@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261207T150000Z
-SUMMARY:Judiciary and Public Safety
-DESCRIPTION:Roundtable: Prearrest Diversion Task Force Recommendations\; Pu
- blic Illegal Drug Sales and Use\nhttps://lims.dccouncil.gov/Hearings/heari
- ngs/3483
-LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
- 4
-URL:https://lims.dccouncil.gov/Hearings/hearings/3483
-END:VEVENT
-BEGIN:VEVENT
-UID:dc-3487@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261207T200000Z
-SUMMARY:Youth Affairs
-DESCRIPTION:CP26 Committee Activity Report for the Committee on Youth Affai
- rs\nhttps://lims.dccouncil.gov/Hearings/hearings/3487
-LOCATION:Room 123 (Track C)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
- 4
-URL:https://lims.dccouncil.gov/Hearings/hearings/3487
-END:VEVENT
-BEGIN:VEVENT
 UID:dc-3489@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261208T203000Z
@@ -87,6 +64,17 @@ LOCATION:Room 120 (Track D)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
 URL:https://lims.dccouncil.gov/Hearings/hearings/3498
 END:VEVENT
 BEGIN:VEVENT
+UID:dc-3511@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261210T150000Z
+SUMMARY:Transportation and the Environment
+DESCRIPTION:Roundtable: Energy and Environmental Issues for the RFK Campus 
+ Redevelopment\nhttps://lims.dccouncil.gov/Hearings/hearings/3511
+LOCATION:Room 412 (Track B)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
+ 4
+URL:https://lims.dccouncil.gov/Hearings/hearings/3511
+END:VEVENT
+BEGIN:VEVENT
 UID:dc-3488@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261210T180000Z
@@ -120,6 +108,17 @@ LOCATION:Room 120 (Track D)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
 URL:https://lims.dccouncil.gov/Hearings/hearings/3471
 END:VEVENT
 BEGIN:VEVENT
+UID:dc-3509@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261215T160000Z
+SUMMARY:Committee of the Whole
+DESCRIPTION:Regular Meeting\nhttps://lims.dccouncil.gov/Hearings/hearings/3
+ 509
+LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
+ 4
+URL:https://lims.dccouncil.gov/Hearings/hearings/3509
+END:VEVENT
+BEGIN:VEVENT
 UID:dc-2048@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261215T170000Z
@@ -128,6 +127,17 @@ DESCRIPTION:https://lims.dccouncil.gov/Hearings/hearings/2048
 LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
  4
 URL:https://lims.dccouncil.gov/Hearings/hearings/2048
+END:VEVENT
+BEGIN:VEVENT
+UID:dc-3510@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261216T180000Z
+SUMMARY:Judiciary and Public Safety
+DESCRIPTION:Council Period 26 Committee Activity Report?\nhttps://lims.dcco
+ uncil.gov/Hearings/hearings/3510
+LOCATION:Room 123 (Track C)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
+ 4
+URL:https://lims.dccouncil.gov/Hearings/hearings/3510
 END:VEVENT
 BEGIN:VEVENT
 UID:dc-3494@govbot-public-hearings
@@ -153,7 +163,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dc-3496@govbot-public-hearings
 DTSTAMP:20261202T043915Z
-DTSTART:20270202T160000Z
+DTSTART:20270202T170000Z
 SUMMARY:Legislative Meeting
 DESCRIPTION:https://lims.dccouncil.gov/Hearings/hearings/3496
 LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000

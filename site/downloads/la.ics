@@ -59,6 +59,16 @@ LOCATION:Room 2
 URL:https://www.legis.la.gov/legis/Agenda.aspx?m=26189
 END:VEVENT
 BEGIN:VEVENT
+UID:la-os-7596f8fd5f6a@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261210T200000Z
+SUMMARY:Joint Transportation\, Highways and Public Works
+DESCRIPTION:Meeting on December 10\, 2026 of the Joint Transportation\, Hig
+ hways and Public Works\nhttps://www.legis.la.gov/legis/Agenda.aspx?m=26190
+LOCATION:Room 6
+URL:https://www.legis.la.gov/legis/Agenda.aspx?m=26190
+END:VEVENT
+BEGIN:VEVENT
 UID:la-os-bfa44b2980dd@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261210T210000Z

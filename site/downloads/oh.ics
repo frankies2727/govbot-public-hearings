@@ -35,8 +35,8 @@ DTSTAMP:20261205T015921Z
 DTSTART:20261208T141500Z
 SUMMARY:Judiciary
 DESCRIPTION:Bills: HB211\, SB55\, HB571\, HB194\, HB659\, HB837\, HB914\, H
- B370\, HB177\, HJR4\, HB728\, SB422\, SB146\, SB421\nhttps://www.ohiohouse
- .gov/committees/judiciary/meetings/cmte_h_judiciary_1_2026-12-08-0915_1584
+ B370\, HJR4\, HB728\, SB422\, SB146\, SB421\nhttps://www.ohiohouse.gov/com
+ mittees/judiciary/meetings/cmte_h_judiciary_1_2026-12-08-0915_1584
 LOCATION:Room 018\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/judiciary/meetings/cmte_h_judiciar
  y_1_2026-12-08-0915_1584
@@ -71,10 +71,9 @@ UID:oh-cmte_h_health_1_2026-12-08-1000_1589@govbot-public-hearings
 DTSTAMP:20261205T015921Z
 DTSTART:20261208T150000Z
 SUMMARY:Health
-DESCRIPTION:Bills: SB149\, SB230\, SB249\, HB300\, HB521\, HB573\, HB809\, 
- HB835\, HB841\, HB856\, HB870\, HB892\, HB906\, HCR50\, HB1038\, HB783\nht
- tps://www.ohiohouse.gov/committees/health/meetings/cmte_h_health_1_2026-12
- -08-1000_1589
+DESCRIPTION:Bills: SB149\, SB230\, SB249\, HCR50\, HB1038\, HB300\, HB521\,
+  HB783\, HB835\, HB841\, HB856\nhttps://www.ohiohouse.gov/committees/healt
+ h/meetings/cmte_h_health_1_2026-12-08-1000_1589
 LOCATION:Room 313\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/health/meetings/cmte_h_health_1_20
  26-12-08-1000_1589
@@ -84,9 +83,9 @@ UID:oh-cmte_h_gen_govt_1_2026-12-08-1030_1583@govbot-public-hearings
 DTSTAMP:20261205T015921Z
 DTSTART:20261208T153000Z
 SUMMARY:General Government
-DESCRIPTION:Bills: HCR45\, HB752\, HCR11\, HB362\, HB400\, HB470\, HB743\, 
- HB761\, HR211\, HB871\, HB1000\nhttps://www.ohiohouse.gov/committees/gener
- al-government/meetings/cmte_h_gen_govt_1_2026-12-08-1030_1583
+DESCRIPTION:Bills: HCR45\, HB752\, HB362\, HB400\, HB470\, HB743\, HB761\, 
+ HR211\, HB871\, HB1000\nhttps://www.ohiohouse.gov/committees/general-gover
+ nment/meetings/cmte_h_gen_govt_1_2026-12-08-1030_1583
 LOCATION:Room 114\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/general-government/meetings/cmte_h
  _gen_govt_1_2026-12-08-1030_1583

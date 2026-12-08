@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
   "chamber": "joint",
   "committee": "Domestic Violence Criminal Justice Advisory Council Meeting",
+  "details_url": "https://www.cga.ct.gov/2026/JUDdata/oa/pdf/2026oa-01209-R001300JUD-oa.pdf",
   "first_seen": "2026-12-04T10:08:47Z",
   "id": "ct-cal-82744",
   "jurisdiction": "ct",
@@ -12,6 +12,6 @@
   "source": "cga.ct.gov",
   "status": "scheduled",
   "timezone": "America/New_York",
-  "title": "",
+  "title": "On the agenda: Subcommittee Reports; Court-Based Issues I. Update Ii. VOTE on Recommendations to-DATE; Police Response to Crimes of Family Violence I. Update Ii. VOTE on Recommendations to-DATE; Firearms Seizure and Compliance Working Group I. Update …",
   "witness_slip_url": null
 }

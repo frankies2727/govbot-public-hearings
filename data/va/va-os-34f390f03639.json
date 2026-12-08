@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Regional Public Hearings on the Governor's Proposed Amendments to the 2026-2028",
+  "details_url": "https://lis.blob.core.windows.net/files/1232324.PDF",
+  "first_seen": "2026-12-08T19:43:10Z",
+  "id": "va-os-34f390f03639",
+  "jurisdiction": "va",
+  "location": "Biennial State Budget - Northern Virginia Virtual Meeting",
+  "scheduled_display": "2027-01-06T10:00:00",
+  "scheduled_iso": "2027-01-06T10:00:00",
+  "source": "lis.virginia.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -7,130 +7,6 @@ X-WR-CALNAME:Washington hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wa-other-34327@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T173000Z
-SUMMARY:Joint Legislative-Executive Committee on Budget Transparency and Fi
- scal Sustainability
-DESCRIPTION:The meeting is scheduled to end at 10:30 a.m.\nTo view committe
- e meetings or access the committee meeting documents\, visit the Legislatu
- re's committee schedules\, agendas\, and documents website: https://app.le
- g.wa.gov/committeeschedules\nhttps://app.leg.wa.gov/committeeschedules/Hom
- e/Agenda/34327
-LOCATION:Irving Newhouse Building Rm 140 and Virtual · Irving Newhouse Bui
- lding · Olympia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34327
-END:VEVENT
-BEGIN:VEVENT
-UID:wa-senate-34275@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T183000Z
-SUMMARY:Law & Justice
-DESCRIPTION:Meeting is scheduled to end at 12:30 p.m. Possible other busine
- ss. To view committee meetings or access the committee meeting documents\,
-  visit the Legislature's committee schedules\, agendas\, and documents web
- site:  https://app.leg.wa.gov/committeeschedules\nhttps://app.leg.wa.gov/c
- ommitteeschedules/Home/Agenda/34275
-LOCATION:Senate Hearing Rm 4 and Virtual · J.A. Cherberg Building · Olymp
- ia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34275
-END:VEVENT
-BEGIN:VEVENT
-UID:wa-senate-34277@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T183000Z
-SUMMARY:Higher Education & Workforce Development
-DESCRIPTION:This meeting is scheduled to end at 12:30 P.M. To view committe
- e meetings or access the committee meeting documents\, visit the Legislatu
- re's committee schedules\, agendas\, and documents website:  https://app.l
- eg.wa.gov/committeeschedules\nhttps://app.leg.wa.gov/committeeschedules/Ho
- me/Agenda/34277
-LOCATION:Senate Hearing Rm 2 and Virtual · J.A. Cherberg · Olympia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34277
-END:VEVENT
-BEGIN:VEVENT
-UID:wa-senate-34279@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T183000Z
-SUMMARY:Labor & Commerce
-DESCRIPTION:Possible other business. Meeting is scheduled to end at 12:30 P
- M To view committee meetings or access the committee meeting documents\, v
- isit the Legislature's committee schedules\, agendas\, and documents websi
- te:  https://app.leg.wa.gov/committeeschedules\nhttps://app.leg.wa.gov/com
- mitteeschedules/Home/Agenda/34279
-LOCATION:Senate Hearing Rm 1 and Virtual · J.A. Cherberg · Olympia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34279
-END:VEVENT
-BEGIN:VEVENT
-UID:wa-senate-34300@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T213000Z
-SUMMARY:Human Services
-DESCRIPTION:Possible other business. Meeting is scheduled to end at 3:30 PM
- . To view committee meetings or access the committee meeting documents\, v
- isit the Legislature's committee schedules\, agendas\, and documents websi
- te:  https://app.leg.wa.gov/committeeschedules\nhttps://app.leg.wa.gov/com
- mitteeschedules/Home/Agenda/34300
-LOCATION:Senate Hearing Rm 4 and Virtual · J.A. Cherberg Building · Olymp
- ia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34300
-END:VEVENT
-BEGIN:VEVENT
-UID:wa-senate-34315@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T213000Z
-SUMMARY:Local Government
-DESCRIPTION:Meeting is scheduled to end at 3:30 PM.  To view committee meet
- ings or access the committee meeting documents\, visit the Legislature's c
- ommittee schedules\, agendas\, and documents website:  https://app.leg.wa.
- gov/committeeschedules\nhttps://app.leg.wa.gov/committeeschedules/Home/Age
- nda/34315
-LOCATION:Senate Hearing Rm 3 and Virtual · J.A. Cherberg Building · Olymp
- ia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34315
-END:VEVENT
-BEGIN:VEVENT
-UID:wa-senate-34318@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T213000Z
-SUMMARY:Agriculture & Natural Resources
-DESCRIPTION:Meeting is scheduled to end at 3:30 p.m. Possible other busines
- s. To view committee meetings or access the committee meeting documents\, 
- visit the Legislature's committee schedules\, agendas\, and documents webs
- ite:  https://app.leg.wa.gov/committeeschedules\nhttps://app.leg.wa.gov/co
- mmitteeschedules/Home/Agenda/34318
-LOCATION:Senate Hearing Rm 1 and Virtual · J.A. Cherberg · Olympia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34318
-END:VEVENT
-BEGIN:VEVENT
-UID:wa-senate-34282@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261208T000000Z
-SUMMARY:Transportation
-DESCRIPTION:The meeting is scheduled to end at 6:00 p.m. Possible other bus
- iness.\n\n To view committee meetings or access the committee meeting docu
- ments\, visit the Legislature's committee schedules\, agendas\, and docume
- nts website:  https://app.leg.wa.gov/committeeschedules\nhttps://app.leg.w
- a.gov/committeeschedules/Home/Agenda/34282
-LOCATION:Senate Hearing Rm 1 and Virtual · J.A. Cherberg · Olympia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34282
-END:VEVENT
-BEGIN:VEVENT
-UID:wa-senate-34305@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261208T000000Z
-SUMMARY:Ways & Means
-DESCRIPTION:Meeting is scheduled to end at 6:00 p.m. Possible other busines
- s.\n\nSee https://app.leg.wa.gov/CSI/Senate for testimony options. To view
-  committee meetings or access the committee meeting documents\, visit the 
- Legislature's committee schedules\, agendas\, and documents website:  http
- s://app.leg.wa.gov/committeeschedules\nhttps://app.leg.wa.gov/committeesch
- edules/Home/Agenda/34305
-LOCATION:Senate Hearing Rm 4 and Virtual · J.A. Cherberg Building · Olymp
- ia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34305
-END:VEVENT
-BEGIN:VEVENT
 UID:wa-senate-34294@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261208T160000Z
@@ -383,13 +259,12 @@ UID:wa-house-34302@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261211T160000Z
 SUMMARY:Consumer Protection & Business
-DESCRIPTION:To view committee meetings or access the committee meeting docu
- ments\, visit the Legislature's committee schedules\, agendas\, and docume
- nts website:  https://app.leg.wa.gov/committeeschedules\nhttps://app.leg.w
- a.gov/committeeschedules/Home/Agenda/34302
+DESCRIPTION:House · Consumer Protection & Business\nhttps://app.leg.wa.gov
+ /committeeschedules/Home/Agenda/34302
 LOCATION:House Hearing Rm B and Virtual · John L. O'Brien Building · Olym
  pia
 URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34302
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-house-34304@govbot-public-hearings
@@ -516,5 +391,20 @@ DESCRIPTION:Joint · Joint Committee on Employment Relations\nhttps://app.l
 LOCATION:Virtual
 URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34317
 STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-other-34348@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20270111T170000Z
+SUMMARY:Joint Committee on Employment Relations
+DESCRIPTION:Meeting is scheduled to end at 11:00 am.  \nTo view committee m
+ eetings or access the committee meeting documents\, visit the Legislature'
+ s committee schedules\, agendas\, and documents website: https://app.leg.w
+ a.gov/committeeschedules  See https://app.leg.wa.gov/CSI/Joint for how to 
+ register for remote public testimony.\nhttps://app.leg.wa.gov/committeesch
+ edules/Home/Agenda/34348
+LOCATION:House Hearing Rm E and Virtual · John L. O'Brien Building · Olym
+ pia
+URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34348
 END:VEVENT
 END:VCALENDAR

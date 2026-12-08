@@ -7,16 +7,6 @@ X-WR-CALNAME:Massachusetts hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ma-joint-5818@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T170000Z
-SUMMARY:Joint Committee on Housing
-DESCRIPTION:Late File Legislation\nBills: H5668\nhttps://malegislature.gov/
- Events/Hearings/Detail/5818
-LOCATION:Written Testimony Only · 24 Beacon Street · Boston\, MA
-URL:https://malegislature.gov/Events/Hearings/Detail/5818
-END:VEVENT
-BEGIN:VEVENT
 UID:ma-other-5827@govbot-public-hearings
 DTSTAMP:20261202T043915Z
 DTSTART:20261209T160000Z
@@ -36,6 +26,16 @@ DESCRIPTION:Miscellaneous Bills\nBills: S3288\, S3303\, S3304\, H5705\, H57
  ts/Hearings/Detail/5826
 LOCATION:Written Testimony Only · 24 Beacon Street · Boston\, MA
 URL:https://malegislature.gov/Events/Hearings/Detail/5826
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-joint-5829@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261215T140000Z
+SUMMARY:Joint Committee on Municipalities and Regional Government
+DESCRIPTION:Late-filed home rule petitions\nBills: H5721\, S3314\nhttps://m
+ alegislature.gov/Events/Hearings/Detail/5829
+LOCATION:Written Testimony Only · 24 Beacon Street · Boston\, MA
+URL:https://malegislature.gov/Events/Hearings/Detail/5829
 END:VEVENT
 BEGIN:VEVENT
 UID:ma-senate-5793@govbot-public-hearings

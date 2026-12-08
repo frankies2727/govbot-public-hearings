@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Judiciary and Public Safety",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3510",
+  "first_seen": "2026-12-08T19:43:10Z",
+  "id": "dc-3510",
+  "jurisdiction": "dc",
+  "location": "Room 123 (Track C), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-12-16T13:00:00",
+  "scheduled_iso": "2026-12-16T13:00:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Council Period 26 Committee Activity Report?",
+  "witness_slip_url": null
+}

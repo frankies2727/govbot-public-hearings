@@ -7,25 +7,6 @@ X-WR-CALNAME:Wyoming hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wy-os-4d8708fa059e@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T153000Z
-SUMMARY:Joint Appropriations
-DESCRIPTION:The purpose of this meeting is to receive testimony from agenci
- es with supplemental budget requests for the 2027-2028 biennium and take f
- inal consideration of draft legislation not acted on in the 2026 interim. 
- The meeting will be held in person in Cheyenne with a live video stream av
- ailable on the Legislature's Website (www.wyoleg.gov). A limited number of
-  participants can sign up to provide public comment virtually. Public comm
- ent will be taken on any legislation discussed at the time of consideratio
- n. Public comment on agency requests will be taken at the conclusion of al
- l agency presentat…\nhttps://www.wyoleg.gov/Calendar/20261201/Meeting?ty
- pe=committee&id=15169
-LOCATION:Wyoming State Capitol W110 200 West 24th Street
-URL:https://www.wyoleg.gov/Calendar/20261201/Meeting?type=committee&id=1516
- 9
-END:VEVENT
-BEGIN:VEVENT
 UID:wy-os-06222a3bb8db@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261210T153000Z

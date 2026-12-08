@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Committee of the Whole",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3509",
+  "first_seen": "2026-12-08T19:43:10Z",
+  "id": "dc-3509",
+  "jurisdiction": "dc",
+  "location": "Room 500 (Track A), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-12-15T11:00:00",
+  "scheduled_iso": "2026-12-15T11:00:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Regular Meeting",
+  "witness_slip_url": null
+}

@@ -60,6 +60,14 @@ DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2343
 URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2343
 END:VEVENT
 BEGIN:VEVENT
+UID:mn-os-f4974aafb0c2@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261214T170000Z
+SUMMARY:Senate Mississippi River Parkway Commission - Executive Committee
+DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2348
+URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2348
+END:VEVENT
+BEGIN:VEVENT
 UID:mn-os-1026dc6cf267@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261216T150000Z
@@ -71,6 +79,15 @@ DESCRIPTION:On the agenda: Director's Report\; Action: Emerging Issues Acco
  an influenza virus activity in Minnesota\,… …\nhttps://www.leg.mn.gov/
  cal?type=single&mtgid=c_2227
 URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2227
+END:VEVENT
+BEGIN:VEVENT
+UID:mn-os-2fcdfe9adc0b@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261216T170000Z
+SUMMARY:Senate Legislative Commission on Pensions and Retirement - Executiv
+ e Committee
+DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2349
+URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2349
 END:VEVENT
 BEGIN:VEVENT
 UID:mn-os-14e7f275790b@govbot-public-hearings
@@ -87,6 +104,16 @@ DTSTART:20261216T190000Z
 SUMMARY:Senate Melissa and Mark Hortman Memorial State Park Working Group
 DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2309
 URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2309
+END:VEVENT
+BEGIN:VEVENT
+UID:mn-os-7f24cc450f7a@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261216T200000Z
+SUMMARY:Senate Legislative Commission on Pensions and Retirement - Work Gro
+ up on Vesting and Emergency Medical Providers in Relief Associations and t
+ he SVF Plan
+DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2350
+URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2350
 END:VEVENT
 BEGIN:VEVENT
 UID:mn-os-92edc06fe27c@govbot-public-hearings

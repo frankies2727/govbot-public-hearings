@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://www.arkleg.state.ar.us/Calendars/Meetings",
   "chamber": "other",
   "committee": "ALC-Highway Commission Review and Advisory Subcommittee",
+  "details_url": "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F081%2F28055%2F28055.pdf",
   "first_seen": "2026-11-28T05:04:21Z",
   "id": "ar-os-419adc2052c9",
   "jurisdiction": "ar",
@@ -12,6 +12,6 @@
   "source": "www.arkleg.state.ar.us",
   "status": "scheduled",
   "timezone": "America/Chicago",
-  "title": "",
+  "title": "On the agenda: Report of 2027 1st Quarter Report on the Progress of Each Highway Construction Project of $10 million or…; Infrastructure Investment and Jobs Act (IIJA) Reports; Report of Annual Expenditure of Revenues as Required by A.C.A. § 26-64-104(b); Proposed legislation for filing during the Regular Session as required by A.C.A. 27-65-146",
   "witness_slip_url": null
 }

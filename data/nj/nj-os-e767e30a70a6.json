@@ -1,0 +1,78 @@
+{
+  "bills": [
+    {
+      "id": "A2163",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A2163"
+    },
+    {
+      "id": "A2240",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A2240"
+    },
+    {
+      "id": "S231",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S231"
+    },
+    {
+      "id": "S929",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S929"
+    },
+    {
+      "id": "S2271",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S2271"
+    },
+    {
+      "id": "S2559",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S2559"
+    },
+    {
+      "id": "S2900",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S2900"
+    },
+    {
+      "id": "S4392",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4392"
+    },
+    {
+      "id": "S4475",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4475"
+    },
+    {
+      "id": "S4683",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4683"
+    },
+    {
+      "id": "S4713",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4713"
+    },
+    {
+      "id": "S4714",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4714"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Law and Public Safety Committee",
+  "details_url": "https://www.njleg.state.nj.us/live-proceedings/2026-12-10-10:00:00/SLP/Meeting",
+  "first_seen": "2026-12-08T19:43:10Z",
+  "id": "nj-os-e767e30a70a6",
+  "jurisdiction": "nj",
+  "location": "Committee Room 10, 3rd Floor, State House Annex, 131-137 W State St, Trenton, NJ 08608",
+  "scheduled_display": "2026-12-10T10:00:00",
+  "scheduled_iso": "2026-12-10T10:00:00",
+  "source": "www.njleg.state.nj.us",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

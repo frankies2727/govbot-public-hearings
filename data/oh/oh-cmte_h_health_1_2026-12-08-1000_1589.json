@@ -19,6 +19,18 @@
       "url": "https://www.ohiosenate.gov/legislation/136/sb249"
     },
     {
+      "id": "HCR50",
+      "slips": null,
+      "title": "Rescind certain Director of Health Journal Entries",
+      "url": "https://www.ohiohouse.gov/legislation/136/hcr50"
+    },
+    {
+      "id": "HB1038",
+      "slips": null,
+      "title": "Revise GA authority to rescind Director of Health actions, orders",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb1038"
+    },
+    {
       "id": "HB300",
       "slips": null,
       "title": "Prohibit conversion therapy for minors by certain professionals",
@@ -31,16 +43,10 @@
       "url": "https://www.ohiohouse.gov/legislation/136/hb521"
     },
     {
-      "id": "HB573",
+      "id": "HB783",
       "slips": null,
-      "title": "Create the Pediatric Cancer Research Fund",
-      "url": "https://www.ohiohouse.gov/legislation/136/hb573"
-    },
-    {
-      "id": "HB809",
-      "slips": null,
-      "title": "Regards electronic monitoring in long-term care facility",
-      "url": "https://www.ohiohouse.gov/legislation/136/hb809"
+      "title": "Regards notice of possibility of reversing a chemical abortion",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb783"
     },
     {
       "id": "HB835",
@@ -59,42 +65,6 @@
       "slips": null,
       "title": "Require health plans, Medicaid cover mental health well checks",
       "url": "https://www.ohiohouse.gov/legislation/136/hb856"
-    },
-    {
-      "id": "HB870",
-      "slips": null,
-      "title": "Enact Mental Health Systems Coord., Crisis Prevention Comm. Act",
-      "url": "https://www.ohiohouse.gov/legislation/136/hb870"
-    },
-    {
-      "id": "HB892",
-      "slips": null,
-      "title": "Enact the Ohio-Made Prescription Drug Act",
-      "url": "https://www.ohiohouse.gov/legislation/136/hb892"
-    },
-    {
-      "id": "HB906",
-      "slips": null,
-      "title": "Establish the Healthy Aging Task Force",
-      "url": "https://www.ohiohouse.gov/legislation/136/hb906"
-    },
-    {
-      "id": "HCR50",
-      "slips": null,
-      "title": "Rescind certain Director of Health Journal Entries",
-      "url": "https://www.ohiohouse.gov/legislation/136/hcr50"
-    },
-    {
-      "id": "HB1038",
-      "slips": null,
-      "title": "Revise GA authority to rescind Director of Health actions, orders",
-      "url": "https://www.ohiohouse.gov/legislation/136/hb1038"
-    },
-    {
-      "id": "HB783",
-      "slips": null,
-      "title": "Regards notice of possibility of reversing a chemical abortion",
-      "url": "https://www.ohiohouse.gov/legislation/136/hb783"
     }
   ],
   "chamber": "house",

@@ -1,0 +1,42 @@
+{
+  "bills": [
+    {
+      "id": "HB5510",
+      "slips": null,
+      "title": "Criminal procedure: sentencing; time period allowed for delayed sentencing; modify",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5510"
+    },
+    {
+      "id": "HB5511",
+      "slips": null,
+      "title": "Criminal procedure: sentencing; delayed entry of judgment of conviction when sentencing is delayed; allow with exceptions",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5511"
+    },
+    {
+      "id": "HB4840",
+      "slips": null,
+      "title": "Courts: business court; types of cases heard by the business court; revise",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4840"
+    },
+    {
+      "id": "HB6033",
+      "slips": null,
+      "title": "Civil procedure: costs and fees; fees for service of process; revise",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-6033"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Civil Rights, Judiciary, and Public Safety",
+  "details_url": "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6223",
+  "first_seen": "2026-12-08T19:43:10Z",
+  "id": "mi-6223",
+  "jurisdiction": "mi",
+  "location": "Room 1200, Binsfeld Office Building, 201 Townsend St, Lansing, MI 48933",
+  "scheduled_display": "2026-12-09T14:00:00",
+  "scheduled_iso": "2026-12-09T14:00:00",
+  "source": "legislature.mi.gov",
+  "status": "scheduled",
+  "timezone": "America/Detroit",
+  "title": "",
+  "witness_slip_url": null
+}

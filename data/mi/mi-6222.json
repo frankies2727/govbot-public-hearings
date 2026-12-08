@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "SB271",
+      "slips": null,
+      "title": "Civil rights: open meetings; provisions of open meetings act relating to virtual attendance and participation of members of public bodies at public meetings; revise",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0271"
+    },
+    {
+      "id": "SB1199",
+      "slips": null,
+      "title": "Campaign finance: public disclosure; disclosure of payments for social media posts; require, and require certain information be included in social media posts",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-1199"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Elections and Ethics",
+  "details_url": "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6222",
+  "first_seen": "2026-12-08T19:43:10Z",
+  "id": "mi-6222",
+  "jurisdiction": "mi",
+  "location": "Room 1100, Binsfeld Office Building, 201 Townsend St, Lansing, MI 48933",
+  "scheduled_display": "2026-12-09T09:00:00",
+  "scheduled_iso": "2026-12-09T09:00:00",
+  "source": "legislature.mi.gov",
+  "status": "scheduled",
+  "timezone": "America/Detroit",
+  "title": "",
+  "witness_slip_url": null
+}

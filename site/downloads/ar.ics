@@ -38,9 +38,14 @@ DTSTAMP:20261203T091311Z
 DTSTART:20261214T163000Z
 SUMMARY:ALC - Hospital\, Medicaid\, & Developmental Disabilities Study Subc
  ommittee
-DESCRIPTION:
+DESCRIPTION:On the agenda: Discussion and Adoption of Department of Human S
+ ervices Final Report Pursuant to Act 1004 of 2025\; Update on Draft Legisl
+ ation for Arkansas EARNS\nhttps://www.arkleg.state.ar.us/Home/FTPDocument?
+ path=%2FAssembly%2FMeeting+Attachments%2F083%2F28130%2F28130.pdf
 LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
  ock\, AR 72201
+URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
+ ing+Attachments%2F083%2F28130%2F28130.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-os-ec6796a9922d@govbot-public-hearings
@@ -100,18 +105,32 @@ UID:ar-os-6693785c2708@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261215T193000Z
 SUMMARY:ALC - Review
-DESCRIPTION:
+DESCRIPTION:On the agenda: Methods of Finance\; General Contractors Constru
+ ction Projects exceeding Five Million Dollars\; Discretionary Grants\; Ser
+ vices Contracts for Legislative Review/RFQ Approvals …\nhttps://www.arkl
+ eg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F0
+ 10%2F28092%2F28092.pdf
 LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
  ock\, AR 72201
+URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
+ ing+Attachments%2F010%2F28092%2F28092.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-os-419adc2052c9@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261215T210000Z
 SUMMARY:ALC-Highway Commission Review and Advisory Subcommittee
-DESCRIPTION:
+DESCRIPTION:On the agenda: Report of 2027 1st Quarter Report on the Progres
+ s of Each Highway Construction Project of $10 million or…\; Infrastructu
+ re Investment and Jobs Act (IIJA) Reports\; Report of Annual Expenditure o
+ f Revenues as Required by A.C.A. § 26-64-104(b)\; Proposed legislation fo
+ r filing during the Regular Session as required by A.C.A. 27-65-146\nhttps
+ ://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Atta
+ chments%2F081%2F28055%2F28055.pdf
 LOCATION:Room B\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
  ock\, AR 72201
+URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
+ ing+Attachments%2F081%2F28055%2F28055.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-os-536ce0a044cf@govbot-public-hearings
@@ -125,6 +144,15 @@ LOCATION:Room B\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
  ock\, AR 72201
 URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
  ing+Attachments%2F051%2F28127%2F28127.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-os-9da5fea480e3@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261216T160000Z
+SUMMARY:Arkansas Legislative Black Caucus
+DESCRIPTION:
+LOCATION:Room 171\, Arkansas State Capitol\, 500 Woodlane St\, Little Rock\
+ , AR 72201
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-os-c11860f5ef12@govbot-public-hearings

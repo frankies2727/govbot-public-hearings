@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.azleg.gov/Alis-Today/",
+  "chamber": "other",
+  "committee": "Miche 5k set up",
+  "first_seen": "2026-12-08T19:43:10Z",
+  "id": "az-os-c92ccfbc5f21",
+  "jurisdiction": "az",
+  "location": "Wesley Bolin Plaza",
+  "scheduled_display": "2027-02-06T14:00:00",
+  "scheduled_iso": "2027-02-06T14:00:00",
+  "source": "www.azleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Phoenix",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -7,50 +7,6 @@ X-WR-CALNAME:New Hampshire hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:nh-os-2747aa3d812d@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T140000Z
-SUMMARY:NH College Tuition Savings PLAN Advisory Commission
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3153&et=2
-LOCATION:Granite Edvance 3 Barrell Court Concord\, NH
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=315
- 3&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-27e710183134@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T140000Z
-SUMMARY:Advisory Council on Career and Technical Education
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3239&et=2
-LOCATION:25 Hall Street\, Concord
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 39&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-82459cb64d54@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T140000Z
-SUMMARY:Advisory Council on Career and Technical Education
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3239&et=2
-LOCATION:25 Hall Street\, Concord
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=323
- 9&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-f6456863899c@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261207T140000Z
-SUMMARY:NH College Tuition Savings PLAN Advisory Commission
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3153&et=2
-LOCATION:Granite Edvance 3 Barrell Court Concord\, NH
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=31
- 53&et=2
-END:VEVENT
-BEGIN:VEVENT
 UID:nh-os-8c1eb438b115@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261210T140000Z

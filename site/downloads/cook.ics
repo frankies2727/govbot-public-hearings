@@ -7,19 +7,6 @@ X-WR-CALNAME:Cook County Board hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:cook-lg-9639@govbot-public-hearings
-DTSTAMP:20261205T015921Z
-DTSTART:20261207T150000Z
-SUMMARY:Board of Commissioners
-DESCRIPTION:Special Meeting Installation Ceremony and Rules of Organization
- .\nBills: 27-0220\, 27-0231\nhttps://cook-county.legistar.com/MeetingDetai
- l.aspx?LEGID=9639&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
-LOCATION:Cook County Building\, Board Room\, 118 North Clark Street\, Chica
- go\, Illinois
-URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9639&GID=301&
- G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
-END:VEVENT
-BEGIN:VEVENT
 UID:cook-lg-9640@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261210T160000Z

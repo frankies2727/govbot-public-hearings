@@ -7,16 +7,6 @@ X-WR-CALNAME:Puerto Rico hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:pr-senado-735@govbot-public-hearings
-DTSTAMP:20261203T091311Z
-DTSTART:20261207T133000Z
-SUMMARY:Comisión de Asuntos Municipales
-DESCRIPTION:Public hearing (Vista Pública)\nBills: PS1497\, PS1539\nhttps:
- //senado.pr.gov/calendariolegislativo?id=735
-LOCATION:Salón Miguel A. García Méndez\, El Capitolio\, San Juan
-URL:https://senado.pr.gov/calendariolegislativo?id=735
-END:VEVENT
-BEGIN:VEVENT
 UID:pr-senado-737@govbot-public-hearings
 DTSTAMP:20261205T015921Z
 DTSTART:20261214T140000Z

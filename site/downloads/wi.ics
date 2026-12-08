@@ -15,4 +15,13 @@ DESCRIPTION:Study Meeting\nhttps://docs.legis.wisconsin.gov/raw/cid/2018579
 LOCATION:225 Northwest\, 2 E Main St\, Madison\, WI 53703
 URL:https://docs.legis.wisconsin.gov/raw/cid/2018579
 END:VEVENT
+BEGIN:VEVENT
+UID:wi-os-6196d46d1777@govbot-public-hearings
+DTSTAMP:20261208T194310Z
+DTSTART:20261214T170000Z
+SUMMARY:2026 State-Tribal Relations (Legislative Council)
+DESCRIPTION:Study Meeting\nhttps://docs.legis.wisconsin.gov/raw/cid/2019208
+LOCATION:411 South\, 2 E Main St\, Madison\, WI 53703
+URL:https://docs.legis.wisconsin.gov/raw/cid/2019208
+END:VEVENT
 END:VCALENDAR
