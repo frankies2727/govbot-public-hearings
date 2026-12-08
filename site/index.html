@@ -342,7 +342,7 @@
   /* The bill number, and its description beside it (wrapping in its own column, never under the chip). */
   .bill-row { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: start; gap: 6px 12px; }
   .bill-row > .bill-chips { grid-column: 1; min-width: 6.4em; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
-  .bill-group { display: flex; flex-direction: column; gap: 6px; padding-left: 10px; border-left: var(--z-line); }
+  .bill-group { display: flex; flex-direction: column; gap: 6px; padding: 8px 10px; border: var(--z-line); border-radius: 8px; }
   .bill-group-h { font-size: 14px; font-weight: 500; color: var(--z-ink); }
   .bill-row > .bill-title, .bill-row > .bill-tags { grid-column: 2; }
   .bill-row > .bill-title { padding-top: 3px; line-height: 1.4; }
@@ -746,7 +746,7 @@
   .mp-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
   .mp-ws { display: inline-block; margin-top: 12px; font-weight: 500; }
   .mp-data { margin: 12px 0 0; }
-  .mp-stale { margin: 0 0 12px; padding: 8px 12px; border-left: 3px solid var(--z-c3); font-size: 15px; }
+  .mp-stale { margin: 0 0 12px; padding: 7px 11px; border: 2px solid var(--z-c3); border-radius: 8px; font-size: 15px; }
   .mp-tips { margin: 10px 0 14px; padding-left: 20px; font-size: 16px; line-height: 1.5; }
   .mp-tips li { margin: 0 0 4px; }
   /* The hearing's own "take part" link: plain, bold, underlined, so it reads as an action. */
