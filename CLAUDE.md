@@ -16,9 +16,9 @@ you found when you report back:
 2. **Is it built in the most efficient way?** The page downloads only what it shows;
    animations stop when unseen and animate only `transform`/`opacity`; no live SVG filters.
 3. **What regressions could it introduce?** Check both themes, phone + desktop, reduced
-   motion, the RSS popover, `#hg-<code>` links, and the feeds, and accessibility: keyboard
+   motion, the RSS popover, `#hg-<code>` links, search, and the feeds, and accessibility: keyboard
    alone, names a screen reader can read, 4.5:1 text contrast (ACCESSIBILITY.md). Prove it: run
-   `python3 scraper/test_scrape_hearings.py`, and click through with
+   `python3 scraper/test_scrape_hearings.py` and `node scripts/test_search.js`, and click through with
    `python3 -m http.server -d site`.
 4. **Is there dead code, duplicate logic or an unused component?** Delete leftovers.
 5. **Is anything more complicated than it needs to be?**
@@ -562,3 +562,24 @@ matching A/S bills, Congress's "bills to improve … giant sequoias") and says a
 heading over them (`.bill-group`: Michigan's "Financial institutions: credit unions", each bill keeping its own
 remainder); the data keeps every description whole. On Nov 29, 2026: 10 hearings with identical descriptions, 3 with a
 shared opening.
+
+**Search every hearing (Dec 2026).** A box in the hero ("Search every hearing") and a results page, `search.html?q=…`
+(`&f=open,week,state,congress,federal,local` for the filter chips), both run by `site/assets/search.js` + `search.css`
+(plain JS, no libraries). The index is `site/hearings-data/search.json`, written by `search_index()` with the place files
+(`write_place_data`), one row per hearing in short keys (`p` place, `i` id, `d` date, `w` the date chip, `c` committee,
+`s` subject ≤240, `l` room, `b` [bill id, short title], `o` open for comment, `x` canceled, `k` comment deadline, `u` its own
+link, `z` time zone when it differs from the place's) plus two folded word lists (`h` committee and bill numbers, ranked
+higher; `t` subject, bill titles and topics, room); a place's name and code are said once in `places`. `fold()` in Python
+and JS must match (U.S. → us, accents dropped, anything but a-z0-9 a space). The main page fetches nothing for search until
+the box is focused, typed in or "/" is pressed, then loads the script, its CSS and the index. Matching: every word must
+match (any order) as a whole word, a word start (3+ letters) or one typo (5+ letters, never a number); a run of short letter
+words before a number is a bill number (H.B. 1234 = hb1234); a few synonyms (hearing/meeting, testimony/testify/comment);
+little words (in, of, the…) dropped unless alone. Past days are left out by each place's time zone, like the page.
+Results: the dropdown shows the best 6 and "See all"; the page groups by place (best match, then soonest), 5 each with
+"Show all N", jump chips, "Did you mean" (two edits, only if it finds something) and example searches that find something
+today. Matches are `<mark>`ed from text nodes. A result opens `index.html#hg-<code>/<hearing id>`: `openFromHash` picks the
+place and `showHearing` outlines its row (`data-hid`), or shows it on its own under "From your search" when it's past the
+panel's first 7. Keyboard: "/" focuses, ↑/↓ move through results (a pending debounced draw is flushed first so it can't
+redraw under the focus), Esc clears. Recent searches: `localStorage` `ph-recent-searches`, 5, clearable. `search.html`
+carries a copy of the page's `--z-*` tokens and theme script (keep them in step) and gets the shell from
+`scripts/sync_shell.py`, which now writes both pages. Tests: `MorePlaces.test_search_index`, `scripts/test_search.js`.

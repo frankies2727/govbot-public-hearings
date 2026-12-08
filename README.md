@@ -17,6 +17,7 @@ Free, open source, nonpartisan. Built on [Govbot](https://getgovbot.org/), Chi H
 
 - 📅 **What's coming up.** Committee hearings in the weeks ahead, plus federal rules open for comment.
 - ✍️ **How to take part.** Every hearing links the official place to weigh in: a witness slip, a sign-up to testify, or a comment form.
+- 🔎 **Search everything.** One box finds any upcoming hearing or comment period by committee, topic, bill number (HB 1234 or hb1234), place or room, typos forgiven. [Try it](https://publichearings.getgovbot.org/search.html?q=housing).
 - 🗺️ **Every state covered.** Pick any of the 56 jurisdictions on the map to see how it takes public input, even where we don't list hearings yet.
 - 📡 **Follow anything by RSS.** One feed for everything, or one per state, bill or hearing.
 - 🧾 **Never made up.** Every hearing comes from the legislature's, city's or Federal Register's own site and links back to it.
@@ -111,10 +112,11 @@ flowchart LR
 
 | Folder | What's in it |
 | --- | --- |
-| `site/` | The published site: `index.html`, `hearings.json` (every hearing; the page itself loads `hearings-data/index.json` and one place's `hearings-data/<code>.json` at a time), `participation.json` (how each of 56 jurisdictions takes public input), the RSS feeds and `feed.xsl` (shows a feed as a readable page). Vercel serves it as is, no build step. |
+| `site/` | The published site: `index.html`, `search.html` (search every hearing, with `assets/search.js` and `assets/search.css`), `hearings.json` (every hearing; the page itself loads `hearings-data/index.json` and one place's `hearings-data/<code>.json` at a time, and search loads `hearings-data/search.json` only once someone searches), `participation.json` (how each of 56 jurisdictions takes public input), the RSS feeds and `feed.xsl` (shows a feed as a readable page). Vercel serves it as is, no build step. |
 | `scraper/` | `main.py` (standard-library Python only) plus offline tests and real saved responses. See [`scraper/README.md`](scraper/README.md) for each source. |
 | `schemas/` | JSON Schemas for `hearings.json` and `participation.json`. |
-| `scripts/sync_shell.py` | Copies Govbot's shared header, menu and footer into the page. |
+| `scripts/sync_shell.py` | Copies Govbot's shared header, menu and footer into the pages. |
+| `scripts/test_search.js` | Offline tests for search's matching (`node scripts/test_search.js`). |
 | `docs/readme/` | The screenshots in this README. |
 
 </details>

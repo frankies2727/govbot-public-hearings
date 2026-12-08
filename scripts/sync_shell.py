@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Copy Govbot's shared header, mobile drawer and footer into site/index.html.
+"""Copy Govbot's shared header, mobile drawer and footer into site/index.html and site/search.html.
 
 Govbot keeps one template for its site shell (docs/theme/header.html + footer.html in
 chihacknight/govbot). This page lives on its own domain, so every link in the copied shell
@@ -16,7 +16,8 @@ import re
 import sys
 import urllib.request
 
-PAGE = pathlib.Path(__file__).resolve().parents[1] / "site/index.html"
+SITE = pathlib.Path(__file__).resolve().parents[1] / "site"
+PAGES = [SITE / "index.html", SITE / "search.html"]
 RAW = "https://raw.githubusercontent.com/chihacknight/govbot/main/docs/theme/"
 GOVBOT = "https://getgovbot.org/"
 HERE = "https://publichearings.getgovbot.org/"
@@ -76,21 +77,26 @@ def main(argv):
     except OSError as e:
         print(f"couldn't read Govbot's shell ({e}); page left as is")
         return 0
-    text = orig = PAGE.read_text()
-    for name, open_tag, close in BLOCKS:
-        m = block_re(open_tag, close).search(text)
-        new = render(templates[name], open_tag, close, m.group(1))
-        text = text[:m.start()] + new + text[m.end():]
-    if text == orig:
+    drift = []
+    for page in PAGES:
+        text = orig = page.read_text()
+        for name, open_tag, close in BLOCKS:
+            m = block_re(open_tag, close).search(text)
+            new = render(templates[name], open_tag, close, m.group(1))
+            text = text[:m.start()] + new + text[m.end():]
+        if text == orig:
+            continue
+        drift.append(page.name)
+        if "--check" not in argv:
+            page.write_text(text)
+    if not drift:
         print("in sync")
         return 0
     if "--check" in argv:
-        print("site shell out of sync (run python3 scripts/sync_shell.py)")
+        print(f"site shell out of sync in {', '.join(drift)} (run python3 scripts/sync_shell.py)")
         return 1
-    PAGE.write_text(text)
-    print("updated site/index.html")
+    print(f"updated {', '.join('site/' + d for d in drift)}")
     return 0
-
 
 if __name__ == "__main__":
     sys.exit(main(sys.argv[1:]))
