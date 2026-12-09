@@ -1,0 +1,123 @@
+{
+  "bills": [
+    {
+      "id": "HB4215",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4215&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SR19",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=19&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR45",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=45&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR48",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=48&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR51",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=51&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR57",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=57&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR67",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=67&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR73",
+      "slips": null,
+      "url": null
+    },
+    {
+      "id": "SR103",
+      "slips": null,
+      "url": null
+    },
+    {
+      "id": "SR115",
+      "slips": null,
+      "url": null
+    },
+    {
+      "id": "SR29",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=29&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR59",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=59&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR15",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=15&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR17",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=17&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR21",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=21&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR24",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=24&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR25",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=25&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SB900",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=900&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB794",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=794&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB950",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=950&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB880",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=880&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 20, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-1df17f6132d0",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-02-20T13:15:00",
+  "scheduled_iso": "2026-02-20T13:15:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Friday, February 20, 2026 Time: 1:15 p.m. Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. H. B. 4215 - Department of Health Rules Bundle. (DG) a. 64 CSR 19 - Water Well Regulations b. 64 CSR 45 - Lead Abatement Licensing c. 64 CSR 48 - Emergency Medical Services d. 64 CSR 51 - Fees for Services e. 64 CSR 57 - Clinical Laboratory Practitioner Licensure f. 64 CSR 67 - Distribution of State Funds for Support of Local Boards of Health g. 64 CSR 73 - Basic Public Health Service Standards for Loca…",
+  "witness_slip_url": null
+}

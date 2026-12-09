@@ -1,0 +1,36 @@
+{
+  "bills": [
+    {
+      "id": "27-0250",
+      "slips": null,
+      "title": "COMMITTEE MINUTES Approval of the minutes from the meeting of 11/18/2026",
+      "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81751&GUID=3366736B-2220-4DAD-ADDB-C7EB7BDC117B"
+    },
+    {
+      "id": "26-2794",
+      "slips": null,
+      "title": "RECOMMENDATION OF THE ZONING BOARD OF APPEALS Request: Variance VA 26-0041 Dunning Park Inc. - Daniel Szkirpa (Ahmad Alramahi c/o Trust # 9002350383) Township: Lemont County District: 17 Property Address: 13000 Grant…",
+      "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81555&GUID=52DDB2C8-9305-4E12-BB70-82F3CDB72DC5"
+    },
+    {
+      "id": "27-0206",
+      "slips": null,
+      "title": "RECOMMENDATION OF THE ZONING BOARD OF APPEALS Request: Special Use for Unique Use SU/UU 26-0003 Township: Leyden County District: 16 Property Address: 10422 Nevada Avenue, Melrose Park, Illinois 60164 Property…",
+      "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81712&GUID=C4B1316B-734E-4A53-A40B-A906FBB357FD"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Zoning and Building Committee",
+  "details_url": "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9636&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "cook-lg-9636",
+  "jurisdiction": "cook",
+  "location": "Cook County Building, Board Room, 118 North Clark Street, Chicago, Illinois",
+  "scheduled_display": "2026-12-16T09:30:00",
+  "scheduled_iso": "2026-12-16T09:30:00",
+  "source": "cook-county.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

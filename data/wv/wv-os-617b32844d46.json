@@ -1,0 +1,38 @@
+{
+  "bills": [
+    {
+      "id": "HB4002",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4002&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4573",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4573&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5537",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5537&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4425",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4425&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Education Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=March 10, 2026&chart=edu",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-617b32844d46",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Finance Room 451-M",
+  "scheduled_display": "2026-03-10T09:00:00",
+  "scheduled_iso": "2026-03-10T09:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. HB4002 - Establishing the West Virginia Collaboratory 5. HB4573 - Foster Youth Post-Secondary Transition Awareness Act 6. HB5537 - Repealing obsolete and outdated sections of the Education code. 7. HB4425 - To repeal the provision allowing for students to transfer from one school to another without losing eligibility. • Eddie Smolder, Winfield High School Head Football Coach • Jay Hesse, Frankfort High School Athletic Director • Tim George, Spring Valley High School Athletic Director 8. Other Business 9. Adjournment",
+  "witness_slip_url": null
+}

@@ -1,0 +1,43 @@
+{
+  "bills": [
+    {
+      "id": "HB4352",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4352&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5067",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5067&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5406",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5406&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5444",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5444&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4138",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4138&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=03/06/2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-c626557b3628",
+  "jurisdiction": "wv",
+  "location": "Location: 208W",
+  "scheduled_display": "2026-03-06T09:00:00",
+  "scheduled_iso": "2026-03-06T09:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. H. B. 4352 - Prohibiting cameras and recording devices in bedrooms and bathrooms of foster children. (JC) 2. Com. Sub for H. B. 5067 - Relating to the powers and duties of the director of the Division of Administrative Services. (AC) 3. H. B. 5406 - Relating to driving under the influence. (JC) 4. Com. Sub. for H. B. 5444 - Relating to increasing the amount of fees to be paid by parolees for supervision. (AC) 5. H. B. 4138 - Relating to persons convicted of a crime. (AC) V. Other Business VI. Adjournment",
+  "witness_slip_url": null
+}

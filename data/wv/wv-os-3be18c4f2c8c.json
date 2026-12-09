@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Standing Committee on Technology and Infrastructure",
+  "details_url": "https://www.wvlegislature.gov/committees/interims/Agenda.cfm?recid=5723&abb=TECH_INFRA",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-3be18c4f2c8c",
+  "jurisdiction": "wv",
+  "location": "House Chamber",
+  "scheduled_display": "2026-12-08T09:00:00",
+  "scheduled_iso": "2026-12-08T09:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

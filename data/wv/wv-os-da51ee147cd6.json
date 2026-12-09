@@ -1,0 +1,23 @@
+{
+  "bills": [
+    {
+      "id": "SB226",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=226&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Agriculture Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 28, 2026&chart=agr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-da51ee147cd6",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-01-28T14:00:00",
+  "scheduled_iso": "2026-01-28T14:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Roll Call - Establish Quorum 2. Approval of minutes 3. Committee Substitute for S. B. 226 - Relating to WV Commercial Feed Law. 4. Other Business 5. Adjournment",
+  "witness_slip_url": null
+}

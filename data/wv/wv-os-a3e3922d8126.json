@@ -1,0 +1,33 @@
+{
+  "bills": [
+    {
+      "id": "SB97",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=97&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB927",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=927&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB932",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=932&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Agriculture Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 18, 2026&chart=agr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-a3e3922d8126",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-18T14:00:00",
+  "scheduled_iso": "2026-02-18T14:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call - Establish Quorum 3. Approval of minutes 4. S. B. 97 - Equipment Right to Repair Act. 5. S. B. 927 - Clarifying Commissioner of Agriculture's authority to regulate bees. 6. S. B. 932 - Specifying that cultivated meat products are adulterated foods. 7. Other Business 8. Adjournment",
+  "witness_slip_url": null
+}

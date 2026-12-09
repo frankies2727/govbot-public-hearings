@@ -1,0 +1,43 @@
+{
+  "bills": [
+    {
+      "id": "SB1008",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1008&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1037",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1037&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB715",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=715&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1026",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1026&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB499",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=499&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 26, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-0e2872757b96",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-02-26T15:00:00",
+  "scheduled_iso": "2026-02-26T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Thursday, February 26, 2026 Time: 3:00 p.m. Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. S. B. 1008 - Relating to statute of limitations for asbestos and silica litigation. (AC) 2. Com. Sub. for S. B. 1037 - Repealing prohibition on death penalty (JC) 3. Com. Sub. for S. B. 715 - Requiring WV state agencies give extra consideration to hiring disabled law-enforcement officers. (CK) 4. Com. Sub. for S. B. 1026 - Establishing crime of disturbing lawful meeting. (AC) 5. Com. Sub. for S. B. 49…",
+  "witness_slip_url": null
+}

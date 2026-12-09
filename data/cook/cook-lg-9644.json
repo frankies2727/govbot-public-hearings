@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Cook County Economic Development Advisory Committee",
+  "details_url": "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9644&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "cook-lg-9644",
+  "jurisdiction": "cook",
+  "location": "69 W. Washington 22nd Floor, Room A and B Chicago, IL 60602",
+  "scheduled_display": "2026-12-15T08:30:00",
+  "scheduled_iso": "2026-12-15T08:30:00",
+  "source": "cook-county.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

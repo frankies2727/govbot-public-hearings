@@ -1,0 +1,23 @@
+{
+  "bills": [
+    {
+      "id": "HB4012",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4012&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Energy, Industry and Mining Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/senate_com_agendas.cfm?input=Thursday, March 12, 2026&Chart=eim",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-516e92064e58",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-03-12T10:30:00",
+  "scheduled_iso": "2026-03-12T10:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call - Establish Quorum 3. Approval of minutes from March 9, 2026 and March 11, 2026 4. Eng. Committee Substitute for H. B. 4012 - Relating to reducing the regulatory burden on utility companies when constructing and maintaining electric power generation and transmission facilities within this state. 5. Other Business 6. Adjournment",
+  "witness_slip_url": null
+}

@@ -1,0 +1,83 @@
+{
+  "bills": [
+    {
+      "id": "SB61",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=61&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB374",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=374&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB375",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=375&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB376",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=376&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB377",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=377&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB378",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=378&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB379",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=379&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB380",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=380&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB381",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=381&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB382",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=382&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB383",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=383&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB384",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=384&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB385",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=385&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 27, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-1b7d1d759756",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-01-27T15:00:00",
+  "scheduled_iso": "2026-01-27T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Monday, January 26, 2026 Time: 3:00 p.m. Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. Com. Sub. for S. B. 61 - Prohibiting acceptance of illegal ballots cast in any election. (JC) 2. Com. Sub. for S. B. 374 - Division of Economic Development rule relating to tourism development districts. a. S. B. 375 - Division of Forestry rule relating to rules for certification of managed timberland. b. S. B. 376 - Division of Labor rule relating to child labor. c. S. B. 377 - Office of Miners' Health,…",
+  "witness_slip_url": null
+}

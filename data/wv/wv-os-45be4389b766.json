@@ -1,0 +1,33 @@
+{
+  "bills": [
+    {
+      "id": "SB173",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=173&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB404",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=404&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB645",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=645&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Health and Human Resources Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=2/3/2026&chart=hhr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-45be4389b766",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-02-03T13:00:00",
+  "scheduled_iso": "2026-02-03T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "I. Call to Order II. Roll Call III. Approval of Minutes IV. SB173 Prohibiting abortifacients V. SB404 Relating to Department of Human Services authority to contract with certain providers VI. SB645 Prohibiting surprise billing of ground emergency medical services by nonparticipating providers VII. Other Business VIII. Adjournment",
+  "witness_slip_url": null
+}

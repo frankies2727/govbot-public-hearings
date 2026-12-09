@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Standing Committee on Government Organization",
+  "details_url": "https://www.wvlegislature.gov/committees/interims/Agenda.cfm?recid=5696&abb=GOVORG",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-09fca3625582",
+  "jurisdiction": "wv",
+  "location": "Senate Chamber",
+  "scheduled_display": "2026-11-09T14:00:00",
+  "scheduled_iso": "2026-11-09T14:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

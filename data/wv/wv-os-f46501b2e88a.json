@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=08/09/2026",
+  "chamber": "other",
+  "committee": "Legislative Rule-Making Review Committee",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-f46501b2e88a",
+  "jurisdiction": "wv",
+  "location": "Senate Judiciary",
+  "scheduled_display": "2026-08-13T09:00:00",
+  "scheduled_iso": "2026-08-13T09:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

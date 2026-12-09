@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "HB4004",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4004&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4007",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4007&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Economic Development Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=March 4, 2026&chart=ecd",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-b3df68765e7e",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-03-04T13:00:00",
+  "scheduled_iso": "2026-03-04T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Roll Call to establish Quorum.Approval of minutes of previous meeting.Eng. Com. Sub. for H. B. 4004 - Creating the Recharge West Virginia Program.Eng. Com. Sub. for H. B. 4007 - Relating to industrial access roads.Other BusinessAdjournment",
+  "witness_slip_url": null
+}

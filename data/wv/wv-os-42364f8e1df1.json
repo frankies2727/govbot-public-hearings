@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "HB5214",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5214&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4629",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4629&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4951",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4951&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5086",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5086&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5430",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5430&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5437",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5437&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Health and Human Resources Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=3/5/2026&chart=hhr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-42364f8e1df1",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-03-05T13:00:00",
+  "scheduled_iso": "2026-03-05T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "I. Call to Order II. Roll Call III. Approval of Minutes IV. HB5214 Relating to drug testing of parents who have had abuse and/or neglect claims substantiated against them prior to reunification. V. HB4629 Relating to medical cessation treatment and research VI. HB4951 Requiring MDs and DOs to complete continuing education VII. HB5086 Relating to peer support services VIII. HB5430 Relating to pharmaceutical benefits IX. HB5437 Creating the Vape Safety Act X. Other Business XI. Adjournment",
+  "witness_slip_url": null
+}

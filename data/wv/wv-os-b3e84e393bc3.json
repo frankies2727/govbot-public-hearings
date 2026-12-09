@@ -1,0 +1,33 @@
+{
+  "bills": [
+    {
+      "id": "SB644",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=644&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1017",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1017&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB966",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=966&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Select Committee on School Choice",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 25, 2026&chart=sch",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-b3e84e393bc3",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-25T13:00:00",
+  "scheduled_iso": "2026-02-25T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. SB644 - Requiring State Treasurer participate in federal tax credit scholarship program 5. SB1017 - Establishing Charter School Direct Loan Program and Charter School Credit Enhancement Program 6. SB966 - Changing requirements for home school instruction 7. Originating Bill 8. Other Business 9. Adjournment",
+  "witness_slip_url": null
+}

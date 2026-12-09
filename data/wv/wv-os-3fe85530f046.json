@@ -1,0 +1,38 @@
+{
+  "bills": [
+    {
+      "id": "SB691",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=691&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1059",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1059&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB979",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=979&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB982",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=982&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Transportation and Infrastructure Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 23, 2026&chart=trn",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-3fe85530f046",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-02-23T13:00:00",
+  "scheduled_iso": "2026-02-23T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Senate Bills:Com Sub. for Senate Bill 691, Relating to utility lines on DOH rights-of-way.Senate Bill 1059 - Relating to agreements between solid waste motor carriers and commercial customers.Com. Sub. for Senate Bill 979 - Requiring Division of Highways publish project bids on its website.Com. Sub. for Senate Bill 982 – Creating Neighborhood Access Road Program.",
+  "witness_slip_url": null
+}

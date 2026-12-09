@@ -1,12 +1,12 @@
 ﻿jurisdiction,place,date,time,timezone,committee,chamber,title,location,status,bills,details_url,first_seen,id
 tn,Tennessee,2026-11-23,11:00,America/Chicago,State Building Commission Executive Subcommittee,other,,"House Hearing Room II, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-11-28T05:04:21Z,tn-os-50a1f390ae0d
 tn,Tennessee,2026-12-09,10:00,America/Chicago,Fiscal Review,other,,"House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-07T20:57:45Z,tn-os-99933b6b51d6
-tn,Tennessee,2026-12-15,09:00,America/Chicago,CLTA Joint Sub of Gov Op,joint,,"House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-08T19:43:10Z,tn-os-d48e12123cbf
-tn,Tennessee,2026-12-15,13:00,America/Chicago,Jud & Gov Joint Sub of Gov Op,joint,,"House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-08T19:43:10Z,tn-os-0165176b6742
-tn,Tennessee,2026-12-16,09:00,America/Chicago,Advisory Task Force on Solid Waste,other,,"House Hearing Room III, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-08T19:43:10Z,tn-os-5e7ff05a42a2
-tn,Tennessee,2026-12-16,09:00,America/Chicago,"Ed., Health & GW Joint Sub of Gov Op",joint,,"House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-08T19:43:10Z,tn-os-bc943b78d8a6
-tn,Tennessee,2026-12-16,13:00,America/Chicago,Government Operations - Rule Review,other,,"House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-08T19:43:10Z,tn-os-ff2d927afc55
-tn,Tennessee,2026-12-17,08:30,America/Chicago,TACIR,other,,"House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-08T19:43:10Z,tn-os-b4227b1c6be0
-tn,Tennessee,2026-12-17,11:00,America/Chicago,State Building Commission,other,,"House Hearing Room II, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-08T19:43:10Z,tn-os-a23cb10ddebd
-tn,Tennessee,2026-12-17,11:30,America/Chicago,State Building Commission Executive Subcommittee,other,,"House Hearing Room II, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-08T19:43:10Z,tn-os-220379c79145
-tn,Tennessee,2027-01-29,08:30,America/Chicago,TACIR,other,,"House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-08T19:43:10Z,tn-os-726ac9ae6845
+tn,Tennessee,2026-12-15,09:00,America/Chicago,CLTA Joint Sub of Gov Op,joint,,"House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-09T22:37:18Z,tn-os-a9c4029887d1
+tn,Tennessee,2026-12-15,13:00,America/Chicago,Jud & Gov Joint Sub of Gov Op,joint,,"House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-09T22:37:18Z,tn-os-884c77e2fd98
+tn,Tennessee,2026-12-16,09:00,America/Chicago,"Ed., Health & GW Joint Sub of Gov Op",joint,,"House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-09T22:37:18Z,tn-os-8850603c9519
+tn,Tennessee,2026-12-16,09:00,America/Chicago,Advisory Task Force on Solid Waste,other,,"House Hearing Room III, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-09T22:37:18Z,tn-os-ebd8534b1410
+tn,Tennessee,2026-12-16,13:00,America/Chicago,Government Operations - Rule Review,other,,"House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-09T22:37:18Z,tn-os-123ac238a0d0
+tn,Tennessee,2026-12-17,08:30,America/Chicago,TACIR,other,,"House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-09T22:37:18Z,tn-os-f06de96fe643
+tn,Tennessee,2026-12-17,11:00,America/Chicago,State Building Commission,other,,"House Hearing Room II, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-09T22:37:18Z,tn-os-78bff5fe6643
+tn,Tennessee,2026-12-17,11:30,America/Chicago,State Building Commission Executive Subcommittee,other,,"House Hearing Room II, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-09T22:37:18Z,tn-os-9d562d777848
+tn,Tennessee,2027-01-29,08:30,America/Chicago,TACIR,other,,"House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",scheduled,,,2026-12-09T22:37:18Z,tn-os-9d19ee077ad0

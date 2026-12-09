@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SB543",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=543&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB546",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=546&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Health and Human Resources Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=1/27/2026&chart=hhr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-82a6dd1c8f3c",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-01-27T13:30:00",
+  "scheduled_iso": "2026-01-27T13:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "I. Call to Order II. Roll Call III. Approval of Minutes IV. SB543 Requiring Bureau for Social Services to file legislative rule V. SB546 Relating to clothing and necessity allowance VI. Other Business VII. Adjournment",
+  "witness_slip_url": null
+}

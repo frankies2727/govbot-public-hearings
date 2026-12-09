@@ -1,0 +1,23 @@
+{
+  "bills": [
+    {
+      "id": "HB5582",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5582&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Workforce Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=Wednesday, March 4, 2026&chart=wrk",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-34ebce25c9ac",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-03-04T09:00:00",
+  "scheduled_iso": "2026-03-04T09:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call - Establish Quorum 3. Approval of Minutes 4. Eng. Com. Sub. for H. B. 5582 - Extending program for drug screening of applicants for TANF. 5. Presenters  Dakota McGinn  Lilith Cherry  Barbara Delauder 6. Other Business 7. Adjournment",
+  "witness_slip_url": null
+}

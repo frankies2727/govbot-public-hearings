@@ -86,7 +86,7 @@ DESCRIPTION:On the agenda: Discussion of Recommendations for Emergency Syst
  ice Thanking Arkansas State Legislators\nhttps://www.arkleg.state.ar.us/Ho
  me/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F008%2F28084%2F2808
  4.pdf
-LOCATION:Room B\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
+LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
  ock\, AR 72201
 URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
  ing+Attachments%2F008%2F28084%2F28084.pdf
@@ -96,9 +96,15 @@ UID:ar-os-9188febac845@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261215T160000Z
 SUMMARY:ALC - PEER
-DESCRIPTION:
+DESCRIPTION:On the agenda: Various Temporary Appropriation Requests\; Infra
+ structure Investment and Jobs Act Appropriation Requests\; Appropriation a
+ nd/or Fund Transfer Request\; Cash Fund Appropriation Requests …\nhttps:
+ //www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attac
+ hments%2F020%2F28083%2F28083.pdf
 LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
  ock\, AR 72201
+URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
+ ing+Attachments%2F020%2F28083%2F28083.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-os-6693785c2708@govbot-public-hearings
@@ -168,9 +174,18 @@ UID:ar-os-1e91d8ea0baa@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261216T193000Z
 SUMMARY:ALC - Personnel
-DESCRIPTION:
+DESCRIPTION:On the agenda: Request from Administrative Office of the Courts
+  for two (2) positions established by Arkansas Code…\; Department of Cor
+ rections-Division of Community Correction Vacancy/Caseload Report\; Decemb
+ er New Provisional Report thirty (31) new positions are approved for five 
+ (5) Four-Year Institutions…\; Quarterly Employment Report-First Quarter 
+ FY27 State Agencies and Institutions of Higher Education …\nhttps://www.
+ arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments
+ %2F060%2F28137%2F28137.pdf
 LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
  ock\, AR 72201
+URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
+ ing+Attachments%2F060%2F28137%2F28137.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-os-b01a4841c978@govbot-public-hearings
@@ -196,6 +211,24 @@ LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
  ock\, AR 72201
 URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
  ing+Attachments%2F040%2F28078%2F28078.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-os-61bcae62212d@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261217T180000Z
+SUMMARY:ALC-Executive Subcommittee
+DESCRIPTION:
+LOCATION:Room B\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
+ ock\, AR 72201
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-os-8b2397c8f403@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261217T190000Z
+SUMMARY:Energy - Joint
+DESCRIPTION:
+LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
+ ock\, AR 72201
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-os-7db874aa4f88@govbot-public-hearings

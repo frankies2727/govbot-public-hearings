@@ -1,0 +1,38 @@
+{
+  "bills": [
+    {
+      "id": "HB4410",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4410&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4421",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4421&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4563",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4563&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4419",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4419&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Transportation and Infrastructure Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=March 9, 2026&chart=trn",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-47c2cf855ae0",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-03-09T13:00:00",
+  "scheduled_iso": "2026-03-09T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "House Bills:Eng. H. B. 4410 - Relating to special stops required for on-track equipment.Eng. H. B. 4421 - Providing guidelines for the West Virginia Parkways Authority to cease tolls on the West Virginia Turnpike upon completion of all bond payments.Eng. Com. Sub. for H. B. 4563 - Require EZ Pass transponder be registered to person, not vehicle.Eng. H. B. 4419 - Requiring certain non-discretionary procedures be strictly complied with by the West Virginia Parkways Authority before tolls, rents, fees or charges may be increased.",
+  "witness_slip_url": null
+}

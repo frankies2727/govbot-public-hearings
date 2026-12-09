@@ -1,0 +1,38 @@
+{
+  "bills": [
+    {
+      "id": "SB757",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=757&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB659",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=659&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB65",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=65&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB916",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=916&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Government Organization Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 17, 2026&chart=gov",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-5a84b72ffda1",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-17T09:30:00",
+  "scheduled_iso": "2026-02-17T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of minutes 4. Com. Sub. For SB 757- Allowing 10-day grace period for certain government contract bids to address bonding errors 5. Com. Sub. For SB 659- Prohibiting certain restrictions on regulation of accessory dwelling units 6. Com. Sub. For SB 65- Removing persons who perform drywall services from definition of “contractor” in Contractor Licensing Act 7. SB 916- Using “A.C.” as name ending for accounting corporation 8. Other Business 9. Adjournment Anyone wishing to watch the meeting live, please visit: http://www.wvlegislature.gov/live.cfm.",
+  "witness_slip_url": null
+}

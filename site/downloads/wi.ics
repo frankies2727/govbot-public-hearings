@@ -7,15 +7,6 @@ X-WR-CALNAME:Wisconsin hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wi-os-9fdd300b8e77@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261208T163000Z
-SUMMARY:2026 Floodplain Restoration (Legislative Council)
-DESCRIPTION:Study Meeting\nhttps://docs.legis.wisconsin.gov/raw/cid/2018579
-LOCATION:225 Northwest\, 2 E Main St\, Madison\, WI 53703
-URL:https://docs.legis.wisconsin.gov/raw/cid/2018579
-END:VEVENT
-BEGIN:VEVENT
 UID:wi-os-6196d46d1777@govbot-public-hearings
 DTSTAMP:20261208T194310Z
 DTSTART:20261214T170000Z
@@ -23,5 +14,23 @@ SUMMARY:2026 State-Tribal Relations (Legislative Council)
 DESCRIPTION:Study Meeting\nhttps://docs.legis.wisconsin.gov/raw/cid/2019208
 LOCATION:411 South\, 2 E Main St\, Madison\, WI 53703
 URL:https://docs.legis.wisconsin.gov/raw/cid/2019208
+END:VEVENT
+BEGIN:VEVENT
+UID:wi-os-0dd7991d7a49@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261216T153000Z
+SUMMARY:2026 District Attorney Funding Formula (Legislative Council)
+DESCRIPTION:Study Meeting\nhttps://docs.legis.wisconsin.gov/raw/cid/2019576
+LOCATION:300 Northeast\, 2 E Main St\, Madison\, WI 53703
+URL:https://docs.legis.wisconsin.gov/raw/cid/2019576
+END:VEVENT
+BEGIN:VEVENT
+UID:wi-os-31f10b118c80@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261216T160000Z
+SUMMARY:2026 State Veterans\\u2019 Benefits (Legislative Council)
+DESCRIPTION:Study Meeting\nhttps://docs.legis.wisconsin.gov/raw/cid/2019537
+LOCATION:328 Northwest\, 2 E Main St\, Madison\, WI 53703
+URL:https://docs.legis.wisconsin.gov/raw/cid/2019537
 END:VEVENT
 END:VCALENDAR

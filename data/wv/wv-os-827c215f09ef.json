@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SB73",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=73&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB693",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=693&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Agriculture Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 4, 2026&chart=agr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-827c215f09ef",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-04T14:00:00",
+  "scheduled_iso": "2026-02-04T14:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Roll Call - Establish Quorum 2. Approval of minutes 3. Committee Substitute for S. B. 73 - Clarifying non-agricultural status of solar farms. 4. S. B. 693 - Classifying forestry equipment for levy purposes. 5. Other Business 6. Adjournment",
+  "witness_slip_url": null
+}

@@ -1,0 +1,58 @@
+{
+  "bills": [
+    {
+      "id": "HB5086",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5086&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5004",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5004&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5327",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5327&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5096",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5096&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4965",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4965&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5015",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5015&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5582",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5582&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5466",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5466&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Health and Human Resources Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/senate_com_agendas.cfm?input=3/10/2026&Chart=hhr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-53217ac66887",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-03-10T13:00:00",
+  "scheduled_iso": "2026-03-10T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "I. Call to Order II. Roll Call III. Approval of Minutes IV. HB5086 Relating to peer support services V. HB5004 Relating generally to PANS and PANDAS VI. HB5327 West Virginia ALS Care Services Act VII. HB5096 Relating to removing services from requiring a certificate of need VIII. HB4965 Relating to patient-centered treatment flexibility within the Public Employees Insurance Agency IX. HB5015 Relating to the Respiratory Care Interstate Compact X. HB5582 Extending program for drug screening of applicants for TANF XI. HB5466 Relating to Abuse Prevention Program XII. Other Business XIII. Adjournm…",
+  "witness_slip_url": null
+}

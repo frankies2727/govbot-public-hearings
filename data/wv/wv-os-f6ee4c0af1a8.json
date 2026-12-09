@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "SB714",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=714&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB765",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=765&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB856",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=856&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB952",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=952&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB924",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=924&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB672",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=672&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Government Organization Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 19, 2026&chart=gov",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-f6ee4c0af1a8",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-19T09:30:00",
+  "scheduled_iso": "2026-02-19T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of minutes 4. Com. Sub. For SB 714- Relating generally to Board of Veterinarians 5. SB 765- Allowing retail liquor outlets discount certain liquor below minimum markup 6. Com. Sub. For SB 856-Extending State Fire Marshal inspections to include municipalities with certified fire code 7. SB 952- Transferring Court Security Fund 8. SB 924- Streamlining and reforming Division of Personnel systems 9. Com. Sub. For SB 672- Relating to acts for which WV Real Estate Commission may refuse, suspend, or revoke licenses 10. Other Business 11. Adjournment",
+  "witness_slip_url": null
+}

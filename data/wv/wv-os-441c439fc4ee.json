@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Finance Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 5, 2026&chart=fin",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-441c439fc4ee",
+  "jurisdiction": "wv",
+  "location": "Location: Room 451-M",
+  "scheduled_display": "2026-02-05T15:00:00",
+  "scheduled_iso": "2026-02-05T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. Budget Presentation: West Virginia Department of Human Services 5. Budget Presentation: West Virginia Department of Commerce 6. Other Business 7. Adjourn",
+  "witness_slip_url": null
+}

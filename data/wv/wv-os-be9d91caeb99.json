@@ -1,0 +1,23 @@
+{
+  "bills": [
+    {
+      "id": "SB704",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=704&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Military Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=Friday, February 6, 2026&chart=mil",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-be9d91caeb99",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-06T10:15:00",
+  "scheduled_iso": "2026-02-06T10:15:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Roll Call - Establish Quorum 2. S. B. 704 - Prohibiting certain compensation for advising or assisting with veterans benefits. 3. Other Business 4. Adjournment",
+  "witness_slip_url": null
+}

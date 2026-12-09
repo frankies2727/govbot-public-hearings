@@ -1,0 +1,23 @@
+{
+  "bills": [
+    {
+      "id": "HB4176",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4176&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Natural Resources Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/senate_com_agendas.cfm?input=Wednesday, March 11, 2026&Chart=nrs",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-89828c6fa833",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-03-11T09:30:00",
+  "scheduled_iso": "2026-03-11T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call - Establish Quorum 3. Approval of Minutes 4. Originating Concurrent Resolution 1 – Studying the reasons for the decline in the eastern gray fox population in West Virginia and find ways to stabilize and rebound gray fox populations. 5. Originating Concurrent Resolution 2 – Studying the economic feasibility of requiring hunters to purchase an upland game bird stamp along with the purchase of a standard hunting license prior to hunting upland game birds in wildlife management areas in the state. 6. Eng. Committee Substitute for H. B. 4176 - To allow youth and handi…",
+  "witness_slip_url": null
+}

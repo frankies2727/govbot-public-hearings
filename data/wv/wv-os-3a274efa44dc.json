@@ -1,0 +1,63 @@
+{
+  "bills": [
+    {
+      "id": "SB1036",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1036&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB44",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=44&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB619",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=619&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB906",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=906&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB993",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=993&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1003",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1003&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1055",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1055&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB744",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=744&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB897",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=897&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Health and Human Resources Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=2/24/2026&chart=hhr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-3a274efa44dc",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-02-24T13:00:00",
+  "scheduled_iso": "2026-02-24T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "I. Call to Order II. Roll Call III. Approval of Minutes IV. SB1036 Creating Sustainable Child-Serving Workforce and Foster Care Modernization Act V. SB44 Relating to sale of homemade food items VI. SB619 Creating Stop the Bleed Act VII. SB906 Permitting lawful prescription of crystalline polymorph psilocybin under FDA recommendations VIII. SB993 Providing requirements for midwife licensure IX. SB1003 Improving access to medical services in rural areas X. SB1055 Conducting rate study for substance use disorder XI. SB744 Relating to Critical Incident Review Team XII. SB897 Relating to licensure…",
+  "witness_slip_url": null
+}

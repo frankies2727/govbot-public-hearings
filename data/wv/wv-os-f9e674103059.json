@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Legislative Oversight Commission on Education Accountability",
+  "details_url": "https://www.wvlegislature.gov/committees/interims/Agenda.cfm?recid=5625&abb=ED_LOCEA",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-f9e674103059",
+  "jurisdiction": "wv",
+  "location": "Senate Finance",
+  "scheduled_display": "2026-01-13T13:00:00",
+  "scheduled_iso": "2026-01-13T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

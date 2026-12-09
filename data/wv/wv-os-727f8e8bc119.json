@@ -1,0 +1,33 @@
+{
+  "bills": [
+    {
+      "id": "SB625",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=625&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB583",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=583&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB607",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=607&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Government Organization Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 3, 2026&chart=gov",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-727f8e8bc119",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-03T09:30:00",
+  "scheduled_iso": "2026-02-03T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of minutes 4. Com. Sub. For SB 625- Relating to responsibility of board of public service district 5. Com. Sub. For SB 583- Creating emeritus physician license 6. Com. Sub. For S.B 607- Relating to federally approved project delivery methods for airport capital improvement projects 7. Other Business 8. Adjournment Anyone wishing to watch the meeting live, please visit: http://www.wvlegislature.gov/live.cfm.",
+  "witness_slip_url": null
+}

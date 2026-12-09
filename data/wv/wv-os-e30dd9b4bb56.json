@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Finance Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 15, 2026&chart=fin",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-e30dd9b4bb56",
+  "jurisdiction": "wv",
+  "location": "Location: Room 451-M",
+  "scheduled_display": "2026-01-15T15:00:00",
+  "scheduled_iso": "2026-01-15T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Approval of Minutes 3. Budget Presentation: West Virginia Department of Revenue 4. Other Business 5. Adjourn",
+  "witness_slip_url": null
+}

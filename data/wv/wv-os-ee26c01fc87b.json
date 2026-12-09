@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "HB4395",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4395&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4592",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4592&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5012",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5012&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5089",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5089&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5354",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5354&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5537",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5537&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Education Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=March 5, 2026&chart=edu",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-ee26c01fc87b",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Finance Room 451-M",
+  "scheduled_display": "2026-03-05T09:30:00",
+  "scheduled_iso": "2026-03-05T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. HB4395 - Relating to investigations of allegations of child safety violations for school personnel. 5. HB4592 - Relating to college campus safety 6. HB5012 - Providing for in-year school personnel movement to meet school needs. 7. HB5089 - Relating to public school acceptance of student transcripts or other credentials 8. HB5354 - Relating to authorizing legislative rules regarding higher education 9. HB5537 - Repealing obsolete and outdated sections of the Education code. 10. Other Business 11. Adjournment",
+  "witness_slip_url": null
+}

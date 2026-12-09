@@ -1,0 +1,98 @@
+{
+  "bills": [
+    {
+      "id": "HB4354",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4354&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4390",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4390&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4393",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4393&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5459",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5459&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB788",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=788&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB816",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=816&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB817",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=817&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB819",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=819&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB820",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=820&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB830",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=830&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB845",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=845&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB848",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=848&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB877",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=877&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB827",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=827&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB840",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=840&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB874",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=874&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Finance Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=March 5, 2026&chart=fin",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-31c8ff9b4a10",
+  "jurisdiction": "wv",
+  "location": "Location: Room 451-M",
+  "scheduled_display": "2026-03-05T15:00:00",
+  "scheduled_iso": "2026-03-05T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. Eng. Committee Substitute for House Bill 4354 - Relating to necessity allowance 5. Eng. Committee Substitute for House Bill 4390 - Relating to the temporary payment to a kinship parent of a subsidy equal to that of a foster parent 6. Eng. Committee Substitute for House Bill 4393 - Requiring the development and implementation of statewide prevention plan 7. Eng. House Bill 5459 - Relating to a tax on managed care organizations 8. Senate Bill 788 - Supplemental appropriation to Department of Commerce, fund 0572 9. Senate Bill 816 - Supplem…",
+  "witness_slip_url": null
+}

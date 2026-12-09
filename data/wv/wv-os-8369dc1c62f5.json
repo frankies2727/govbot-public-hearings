@@ -1,0 +1,83 @@
+{
+  "bills": [
+    {
+      "id": "HB5063",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5063&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5087",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5087&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4793",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4793&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5638",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5638&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4483",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4483&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5653",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5653&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4452",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4452&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4801",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4801&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5622",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5622&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4546",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4546&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5613",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5613&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5323",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5323&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4819",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4819&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Government Organization Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/senate_com_agendas.cfm?input=March 10, 2026&Chart=gov",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-8369dc1c62f5",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-03-10T09:00:00",
+  "scheduled_iso": "2026-03-10T09:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of minutes 4. HB 5063- To permit the county commission to appoint a county commissioner to a convention and visitor’s bureau as a voting member 5. HB 5087- Relating to Interstate Cosmetology Licensure Compact. 6. Strike and Insert for HB 4793- Creating the Barber Apprentice Program 7. Strike and Insert for HB 5638- Relating to the requirements of the state’s cyber security program and responsibilities and authority of the state chief information security officer 8. Strike and Insert for HB 4483- Relating to funeral service licensure and administration…",
+  "witness_slip_url": null
+}

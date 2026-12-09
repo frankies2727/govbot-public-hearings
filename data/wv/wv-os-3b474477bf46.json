@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SB94",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=94&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB749",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=749&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Economic Development Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 17, 2026&chart=ecd",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-3b474477bf46",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-17T13:00:00",
+  "scheduled_iso": "2026-02-17T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Call to order- Establish Quorum. Approval of Previous Minutes Com. Sub. for S. B. 94 - Relating to Robert C. Byrd Corridor H Highway Authority. S. B. 749 - Relating to county economic opportunity development districts. Other Business Adjournment",
+  "witness_slip_url": null
+}

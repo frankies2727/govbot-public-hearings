@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Budget",
+  "details_url": "https://www.senate.gov/isvp/?comm=budget&filename=budget121626",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "usa-senate-338966",
+  "jurisdiction": "usa",
+  "location": "SD-608 · U.S. Capitol complex, Washington, DC",
+  "scheduled_display": "2026-12-16T10:00:00",
+  "scheduled_iso": "2026-12-16T10:00:00",
+  "source": "senate.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Open Hearing: Hearings to examine the U.S. federal budget, focusing on the reality.",
+  "witness_slip_url": null
+}

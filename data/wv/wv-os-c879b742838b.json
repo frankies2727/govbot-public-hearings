@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SB151",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=151&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB427",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=427&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Banking and Insurance Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 21, 2026&chart=bnk",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-c879b742838b",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-01-21T14:00:00",
+  "scheduled_iso": "2026-01-21T14:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Senate Bills: Com. Sub. for SB 151- Exempting life insurance cash value from Medicaid eligibility calculations. SB 427 - Relating to Loan Form.",
+  "witness_slip_url": null
+}

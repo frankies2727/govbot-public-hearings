@@ -1,0 +1,33 @@
+{
+  "bills": [
+    {
+      "id": "HB5537",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5537&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4656",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4656&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5321",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5321&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Education Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=March 11, 2026&chart=edu",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-1e3ff6004807",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Finance Room 451-M",
+  "scheduled_display": "2026-03-11T10:00:00",
+  "scheduled_iso": "2026-03-11T10:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. HB5537 - Repealing obsolete and outdated sections of the Education code. 5. HB4656 - Relating to chronic absenteeism 6. HB5321 - To guarantee timely educational evaluations and continuity of services for children entering foster care. 7. Other Business 8. Adjournment",
+  "witness_slip_url": null
+}

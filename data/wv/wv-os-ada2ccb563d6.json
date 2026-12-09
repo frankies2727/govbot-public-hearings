@@ -1,0 +1,93 @@
+{
+  "bills": [
+    {
+      "id": "HB4169",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4169&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4364",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4364&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4366",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4366&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4415",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4415&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4606",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4606&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4610",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4610&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4552",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4552&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4625",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4625&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4755",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4755&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4842",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4842&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4850",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4850&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4893",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4893&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5684",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5684&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4695",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4695&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4198",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4198&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=March 9, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-ada2ccb563d6",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-03-09T15:00:00",
+  "scheduled_iso": "2026-03-09T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Monday, March 9, 2026 Time: 3:00 PM Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. H. B. 4169 - Relating to mental health examination requirements. (JC) 2. H. B. 4364 - Relating to concurrent juvenile jurisdiction on military installations. (LW) 3. Com. Sub. for H. B. 4366 - Relating to military interpersonal violence. (LW) 4. Com. Sub. for H. B. 4415 - Creating crime of attempting to smuggle contraband into federal correctional institutions within the state. (RN) 5. Com. Sub. for H. B. 460…",
+  "witness_slip_url": null
+}

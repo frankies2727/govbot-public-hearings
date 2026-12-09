@@ -1,0 +1,38 @@
+{
+  "bills": [
+    {
+      "id": "HB4053",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4053&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4437",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4437&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4881",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4881&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4976",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4976&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Transportation and Infrastructure Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=March 4, 2026&chart=trn",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-7d209d3073e6",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-03-04T09:00:00",
+  "scheduled_iso": "2026-03-04T09:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Engrossed House Bills:Eng. Com. Sub. for HB 4053 - To establish the blue envelope program.Eng. HB 4437 - To allow Gold Star parents to receive on free Gold Star vehicle registration for personal use.Eng. HB 4881 - Relating to obtaining title to abandoned or junked motor vehicles abandoned on the property or place of business of an automobile dealer.Eng. HB 4976 - To add definitions for special plates of Class G Vehicles.",
+  "witness_slip_url": null
+}

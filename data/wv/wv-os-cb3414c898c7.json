@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SB761",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=761&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB708",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=708&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Natural Resources Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=Wednesday, February 11, 2026&chart=nrs",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-cb3414c898c7",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-11T09:30:00",
+  "scheduled_iso": "2026-02-11T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Roll Call - Establish Quorum 2. Staff Introductions 3. Brett McMillion, Director WVDNR, providing information about the upcoming Natural Resource Commission meeting 4. S. B. 761 - Relating to in-state production of value-added forest products. 5. 5. Committee Substitute for S. B. 708 - Creating WV River Access and Bridge Modernization Act. 6. Other Business 7. Adjournment",
+  "witness_slip_url": null
+}

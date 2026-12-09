@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "SB901",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=901&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB541",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=541&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB523",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=523&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4022",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4022&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SJR8",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=8&billtype=jr&houseorig=s&btype=res"
+    },
+    {
+      "id": "SJR21",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=21&billtype=jr&houseorig=s&btype=res"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 24, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-bc1c76f83b77",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-02-24T15:00:00",
+  "scheduled_iso": "2026-02-24T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Tuesday, February 24, 2026 Time: 3:00 p.m. Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. S. B. 901 - Creating truancy pre-trial diversion program. (JC) 2. S. B. 541 - Requiring circuit courts make certain findings fact and conclusions of law as it relates to court’s order. (AC) 3. S. B. 523 - Increase circumstances where Department of Human Services is required to seek termination of parental rights. (JC) 4. Com. Sub. for H. B. 4022 - CPS Allocation. (CK) 5. S. JR. 8 - Sheriff's Succession…",
+  "witness_slip_url": null
+}

@@ -1,0 +1,43 @@
+{
+  "bills": [
+    {
+      "id": "SB562",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=562&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB649",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=649&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB744",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=744&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB745",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=745&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB797",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=797&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Health and Human Resources Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=2/10/2026&chart=hhr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-89cdfbbf6f18",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-02-10T13:00:00",
+  "scheduled_iso": "2026-02-10T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "I. Call to Order II. Roll Call III. Approval of Minutes IV. SB562 Establishing Food Is Medicine Program under Medicaid V. SB649 Requiring coverage of home blood pressure monitoring devices for certain Medicaid recipients VI. SB744 Relating to Critical Incident Review Team VII. SB745 Relating to requirements for school nutrition programs VIII. SB797 Continuing of independent living and transitional support services for youth IX. Other Business X. Adjournment",
+  "witness_slip_url": null
+}

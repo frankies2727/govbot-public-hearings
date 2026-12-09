@@ -7,18 +7,6 @@ X-WR-CALNAME:Colorado hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:co-os-9f01dc15b55d@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261208T160000Z
-SUMMARY:Joint Budget Committee
-DESCRIPTION:On the agenda: Briefing for the Department of Personnel\; Heari
- ng for the Public Employees’ Retirement Association (PERA)\; Hearing for
-  the Department of Natural Resources\; Briefing for the Department of Labo
- r & Employment\nhttps://leg.colorado.gov/agenda/committee/2026111615162012
-LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026111615162012
-END:VEVENT
-BEGIN:VEVENT
 UID:co-os-4a6e18d31ffe@govbot-public-hearings
 DTSTAMP:20261207T205745Z
 DTSTART:20261209T160000Z

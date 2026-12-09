@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SB939",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=939&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB893",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=893&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Economic Development Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 24, 2026&chart=ecd",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-9e47aaa38752",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-24T13:00:00",
+  "scheduled_iso": "2026-02-24T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Roll call/ Establish Quorum Approval of Minutes from Previous MeetingSenate BillsCom. Sub. for SB 939 - Creating WV Reshoring Manufacturing Act.SB 893 - Providing tax credits for expenditures and activities related to biochar manufacturing.Other BusinessAdjournment",
+  "witness_slip_url": null
+}

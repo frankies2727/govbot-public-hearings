@@ -1,0 +1,43 @@
+{
+  "bills": [
+    {
+      "id": "HB5527",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5527&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5091",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5091&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4418",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4418&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5564",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5564&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5638",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5638&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Government Organization Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=March 9, 2026&chart=gov",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-1851e0df8dc1",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-03-09T09:30:00",
+  "scheduled_iso": "2026-03-09T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of minutes 4. HB 5527- Relating to Wellness Reimbursement Programs (JJ) 5. Strike and Insert for HB 5091- Relating to duties of licensees under the West Virginia Real Estate License Act 6. HB 4418- Creating “The Tax Efficiency Act of 2026” 7. HB 5564- Relating to deputy sheriffs’ vacation time 8. HB 5638- Relating to the requirements of the state’s cyber security program and responsibilities and authority of the state chief information security officer. 9. Other Business 10. Adjournment Anyone wishing to watch the meeting live, please visit: http://ww…",
+  "witness_slip_url": null
+}

@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SB913",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=913&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB925",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=925&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Education Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 19, 2026&chart=edu",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-c7c1d0472659",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Finance Room 451-M",
+  "scheduled_display": "2026-02-19T09:30:00",
+  "scheduled_iso": "2026-02-19T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. SB913 - Removing annual report requirement for WV Research Trust Fund 5. SB925 - Providing Future Farmers of America-sanctioned activities not count toward limit of excused absences 6. Other Business 7. Adjournment",
+  "witness_slip_url": null
+}

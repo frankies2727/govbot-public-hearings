@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "SB714",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=714&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB63",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=63&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB194",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=194&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB741",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=741&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1065",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1065&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB141",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=141&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Finance Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 25,  2026&chart=fin",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-3154a4ee2f5a",
+  "jurisdiction": "wv",
+  "location": "Location: Room 451-M",
+  "scheduled_display": "2026-02-25T03:00:00",
+  "scheduled_iso": "2026-02-25T03:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. Committee Substitute for Senate Bill 714 - Relating generally to practice of veterinary medicine 5. Senate Bill 63 - Creating Sustaining Opportunities for Academics in Rural Schools Act 6. Senate Bill 194 - Updating definition of \"disabled veteran taxpayer\" 7. Committee Substitute for Senate Bill 741 - Expanding pilot program to implement involuntary commitment process 8. Senate Bill 1065 - Reforming licenses related to sale of alcohol and nonintoxicating alcohol products 9. Senate Bill 141 - Increasing WV Natural Resources Police Office…",
+  "witness_slip_url": null
+}

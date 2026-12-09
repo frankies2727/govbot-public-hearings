@@ -1,0 +1,43 @@
+{
+  "bills": [
+    {
+      "id": "HB4005",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4005&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4404",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4404&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4484",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4484&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4464",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4464&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5203",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5203&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Government Organization Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=March 3, 2026&chart=gov",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-a81e53acb7d7",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-03-03T13:00:00",
+  "scheduled_iso": "2026-03-03T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of minutes 4. Strike and Insert Amendment for HB 4005- Skills to work 6. HB 4404- Increase the allowance for volunteer and part-volunteer fire companies and allowing fire departments to make an expenditure for educational and training supplies and fire prevention promotional materials 7. Strike and Insert Amendment for HB 4484-To expand each county commission’s ability to sell or lease property. 8. HB 4464- Relating generally to Underground Facilities Damage prevention 9. HB 5203-To forbid any municipality from issuing an ID for the purpose of voting…",
+  "witness_slip_url": null
+}

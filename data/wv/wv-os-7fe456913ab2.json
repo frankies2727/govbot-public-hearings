@@ -1,0 +1,33 @@
+{
+  "bills": [
+    {
+      "id": "SB799",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=799&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB59",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=59&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB493",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=493&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 16, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-7fe456913ab2",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-02-16T15:00:00",
+  "scheduled_iso": "2026-02-16T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Monday, February 16, 2026 Time: 3:00 p.m. Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. S. B. 799 - Requiring receipt of return of service or return receipt be filed with court (JC) 2. S. B. 59 - Clarifying residency requirements for voter registration. (JC) 3. S. B. 493 - Relating to open captioning for motion pictures. (CF) V. Other Business VI. Adjournment Note: Agenda and order are tentative and subject to change.",
+  "witness_slip_url": null
+}

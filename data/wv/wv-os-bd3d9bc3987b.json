@@ -1,0 +1,23 @@
+{
+  "bills": [
+    {
+      "id": "SB137",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=137&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 19, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-bd3d9bc3987b",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-01-19T15:00:00",
+  "scheduled_iso": "2026-01-19T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Monday, January 19, 2026 Time: 3:00 p.m. Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Staff Introductions IV. Approval of Minutes V. Bills to be Considered 1. Com. Sub. for S. B. 137 - Modifying parole eligibility for crime of second-degree murder (JC) VI. Other Business VII. Adjournment Note: Agenda and order are tentative and subject to change.",
+  "witness_slip_url": null
+}

@@ -1,0 +1,68 @@
+{
+  "bills": [
+    {
+      "id": "SB281",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=281&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SR2",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=2&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR1",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=1&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR3",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=3&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR5",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=5&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR8",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=8&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SB309",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=309&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SR11",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=11&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR13",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=13&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR25",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=25&billtype=r&houseorig=s&btype=res"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 21, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-eb928e679ad9",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-01-21T15:00:00",
+  "scheduled_iso": "2026-01-21T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Wednesday, January 21, 2026 Time: 3:00 p.m. Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. Com. Sub. for S. B. 281 - Governor's Committee on Crime, Delinquency, and Correction rule relating to law-enforcement training and certification standards (DG) a. 149 CSR 02 - Law Enforcement Training and Certification b. 87 CSR 01 - Fire Code c. 55 CSR 01 - Emergency Planning and Community Right-To-Know d. 81 CSR 03 - West Virginia State Police Career Progression System e. 81 CSR 05 - Contracted Poli…",
+  "witness_slip_url": null
+}

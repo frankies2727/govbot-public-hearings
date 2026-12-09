@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Standing Committee on Finance",
+  "details_url": "https://www.wvlegislature.gov/committees/interims/Agenda.cfm?recid=5708&abb=FIN",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-d68e4e4150c1",
+  "jurisdiction": "wv",
+  "location": "House Chamber",
+  "scheduled_display": "2026-12-07T09:00:00",
+  "scheduled_iso": "2026-12-07T09:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

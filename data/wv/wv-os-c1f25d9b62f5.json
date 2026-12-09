@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Legislative Rule-Making Review Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/interims/Agenda.cfm?recid=5701&abb=RMR",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-c1f25d9b62f5",
+  "jurisdiction": "wv",
+  "location": "Senate Judiciary",
+  "scheduled_display": "2026-11-09T15:30:00",
+  "scheduled_iso": "2026-11-09T15:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

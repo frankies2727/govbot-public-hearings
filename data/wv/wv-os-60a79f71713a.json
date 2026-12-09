@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Workforce Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=Monday, January 19, 2026&chart=wrk",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-60a79f71713a",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-01-19T13:00:00",
+  "scheduled_iso": "2026-01-19T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Roll Call - Establish Quorum 2. Presentation by Marty Wright, WV Healthcare Association 3. Other Business 4. Adjournment",
+  "witness_slip_url": null
+}

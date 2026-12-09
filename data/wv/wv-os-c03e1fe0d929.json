@@ -1,0 +1,23 @@
+{
+  "bills": [
+    {
+      "id": "SB553",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=553&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Workforce Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=Monday, February, 16, 2026&chart=wrk",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-c03e1fe0d929",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-16T13:00:00",
+  "scheduled_iso": "2026-02-16T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Roll Call - Establish Quorum 2. Approval of minutes 3. S. B. 553 - Providing for transfer of license to contractor’s qualifying immediate family member. 4. Other Business 5. Adjournment",
+  "witness_slip_url": null
+}

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=12/06/2026",
+  "chamber": "other",
+  "committee": "Commission on Special Investigations",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-f1477cbbe23f",
+  "jurisdiction": "wv",
+  "location": "Senate Finance",
+  "scheduled_display": "2026-12-08T16:00:00",
+  "scheduled_iso": "2026-12-08T16:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "canceled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

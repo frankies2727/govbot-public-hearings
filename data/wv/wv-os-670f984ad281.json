@@ -1,0 +1,88 @@
+{
+  "bills": [
+    {
+      "id": "HB4852",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4852&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5484",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5484&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4198",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4198&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4995",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4995&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4468",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4468&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5214",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5214&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4025",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4025&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5441",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5441&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4602",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4602&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5101",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5101&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5319",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5319&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5660",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5660&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4106",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4106&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4712",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4712&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/senate_com_agendas.cfm?input=March 11, 2026&Chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-670f984ad281",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-03-11T15:00:00",
+  "scheduled_iso": "2026-03-11T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Wednesday, March 11, 2026 Time: 3:00 PM Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. Com. Sub. for H. B. 4852, Relating to regulation of foods. (CD) 2. H. B. 5484 - Creating the crime of conspiracy to deny medical treatment to victim of sexual offense. (JC) 3. H. B. 4198 - E-Verify Safe Harbor Act. (CF) 4. Com. Sub. for H. B. 4995, Require the use of video cameras in certain special education classrooms. (AC) 5. Com. Sub. for H. B. 4468 - Relating to confidentiality of court files and law…",
+  "witness_slip_url": null
+}

@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "HB5675",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5675&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB939",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=939&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "joint",
+  "committee": "Joint Standing Committee on Economic Development",
+  "details_url": "https://www.wvlegislature.gov/committees/interims/Agenda.cfm?recid=5663&abb=EDT",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-e78fb373f763",
+  "jurisdiction": "wv",
+  "location": "House Chamber",
+  "scheduled_display": "2026-08-11T14:00:00",
+  "scheduled_iso": "2026-08-11T14:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

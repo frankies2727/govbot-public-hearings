@@ -1,0 +1,44 @@
+{
+  "bills": [
+    {
+      "id": "SB28",
+      "slips": null,
+      "title": "Allowing members of State Police Retirement system to use accrued leave as credit toward retirement.SB 717 - Modifying disability and retirement benefits and procedures for municipal police and firefighters.SB 724- Relating to home confinement officers' participation in EMS retirement system.SB 719- Relating to Municipal Police Officers and Firefighters Retirement System.SB 206 - Updating retirement eligibility for certain sheriffs.",
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=28&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB717",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=717&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB724",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=724&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB719",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=719&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB206",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=206&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Pensions Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 9, 2026&chart=pen",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-24443a1ad461",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-02-09T14:00:00",
+  "scheduled_iso": "2026-02-09T14:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Senate Bills",
+  "witness_slip_url": null
+}

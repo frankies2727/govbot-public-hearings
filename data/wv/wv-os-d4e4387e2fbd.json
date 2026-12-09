@@ -1,0 +1,133 @@
+{
+  "bills": [
+    {
+      "id": "HB4990",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4990&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4983",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4983&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4265",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4265&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SR1",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=1&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR8",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=8&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR11",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=11&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR15",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=15&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR30",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=30&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR37",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=37&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR40",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=40&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR3",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=3&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR4",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=4&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR5",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=5&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR6",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=6&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR2",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=2&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR13",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=13&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR14",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=14&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR10",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=10&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR9",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=9&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR7",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=7&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR12",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=12&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR16",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=16&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR19",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=19&billtype=r&houseorig=s&btype=res"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=March 5, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-d4e4387e2fbd",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-03-05T15:00:00",
+  "scheduled_iso": "2026-03-05T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Thursday, March 5, 2026 Time: 3:00 pm Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. Com. Sub. for H. B. 4990 - Relating to crimes using gift cards. (JC) 2. H. B. 4983 - Authorizing the Department of Commerce to promulgate a legislative rule relating to certification of a microgrid district or certification as a high impact data center. (PC) 3. H. B. 4265 - Relating to authorizing the Department of Agriculture to promulgate a legislative rule relating to registration forms and tags for regi…",
+  "witness_slip_url": null
+}

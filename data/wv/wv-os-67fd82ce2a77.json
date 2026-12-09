@@ -1,0 +1,33 @@
+{
+  "bills": [
+    {
+      "id": "SB176",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=176&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB232",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=232&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB694",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=694&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Education Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 3, 2026&chart=edu",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-67fd82ce2a77",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Finance Room 451-M",
+  "scheduled_display": "2026-02-03T09:30:00",
+  "scheduled_iso": "2026-02-03T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. SB176 - Increasing non-traditional instruction days for WV teachers 5. SB232 - Establishing WV Secondary School Athletic Trainer and Career Technical Education Program Act 6. SB694 - Removing county residency requirement for county superintendent of schools 7. Other Business 8. Adjournment",
+  "witness_slip_url": null
+}

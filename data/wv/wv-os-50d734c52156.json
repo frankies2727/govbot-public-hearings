@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Standing Committee on Government Organization",
+  "details_url": "https://www.wvlegislature.gov/committees/interims/Agenda.cfm?recid=5638&abb=GOVORG",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-50d734c52156",
+  "jurisdiction": "wv",
+  "location": "On-Site - Spruce",
+  "scheduled_display": "2026-06-15T10:30:00",
+  "scheduled_iso": "2026-06-15T10:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

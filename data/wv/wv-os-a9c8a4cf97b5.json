@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SB742",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=742&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4179",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4179&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 17, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-a9c8a4cf97b5",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-02-17T15:00:00",
+  "scheduled_iso": "2026-02-17T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Tuesday, February 17, 2026 Time: 3:00 p.m. Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. Com. Sub. for S. B. 742 - Permitting physicians to determine 72-hour holds without contracting enumerated individuals. (CK) 2. Com. Sub. for H. B. 4179 - To create felony charge for individuals who assault police officers or police dogs. (AC) V. Other Business VI. Adjournment Note: Agenda and order are tentative and subject to change.",
+  "witness_slip_url": null
+}

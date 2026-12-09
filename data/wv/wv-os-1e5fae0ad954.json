@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Standing Committee on Insurance and PEIA",
+  "details_url": "https://www.wvlegislature.gov/committees/interims/Agenda.cfm?recid=5626&abb=INS_PEIA",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-1e5fae0ad954",
+  "jurisdiction": "wv",
+  "location": "Senate Chamber",
+  "scheduled_display": "2026-01-12T11:00:00",
+  "scheduled_iso": "2026-01-12T11:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

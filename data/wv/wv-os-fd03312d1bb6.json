@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Pensions Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 19, 2026&chart=pen",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-fd03312d1bb6",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-01-19T14:00:00",
+  "scheduled_iso": "2026-01-19T14:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Welcome from ChairPresentations:Jeffrey Fleck, Executive Director (CPRB) Consolidated Public Retirement Board.Blair Taylor, Executive Director (MPOB) Municipal Pensions Oversight Board.",
+  "witness_slip_url": null
+}

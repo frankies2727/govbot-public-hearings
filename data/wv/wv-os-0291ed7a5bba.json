@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "HB4799",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4799&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4412",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4412&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=March 4, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-0291ed7a5bba",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-03-04T15:00:00",
+  "scheduled_iso": "2026-03-04T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Wednesday, March 4, 2026 Time: 3:00 pm Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. Com. Sub for H. B. 4799 - To establish the cold case task force for the State of West Virginia. (AC) 2. Com. Sub for H. B. 4412 - Require certain websites to utilize age verification methods to prevent minors from accessing content. (JC) V. Other Business VI. Adjournment Note: Agenda and order are tentative and subject to change.",
+  "witness_slip_url": null
+}

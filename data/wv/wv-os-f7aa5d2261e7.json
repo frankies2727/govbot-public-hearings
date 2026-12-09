@@ -1,0 +1,58 @@
+{
+  "bills": [
+    {
+      "id": "SB947",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=947&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB970",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=970&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB486",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=486&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB852",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=852&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1011",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1011&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1033",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1033&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB894",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=894&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB981",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=981&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Government Organization Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 26, 2026&chart=gov",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-f7aa5d2261e7",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-26T09:30:00",
+  "scheduled_iso": "2026-02-26T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of minutes 4. Com. Sub. For SB 947- Providing birth certificate copies to homeless individuals under 18 5. Com. Sub. For SB 970- Exempting volunteer fire departments from raffle regulations 6. Com. Sub. For SB 486- Adding definition of “master aesthetician” to persons licensed under WV Board of Barbers and Cosmetologists 7. Com. Sub. For SB 852- Increasing fees for execution of service of process by certified mail 8. Com. Sub. For SB 1011- Allowing volunteer fire departments to submit audit paperwork electronically 9. SB 1033- Clarifying powers and du…",
+  "witness_slip_url": null
+}

@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://www.arkleg.state.ar.us/Calendars/Meetings",
   "chamber": "other",
   "committee": "ALC - Personnel",
+  "details_url": "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F060%2F28137%2F28137.pdf",
   "first_seen": "2026-11-28T05:04:21Z",
   "id": "ar-os-1e91d8ea0baa",
   "jurisdiction": "ar",
@@ -12,6 +12,6 @@
   "source": "www.arkleg.state.ar.us",
   "status": "scheduled",
   "timezone": "America/Chicago",
-  "title": "",
+  "title": "On the agenda: Request from Administrative Office of the Courts for two (2) positions established by Arkansas Code…; Department of Corrections-Division of Community Correction Vacancy/Caseload Report; December New Provisional Report thirty (31) new positions are approved for five (5) Four-Year Institutions…; Quarterly Employment Report-First Quarter FY27 State Agencies and Institutions of Higher Education …",
   "witness_slip_url": null
 }

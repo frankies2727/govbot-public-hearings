@@ -1,0 +1,58 @@
+{
+  "bills": [
+    {
+      "id": "HB4982",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4982&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB742",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=742&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB741",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=741&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB650",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=650&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB766",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=766&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB130",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=130&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB114",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=114&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB398",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=398&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Health and Human Resources Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=2/12/2026&chart=hhr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-746118d11a66",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-02-12T13:00:00",
+  "scheduled_iso": "2026-02-12T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "I. Call to Order II. Roll Call III. Approval of Minutes IV. HB4982 Make West Virginia Healthy Act of 2026 V. SB742 Permitting physicians to determine 72-hour holds without contacting enumerated individuals VI. SB741 Expanding pilot program to implement involuntary commitment process VII. SB650 Designating psychiatric hospital that treats exclusively civil and forensic patients VIII. SB766 Creating Caregiver Tax Credit Act IX. SB130 Creating E-cigarette and E-cigarette Liquid Directory X. SB114 Creating Paid Parental Leave Pilot Program XI. SB398 Removing full time requirement for health offic…",
+  "witness_slip_url": null
+}

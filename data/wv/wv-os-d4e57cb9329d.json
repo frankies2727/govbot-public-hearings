@@ -1,0 +1,23 @@
+{
+  "bills": [
+    {
+      "id": "SB641",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=641&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Energy, Industry and Mining Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=Monday, March 3, 2026&chart=eim",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-d4e57cb9329d",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "Mar 3, 2026 · time not posted",
+  "scheduled_iso": "2026-03-03T00:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call - Establish Quorum 3. Approval of minutes 4. Committee Substitute for S. B. 641 - Altering definition of \"aboveground storage tank\". 5. Other Business 6. Adjournment",
+  "witness_slip_url": null
+}

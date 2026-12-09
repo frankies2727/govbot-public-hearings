@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SB413",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=413&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB661",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=661&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Banking and Insurance Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 4, 2026&chart=bnk",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-760fed38336e",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-02-04T14:00:00",
+  "scheduled_iso": "2026-02-04T14:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Senate Bills: Com. Sub. for SB 413 - Creating Transactional Gold and Silver Act. Com. Sub. for SB 661 - Clarifying commercial real property insurance policies.",
+  "witness_slip_url": null
+}

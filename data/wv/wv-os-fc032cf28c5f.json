@@ -1,0 +1,38 @@
+{
+  "bills": [
+    {
+      "id": "SB805",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=805&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB795",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=795&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB862",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=862&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB906",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=906&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Health and Human Resources Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=2/19/2026&chart=hhr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-fc032cf28c5f",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-02-19T13:00:00",
+  "scheduled_iso": "2026-02-19T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "I. Call to Order II. Roll Call III. Approval of Minutes IV. SB805 Relating to abortion pill reversal V. SB795 Permitting parents and guardians to pay for independent medical evaluation of child in protective custody VI. SB862 Repealing Addiction Treatment Pilot Program VII. SB906 Permitting lawful prescription of crystalline polymorph psilocybin under FDA recommendations VIII. Other Business IX. Adjournment",
+  "witness_slip_url": null
+}

@@ -19,6 +19,30 @@ URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9640&GID=301&
  G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
 END:VEVENT
 BEGIN:VEVENT
+UID:cook-lg-9642@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261210T160000Z
+SUMMARY:Cook County Commission on Human Rights
+DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9642&
+ GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+LOCATION:69 W Washington\, 22nd Floor\, Conference Room F\, Chicago\, IlL 6
+ 0602
+URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9642&GID=301&
+ G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+END:VEVENT
+BEGIN:VEVENT
+UID:cook-lg-9643@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261210T200000Z
+SUMMARY:Board of Ethics
+DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9643&
+ GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+LOCATION:69 W. Washington\, 22nd Floor\, Conference Room F\, Chicago\, IL 6
+ 0602
+URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9643&GID=301&
+ G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+END:VEVENT
+BEGIN:VEVENT
 UID:cook-lg-9641@govbot-public-hearings
 DTSTAMP:20261205T015921Z
 DTSTART:20261211T150000Z
@@ -28,6 +52,30 @@ DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9641&
  GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
 LOCATION:1950 West Polk Street\, Room 5301\, Chicago Illinois
 URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9641&GID=301&
+ G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+END:VEVENT
+BEGIN:VEVENT
+UID:cook-lg-9644@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261215T143000Z
+SUMMARY:Cook County Economic Development Advisory Committee
+DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9644&
+ GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+LOCATION:69 W. Washington 22nd Floor\, Room A and B Chicago\, IL 60602
+URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9644&GID=301&
+ G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+END:VEVENT
+BEGIN:VEVENT
+UID:cook-lg-9636@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261216T153000Z
+SUMMARY:Zoning and Building Committee
+DESCRIPTION:Bills: 27-0250\, 26-2794\, 27-0206\nhttps://cook-county.legista
+ r.com/MeetingDetail.aspx?LEGID=9636&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7
+ F1CFD59A
+LOCATION:Cook County Building\, Board Room\, 118 North Clark Street\, Chica
+ go\, Illinois
+URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9636&GID=301&
  G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,43 @@
+{
+  "bills": [
+    {
+      "id": "SB399",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=399&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4022",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4022&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4354",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4354&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4602",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4602&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4749",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4749&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Health and Human Resources Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=2/20/2026&chart=hhr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-ae9bf3672749",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-02-20T13:00:00",
+  "scheduled_iso": "2026-02-20T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "I. Call to Order II. Roll Call III. Approval of Minutes IV. SB399 Creating Bring Them Home Fund V. HB4022 CPS Allocation VI. HB4354 Relating to necessity allowance VII. HB4602 Relating to requiring the Department of Human Services to establish a pilot program to contract for supplemental caseworker aide services for the Bureau for Social Services VIII. HB4749 Relating to adding requirements to the foster child bill of rights IX. Other Business X. Adjournment",
+  "witness_slip_url": null
+}

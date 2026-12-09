@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Finance Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 19, 2026&chart=fin",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-d0dc8d2be4be",
+  "jurisdiction": "wv",
+  "location": "Location: Room 451-M",
+  "scheduled_display": "2026-01-19T15:00:00",
+  "scheduled_iso": "2026-01-19T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1 Call to Order 2. Roll Call 3. Approval of Minutes 4. Budget Presentation: West Virginia Attorney General 5. Budget Presentation: West Virginia State Auditor 6. Budget Presentation: West Virginia Secretary of State 7. Other Business 8. Adjourn",
+  "witness_slip_url": null
+}

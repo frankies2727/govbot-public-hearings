@@ -7,54 +7,14 @@ X-WR-CALNAME:U.S. Congress hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:usa-senate-338913@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261208T140000Z
-SUMMARY:Senate Judiciary
-DESCRIPTION:Open Business Meeting: Business meeting to consider the nominat
- ions of Gregory Todd Butler\, of Mississippi\, to be United States Circuit
-  Judge for the Fifth Circuit\, James Cody Hiland\, of Arkansas\, to be Uni
- ted States Circuit Judge for the Eighth Circuit\, Samuel D. Adkisson\, to 
- be United States District Judge for the Eastern District of Tennessee\, Ph
- ilip Lawrence Aubart\, to be United States District Judge for the Middle D
- istrict of North Carolina\, Philip Axt\, to be United States District Judg
- e for the District of North Dakota\, Joseph Patrick Falvey\, to be United 
- States District Judge for the Northern District of Indiana\, Eric James Ha
- milton\, to be United States District Judge for the District of Nebraska\,
-  Bradford J. Kelley\, to be United States District Judge for the Eastern D
- istrict of Louisiana\, William Grayson Lambert\, to be United States Distr
- ict Judge for the District of South Carolina\, Brian S. Meyers\, to be Uni
- ted States District Judge for the Eastern District of North Carolina\, and
-  James P. Sullivan\, to be United States District Judge for the Western Di
- strict of Texas\, and Arthur Kleinschmidt\, of Virginia\, to be an Assista
- nt Attorney General\, Department of Justice.\nhttps://www.senate.gov/isvp/
- ?comm=judiciary&filename=judiciary120826
-LOCATION:SH-216 · U.S. Capitol complex\, Washington\, DC
-URL:https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary120826
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338914@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261208T150000Z
-SUMMARY:Senate Commerce\, Science\, and Transportation
-DESCRIPTION:Open Business Meeting: Business meeting to consider the nominat
- ions of Peter A. Feldman\, of the District of Columbia\, to be a Commissio
- ner of the Consumer Product Safety Commission\, Christopher Mufarrige\, of
-  Texas\, to be a Federal Trade Commissioner\, and Loren Smith\, Jr.\, of V
- irginia\, to be an Assistant Secretary of Transportation.\nhttps://www.sen
- ate.gov/isvp/?comm=commerce&filename=commerce120826
-LOCATION:SR-253 · U.S. Capitol complex\, Washington\, DC
-URL:https://www.senate.gov/isvp/?comm=commerce&filename=commerce120826
-END:VEVENT
-BEGIN:VEVENT
 UID:usa-senate-338919@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261209T143000Z
 SUMMARY:Senate Energy and Natural Resources
 DESCRIPTION:Open Hearing: Hearings to examine \, and\nBills: HR1665\, HR301
- 5\, HR3176\, HR528\, S157\, S941\, S1052\, S3719\, S4005\, S4282\, S5422\,
-  S5587\, S5607\, S5608\, S5647\, S5649\, S5677\, S5688\, S5690\, S5759\nht
- tps://www.senate.gov/isvp/?comm=energy&filename=energy120926
+ 5\, HR3176\, HR528\, S157\, S941\, S1052\, S3335\, S3719\, S4005\, S4282\,
+  S5422\, S5587\, S5607\, S5608\, S5647\, S5649\, S5677\, S5688\, S5690\, S
+ 5759\nhttps://www.senate.gov/isvp/?comm=energy&filename=energy120926
 LOCATION:SD-366 · U.S. Capitol complex\, Washington\, DC
 URL:https://www.senate.gov/isvp/?comm=energy&filename=energy120926
 END:VEVENT
@@ -102,6 +62,68 @@ DESCRIPTION:"The Perfect Child: Big Bills\, Bigger Questions"\nhttps://docs
  .house.gov/Committee/Calendar/ByEvent.aspx?EventID=119629
 LOCATION:2175 · Rayburn House Office Building · Washington\, DC
 URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119629
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119638@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261209T170000Z
+SUMMARY:House Committee on Rules
+DESCRIPTION:Bills: S4668\, HR11244\, HR11245\, HR11270\nhttps://docs.house.
+ gov/Committee/Calendar/ByEvent.aspx?EventID=119638
+LOCATION:H-313 · U.S. Capitol · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119638
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119591@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261209T190000Z
+SUMMARY:House Committee on Natural Resources · Subcommittee on Federal Lan
+ ds
+DESCRIPTION:Legislative Hearing on: H.R. 1472 (Rep. Hageman)\, “Wyoming P
+ ublic Lands Initiative Act of 2025”\; H.R. 4328 (Rep. Hageman)\, “Wyom
+ ing Education Trust Modernization Act”\; H.R. 4924 (Rep. Graves)\, “Ra
+ ils to Trails Landowner Rights Act”\; H.R. 8900 (Rep. Miller of WV)\, To
+  redesignate a playground in the New River Gorge National Park and Preserv
+ e in the State of West Virginia as the “Hearts of Gold Playground: In Ho
+ nor of West Virginia Children and Families Impacted by Childhood Cancer”
+ \; H.R. 9849 (Rep. Figures)\, “Tuskegee Airmen Memorial Act of 2026”\;
+  H.R. 10190 (Rep. Johnson of SD)\, “Pennington County Land Conveyance Ac
+ t”\; H.R. 10292 (Rep. Titus)\, “Southern Nevada Wastewater Infrastruct
+ ure Lands Act”\; H.R. 10456 (Rep. Raskin)\, “Renewing the Dream Act”
+ \; H.R. 11004 (Rep. Maloy)\, To authorize the use of off-highway vehicles 
+ in certain areas of the Capitol Reef National Park\, Utah\; H.R. 11059 (Re
+ p. Hoyer)\, To amend the John D. Dingell\, Jr. Conservation\, Management\,
+  and Recreation Act to update the local coordinating entity for the Southe
+ rn Maryland National Heritage Area\; Discussion draft of H.R. ____ (Rep. S
+ tauber)\, “21st Century Wheelchairs in Wilderness Act”\; Discussion dr
+ aft of H.R. ____ (Rep. Hurd)\, "Bureau of Land Management Concessions Act"
+ \nBills: HR1472\, HR4328\, HR4924\, HR8900\, HR9849\, HR10190\, HR10292\, 
+ HR10456\, HR11004\, HR11059\nhttps://docs.house.gov/Committee/Calendar/ByE
+ vent.aspx?EventID=119591
+LOCATION:1324 · Longworth House Office Building · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119591
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119626@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261209T190000Z
+SUMMARY:House Committee on Foreign Affairs · Europe Subcommittee
+DESCRIPTION:Escalation and Looming Threats: Immediate Security Challenges i
+ n the Baltic States\nhttps://docs.house.gov/Committee/Calendar/ByEvent.asp
+ x?EventID=119626
+LOCATION:2172 · Rayburn House Office Building · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119626
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119627@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261209T190000Z
+SUMMARY:House Committee on Foreign Affairs · South and Central Asia Subcom
+ mittee
+DESCRIPTION:The Rise of Robotics: The Next Front in the AI Arms Race\nhttps
+ ://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119627
+LOCATION:2200 · Rayburn House Office Building · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119627
 END:VEVENT
 BEGIN:VEVENT
 UID:usa-senate-338918@govbot-public-hearings
@@ -287,6 +309,16 @@ LOCATION:2154 · Rayburn House Office Building · Washington\, DC
 URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119641
 END:VEVENT
 BEGIN:VEVENT
+UID:usa-senate-338963@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261215T150000Z
+SUMMARY:Senate Banking\, Housing\, and Urban Affairs
+DESCRIPTION:Open Hearing: An oversight hearing to examine the Prudential re
+ gulators.\nhttps://www.senate.gov/isvp/?comm=banking&filename=banking121526
+LOCATION:SD-538 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=banking&filename=banking121526
+END:VEVENT
+BEGIN:VEVENT
 UID:usa-house-119639@govbot-public-hearings
 DTSTAMP:20261208T194310Z
 DTSTART:20261215T151500Z
@@ -296,6 +328,17 @@ DESCRIPTION:"The Power of Employee Ownership"\nhttps://docs.house.gov/Commi
  ttee/Calendar/ByEvent.aspx?EventID=119639
 LOCATION:2175 · Rayburn House Office Building · Washington\, DC
 URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119639
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338965@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261215T151500Z
+SUMMARY:Senate Judiciary
+DESCRIPTION:Open Hearing: Hearings to examine hiding in plain sight\, focus
+ ing on the deadly rise of kratom and its spin-offs.\nhttps://www.senate.go
+ v/isvp/?comm=judiciary&filename=judiciary121526
+LOCATION:SH-216 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary121526
 END:VEVENT
 BEGIN:VEVENT
 UID:usa-senate-338960@govbot-public-hearings
@@ -309,6 +352,30 @@ LOCATION:CHOB-360 · U.S. Capitol complex\, Washington\, DC
 URL:https://www.senate.gov/isvp/?comm=csce&filename=csce121526
 END:VEVENT
 BEGIN:VEVENT
+UID:usa-senate-338961@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261215T193000Z
+SUMMARY:Senate Judiciary · Border Security and Immigration Subcommittee
+DESCRIPTION:Open Hearing: Hearings to examine the "Arsenal of Democracy"\, 
+ focusing on how critical skilled workers can bolster America's defense ind
+ ustrial base.\nhttps://www.senate.gov/isvp/?comm=judiciary&filename=judici
+ ary121526
+LOCATION:SD-562 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary121526
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338962@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261215T193000Z
+SUMMARY:Senate Homeland Security and Governmental Affairs · Investigations
+  Subcommittee
+DESCRIPTION:Open Hearing: Hearings to examine medical freedom\, focusing on
+  how we lost it\, and how to reclaim it.\nhttps://www.senate.gov/isvp/?com
+ m=govtaff&filename=govtaff121526
+LOCATION:SD-342 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=govtaff&filename=govtaff121526
+END:VEVENT
+BEGIN:VEVENT
 UID:usa-house-119640@govbot-public-hearings
 DTSTAMP:20261208T194310Z
 DTSTART:20261216T150000Z
@@ -318,5 +385,61 @@ DESCRIPTION:HEARING\nhttps://docs.house.gov/Committee/Calendar/ByEvent.aspx
  ?EventID=119640
 LOCATION:HVC 210 · U.S. Capitol · Washington\, DC
 URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119640
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119643@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261216T150000Z
+SUMMARY:House Committee on Agriculture
+DESCRIPTION:"For the Purpose of Receiving Testimony from the Honorable Dudl
+ ey Hoskins\, Under Secretary of Agriculture for Marketing and Regulatory P
+ rograms\, U.S. Department of Agriculture"\nhttps://docs.house.gov/Committe
+ e/Calendar/ByEvent.aspx?EventID=119643
+LOCATION:1300 · Longworth House Office Building · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119643
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338966@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261216T150000Z
+SUMMARY:Senate Budget
+DESCRIPTION:Open Hearing: Hearings to examine the U.S. federal budget\, foc
+ using on the reality.\nhttps://www.senate.gov/isvp/?comm=budget&filename=b
+ udget121626
+LOCATION:SD-608 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=budget&filename=budget121626
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119642@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261216T151500Z
+SUMMARY:House Committee on Education and Workforce · Subcommittee on Highe
+ r Education and Workforce Development
+DESCRIPTION:“Short-Term Training\, Long-Term Opportunity: The Promise of 
+ Workforce Pell”\nhttps://docs.house.gov/Committee/Calendar/ByEvent.aspx?
+ EventID=119642
+LOCATION:2175 · Rayburn House Office Building · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119642
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338967@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261216T193000Z
+SUMMARY:Senate Judiciary · Constitution Subcommittee
+DESCRIPTION:Open Hearing: Hearings to examine courting ruin\, focusing on t
+ he threat court packing poses to the Constitution.\nhttps://www.senate.gov
+ /isvp/?comm=judiciary&filename=judiciary121626
+LOCATION:SD-562 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary121626
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338964@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261217T140000Z
+SUMMARY:Senate Banking\, Housing\, and Urban Affairs
+DESCRIPTION:Open Hearing: An oversight hearing to examine U.S. export contr
+ ols.\nhttps://www.senate.gov/isvp/?comm=banking&filename=banking121726
+LOCATION:SH-216 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=banking&filename=banking121726
 END:VEVENT
 END:VCALENDAR

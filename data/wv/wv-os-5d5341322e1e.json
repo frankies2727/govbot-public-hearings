@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "SB643",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=643&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB538",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=538&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB800",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=800&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB793",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=793&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB792",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=792&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB796",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=796&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 11, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-5d5341322e1e",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-02-11T15:00:00",
+  "scheduled_iso": "2026-02-11T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Wednesday, February 11, 2026 Time: 3:00 p.m. Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. S. B. 643 - Discontinuing WV Supreme Court of Appeals Public Campaign Financing Program. (RN) 2. S. B. 538 - Increasing compensation for panel attorneys. (AC) 3. Com. Sub. for S. B. 800 - Clarifying policy of state regarding jury service. (AC) 4. S. B. 793 - Relating to courthouse closures on certain days. (JC) 5. S. B. 792 - Relating to eliminating requirement that Supreme Court of Appeals supply ma…",
+  "witness_slip_url": null
+}

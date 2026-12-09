@@ -1,0 +1,38 @@
+{
+  "bills": [
+    {
+      "id": "SB590",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=590&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB775",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=775&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB723",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=723&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1071",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1071&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 27, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-c60ae98b1276",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-02-27T09:00:00",
+  "scheduled_iso": "2026-02-27T09:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Friday, February 27, 2026 Time: TBD Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. S. B. 590 - Making adult cabaret performance criminal offense in certain circumstances. (JC) 2. S. B. 775 - Prohibiting state entities from engaging in activity related to sexual orientation. (JC) 3. S. B. 723 - Clarifying law-enforcement cooperation with bordering states (CK) 4. ORG. 1 – Expanding the crime of indecent exposure. (AC) 5. S. B. 1071 - Creating Public Defense and Provisioning Act. (AC) V. Other…",
+  "witness_slip_url": null
+}

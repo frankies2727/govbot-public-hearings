@@ -7,83 +7,39 @@ X-WR-CALNAME:Virginia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:va-os-3a8d3f4eb931@govbot-public-hearings
-DTSTAMP:20261130T202548Z
-DTSTART:20261208T143000Z
-SUMMARY:Senator Frank M. Ruff\, Jr. Center for Rural Virginia
+UID:va-os-121a297ccfeb@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261210T173000Z
+SUMMARY:Virginia Board of Workforce Development - Reports and Special Initi
+ atives Committee
 DESCRIPTION:
-LOCATION:Virtual Meeting
+LOCATION:2221 Edward Holland Drive\, Ste 500\, Richmond
 END:VEVENT
 BEGIN:VEVENT
-UID:va-os-66652aec0a48@govbot-public-hearings
-DTSTAMP:20261207T205745Z
-DTSTART:20261208T143000Z
-SUMMARY:Virginia Foundation for Healthy Youth - Marketing Committee
+UID:va-os-b86146e96907@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261210T190000Z
+SUMMARY:Virginia Board of Workforce Development - Customer Opportunity and 
+ Success Committee
 DESCRIPTION:
-LOCATION:Delta Hotels Richmond Downtown\, Rocketts Landing Conference Room\
- , 1st Floor\, 555 East Canal Street\, Richmond
+LOCATION:and Operations and Performance Committee Virginia Works\, 2221 Edw
+ ard Holland Drive\, Richmond
 END:VEVENT
 BEGIN:VEVENT
-UID:va-os-001854005ce5@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20261208T150000Z
-SUMMARY:Press Conference: Replace the 2023 Model Policies
+UID:va-os-5922e8273908@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261210T203000Z
+SUMMARY:Virginia Board of Workforce Development - Executive Committee
 DESCRIPTION:
-LOCATION:See Agenda
-STATUS:CANCELLED
+LOCATION:2221 Edward Holland Drive\, Richmond
 END:VEVENT
 BEGIN:VEVENT
-UID:va-os-d344854f967c@govbot-public-hearings
-DTSTAMP:20261207T205745Z
-DTSTART:20261208T151500Z
-SUMMARY:Virginia Foundation for Healthy Youth - Research Committee
+UID:va-os-fe90f235a9ce@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261211T140000Z
+SUMMARY:Virginia Board of Workforce Development
 DESCRIPTION:
-LOCATION:Delta Hotels Richmond Downtown\, Rocketts Landing Conference Room\
- , 1st Floor\, 555 East Canal Street\, Richmond
-END:VEVENT
-BEGIN:VEVENT
-UID:va-os-b9965e01e925@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261208T160000Z
-SUMMARY:Virginia Indigent Defense Commission
-DESCRIPTION:
-LOCATION:1604 Santa Rosa Road\, Suite 200\, Richmond
-END:VEVENT
-BEGIN:VEVENT
-UID:va-os-fe49946c6ac9@govbot-public-hearings
-DTSTAMP:20261207T205745Z
-DTSTART:20261208T160000Z
-SUMMARY:Virginia Foundation for Healthy Youth - Program Committee
-DESCRIPTION:
-LOCATION:Delta Hotels Richmond Downtown\, Rocketts Landing Conference Room\
- , 1st Floor\, 555 East Canal Street\, Richmond
-END:VEVENT
-BEGIN:VEVENT
-UID:va-os-203e9e4b34b9@govbot-public-hearings
-DTSTAMP:20261205T015921Z
-DTSTART:20261208T170000Z
-SUMMARY:Secure and Resilient Commonwealth Panel
-DESCRIPTION:
-LOCATION:Commonwealth Logistics Support and Coordination Center\, 3310 Deep
- water Terminal Road\, Suite 102\, Richmond
-END:VEVENT
-BEGIN:VEVENT
-UID:va-os-f8bdba40ae6f@govbot-public-hearings
-DTSTAMP:20261207T205745Z
-DTSTART:20261208T170000Z
-SUMMARY:Virginia Foundation for Healthy Youth - Board of Trustees
-DESCRIPTION:
-LOCATION:Delta Hotels Richmond Downtown\, Rocketts Landing Conference Room\
- , 1st Floor\, 555 East Canal Street\, Richmond
-END:VEVENT
-BEGIN:VEVENT
-UID:va-os-81417080b4e3@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261208T203000Z
-SUMMARY:Behavioral Health Commission
-DESCRIPTION:https://lis.blob.core.windows.net/files/1232252.PDF
-LOCATION:Virtual Meeting
-URL:https://lis.blob.core.windows.net/files/1232252.PDF
+LOCATION:2221 Edward Holland Drive\, Richmond
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-dfb3f76d914d@govbot-public-hearings
@@ -149,9 +105,9 @@ UID:va-os-b3f5772b5411@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261217T133000Z
 SUMMARY:Joint Rules Committee
-DESCRIPTION:https://lis.blob.core.windows.net/files/1232319.PDF
+DESCRIPTION:https://lis.blob.core.windows.net/files/1232328.PDF
 LOCATION:House Room B\, Room 205\, General Assembly Building
-URL:https://lis.blob.core.windows.net/files/1232319.PDF
+URL:https://lis.blob.core.windows.net/files/1232328.PDF
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-e1685e3bd37e@govbot-public-hearings
@@ -167,9 +123,10 @@ DTSTAMP:20261128T050421Z
 DTSTART:20261217T143000Z
 SUMMARY:Joint Meeting of House Appropriations Committee\, Senate Finance an
  d Appropriations Committee\,
-DESCRIPTION:
+DESCRIPTION:https://house.vga.virginia.gov/committees/H02/agendas/5744
 LOCATION:and House Finance Committee House Room A\, Room 008\, General Asse
  mbly Building Committee Info Committee Info Committee Info
+URL:https://house.vga.virginia.gov/committees/H02/agendas/5744
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-34db2425df17@govbot-public-hearings

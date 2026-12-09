@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Rules Committee",
+  "details_url": "https://www.legmt.gov/event/joint-rules-committee-3/",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "mt-os-9b49484edcc0",
+  "jurisdiction": "mt",
+  "location": "Zoom Only, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+  "scheduled_display": "2026-12-14T08:00:00",
+  "scheduled_iso": "2026-12-14T08:00:00",
+  "source": "www.legmt.gov",
+  "status": "scheduled",
+  "timezone": "America/Denver",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,0 +1,33 @@
+{
+  "bills": [
+    {
+      "id": "HB4999",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4999&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5227",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5227&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4466",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4466&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=March 3, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-2d5a40dcced4",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-03-03T15:00:00",
+  "scheduled_iso": "2026-03-03T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Tuesday, March 3, 2026 Time: 3:00 pm Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. Com. Sub. for H. B. 4999 - Relating to crimes against athletic officials. (JC) 2. H. B. 5227 - Relating to Secretary of State annual reports, fees, and veteran-owned business logotypes. (JC) 3. Com. Sub. for H. B. 4466 - Extend the public intoxication of alcohol code to include being under the impairment of narcotics in public. (JC) V. Other Business VI. Adjournment Note: Agenda and order are tentative and s…",
+  "witness_slip_url": null
+}

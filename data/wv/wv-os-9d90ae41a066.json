@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SB403",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=403&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB427",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=427&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Finance Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 27, 2026&chart=fin",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-9d90ae41a066",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Finance (451-M)",
+  "scheduled_display": "2026-01-27T15:00:00",
+  "scheduled_iso": "2026-01-27T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. SB 403: Relating to expanding definition of \"tourism attraction\" 5. SB 427: Relating to loan form 7. Budget Presentation: West Virginia Department of Tourism 8. Budget Presentation: West Virginia State Treasurer 9.. Other Business 10. Adjournment",
+  "witness_slip_url": null
+}

@@ -1,0 +1,43 @@
+{
+  "bills": [
+    {
+      "id": "SB256",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=256&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SR1",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=1&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR20",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=20&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR2",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=2&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "SR9",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=9&billtype=r&houseorig=s&btype=res"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 28, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-27e4902f3ed1",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-01-28T15:00:00",
+  "scheduled_iso": "2026-01-28T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Wednesday, January 28, 2026 Time: 3:00 p.m. Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. Com. Sub. for S. B. 256 – DEP rule relating to alternative emission limitations during startup and shutdown operations. (DG) a. 45 CSR 01 - Alternative Emission Limitations During Startup and Shutdown b. 45 CRS 08 - Ambient Air Quality Standards c. 45 CRS 16 - Standards Performance for New Stationary Sources d. 45 CRS 18 - Control of Air Pollution from Combustion of Solid Waste e. 45 CRS 25 - Control…",
+  "witness_slip_url": null
+}

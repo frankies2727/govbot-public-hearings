@@ -1,0 +1,38 @@
+{
+  "bills": [
+    {
+      "id": "HB5515",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5515&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5463",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5463&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4869",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4869&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5462",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5462&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Banking and Insurance Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/senate_com_agendas.cfm?input=March 11, 2026&Chart=bnk",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-4ea6ee6bfcf8",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-03-11T14:30:00",
+  "scheduled_iso": "2026-03-11T14:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Eng. Com. Sub. for H.B. 5515 - Relating to modernizing and updating workers' compensation statutes.Eng. H.B. 5463 - Relating to Decreasing Board of Education Limits.Eng. Com. Sub. for H.B. 4869 - Establish narrow, clearly bounded guaranteed-issue rights for Medicare Supplement policies in West Virginia.Eng. Com. Sub. for H.B. 5462 - Relating to Mine Subsidence.",
+  "witness_slip_url": null
+}

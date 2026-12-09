@@ -1,0 +1,33 @@
+{
+  "bills": [
+    {
+      "id": "HB5398",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5398&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4481",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4481&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5381",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5381&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Energy, Industry and Mining Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=Monday, March 9, 2026&chart=eim",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-2ed619405ac3",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-03-09T14:00:00",
+  "scheduled_iso": "2026-03-09T14:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call - Establish Quorum 3. Approval of minutes 4. Eng. Committee Substitute for H. B. 5398 - Relating to dates and deposits for Oil and Gas Well Plugging. 5. Eng. Committee Substitute for H. B. 4481 - WV Load Forecast Accountability Act. 6. Eng. Committee Substitute for H. B. 5381 - Relating to developing a comprehensive energy development policy and plan for the Office of Energy. 7. Other Business 8. Adjournment",
+  "witness_slip_url": null
+}

@@ -7,17 +7,6 @@ X-WR-CALNAME:District of Columbia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:dc-3489@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261208T203000Z
-SUMMARY:Committee of the Whole\, Subcommittee on Local Business Development
-DESCRIPTION:Subcommittee on Local Business Development Council Period 26 Ac
- tivity Report\nhttps://lims.dccouncil.gov/Hearings/hearings/3489
-LOCATION:Room 123 (Track C)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
- 4
-URL:https://lims.dccouncil.gov/Hearings/hearings/3489
-END:VEVENT
-BEGIN:VEVENT
 UID:dc-2435@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261209T150000Z
@@ -79,8 +68,9 @@ UID:dc-3488@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261210T180000Z
 SUMMARY:Committee of the Whole\, Subcommittee on Local Business Development
-DESCRIPTION:Oversight Hearing: The Status of the Certified Business Enterpr
- ise Program\nhttps://lims.dccouncil.gov/Hearings/hearings/3488
+DESCRIPTION:Oversight Hearing: Opportunities to Strengthen and Improve the 
+ Certified Business Enterprise Program\nhttps://lims.dccouncil.gov/Hearings
+ /hearings/3488
 LOCATION:Room 123 (Track C)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
  4
 URL:https://lims.dccouncil.gov/Hearings/hearings/3488
@@ -129,6 +119,16 @@ LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
 URL:https://lims.dccouncil.gov/Hearings/hearings/2048
 END:VEVENT
 BEGIN:VEVENT
+UID:dc-3512@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261216T170000Z
+SUMMARY:Legislative Meeting
+DESCRIPTION:https://lims.dccouncil.gov/Hearings/hearings/3512
+LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
+ 4
+URL:https://lims.dccouncil.gov/Hearings/hearings/3512
+END:VEVENT
+BEGIN:VEVENT
 UID:dc-3510@govbot-public-hearings
 DTSTAMP:20261208T194310Z
 DTSTART:20261216T180000Z
@@ -151,6 +151,16 @@ LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
 URL:https://lims.dccouncil.gov/Hearings/hearings/3494
 END:VEVENT
 BEGIN:VEVENT
+UID:dc-3513@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20270105T140000Z
+SUMMARY:Legislative Meeting
+DESCRIPTION:Breakfast Meeting\nhttps://lims.dccouncil.gov/Hearings/hearings
+ /3513
+LOCATION:1350 Pennsylvania Ave NW\, Washington DC 20004
+URL:https://lims.dccouncil.gov/Hearings/hearings/3513
+END:VEVENT
+BEGIN:VEVENT
 UID:dc-3495@govbot-public-hearings
 DTSTAMP:20261202T043915Z
 DTSTART:20270105T170000Z
@@ -159,6 +169,16 @@ DESCRIPTION:https://lims.dccouncil.gov/Hearings/hearings/3495
 LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
  4
 URL:https://lims.dccouncil.gov/Hearings/hearings/3495
+END:VEVENT
+BEGIN:VEVENT
+UID:dc-3514@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20270202T140000Z
+SUMMARY:Legislative Meeting
+DESCRIPTION:Breakfast Meeting\nhttps://lims.dccouncil.gov/Hearings/hearings
+ /3514
+LOCATION:1350 Pennsylvania Ave NW\, Washington DC 20004
+URL:https://lims.dccouncil.gov/Hearings/hearings/3514
 END:VEVENT
 BEGIN:VEVENT
 UID:dc-3496@govbot-public-hearings

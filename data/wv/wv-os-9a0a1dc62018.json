@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Legislative Oversight Commission on Dept of Transportation Accountability",
+  "details_url": "https://www.wvlegislature.gov/committees/interims/Agenda.cfm?recid=5631&abb=TRANSP",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-9a0a1dc62018",
+  "jurisdiction": "wv",
+  "location": "House Chamber",
+  "scheduled_display": "2026-01-12T14:00:00",
+  "scheduled_iso": "2026-01-12T14:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

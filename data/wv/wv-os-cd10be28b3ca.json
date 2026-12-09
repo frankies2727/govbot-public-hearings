@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "SB662",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=662&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB745",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=745&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB763",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=763&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB773",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=773&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB805",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=805&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4626",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4626&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Health and Human Resources Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=2/17/2026&chart=hhr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-cd10be28b3ca",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-02-17T13:00:00",
+  "scheduled_iso": "2026-02-17T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "I. Call to Order II. Roll Call III. Approval of Minutes IV. SB662 Relating to colorectal cancer prevention V. SB745 Relating to requirements for school nutrition programs VI. SB763 Requiring children to be screened for sex trafficking upon entering foster care VII. SB773 Requiring Department of Health to report positive alpha-gal tests to CDC VIII. SB805 Relating to abortion pill reversal IX. HB4626 Relating to the establishment of a grant program to fund the United States Food and Drug Administration’s drug development trials with ibogaine X. Other Business XI. Adjournment",
+  "witness_slip_url": null
+}

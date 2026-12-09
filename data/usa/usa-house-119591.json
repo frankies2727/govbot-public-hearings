@@ -1,0 +1,68 @@
+{
+  "bills": [
+    {
+      "id": "HR1472",
+      "slips": null,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1472"
+    },
+    {
+      "id": "HR4328",
+      "slips": null,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4328"
+    },
+    {
+      "id": "HR4924",
+      "slips": null,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4924"
+    },
+    {
+      "id": "HR8900",
+      "slips": null,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8900"
+    },
+    {
+      "id": "HR9849",
+      "slips": null,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9849"
+    },
+    {
+      "id": "HR10190",
+      "slips": null,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10190"
+    },
+    {
+      "id": "HR10292",
+      "slips": null,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10292"
+    },
+    {
+      "id": "HR10456",
+      "slips": null,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10456"
+    },
+    {
+      "id": "HR11004",
+      "slips": null,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11004"
+    },
+    {
+      "id": "HR11059",
+      "slips": null,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11059"
+    }
+  ],
+  "chamber": "house",
+  "committee": "House Committee on Natural Resources · Subcommittee on Federal Lands",
+  "details_url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119591",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "usa-house-119591",
+  "jurisdiction": "usa",
+  "location": "1324 · Longworth House Office Building · Washington, DC",
+  "scheduled_display": "2026-12-09T14:00:00",
+  "scheduled_iso": "2026-12-09T14:00:00",
+  "source": "docs.house.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Legislative Hearing on: H.R. 1472 (Rep. Hageman), “Wyoming Public Lands Initiative Act of 2025”; H.R. 4328 (Rep. Hageman), “Wyoming Education Trust Modernization Act”; H.R. 4924 (Rep. Graves), “Rails to Trails Landowner Rights Act”; H.R. 8900 (Rep. Miller of WV), To redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the “Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer”; H.R. 9849 (Rep. Figures), “Tuskegee Airmen Memorial Act of 2026”; H.R. 10190 (Rep. Johnson of SD), “Pennington County Land Conveyance Act”; H.R. 10292 (Rep. Titus), “Southern Nevada Wastewater Infrastructure Lands Act”; H.R. 10456 (Rep. Raskin), “Renewing the Dream Act”; H.R. 11004 (Rep. Maloy), To authorize the use of off-highway vehicles in certain areas of the Capitol Reef National Park, Utah; H.R. 11059 (Rep. Hoyer), To amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to update the local coordinating entity for the Southern Maryland National Heritage Area; Discussion draft of H.R. ____ (Rep. Stauber), “21st Century Wheelchairs in Wilderness Act”; Discussion draft of H.R. ____ (Rep. Hurd), \"Bureau of Land Management Concessions Act\"",
+  "witness_slip_url": null
+}

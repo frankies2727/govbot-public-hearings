@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SB4",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB84",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=84&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 22, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-307f2ffbcacd",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-01-22T15:00:00",
+  "scheduled_iso": "2026-01-22T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Thursday, January 22, 2026 Time: 3:00 p.m. Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. 2. S. B. 4 - Relating to crimes against public justice. (AC) 2. Com. Sub. for S. B. 84 - Prohibiting law enforcement from placing surveillance cameras on private property. (JC) V. Other Business VI. Adjournment Note: Agenda and order are tentative and subject to change.",
+  "witness_slip_url": null
+}

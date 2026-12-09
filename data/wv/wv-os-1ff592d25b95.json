@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SB207",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=207&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB66",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=66&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Government Organization Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 20, 2026&chart=gov",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-1ff592d25b95",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-01-20T09:30:00",
+  "scheduled_iso": "2026-01-20T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Staff Introductions 4. Com. Sub. For SB 207- Clarifying sheriff's compensation for collection of taxes 5. SB 66- Modifying classes of state of preparedness declared by Governor or Legislature 6. Other Business 7. Adjournment Anyone wishing to watch the meeting live, please visit: http://www.wvlegislature.gov/live.cfm. .",
+  "witness_slip_url": null
+}

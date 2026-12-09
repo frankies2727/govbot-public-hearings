@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://lis.virginia.gov/schedule",
+  "chamber": "other",
+  "committee": "Virginia Board of Workforce Development - Customer Opportunity and Success Committee",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "va-os-b86146e96907",
+  "jurisdiction": "va",
+  "location": "and Operations and Performance Committee Virginia Works, 2221 Edward Holland Drive, Richmond",
+  "scheduled_display": "2026-12-10T14:00:00",
+  "scheduled_iso": "2026-12-10T14:00:00",
+  "source": "lis.virginia.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

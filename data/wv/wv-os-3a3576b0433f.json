@@ -1,0 +1,43 @@
+{
+  "bills": [
+    {
+      "id": "SB669",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=669&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB670",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=670&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB961",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=961&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB54",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=54&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB888",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=888&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 19, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-3a3576b0433f",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-02-19T15:00:00",
+  "scheduled_iso": "2026-02-19T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Thursday, February 19, 2026 Time: 3:00 p.m. Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. Com. Sub. for S. B. 669 - Relating to general powers of PSC. (JC) 2. Com. Sub. for S. B. 670 - Adopting Uniform Protected Series Act. (JC) 3. S. B. 961 - Requiring for every regulation issued at least two be removed. (AC) 4. Com. Sub. for S. B. 54 - Establishing criminal penalties for abuse or neglect of incapacitated adults. (CK) 5. S. B. 888 - Creating Judicial Deference Reform Act. (AC) V. Other Bu…",
+  "witness_slip_url": null
+}

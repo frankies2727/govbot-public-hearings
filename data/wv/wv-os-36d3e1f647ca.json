@@ -1,0 +1,43 @@
+{
+  "bills": [
+    {
+      "id": "SB617",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=617&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB745",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=745&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB950",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=950&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB580",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=580&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB774",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=774&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Finance Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 23,  2026&chart=fin",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-36d3e1f647ca",
+  "jurisdiction": "wv",
+  "location": "Location: Room 451-M",
+  "scheduled_display": "2026-02-23T03:00:00",
+  "scheduled_iso": "2026-02-23T03:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. CS for SB 617 -Banking and Financial Services Provider Protections for Eligible Adults from Financial Exploitation 5. CS for SB 745 - Relating to requirements for school nutrition programs 6. SB 950 - Relating to mileage and expenses of judges 7. CS for SB 580 -Updating practice act for WV Medical Imaging and Radiation Therapy Technology Board 8. CS for SB 774 - Allowing certain county EMS officers to participate in EMS Retirement System 9. Other Business 10. Adjourn",
+  "witness_slip_url": null
+}

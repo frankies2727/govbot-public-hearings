@@ -1,0 +1,43 @@
+{
+  "bills": [
+    {
+      "id": "SB703",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=703&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB659",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=659&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB756",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=756&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB757",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=757&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB426",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=426&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Government Organization Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 12, 2026&chart=gov",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-77d2dfb2755d",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-12T09:30:00",
+  "scheduled_iso": "2026-02-12T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of minutes 4. Com. Sub. For SB 703- Adopting Social Work Licensure Compact 5. Com. Sub. For SB 659- Prohibiting certain restrictions on regulation of accessory dwelling units 6. SB 756- Extending authority to state spending units 7. Com. Sub. For SB 757- Allowing 10-day grace period for certain government contract bids to address bonding errors 8. Com. Sub. For Com. Sub. For SB 426- Preventing damage to underground facilities 9. Other Business 10. Adjournment Anyone wishing to watch the meeting live, please visit: http://www.wvlegislature.gov/live.cfm.",
+  "witness_slip_url": null
+}

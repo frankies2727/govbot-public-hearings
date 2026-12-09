@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=09/13/2026",
+  "chamber": "other",
+  "committee": "Select Committee on Veterans' Affairs",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-3ca7b1e2cc1d",
+  "jurisdiction": "wv",
+  "location": "Off-site Donel C. Kinnard Memorial State Veterans Cemetery",
+  "scheduled_display": "2026-09-15T14:00:00",
+  "scheduled_iso": "2026-09-15T14:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

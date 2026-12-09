@@ -53,6 +53,14 @@ URL:https://www.cga.ct.gov/2026/APPdata/pha/pdf/2026pha01214-R001300APP-pha
  .pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:ct-cal-83405@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261215T000000Z
+SUMMARY:Veterinary Telemedicine Working Group Meeting
+DESCRIPTION:
+LOCATION:Zoom and YouTube Live
+END:VEVENT
+BEGIN:VEVENT
 UID:ct-cal-80306@govbot-public-hearings
 DTSTAMP:20261128T235735Z
 DTSTART:20261215T160000Z

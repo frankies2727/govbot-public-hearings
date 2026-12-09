@@ -1,0 +1,33 @@
+{
+  "bills": [
+    {
+      "id": "SB210",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=210&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB543",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=543&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB617",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=617&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 29, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-4d0f73de7c0b",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-01-29T15:00:00",
+  "scheduled_iso": "2026-01-29T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Thursday, January 29, 2026 Time: 3:00 p.m. Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. S. B. 210 - Requiring departments to prepare performance plans and performance reports for Legislative Oversight Commission on Health and Human Resources Accountability. (CK) 2. S.B. 543 - Requiring Bureau for Social Services to file legislative rule. (JC) 3. S. B. 617 - Banking and Financial Services Provider Protections for Eligible Adults from Financial Exploitation. (JC) V. Other Business VI. Adjou…",
+  "witness_slip_url": null
+}

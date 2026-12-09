@@ -1,0 +1,43 @@
+{
+  "bills": [
+    {
+      "id": "HB5453",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5453&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4004",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4004&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4006",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4006&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4009",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4009&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5412",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5412&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Finance Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/senate_com_agendas.cfm?input=March 12, 2026&Chart=fin",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-97d3a3d06d81",
+  "jurisdiction": "wv",
+  "location": "Location: Room 451-M",
+  "scheduled_display": "2026-03-12T15:00:00",
+  "scheduled_iso": "2026-03-12T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. Committee Substitute for Committee Substitute for House Bill 5453 - To modify the school aid funding formula. 5. Committee Substitute for House Bill 4004 - Creating the Recharge West Virginia Program 6. Committee Substitute for Committee Substitute for House Bill 4006 - Creating the West Virginia Aerospace and Advanced Manufacturing Growth Act 7. Committee Substitute for House Bill 4009 - Relating to the creation of the Portable Benefit Account Act 8. Committee Substitute for Committee Substitute for House Bill 5412 Future Ready Educatio…",
+  "witness_slip_url": null
+}

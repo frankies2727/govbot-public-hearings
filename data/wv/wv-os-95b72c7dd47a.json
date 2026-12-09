@@ -1,0 +1,58 @@
+{
+  "bills": [
+    {
+      "id": "HB4352",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4352&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4390",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4390&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4610",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4610&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5022",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5022&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5214",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5214&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4599",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4599&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4730",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4730&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5096",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5096&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Health and Human Resources Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=3/3/2026&chart=hhr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-95b72c7dd47a",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-03-03T14:00:00",
+  "scheduled_iso": "2026-03-03T14:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "I. Call to Order II. Roll Call III. Approval of Minutes IV. HB4352 Prohibiting cameras and recording devices in bedrooms and bathrooms of foster children V. HB4390 Relating to the temporary payment to a kinship parent of a subsidy equal to that of a foster parent VI. HB4610 Safeguard the Right-To-Try Cutting-Edge Medicine Act VII. HB5022 Relating to expanding the programs to be included in the annual capitation rate review. VIII. HB5214 Relating to drug testing of parents who have had abuse and/or neglect claims substantiated against them prior to reunification. IX. HB4599 Relating to the WV…",
+  "witness_slip_url": null
+}

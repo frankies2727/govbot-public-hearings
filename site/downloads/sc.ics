@@ -7,76 +7,6 @@ X-WR-CALNAME:South Carolina hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:sc-os-1fe55b0d301c@govbot-public-hearings
-DTSTAMP:20261208T194310Z
-DTSTART;VALUE=DATE:20261208
-SUMMARY:House Minority Caucus
-DESCRIPTION:
-LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 305
-END:VEVENT
-BEGIN:VEVENT
-UID:sc-os-3dad09c81d6b@govbot-public-hearings
-DTSTAMP:20261207T205745Z
-DTSTART;VALUE=DATE:20261208
-SUMMARY:House Operations and Management Committee
-DESCRIPTION:On the agenda: Election of Officers\; Chairman\; 1st Vice-Chair
- man\; 2nd Vice-Chairman …\nhttps://www.scstatehouse.gov/agendas/126h1670
- 1.pdf
-LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 501
-URL:https://www.scstatehouse.gov/agendas/126h16701.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:sc-os-7eb573d2bf14@govbot-public-hearings
-DTSTAMP:20261208T194310Z
-DTSTART;VALUE=DATE:20261208
-SUMMARY:House Majority Caucus
-DESCRIPTION:
-LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 112
-END:VEVENT
-BEGIN:VEVENT
-UID:sc-os-d3d10b925767@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART;VALUE=DATE:20261208
-SUMMARY:House Legislative Ethics Committee
-DESCRIPTION:https://www.scstatehouse.gov/agendas/126h16698.pdf
-LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 516
-URL:https://www.scstatehouse.gov/agendas/126h16698.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:sc-os-18a3a55ceff0@govbot-public-hearings
-DTSTAMP:20261207T205745Z
-DTSTART:20261208T150000Z
-SUMMARY:Senate Chaplain Committee Meeting
-DESCRIPTION:
-LOCATION:Gressette Building\, 1101 Pendleton St\, Columbia\, SC 29201 Room 
- 207
-END:VEVENT
-BEGIN:VEVENT
-UID:sc-os-5654a57d4e8c@govbot-public-hearings
-DTSTAMP:20261208T194310Z
-DTSTART:20261208T150000Z
-SUMMARY:House Minority Caucus
-DESCRIPTION:
-LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 305
-END:VEVENT
-BEGIN:VEVENT
-UID:sc-os-89841bc4ce42@govbot-public-hearings
-DTSTAMP:20261208T194310Z
-DTSTART:20261208T150000Z
-SUMMARY:SC Freedom Caucus
-DESCRIPTION:
-LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 318
-END:VEVENT
-BEGIN:VEVENT
-UID:sc-os-02b11168f595@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261208T160000Z
-SUMMARY:House of Representatives
-DESCRIPTION:
-LOCATION:South Carolina State House\, 1100 Gervais St\, Columbia\, SC 29208
- \, House Chamber
-END:VEVENT
-BEGIN:VEVENT
 UID:sc-os-03188f1ef7e0@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART;VALUE=DATE:20261209
@@ -183,6 +113,15 @@ SUMMARY:Regulations\, Admin. Procedures\, Artificial Intelligence and Cyber
 DESCRIPTION:https://www.scstatehouse.gov/agendas/126h16700.pdf
 LOCATION:Blatt Building\, 1105 Pendleton St\, Columbia\, SC 29201 Room 427
 URL:https://www.scstatehouse.gov/agendas/126h16700.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-os-fd55b48e393c@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261209T150000Z
+SUMMARY:House of Representatives
+DESCRIPTION:
+LOCATION:South Carolina State House\, 1100 Gervais St\, Columbia\, SC 29208
+ \, House Chamber
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-os-7e682c7df07a@govbot-public-hearings

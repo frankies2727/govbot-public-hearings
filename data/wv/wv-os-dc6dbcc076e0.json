@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "SB587",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=587&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1006",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1006&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB651",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=651&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1015",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1015&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB762",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=762&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB701",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=701&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Government Organization Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 24, 2026&chart=gov",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-dc6dbcc076e0",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-24T09:30:00",
+  "scheduled_iso": "2026-02-24T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of minutes 4. Com. Sub. For SB 587- Adjusting salary schedule for elected county officials 5. Com. Sub. For SB 1006- Providing equal share of funds from fire and casualty premium tax to all departments 6. Com. Sub. For SB 651- Relating to sale of certain properties subject to delinquent tax liens 7. SB 1015- Establishing Drainage Relief Fund 8. Com. Sub. For SB 762- Relating to comprehensive reform of state’s water infrastructure systems 9. Com. Sub. For SB 701- Relating to authority of sheriff's commission for collection of taxes 10. Other Business 1…",
+  "witness_slip_url": null
+}

@@ -7,15 +7,16 @@ X-WR-CALNAME:New York hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ny-hearing-1527@govbot-public-hearings
-DTSTAMP:20261128T183627Z
-DTSTART:20261208T150000Z
-SUMMARY:Assembly Standing Committee on Housing
-DESCRIPTION:Mitchell-Lama Program\nhttps://nyassembly.gov/comm/?id=22&sec=s
- tory&story=120000
-LOCATION:Assembly Hearing Room\, 250 Broadway\, 19th Floor\, New York\, New
-  York
-URL:https://nyassembly.gov/comm/?id=22&sec=story&story=120000
+UID:ny-hearing-1530@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261216T150000Z
+SUMMARY:Assembly Standing Committee on Judiciary · Assembly Standing Commi
+ ttee on Housing
+DESCRIPTION:Deed Theft\nhttps://nyassembly.gov/comm/?id=22&sec=story&story=
+ 120116
+LOCATION:Hamilton Hearing Room B\, Legislative Office Building\, 2nd Floor\
+ , Albany\, New York
+URL:https://nyassembly.gov/comm/?id=22&sec=story&story=120116
 END:VEVENT
 BEGIN:VEVENT
 UID:ny-hearing-1529@govbot-public-hearings
@@ -27,5 +28,16 @@ DESCRIPTION:Energy Affordability and Efficiency Programs\nhttps://nyassembl
 LOCATION:Roosevelt Hearing Room C\, Legislative Office Building 2nd Floor\,
   Albany\, New York
 URL:https://nyassembly.gov/comm/?id=14&sec=story&story=120015
+END:VEVENT
+BEGIN:VEVENT
+UID:ny-hearing-1531@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261218T150000Z
+SUMMARY:Assembly Standing Committee on People with Disabilities
+DESCRIPTION:Federal Reinterpretation of the Olmstead Community Integration 
+ Mandate\nhttps://nyassembly.gov/publichearing/?sec=story&story=120137
+LOCATION:Hamilton Hearing Room B\, Legislative Office Building\, 2nd Floor\
+ , Albany\, New York
+URL:https://nyassembly.gov/publichearing/?sec=story&story=120137
 END:VEVENT
 END:VCALENDAR

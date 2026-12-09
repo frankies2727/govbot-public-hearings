@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "SB1024",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1024&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1044",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1044&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1061",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1061&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1064",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1064&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1077",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1077&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB689",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=689&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Education Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 26, 2026&chart=edu",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-1f38a9311692",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Finance Room 451-M",
+  "scheduled_display": "2026-02-26T09:30:00",
+  "scheduled_iso": "2026-02-26T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. SB1024 - Allowing rescission or reversal of school closure decisions through July 15 5. SB1044 - Requiring Board of Education to promulgate rule that sets forth common graduation requirements 6. SB1061 - Removing prohibition against reassigning school personnel in certain instances 7. SB1064 - Redefining \"long-term substitute\" as it relates to public school personnel 8. SB1077 - Protecting vocational education agriculture programs 9. SB689 - Reducing grade levels in which student is allowed to transfer schools 10. Other Business 11. Adjo…",
+  "witness_slip_url": null
+}

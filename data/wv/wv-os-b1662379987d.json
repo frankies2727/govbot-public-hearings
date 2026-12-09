@@ -1,0 +1,23 @@
+{
+  "bills": [
+    {
+      "id": "SCR1",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=1&billtype=cr&houseorig=s&btype=res"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Transportation and Infrastructure Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 27, 2026&chart=trn",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-b1662379987d",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Finance (451-M)",
+  "scheduled_display": "2026-01-27T12:30:00",
+  "scheduled_iso": "2026-01-27T12:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Welcome from Chair SCR 1 - Requesting DOH name certain transportation infrastructure Presentation DOH- Pavement Management System",
+  "witness_slip_url": null
+}

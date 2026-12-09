@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SB102",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=102&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4574",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4574&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Education Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 27, 2026&chart=edu",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-250137ec4606",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Finance Room 451-M",
+  "scheduled_display": "2026-01-27T09:30:00",
+  "scheduled_iso": "2026-01-27T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. SB102 - Establishing Summer Feeding for All Program 5. HB4574 - Relating to providing for condition-based emergency funding for a financially distressed county. 6. Other Business 7. Adjournment",
+  "witness_slip_url": null
+}

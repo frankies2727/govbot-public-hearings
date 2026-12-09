@@ -111,8 +111,8 @@ UID:nj-os-ad4cbf415f5f@govbot-public-hearings
 DTSTAMP:20261208T194310Z
 DTSTART:20261210T170000Z
 SUMMARY:Assembly Tourism\, Gaming and the Arts Committee
-DESCRIPTION:Bills: A2409\nhttps://www.njleg.state.nj.us/live-proceedings/20
- 26-12-10-12:00:00/ATG/Meeting
+DESCRIPTION:Bills: A5916\, A2409\nhttps://www.njleg.state.nj.us/live-procee
+ dings/2026-12-10-12:00:00/ATG/Meeting
 LOCATION:Committee Room 12\, 4th Floor\, State House Annex\, 131-137 W Stat
  e St\, Trenton\, NJ 08608
 URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-10-12:00:00/ATG/
@@ -135,9 +135,9 @@ UID:nj-os-ceebe1a49611@govbot-public-hearings
 DTSTAMP:20261205T015921Z
 DTSTART:20261210T180000Z
 SUMMARY:Assembly State and Local Government Committee
-DESCRIPTION:Bills: A5828\, A3329\, A3492\, A4677\, A5376\, A5703\, A5865\nh
- ttps://www.njleg.state.nj.us/live-proceedings/2026-12-10-13:00:00/ASL/Meet
- ing
+DESCRIPTION:Bills: A5828\, A5740\, A3329\, A3492\, A4677\, A5376\, A5703\, 
+ A5865\nhttps://www.njleg.state.nj.us/live-proceedings/2026-12-10-13:00:00/
+ ASL/Meeting
 LOCATION:Committee Room 16\, 4th Floor\, State House Annex\, 131-137 W Stat
  e St\, Trenton\, NJ 08608
 URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-10-13:00:00/ASL/
@@ -148,12 +148,10 @@ UID:nj-os-67522cc3e3b8@govbot-public-hearings
 DTSTAMP:20261205T015921Z
 DTSTART:20261210T190000Z
 SUMMARY:Assembly Agriculture and Natural Resources Committee
-DESCRIPTION:Bills: A5740\, A5826\nhttps://www.njleg.state.nj.us/live-procee
- dings/2026-12-10-14:00:00/AAN/Meeting
+DESCRIPTION:Bills: A5740\, A5826
 LOCATION:Committee Room 14\, 4th Floor\, State House Annex\, 131-137 W Stat
  e St\, Trenton\, NJ 08608
-URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-10-14:00:00/AAN/
- Meeting
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:nj-os-fb873141fdc0@govbot-public-hearings
@@ -177,6 +175,22 @@ DESCRIPTION:https://www.njleg.state.nj.us/live-proceedings/2026-12-14-10:00
 LOCATION:Committee Room 6\, 1st Floor\, State House Annex\, 131-137 W State
   St\, Trenton\, NJ 08608
 URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-14-10:00:00/SLO/
+ Meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:nj-os-7c2d79b8e39d@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261214T163000Z
+SUMMARY:Assembly Appropriations Committee
+DESCRIPTION:Bills: A600\, A1511\, A1730\, A1766\, A2409\, A2627\, A3116\, A
+ 3236\, A3383\, A3435\, A3887\, A4442\, A4448\, A4532\, A4729\, A4730\, A47
+ 31\, A4732\, A4733\, A4954\, A5110\, A5185\, A5276\, A5311\, A5446\, A5507
+ \, A5535\, A5600\, A5607\, A5658\, A5670\, A5693\, A5694\, A5704\, A5829\,
+  A5866\, A5867\, A5868\, S219\, S2782\, S3158\, S4107\nhttps://www.njleg.s
+ tate.nj.us/live-proceedings/2026-12-14-11:30:00/AAP/Meeting
+LOCATION:Committee Room 11\, 4th Floor\, State House Annex\, 131-137 W Stat
+ e St\, Trenton\, NJ 08608
+URL:https://www.njleg.state.nj.us/live-proceedings/2026-12-14-11:30:00/AAP/
  Meeting
 END:VEVENT
 BEGIN:VEVENT

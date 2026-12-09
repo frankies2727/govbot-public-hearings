@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SB1038",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1038&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1053",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1053&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Workforce Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=Monday, February 23, 2026&chart=wrk",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-c459c7ff81cf",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-23T13:00:00",
+  "scheduled_iso": "2026-02-23T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Roll Call - Establish Quorum 2. Approval of Minutes 3. Originating Resolution Requesting the Joint Committee on Government and Finance study the effectiveness and efficiency of the Public Service Commission. 4. S. B. 1038 - Adjusting salaries for administrative law judges employed in WorkForce WV Board of Review. 5. S. B. 1053 - Authorizing Unemployment Automation and Administration Fund to modernize and enhance WorkForce West Virginia. 6. Presentations • Rebecca J Gillam, MSW, PhD, Portfolio Director, Home- and Community-based Services, West Virginia University Health Affairs Institute, D…",
+  "witness_slip_url": null
+}

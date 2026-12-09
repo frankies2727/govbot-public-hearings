@@ -1,0 +1,33 @@
+{
+  "bills": [
+    {
+      "id": "HB4798",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4798&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5110",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5110&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB5212",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5212&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Education Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=March 3, 2026&chart=edu",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-a1a99ffbb4b4",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Finance Room 451-M",
+  "scheduled_display": "2026-03-03T13:00:00",
+  "scheduled_iso": "2026-03-03T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. HB4798 - Permitting teachers to wear a “mobile alert button” for emergency situations, to be known as “Alyssa’s Law.” 5. HB5110 - Amend section providing for waiver of tuition and fees for senior citizens auditing certain college classes 6. HB5212 - Relating to financial aid for post-secondary education. 7. Other Business 8. Adjournment",
+  "witness_slip_url": null
+}

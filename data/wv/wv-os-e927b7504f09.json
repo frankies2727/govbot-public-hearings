@@ -1,0 +1,33 @@
+{
+  "bills": [
+    {
+      "id": "SB166",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=166&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB171",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=171&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB428",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=428&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Education Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=1/20/26&chart=edu",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-e927b7504f09",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-01-20T09:30:00",
+  "scheduled_iso": "2026-01-20T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "I. Call to Order II. Roll Call III. Charter School Update, Tom Franta, Founding Executive Director, Mountaineer Charter School Alliance IV. SB166 - Relating to eligibility for WV Invests Grant Program V. SB171 - Creating WV Released Time Education Act VI. SB428 - Creating three separate job titles for school bus operators VII. Other Business VIII. Adjournment",
+  "witness_slip_url": null
+}

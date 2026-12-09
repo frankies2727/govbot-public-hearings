@@ -1,0 +1,53 @@
+{
+  "bills": [
+    {
+      "id": "SB986",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=986&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB197",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=197&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB718",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=718&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB540",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=540&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB399",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=399&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4354",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4354&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1029",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1029&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 23, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-e0efd27b676b",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-02-23T15:00:00",
+  "scheduled_iso": "2026-02-23T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Monday, February 23, 2026 Time: 3:00 p.m. Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. S. B. 986 - Creating criminal penalties for child torture. (AC) 2. S. B. 197 - Relating to crime of sexual abuse by parent, guardian, custodian, or person in position of trust to child. (AC) 3. S. B. 718 - Increasing pay for magistrates. (JC) 4. S. B. 540 - Relating to body-worn cameras for CPS workers. (JC) 5. S. B. 399 - Creating Bring Them Home Fund. (CK) 6. Com. Sub. for H. B. 4354 - Relating to nec…",
+  "witness_slip_url": null
+}

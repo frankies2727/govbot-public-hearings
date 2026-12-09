@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "HB4364",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4364&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4366",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4366&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Military Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/senate_com_agendas.cfm?input=March 5, 2026&Chart=mil",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-224281040296",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-03-05T12:30:00",
+  "scheduled_iso": "2026-03-05T12:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to order 2. Roll Call - Establish Quorum 3. Approval of minutes 4. Eng. Committee Substitute for H. B. 4364 - Relating to concurrent juvenile jurisdiction on military installations. 5. Eng. Committee Substitute for H. B. 4366 - Relating to military interpersonal violence. 6. Other Business 7. Adjournment",
+  "witness_slip_url": null
+}

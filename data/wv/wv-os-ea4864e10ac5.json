@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "SB589",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=589&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB404",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=404&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4335",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4335&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB645",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=645&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4196",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4196&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB647",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=647&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Health and Human Resources Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=2/5/2026&chart=hhr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-ea4864e10ac5",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-02-05T13:00:00",
+  "scheduled_iso": "2026-02-05T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "I. Call to Order II. Roll Call III. Approval of Minutes IV. SB589 Relating to recovery residences V. SB404 Relating to Department of Human Services authority to contract with certain providers VI. HB4335 Relating to Medicaid providers VII. SB645 Prohibiting surprise billing of ground emergency medical services by nonparticipating providers VIII. HB4196 To offer long-acting reversible contraception to patients receiving methadone and suboxone at the treatment facility for the methadone and suboxone IX. SB647 Allowing physician assistants to own practice X. Other Business XI. Adjournment",
+  "witness_slip_url": null
+}

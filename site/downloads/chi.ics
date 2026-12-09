@@ -7,18 +7,6 @@ X-WR-CALNAME:Chicago City Council hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:chi-898baf5a-97c8-f111-aaae-001dd803847b@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261208T160000Z
-SUMMARY:City Council
-DESCRIPTION:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=898BAF5
- A-97C8-F111-AAAE-001DD803847B
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=898BAF5A-97C8-F
- 111-AAAE-001DD803847B
-END:VEVENT
-BEGIN:VEVENT
 UID:chi-93d04c47-98c8-f111-aaae-001dd803847b@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261209T160000Z
@@ -29,6 +17,7 @@ LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=93D04C47-98C8-F
  111-AAAE-001DD803847B
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:chi-0220def4-dde1-f111-84ea-001dd80aa3cc@govbot-public-hearings
@@ -116,5 +105,6 @@ LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=5D0B2052-6EEE-F
  111-84E9-001DD80AA3CC
+STATUS:CANCELLED
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.scstatehouse.gov/meetings.php?chamber=H",
+  "chamber": "house",
+  "committee": "House of Representatives",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "sc-os-fd55b48e393c",
+  "jurisdiction": "sc",
+  "location": "South Carolina State House, 1100 Gervais St, Columbia, SC 29208, House Chamber",
+  "scheduled_display": "2026-12-09T10:00:00",
+  "scheduled_iso": "2026-12-09T10:00:00",
+  "source": "www.scstatehouse.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,0 +1,73 @@
+{
+  "bills": [
+    {
+      "id": "SB972",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=972&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4852",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4852&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1000",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1000&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB677",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=677&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB114",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=114&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1012",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1012&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4089",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4089&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB956",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=956&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB151",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=151&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB729",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=729&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB993",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=993&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Health and Human Resources Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=2/26/2026&chart=hhr",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-c36bd3f90253",
+  "jurisdiction": "wv",
+  "location": "Location: 451-M",
+  "scheduled_display": "2026-02-26T13:00:00",
+  "scheduled_iso": "2026-02-26T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "I. Call to Order II. Roll Call III. Approval of Minutes IV. SB972 Relating to education placements during child abuse and neglect investigations V. HB4852 Relating to regulation of foods VI. SB1000 Creating Alternative Nicotine Products Regulatory Act VII. SB677 Relating to professionals licensed by WV Board of Medicine VIII. SB114 Creating Paid Parental Leave Pilot Program IX. SB1012 Developing juvenile inpatient substance use disorder treatment beds in Cabell County X. HB4089 Preservation of hair during chemotherapy. Also known as the “Jessica Huffman Bill” XI. SB956 Removing collaborative…",
+  "witness_slip_url": null
+}

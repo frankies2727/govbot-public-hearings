@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Committee on Energy and Public Works",
+  "details_url": "https://www.wvlegislature.gov/committees/interims/Agenda.cfm?recid=5634&abb=ENERGY",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-c604f0a5adbc",
+  "jurisdiction": "wv",
+  "location": "Senate Chamber",
+  "scheduled_display": "2026-01-13T10:00:00",
+  "scheduled_iso": "2026-01-13T10:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

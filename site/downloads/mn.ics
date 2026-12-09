@@ -7,20 +7,6 @@ X-WR-CALNAME:Minnesota hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:mn-os-8de3376c11d6@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261208T143000Z
-SUMMARY:Senate Lessard-Sams Outdoor Heritage Council
-DESCRIPTION:On the agenda: Presentation/Discussion : November 2026 Fiscal F
- orecast Garrett Schoonover\, Executive Budget Officer\, MN…\; Discussion
- /Action : Review and Progress Accomplishment Plans Accomplishment Plan Fol
- low Up - Budget…\; Discussion: Review Edits to ML2028 Proposal Document 
- 10:00 a.m\; Presentation/Discussion: DNR Stream Permitting Continuous Impr
- ovement Update Melissa Kuskie\, Director… …\nhttps://www.leg.mn.gov/ca
- l?type=single&mtgid=c_2245
-URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2245
-END:VEVENT
-BEGIN:VEVENT
 UID:mn-os-0fb80a1e0dc9@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261209T160000Z

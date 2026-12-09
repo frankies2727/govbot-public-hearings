@@ -7,14 +7,6 @@ X-WR-CALNAME:Arizona hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:az-os-b8385584fd9f@govbot-public-hearings
-DTSTAMP:20261208T194310Z
-DTSTART:20261208T163000Z
-SUMMARY:Mi Familia Vota Press Conference
-DESCRIPTION:
-LOCATION:Rose Garden
-END:VEVENT
-BEGIN:VEVENT
 UID:az-os-1f3ed9c5029b@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261209T180000Z
@@ -29,6 +21,28 @@ DTSTART:20261211T180000Z
 SUMMARY:Snowflake Orchestra
 DESCRIPTION:
 LOCATION:Capitol Museum\; Historic Senate Chamber
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-51c727424483@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261214T200000Z
+SUMMARY:Public Property Towing and Impound Practices Study Committee (2R)
+DESCRIPTION:On the agenda: Discussion on Future Towing Legislation\; Update
+  from DPS and Discussion on Electric Vehicle Insurance requirements Listed
+  in the DPS Tow Service…\; Review and Adoption of Committee Recommendati
+ ons\nhttps://www.azleg.gov/iagenda/Senate/12142026publicpropertytowingimpo
+ undpracticesstudycommittee.1.2r.pdf
+LOCATION:1700 W. Washington St.\, Phoenix\, Arizona\, 85007
+URL:https://www.azleg.gov/iagenda/Senate/12142026publicpropertytowingimpoun
+ dpracticesstudycommittee.1.2r.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-232cf9c69a0a@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261218T190000Z
+SUMMARY:Millions Missing: Pace to the Capitol AZ
+DESCRIPTION:
+LOCATION:Senate Lawn
 END:VEVENT
 BEGIN:VEVENT
 UID:az-os-7c130071b21e@govbot-public-hearings
@@ -491,6 +505,14 @@ UID:az-os-c92ccfbc5f21@govbot-public-hearings
 DTSTAMP:20261208T194310Z
 DTSTART:20270206T210000Z
 SUMMARY:Miche 5k set up
+DESCRIPTION:
+LOCATION:Wesley Bolin Plaza
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-af886149cb4a@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20270207T140000Z
+SUMMARY:Miche 5k Phoenix
 DESCRIPTION:
 LOCATION:Wesley Bolin Plaza
 END:VEVENT

@@ -258,6 +258,7 @@ LOCATION:DHHS Brown Building\, Conference Room 468\, 129 Pleasant Street\,
  Concord\, NH 03301
 URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=322
  2&et=2
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:nh-os-3e6325875c77@govbot-public-hearings
@@ -283,6 +284,7 @@ LOCATION:DHHS Brown Building\, Conference Room 468\, 129 Pleasant Street\,
  Concord\, NH 03301
 URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
  22&et=2
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:nh-os-4793d7cb574b@govbot-public-hearings

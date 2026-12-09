@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "SB657",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=657&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB437",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=437&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB737",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=737&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB758",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=758&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB778",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=778&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB802",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=802&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Education Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 12, 2026&chart=edu",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-643e7ebcbd28",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Finance Room 451-M",
+  "scheduled_display": "2026-02-12T09:30:00",
+  "scheduled_iso": "2026-02-12T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. SB657 - Creating Cohen Craddock Student Athlete Safety Act 5. SB437 - Fair State Aid Formula Act of 2026 6. SB737 - Authorizing county boards of education to accept volunteers as certified chaplains 7. SB758 - Providing extra state aid to school districts for students enrolled in certain schools 8. SB778 - Relating to eligibility for homebound services for exceptional children 9. SB802 - Relating to school preparation days 10. Other Business 11. Adjournment",
+  "witness_slip_url": null
+}

@@ -1,0 +1,38 @@
+{
+  "bills": [
+    {
+      "id": "SB604",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=604&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB603",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=603&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB651",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=651&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB70",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=70&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Government Organization Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 5, 2026&chart=gov",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-1e89369399c4",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-05T09:30:00",
+  "scheduled_iso": "2026-02-05T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of minutes 4. SB 604- Extending Alzheimer's Disease and Other Dementia Advisory Council sunset date 5. Com. Sub. For SB 603-Changing requirements for property valuation training and procedures commission 6. SB 651-Relating to sale of certain properties subject to delinquent tax liens 7. SB 70- Protecting state and local government systems and data from foreign entities 8. Other Business 9. Adjournment Anyone wishing to watch the meeting live, please visit: http://www.wvlegislature.gov/live.cfm.",
+  "witness_slip_url": null
+}

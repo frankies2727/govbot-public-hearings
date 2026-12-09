@@ -1,0 +1,38 @@
+{
+  "bills": [
+    {
+      "id": "SB390",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=390&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB443",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=443&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB481",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=481&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB146",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=146&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Government Organization Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=January 22, 2026&chart=gov",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-b7a2c8b6aa91",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-01-22T10:00:00",
+  "scheduled_iso": "2026-01-22T10:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of minutes 4. Com. Sub. For SB 390- Enhancing Flood Resiliency Disbursements 5. SB 443- Granting municipal fire marshals authority to assist in lawful execution of law-enforcement officer's official duties 6. Com. Sub. For SB 481- Changing term \"precinct\" to \"polling location\" 7. SB 146- Uniform Unlawful Restriction in Land Records Act 8. Other Business 9. Adjournment Anyone wishing to watch the meeting live, please visit: http://www.wvlegislature.gov/live.cfm.",
+  "witness_slip_url": null
+}

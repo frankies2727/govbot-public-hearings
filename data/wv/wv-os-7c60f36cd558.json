@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SB194",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=194&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB208",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=208&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Military Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=Friday, January 23, 2026&chart=mil",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-7c60f36cd558",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-01-23T09:30:00",
+  "scheduled_iso": "2026-01-23T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Roll Call - Establish Quorum 2. Staff Introductions 3. SB194 - Updating definition of \"disabled veteran taxpayer\". 4. SB208 - Exempting certain military records from public release. 5. Other Business 6. Adjournment",
+  "witness_slip_url": null
+}

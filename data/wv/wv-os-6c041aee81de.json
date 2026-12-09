@@ -1,0 +1,28 @@
+{
+  "bills": [
+    {
+      "id": "SR32",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=32&billtype=r&houseorig=s&btype=res"
+    },
+    {
+      "id": "HB4026",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4026&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Energy, Industry and Mining Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=Monday, February 16, 2026&chart=eim",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-6c041aee81de",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-02-16T14:00:00",
+  "scheduled_iso": "2026-02-16T14:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call - Establish Quorum 3. Approval of minutes 4. S. R. 32 - Protecting WV coal jobs, coal power, and coal families. 5. Eng. Committee Substitute for H. B. 4026 - Relating to expanding the requirements for integrated resource plans utility companies must file with the Public Service Commission. 6. Other Business 7. Adjournment",
+  "witness_slip_url": null
+}

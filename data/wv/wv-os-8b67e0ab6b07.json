@@ -1,0 +1,23 @@
+{
+  "bills": [
+    {
+      "id": "HB5480",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5480&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Workforce Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/senate_com_agendas.cfm?input=Monday, March 9, 2026&Chart=wrk",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-8b67e0ab6b07",
+  "jurisdiction": "wv",
+  "location": "Location: 208-W",
+  "scheduled_display": "2026-03-09T13:00:00",
+  "scheduled_iso": "2026-03-09T13:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call - Establish Quorum 3. Approval of Minutes 4. Eng. Com. Sub. for H. B. 5480 - Relating to establishing the West Virginia Youth Summer Employment and Career Readiness Program. 5. ORG2 Resolution – Requesting the Joint Committee on Government and Finance study the ongoing water crisis affecting the southern counties of WV. 6. Other Business 7. Adjournment",
+  "witness_slip_url": null
+}

@@ -11,15 +11,17 @@ UID:gu-os-e48ec37ba3d8@govbot-public-hearings
 DTSTAMP:20261207T205745Z
 DTSTART:20261209T060000Z
 SUMMARY:Presentation of Certificate No. 497-38 (LS) - Senator Jesse Lujan
-DESCRIPTION:Buenas yan Håfa Adai! Please join me in presenting Certificate
-  No. 497-38 (LS) – Jesse A. Lujan relative to recognizing the Guam Footb
- all Association for their dedication to the sport of Soccer\; and to comme
- nd the Team Guam at the FIFA U15 World Cup Competition in Bali \, Baku\, A
- zerbaijan. Presentation of Certificate 497-38 (LS) will take place on Wedn
- esday\, December 9\, 2026\, at 4:00 p.m. in the Public Hearing Room\, Guam
-  Congress Bldg. in Hagatna . We look forward to your attendance and partic
- ipation. Si Yu’os Ma’åse’.
+DESCRIPTION:ARCHIVE: https://youtube.com/live/oD-UlzkCJy4 Buenas yan Håfa 
+ Adai! Please join me in presenting Certificate No. 497-38 (LS) – Jesse A
+ . Lujan relative to recognizing the Guam Football Association for their de
+ dication to the sport of Soccer\; and to commend the Team Guam at the FIFA
+  U15 World Cup Competition in Bali \, Baku\, Azerbaijan. Presentation of C
+ ertificate 497-38 (LS) will take place on Wednesday\, December 9\, 2026\, 
+ at 4:00 p.m. in the Public Hearing Room\, Guam Congress Bldg. in Hagatna .
+  We look forward to your attendance and participation. Si Yu’os Ma’ås
+ e’.\nhttps://youtube.com/live/oD
 LOCATION:Public Hearing Room\, Guam Congress Bldg. in Hagatna
+URL:https://youtube.com/live/oD
 END:VEVENT
 BEGIN:VEVENT
 UID:gu-os-da16bc2bcda3@govbot-public-hearings
@@ -65,6 +67,52 @@ DESCRIPTION:Buenas yan Håfa Adai\, The presentation of Certificate No. 485
 LOCATION:Tiyan High School in the Main Office
 END:VEVENT
 BEGIN:VEVENT
+UID:gu-os-250ea28e6a14@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261210T060000Z
+SUMMARY:Certificate Presentation: December 10\, 2026 - Vice Speaker V. Anth
+ ony Ada
+DESCRIPTION:The presentation of Certificate No. 498-38 (LS) – V. Anthony 
+ Ada\, Christopher M. Dueñas - relative to recognizing the John F. Kennedy
+  High School Boys and Girls Cross Country Teams for their award-winning ac
+ hievements at the 2026 Asia Pacific Invitational in Palau and the 2026 Kan
+ to Invitational in Tokyo\, Japan\, will take place on Thursday\, December 
+ 10\, 2026 at 4:00 pm in the Public Hearing Room of the Guam Congress Build
+ ing . Correct notice has been attached to this email. We look forward to y
+ our attendance and participation. Si Yu’os Ma’åse’. 12.9.26 8:57am 
+ (FN)
+LOCATION:Public Hearing Room of the Guam Congress Building.
+END:VEVENT
+BEGIN:VEVENT
+UID:gu-os-f5c54de6969e@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261210T083000Z
+SUMMARY:* Presentation CMB Cert No. 500-38 (LS) -Senator Chris “Malafunks
+ hun” Barnett
+DESCRIPTION:Buenas yan Håfa Adai\, The presentation of Certificate No. 500
+ -38 (LS) relative to recognizing the Guam Women’s National Rugby Team wi
+ ll take place on Thursday\, December 10\, 2026\, at 6:30 p.m. at Custom Fi
+ tness Gym\, Asan. We look forward to your attendance and participation. 12
+ .9.26 8:54am (FN)
+LOCATION:Custom Fitness Gym\, Asan.
+END:VEVENT
+BEGIN:VEVENT
+UID:gu-os-8ee0796ed4cb@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20261212T003000Z
+SUMMARY:* Presentation - Resolution No. 183-38 (COR) -Senator William A. Pa
+ rkinson
+DESCRIPTION:Håfa Adai! Please join us for the presentation of Resolution N
+ o. 183-38 (COR) - William A. Parkinson. Relative to: Recognizing and comme
+ nding the Filipino Community of Guam for its community beautification init
+ iative and bench installation project at the Governor Joseph Flores Memori
+ al Park. The presentation will take place on Saturday\, December 12\, 2026
+  at 10:30AM in front of the amphitheatre at the Governor Joseph Flores Mem
+ orial Park in Tumon. We look forward to your attendance and participation.
+  12.9.26 9:47am (FN)\nBills: R18338
+LOCATION:Governor Joseph Flores Memorial Park in Tumon.
+END:VEVENT
+BEGIN:VEVENT
 UID:gu-os-1638ba4b0eea@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261214T040000Z
@@ -100,11 +148,31 @@ LOCATION:Speaker Antonio R. Unpingco Legislative Session Hall in the Guam C
  ongress Building.
 END:VEVENT
 BEGIN:VEVENT
-UID:gu-os-14d5da4895d5@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20261217T223000Z
-SUMMARY:Generator Warm up 30 Minutes
-DESCRIPTION:None
-LOCATION:See Agenda
+UID:gu-os-a5a5e160b3b5@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20270110T060000Z
+SUMMARY:Presentation-Certificate No. 498-38 (LS)- Vice Speaker V. Anthony A
+ da
+DESCRIPTION:The presentation of Certificate No. 498-38 (LS) – V. Anthony 
+ Ada\, Christopher M. Dueñas - relative to recognizing the John F. Kennedy
+  High School Boys and Girls Cross Country Teams for their award-winning ac
+ hievements at the 2026 Asia Pacific Invitational in Palau and the 2026 Kan
+ to Invitational in Tokyo\, Japan\, will take place on Thursday\, December 
+ 10\, 2026 at 4:00 pm in the Public Hearing Room of the Guam Congress Build
+ ing. We look forward to your attendance and participation. Si Yu’os Ma
+ ’åse’. 12/09/26 8:00 AM (FN)
+LOCATION:Public Hearing Room of the Guam Congress Building
+END:VEVENT
+BEGIN:VEVENT
+UID:gu-os-61386d618274@govbot-public-hearings
+DTSTAMP:20261209T223718Z
+DTSTART:20270110T083000Z
+SUMMARY:*Presentation-Cert No. 500-38 (LS)-Senator Chris Barnett
+DESCRIPTION:Buenas yan Håfa Adai\, The presentation of Certificate No. 500
+ -38 (LS) relative to recognizing the Guam Women’s National Rugby Team wi
+ ll take place on Thursday\, December 10\, 2026\, at 6:30 p.m. at Custom Fi
+ tness Gym\, Asan. We look forward to your attendance and participation. 12
+ /09/26 8:54 AM (FN)
+LOCATION:Custom Fitness Gym\, Asan
 END:VEVENT
 END:VCALENDAR

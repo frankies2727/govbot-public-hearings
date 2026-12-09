@@ -1,0 +1,43 @@
+{
+  "bills": [
+    {
+      "id": "SB937",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=937&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB459",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=459&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4749",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4749&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SJR9",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=9&billtype=jr&houseorig=s&btype=res"
+    },
+    {
+      "id": "SJR11",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year=2026&sessiontype=RS&input4=11&billtype=jr&houseorig=s&btype=res"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Judiciary Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 25, 2026&chart=jud",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-aa76b6f0bc11",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Judiciary Committee Room, 208 West",
+  "scheduled_display": "2026-02-25T15:00:00",
+  "scheduled_iso": "2026-02-25T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "AGENDA Date: Wednesday, February 25, 2026 Time: 3:00 p.m. Location: Senate Judiciary Committee Room, 208 West I. Call to Order II. Roll Call III. Approval of Minutes IV. Bills to be Considered 1. Com. Sub for S. B. 937 - Establishing community-based child welfare system program. (JC) 2. S. B. 459 - Amending Best Interests of Child Protection Act of 2022 to include step-sibling. (AC) 3. H. B. 4749 - Relating to adding requirements to the foster child bill of rights. (JC) 4. S. JR. 9 - Citizenship Requirement to Vote in West Virginia Elections Amendment. (RN) 5. S. JR. 11 - Homestead Exemption…",
+  "witness_slip_url": null
+}

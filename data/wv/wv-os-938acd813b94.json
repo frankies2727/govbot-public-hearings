@@ -1,0 +1,38 @@
+{
+  "bills": [
+    {
+      "id": "SB1048",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1048&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1004",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1004&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB929",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=929&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB1020",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=1020&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Education Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 24, 2026&chart=edu",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-938acd813b94",
+  "jurisdiction": "wv",
+  "location": "Location: Senate Finance Room 451-M",
+  "scheduled_display": "2026-02-24T09:30:00",
+  "scheduled_iso": "2026-02-24T09:30:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. Originating Bill 5. SB1048 - Transferring responsibility of school position eliminations to WV Board of Education 6. SB1004 - Adding voter approval requirement to close or consolidate schools 7. SB929 - Requiring State Auditor issue notice of noncompliance to county boards for untimely reports 8. SB1020 - Allowing up to five educational leave days within definition of \"excused absence\" 9. Other Business 10. Adjournment",
+  "witness_slip_url": null
+}

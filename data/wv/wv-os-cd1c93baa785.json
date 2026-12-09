@@ -1,0 +1,38 @@
+{
+  "bills": [
+    {
+      "id": "SB402",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=402&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB749",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=749&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB792",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=792&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "SB935",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=935&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Finance Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=February 19,  2026&chart=fin",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-cd1c93baa785",
+  "jurisdiction": "wv",
+  "location": "Location: Room 451-M",
+  "scheduled_display": "2026-02-19T15:00:00",
+  "scheduled_iso": "2026-02-19T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4 Committee Substitute for SB 402 - Workforce Readiness and Opportunity Act 5. Senate Bill 749 -Relating to county economic opportunity development districts 6. Senate Bill 792 - Eliminating requirement that Supreme Court of Appeals supply magistrates with copies of WV Code 7. Senate Bill 935 Eliminating Business and Occupation tax exemption for certain coal-fired merchant power plants 8 Other Business 9. Adjourn",
+  "witness_slip_url": null
+}

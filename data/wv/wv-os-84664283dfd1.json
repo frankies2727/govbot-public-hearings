@@ -1,0 +1,33 @@
+{
+  "bills": [
+    {
+      "id": "HB4028",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4028&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4089",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4089&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+      "id": "HB4126",
+      "slips": null,
+      "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4126&year=2026&sessiontype=RS&btype=bill"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Senate Finance Committee",
+  "details_url": "https://www.wvlegislature.gov/committees/senate/Senate_com_agendas.cfm?input=March 3, 2026&chart=fin",
+  "first_seen": "2026-12-09T22:37:18Z",
+  "id": "wv-os-84664283dfd1",
+  "jurisdiction": "wv",
+  "location": "Location: Room 451-M",
+  "scheduled_display": "2026-03-03T15:00:00",
+  "scheduled_iso": "2026-03-03T15:00:00",
+  "source": "www.wvlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "1. Call to Order 2. Roll Call 3. Approval of Minutes 4. Committee Substitute for House Bill 4028 - Relating to sales tax on construction materials 5. House Bill 4089 - Preservation of hair during chemotherapy. Also known as the “Jessica Huffman Bill” 6. Committee Substitute for House Bill 4126 - To modify the funding distribution to the state park endowment fund and the State Parks Operational Fund 7. Other Business 8. Adjourn",
+  "witness_slip_url": null
+}
