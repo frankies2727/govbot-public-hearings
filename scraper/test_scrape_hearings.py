@@ -765,6 +765,11 @@ class MorePlaces(unittest.TestCase):
             self.assertEqual(main.write_place_data(doc, d), 2)
             self.assertEqual(sorted(p.name for p in Path(d).glob("*.json")),
                              ["index.json", "oh.json", "search.json", "us.json"])
+            more = dict(doc["hearings"][2], id="us-2", details_url="https://fr2")   # not on the page
+            main.write_place_data(doc, d, [doc["hearings"][2], more])
+            fed = json.loads((Path(d) / "search-federal.json").read_text())["rows"]
+            self.assertEqual([(r["i"], r.get("f")) for r in fed], [("us-1", None), ("us-2", 1)])
+            self.assertEqual([r["p"] for r in json.loads((Path(d) / "search.json").read_text())["rows"]].count("us"), 1)
 
     def test_search_index(self):
         self.assertEqual(main.fold("U.S. Senate: Café—H.B. 1234"), "us senate cafe hb 1234")
@@ -799,6 +804,17 @@ class MorePlaces(unittest.TestCase):
         self.assertEqual((chi["w"], chi.get("x"), chi.get("o"), chi["k"]), ("Thu Dec 10", 1, None, "2026-12-09T17:00:00"))
         self.assertEqual((us["w"], us["b"], us["o"]), ("Comments due Tue Dec 15", [["2026-1", ""]], 1))
         self.assertNotIn("z", us)
+        # Every open federal comment period is searchable, not only the few the page lists:
+        # one it doesn't list opens its own page (f), a paperwork review ranks lower (n).
+        extra = {"id": "us-2026-9", "jurisdiction": "us", "committee": "DOL", "category": "paperwork",
+                 "title": "Agency Information Collection Activities", "scheduled_iso": "2026-12-20",
+                 "scheduled_display": "Comments due Dec 20, 2026", "timezone": None, "status": "open",
+                 "witness_slip_url": "https://reg9", "details_url": "https://fr9", "location": "Online", "bills": []}
+        full = main.search_index(doc, [doc["hearings"][2], extra])
+        self.assertEqual([r["i"] for r in full["rows"]], ["il-1", "chi-1", "us-2026-1", "us-2026-9"])
+        on_page, off = full["rows"][2], full["rows"][3]
+        self.assertNotIn("f", on_page)
+        self.assertEqual((off["f"], off["n"], off["u"]), (1, 1, "https://fr9"))
         long = dict(doc["hearings"][0], title="word " * 100)
         self.assertLessEqual(len(main.search_index({"hearings": [long]})["rows"][0]["s"]), main.SEARCH_SUBJECT_MAX)
 

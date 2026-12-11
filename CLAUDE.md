@@ -568,9 +568,9 @@ shared opening.
 (plain JS, no libraries). The index is `site/hearings-data/search.json`, written by `search_index()` with the place files
 (`write_place_data`), one row per hearing in short keys (`p` place, `i` id, `d` date, `w` the date chip, `c` committee,
 `s` subject ≤240, `l` room, `b` [bill id, short title], `o` open for comment, `x` canceled, `k` comment deadline, `u` its own
-link, `z` time zone when it differs from the place's) plus two folded word lists (`h` committee and bill numbers, ranked
+link, `z` time zone when it differs from the place's, `f` a federal comment period the page doesn't list, so the result opens its Federal Register page, `n` a federal paperwork review, ranked at half) plus two folded word lists (`h` committee and bill numbers, ranked
 higher; `t` subject, bill titles and topics, room); a place's name and code are said once in `places`. `fold()` in Python
-and JS must match (U.S. → us, accents dropped, anything but a-z0-9 a space). The main page fetches nothing for search until
+and JS must match (U.S. → us, accents dropped, anything but a-z0-9 a space). Every open federal comment period is searchable (Dec 2026), not just the 7 rules and 2 notices per kind the page lists: `hearings-data/search-federal.json` (~980 rows, ~110 KB gzipped, written by `write_place_data` from the full Federal Register list) loads right after `search.json` and replaces its federal rows when it lands (`load(base, onFull)`), so state and local results never wait on it. The main page fetches nothing for search until
 the box is focused, typed in or "/" is pressed, then loads the script, its CSS and the index. Matching: every word must
 match (any order) as a whole word, a word start (3+ letters) or one typo (5+ letters, never a number); a run of short letter
 words before a number is a bill number (H.B. 1234 = hb1234); a few synonyms (hearing/meeting, testimony/testify/comment);
