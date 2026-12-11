@@ -7,23 +7,6 @@ X-WR-CALNAME:Pennsylvania hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:pa-os-811ae885a3b9@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261210T160000Z
-SUMMARY:Pennsylvania Commission on Sentencing
-DESCRIPTION:Quarterly Business Meetingvia Zoom (https://bit.ly/PCSCommMtgDe
- c102026- opens in a new tab)
-LOCATION:523 Irvis Bldg.\,Capitol Complex\,Harrisburg\, PA
-END:VEVENT
-BEGIN:VEVENT
-UID:pa-os-abc6df7b2e59@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261210T160000Z
-SUMMARY:Pennsylvania Commission on Sentencing
-DESCRIPTION:via Zoom https://bit.ly/PCSCommMtgDec102026- opens in a new tab
-LOCATION:523 Irvis Office\, Capital Complex\, Harrisburg\, PA
-END:VEVENT
-BEGIN:VEVENT
 UID:pa-os-7198b0270163@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261217T150000Z

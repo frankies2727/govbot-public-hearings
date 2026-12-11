@@ -7,17 +7,8 @@ X-WR-CALNAME:Tennessee hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tn-os-99933b6b51d6@govbot-public-hearings
-DTSTAMP:20261207T205745Z
-DTSTART:20261209T160000Z
-SUMMARY:Fiscal Review
-DESCRIPTION:
-LOCATION:House Hearing Room I\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvill
- e\, TN 37243
-END:VEVENT
-BEGIN:VEVENT
-UID:tn-os-a9c4029887d1@govbot-public-hearings
-DTSTAMP:20261209T223718Z
+UID:tn-os-8e5c20df5f2e@govbot-public-hearings
+DTSTAMP:20261211T001938Z
 DTSTART:20261215T150000Z
 SUMMARY:CLTA Joint Sub of Gov Op
 DESCRIPTION:
@@ -25,8 +16,8 @@ LOCATION:House Hearing Room I\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvill
  e\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-884c77e2fd98@govbot-public-hearings
-DTSTAMP:20261209T223718Z
+UID:tn-os-e57b84562630@govbot-public-hearings
+DTSTAMP:20261211T001938Z
 DTSTART:20261215T190000Z
 SUMMARY:Jud & Gov Joint Sub of Gov Op
 DESCRIPTION:
@@ -34,17 +25,8 @@ LOCATION:House Hearing Room I\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvill
  e\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-8850603c9519@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261216T150000Z
-SUMMARY:Ed.\, Health & GW Joint Sub of Gov Op
-DESCRIPTION:
-LOCATION:House Hearing Room I\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvill
- e\, TN 37243
-END:VEVENT
-BEGIN:VEVENT
-UID:tn-os-ebd8534b1410@govbot-public-hearings
-DTSTAMP:20261209T223718Z
+UID:tn-os-13fbfe2559d8@govbot-public-hearings
+DTSTAMP:20261211T001938Z
 DTSTART:20261216T150000Z
 SUMMARY:Advisory Task Force on Solid Waste
 DESCRIPTION:
@@ -52,8 +34,17 @@ LOCATION:House Hearing Room III\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvi
  lle\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-123ac238a0d0@govbot-public-hearings
-DTSTAMP:20261209T223718Z
+UID:tn-os-504e87e1db81@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261216T150000Z
+SUMMARY:Ed.\, Health & GW Joint Sub of Gov Op
+DESCRIPTION:
+LOCATION:House Hearing Room I\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvill
+ e\, TN 37243
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-os-e6745b1b60f1@govbot-public-hearings
+DTSTAMP:20261211T001938Z
 DTSTART:20261216T190000Z
 SUMMARY:Government Operations - Rule Review
 DESCRIPTION:
@@ -61,8 +52,8 @@ LOCATION:House Hearing Room I\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvill
  e\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-f06de96fe643@govbot-public-hearings
-DTSTAMP:20261209T223718Z
+UID:tn-os-56bdfc2bb8f7@govbot-public-hearings
+DTSTAMP:20261211T001938Z
 DTSTART:20261217T143000Z
 SUMMARY:TACIR
 DESCRIPTION:
@@ -70,8 +61,8 @@ LOCATION:House Hearing Room I\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvill
  e\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-78bff5fe6643@govbot-public-hearings
-DTSTAMP:20261209T223718Z
+UID:tn-os-d6c370372f2e@govbot-public-hearings
+DTSTAMP:20261211T001938Z
 DTSTART:20261217T170000Z
 SUMMARY:State Building Commission
 DESCRIPTION:
@@ -79,8 +70,8 @@ LOCATION:House Hearing Room II\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvil
  le\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-9d562d777848@govbot-public-hearings
-DTSTAMP:20261209T223718Z
+UID:tn-os-2b7d47c0b864@govbot-public-hearings
+DTSTAMP:20261211T001938Z
 DTSTART:20261217T173000Z
 SUMMARY:State Building Commission Executive Subcommittee
 DESCRIPTION:
@@ -88,8 +79,8 @@ LOCATION:House Hearing Room II\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvil
  le\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-9d19ee077ad0@govbot-public-hearings
-DTSTAMP:20261209T223718Z
+UID:tn-os-e2500ed436f3@govbot-public-hearings
+DTSTAMP:20261211T001938Z
 DTSTART:20270129T143000Z
 SUMMARY:TACIR
 DESCRIPTION:

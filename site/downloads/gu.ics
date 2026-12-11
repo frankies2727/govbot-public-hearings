@@ -7,94 +7,21 @@ X-WR-CALNAME:Guam hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:gu-os-e48ec37ba3d8@govbot-public-hearings
-DTSTAMP:20261207T205745Z
-DTSTART:20261209T060000Z
-SUMMARY:Presentation of Certificate No. 497-38 (LS) - Senator Jesse Lujan
-DESCRIPTION:ARCHIVE: https://youtube.com/live/oD-UlzkCJy4 Buenas yan Håfa 
- Adai! Please join me in presenting Certificate No. 497-38 (LS) – Jesse A
- . Lujan relative to recognizing the Guam Football Association for their de
- dication to the sport of Soccer\; and to commend the Team Guam at the FIFA
-  U15 World Cup Competition in Bali \, Baku\, Azerbaijan. Presentation of C
- ertificate 497-38 (LS) will take place on Wednesday\, December 9\, 2026\, 
- at 4:00 p.m. in the Public Hearing Room\, Guam Congress Bldg. in Hagatna .
-  We look forward to your attendance and participation. Si Yu’os Ma’ås
- e’.\nhttps://youtube.com/live/oD
-LOCATION:Public Hearing Room\, Guam Congress Bldg. in Hagatna
-URL:https://youtube.com/live/oD
-END:VEVENT
-BEGIN:VEVENT
-UID:gu-os-da16bc2bcda3@govbot-public-hearings
-DTSTAMP:20261207T205745Z
-DTSTART:20261209T080000Z
-SUMMARY:* Presentation - Resolution No. 234-38 (COR) - Senator William A. P
- arkinson
-DESCRIPTION:Håfa Adai! Please join us for the presentation of Resolution N
- o. 234-38 (COR) - William A. Parkinson. Relative to recognizing: Mrs. Lore
- to J. Dizon\, R.N.\, for thirty (30) years of nursing service to the peopl
- e of Guam\; and congratulating her on her retirement from Guam Regional Me
- dical City. The presentation will take place on Wednesday\, December 9\, 2
- 026 at 6:00PM at the Westin Resort. We look forward to your attendance and
-  participation. 12.7.26 11:08am (FN)\nBills: R23438
-LOCATION:Westin Resort.
-END:VEVENT
-BEGIN:VEVENT
-UID:gu-os-b807b9b10528@govbot-public-hearings
-DTSTAMP:20261207T012437Z
-DTSTART:20261209T221500Z
-SUMMARY:Flag Raising- Second Annual Insular Force Guard and Guam Combat Pat
- rol Memorial Day.
-DESCRIPTION:Hafa Adai Colleagues\, I am ask all of you to join me in raisin
- g the flag at the Guam Congress Building on Thursday morning\, December 10
- \, 2026\, at 8:15 a.m. in honor of the Second Annual Insular Force Guard a
- nd Guam Combat Patrol Memorial Day. As a reminder\, immediately following 
- the flag raising ceremony\, Senator Chris Barnett will be leading the Wrea
- th Laying Ceremony across the street at Plaza de Espana. Best Regards\, FR
- ANK F. BLAS\, JR. Speaker
-LOCATION:Guam Congress Building
-END:VEVENT
-BEGIN:VEVENT
-UID:gu-os-2e3fdb53f5f6@govbot-public-hearings
-DTSTAMP:20261207T205745Z
-DTSTART:20261210T041500Z
-SUMMARY:* PRESENTATION NOTICE for Certificate No. 485-38 (COR) - Senator Da
- rrel Christopher Barnett
-DESCRIPTION:Buenas yan Håfa Adai\, The presentation of Certificate No. 485
- -38 (COR) relative to recognizing the Tiyan High School’s AFJROTC Drill 
- Team will take place on Thursday\, December 10\, 2026\, at 2:15 p.m. at Ti
- yan High School in the Main Office. We look forward to your attendance and
-  participation. 12/7/26 4:15 PM (fn)
-LOCATION:Tiyan High School in the Main Office
-END:VEVENT
-BEGIN:VEVENT
-UID:gu-os-250ea28e6a14@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261210T060000Z
-SUMMARY:Certificate Presentation: December 10\, 2026 - Vice Speaker V. Anth
- ony Ada
-DESCRIPTION:The presentation of Certificate No. 498-38 (LS) – V. Anthony 
- Ada\, Christopher M. Dueñas - relative to recognizing the John F. Kennedy
-  High School Boys and Girls Cross Country Teams for their award-winning ac
- hievements at the 2026 Asia Pacific Invitational in Palau and the 2026 Kan
- to Invitational in Tokyo\, Japan\, will take place on Thursday\, December 
- 10\, 2026 at 4:00 pm in the Public Hearing Room of the Guam Congress Build
- ing . Correct notice has been attached to this email. We look forward to y
- our attendance and participation. Si Yu’os Ma’åse’. 12.9.26 8:57am 
- (FN)
-LOCATION:Public Hearing Room of the Guam Congress Building.
-END:VEVENT
-BEGIN:VEVENT
-UID:gu-os-f5c54de6969e@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261210T083000Z
-SUMMARY:* Presentation CMB Cert No. 500-38 (LS) -Senator Chris “Malafunks
- hun” Barnett
-DESCRIPTION:Buenas yan Håfa Adai\, The presentation of Certificate No. 500
- -38 (LS) relative to recognizing the Guam Women’s National Rugby Team wi
- ll take place on Thursday\, December 10\, 2026\, at 6:30 p.m. at Custom Fi
- tness Gym\, Asan. We look forward to your attendance and participation. 12
- .9.26 8:54am (FN)
-LOCATION:Custom Fitness Gym\, Asan.
+UID:gu-os-8a85df79502a@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261210T231500Z
+SUMMARY:* Presentation of Resolution No. 240-38 (COR) - Senator Jesse Lujan
+DESCRIPTION:Buenas yan Håfa Adai! Please join me in presenting Resolution 
+ No. 240-38 (COR) – Jesse A. Lujan relative to recognizing Goodwind Devel
+ opment Corporation and PowerUP on the grand opening of the PowerUP Family 
+ Entertainment Center at Micronesia Mall\; and commending its leadership an
+ d team on this milestone for Guam’s tourism\, entertainment and workforc
+ e. The presentation will take place on Friday\, December 11\, 2026 \, at 9
+ :15 a.m. at the PowerUP Family Entertainment Center at the Micronesia Mall
+  Food Court level in Harmon. We look forward to your attendance and partic
+ ipation. Si Yu’os Ma’åse’. 1…\nBills: R24038
+LOCATION:PowerUP Family Entertainment Center at the Micronesia Mall Food Co
+ urt level in Harmon.
 END:VEVENT
 BEGIN:VEVENT
 UID:gu-os-8ee0796ed4cb@govbot-public-hearings

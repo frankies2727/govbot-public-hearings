@@ -7,50 +7,14 @@ X-WR-CALNAME:Chicago City Council hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:chi-93d04c47-98c8-f111-aaae-001dd803847b@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261209T160000Z
-SUMMARY:City Council
-DESCRIPTION:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=93D04C4
- 7-98C8-F111-AAAE-001DD803847B
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=93D04C47-98C8-F
- 111-AAAE-001DD803847B
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-UID:chi-0220def4-dde1-f111-84ea-001dd80aa3cc@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261210T160000Z
-SUMMARY:Committee on Public Safety
-DESCRIPTION:Change of Times Only to 10:00 AM Subject Matter Hearing and Com
- mittee Meeting.\nhttps://chicityclerkelms.chicago.gov/Meeting/?meetingId=0
- 220DEF4-DDE1-F111-84EA-001DD80AA3CC
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=0220DEF4-DDE1-F
- 111-84EA-001DD80AA3CC
-END:VEVENT
-BEGIN:VEVENT
-UID:chi-64546a00-58ef-f111-84e9-001dd80b58e5@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20261210T163000Z
-SUMMARY:Committee on Housing and Real Estate
-DESCRIPTION:Votes Will Be Taken.\nhttps://chicityclerkelms.chicago.gov/Meet
- ing/?meetingId=64546A00-58EF-F111-84E9-001DD80B58E5
-LOCATION:201A\, 2nd Floor\, City Hall\, 121 North LaSalle Street - Chicago\
- , IL 60602
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=64546A00-58EF-F
- 111-84E9-001DD80B58E5
-END:VEVENT
-BEGIN:VEVENT
 UID:chi-de8de804-76df-f111-84ea-001dd80efcf5@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261214T160000Z
 SUMMARY:Committee on Finance
-DESCRIPTION:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=DE8DE80
- 4-76DF-F111-84EA-001DD80EFCF5
+DESCRIPTION:Bills: O2026-0029416\, O2026-0030641\, O2026-0030639\, O2026-00
+ 30642\, O2026-0030643\, O2026-0030635\, SO2026-0029411\, O2026-0029643\, O
+ 2026-0030617\nhttps://chicityclerkelms.chicago.gov/Meeting/?meetingId=DE8D
+ E804-76DF-F111-84EA-001DD80EFCF5
 LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=DE8DE804-76DF-F
@@ -61,8 +25,15 @@ UID:chi-e47d115d-3de4-f111-84ea-001dd80aa3cc@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261215T160000Z
 SUMMARY:Committee on Zoning\, Landmarks and Building Standards
-DESCRIPTION:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=E47D115
- D-3DE4-F111-84EA-001DD80AA3CC
+DESCRIPTION:Bills: O2026-0030367\, O2026-0030521\, O2026-0030523\, Or2026-0
+ 028250\, O2026-0030647\, Or2026-0030597\, Or2026-0030226\, Or2026-0030361\
+ , Or2026-0030358\, Or2026-0030357\, Or2026-0030354\, Or2026-0030360\, Or20
+ 26-0030356\, Or2026-0030544\, Or2026-0030443\, Or2026-0030442\, Or2026-002
+ 9729\, Or2026-0029727\, Or2026-0029689\, Or2026-0029660\, Or2026-0029661\,
+  Or2026-0029662\, Or2026-0030275\, O2026-0025471\, O2026-0028741\, O2026-0
+ 027372\, O2026-0029414\, O2026-0029363\, O2024-0011145\, O2026-0028742\, O
+ 2026-0027091\, O2026-0027096\nhttps://chicityclerkelms.chicago.gov/Meeting
+ /?meetingId=E47D115D-3DE4-F111-84EA-001DD80AA3CC
 LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=E47D115D-3DE4-F
@@ -80,6 +51,20 @@ LOCATION:201A\, 2nd Floor\, City Hall\, 121 North LaSalle Street - Chicago\
  , IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=983C0AD7-64EF-F
  111-84E9-001DD80AA3CC
+END:VEVENT
+BEGIN:VEVENT
+UID:chi-66ac58dc-bef4-f111-84eb-001dd803894a@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261215T170000Z
+SUMMARY:Committee on License and Consumer Protection
+DESCRIPTION:Bills: O2026-0029407\, O2026-0030377\, O2026-0030564\, O2026-00
+ 30606\, O2026-0030221\, O2026-0030604\, O2026-0030674\, O2026-0030672\nhtt
+ ps://chicityclerkelms.chicago.gov/Meeting/?meetingId=66AC58DC-BEF4-F111-84
+ EB-001DD803894A
+LOCATION:201A\, 2nd Floor\, City Hall\, 121 North LaSalle Street - Chicago\
+ , IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=66AC58DC-BEF4-F
+ 111-84EB-001DD803894A
 END:VEVENT
 BEGIN:VEVENT
 UID:chi-6e641cf7-3af3-f111-84eb-001dd80b58e5@govbot-public-hearings

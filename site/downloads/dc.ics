@@ -7,73 +7,16 @@ X-WR-CALNAME:District of Columbia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:dc-2435@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261209T150000Z
-SUMMARY:Human Services
-DESCRIPTION:Roundtable: Overcoming Barriers to Economic Mobility: Strengthe
- ning TANF’s Employment and Education Program and Bridging Benefits Cliff
- s\nhttps://lims.dccouncil.gov/Hearings/hearings/2435
-LOCATION:Room 412 (Track B)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
- 4
-URL:https://lims.dccouncil.gov/Hearings/hearings/2435
-END:VEVENT
-BEGIN:VEVENT
-UID:dc-3463@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261209T150000Z
-SUMMARY:Committee of the Whole
-DESCRIPTION:Oversight Hearing: Academic Achievement in the District of Colu
- mbia\nhttps://lims.dccouncil.gov/Hearings/hearings/3463
-LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
- 4
-URL:https://lims.dccouncil.gov/Hearings/hearings/3463
-END:VEVENT
-BEGIN:VEVENT
-UID:dc-3475@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261210T150000Z
-SUMMARY:Human Services
-DESCRIPTION:Bills: B260090\, B260471\nhttps://lims.dccouncil.gov/Hearings/h
- earings/3475
-LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
- 4
-URL:https://lims.dccouncil.gov/Hearings/hearings/3475
-END:VEVENT
-BEGIN:VEVENT
-UID:dc-3498@govbot-public-hearings
-DTSTAMP:20261205T015921Z
-DTSTART:20261210T150000Z
-SUMMARY:Executive Administration and Labor
-DESCRIPTION:Roundtable: Board of Elections : Update on the Handling of Accu
- sations of Fraudulent Petitioning\nhttps://lims.dccouncil.gov/Hearings/hea
- rings/3498
-LOCATION:Room 120 (Track D)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
- 4
-URL:https://lims.dccouncil.gov/Hearings/hearings/3498
-END:VEVENT
-BEGIN:VEVENT
-UID:dc-3511@govbot-public-hearings
-DTSTAMP:20261208T194310Z
-DTSTART:20261210T150000Z
+UID:dc-3521@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261211T143000Z
 SUMMARY:Transportation and the Environment
-DESCRIPTION:Roundtable: Energy and Environmental Issues for the RFK Campus 
- Redevelopment\nhttps://lims.dccouncil.gov/Hearings/hearings/3511
-LOCATION:Room 412 (Track B)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
- 4
-URL:https://lims.dccouncil.gov/Hearings/hearings/3511
-END:VEVENT
-BEGIN:VEVENT
-UID:dc-3488@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261210T180000Z
-SUMMARY:Committee of the Whole\, Subcommittee on Local Business Development
-DESCRIPTION:Oversight Hearing: Opportunities to Strengthen and Improve the 
- Certified Business Enterprise Program\nhttps://lims.dccouncil.gov/Hearings
- /hearings/3488
+DESCRIPTION:Council Period 26 Committee Activity Report of the Committee on
+  Transportation and the Environment\nhttps://lims.dccouncil.gov/Hearings/h
+ earings/3521
 LOCATION:Room 123 (Track C)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
  4
-URL:https://lims.dccouncil.gov/Hearings/hearings/3488
+URL:https://lims.dccouncil.gov/Hearings/hearings/3521
 END:VEVENT
 BEGIN:VEVENT
 UID:dc-3461@govbot-public-hearings

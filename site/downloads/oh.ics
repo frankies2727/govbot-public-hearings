@@ -6,4 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:Ohio hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:oh-cmte_h_rules_ref_1_2026-12-16-0800_1592@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261216T153000Z
+SUMMARY:Rules and Reference
+DESCRIPTION:https://www.ohiohouse.gov/committees/rules-and-reference/meetin
+ gs/cmte_h_rules_ref_1_2026-12-16-0800_1592
+LOCATION:House Chamber\, Ohio Statehouse\, Columbus
+URL:https://www.ohiohouse.gov/committees/rules-and-reference/meetings/cmte_
+ h_rules_ref_1_2026-12-16-0800_1592
+END:VEVENT
 END:VCALENDAR

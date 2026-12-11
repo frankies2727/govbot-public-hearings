@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.azleg.gov/Alis-Today/",
+  "chamber": "other",
+  "committee": "ALS Awareness Day",
+  "first_seen": "2026-12-11T00:19:38Z",
+  "id": "az-os-b2b2ae4278e3",
+  "jurisdiction": "az",
+  "location": "Historic Senate Chamber",
+  "scheduled_display": "2027-02-08T10:00:00",
+  "scheduled_iso": "2027-02-08T10:00:00",
+  "source": "www.azleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Phoenix",
+  "title": "",
+  "witness_slip_url": null
+}

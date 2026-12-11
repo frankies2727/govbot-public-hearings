@@ -1,5 +1,42 @@
 {
-  "bills": [],
+  "bills": [
+    {
+      "id": "O2026-0029416",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=213A1FE5-D8C7-F111-AAAE-001DD80B58E5"
+    },
+    {
+      "id": "O2026-0030641",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=DCC25AFB-84F2-F111-84E9-001DD800CF87"
+    },
+    {
+      "id": "O2026-0030639",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=D82B8F4C-83F2-F111-84E9-001DD800CF87"
+    },
+    {
+      "id": "O2026-0030642",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=9A8ACDE3-85F2-F111-84E9-001DD800CF87"
+    },
+    {
+      "id": "O2026-0030643",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=C4C2CEF5-85F2-F111-84E9-001DD800CF87"
+    },
+    {
+      "id": "O2026-0030635",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=7DF17B53-80F2-F111-84E9-001DD800CF87"
+    },
+    {
+      "id": "SO2026-0029411",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=19E47CC4-D2C7-F111-AAAE-001DD80B58E5"
+    },
+    {
+      "id": "O2026-0029643",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=C6CDA0AA-AECC-F111-A05C-001DD80B58E5"
+    },
+    {
+      "id": "O2026-0030617",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=21A094FD-5BF2-F111-84EB-001DD80AA3CC"
+    }
+  ],
   "chamber": "other",
   "comment_deadline": "2026-12-11T10:00:00",
   "committee": "Committee on Finance",

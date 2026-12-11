@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (credit Govbot Public Hearings)",
-  "meetings": 4973,
+  "meetings": 5015,
   "places": [
     {
       "code": "ak",
@@ -14,9 +14,9 @@
       "code": "al",
       "csv": "hearings-al.csv",
       "ics": "al.ics",
-      "meetings": 5,
+      "meetings": 6,
       "name": "Alabama",
-      "upcoming": 2
+      "upcoming": 3
     },
     {
       "code": "ar",
@@ -30,17 +30,17 @@
       "code": "az",
       "csv": "hearings-az.csv",
       "ics": "az.ics",
-      "meetings": 76,
+      "meetings": 82,
       "name": "Arizona",
-      "upcoming": 63
+      "upcoming": 68
     },
     {
       "code": "chi",
       "csv": "hearings-chi.csv",
       "ics": "chi.ics",
-      "meetings": 18,
+      "meetings": 19,
       "name": "Chicago City Council",
-      "upcoming": 8
+      "upcoming": 6
     },
     {
       "code": "cle",
@@ -56,15 +56,15 @@
       "ics": "co.ics",
       "meetings": 29,
       "name": "Colorado",
-      "upcoming": 16
+      "upcoming": 14
     },
     {
       "code": "cook",
       "csv": "hearings-cook.csv",
       "ics": "cook.ics",
-      "meetings": 11,
+      "meetings": 15,
       "name": "Cook County Board",
-      "upcoming": 6
+      "upcoming": 7
     },
     {
       "code": "cpd",
@@ -72,7 +72,7 @@
       "ics": "cpd.ics",
       "meetings": 2,
       "name": "Chicago Park District Board",
-      "upcoming": 2
+      "upcoming": 0
     },
     {
       "code": "cps",
@@ -86,25 +86,25 @@
       "code": "ct",
       "csv": "hearings-ct.csv",
       "ics": "ct.ics",
-      "meetings": 930,
+      "meetings": 932,
       "name": "Connecticut",
-      "upcoming": 24
+      "upcoming": 23
     },
     {
       "code": "cta",
       "csv": "hearings-cta.csv",
       "ics": "cta.ics",
-      "meetings": 2,
+      "meetings": 4,
       "name": "Chicago Transit Board",
-      "upcoming": 2
+      "upcoming": 3
     },
     {
       "code": "dc",
       "csv": "hearings-dc.csv",
       "ics": "dc.ics",
-      "meetings": 54,
+      "meetings": 55,
       "name": "District of Columbia",
-      "upcoming": 17
+      "upcoming": 12
     },
     {
       "code": "ga",
@@ -118,9 +118,9 @@
       "code": "gu",
       "csv": "hearings-gu.csv",
       "ics": "gu.ics",
-      "meetings": 594,
+      "meetings": 596,
       "name": "Guam",
-      "upcoming": 11
+      "upcoming": 6
     },
     {
       "code": "hi",
@@ -128,13 +128,13 @@
       "ics": "hi.ics",
       "meetings": 6,
       "name": "Hawaii",
-      "upcoming": 5
+      "upcoming": 3
     },
     {
       "code": "ia",
       "csv": "hearings-ia.csv",
       "ics": "ia.ics",
-      "meetings": 45,
+      "meetings": 47,
       "name": "Iowa",
       "upcoming": 4
     },
@@ -152,7 +152,7 @@
       "ics": "ky.ics",
       "meetings": 8,
       "name": "Kentucky",
-      "upcoming": 4
+      "upcoming": 0
     },
     {
       "code": "la",
@@ -160,15 +160,15 @@
       "ics": "la.ics",
       "meetings": 9,
       "name": "Louisiana",
-      "upcoming": 7
+      "upcoming": 0
     },
     {
       "code": "ma",
       "csv": "hearings-ma.csv",
       "ics": "ma.ics",
-      "meetings": 12,
+      "meetings": 13,
       "name": "Massachusetts",
-      "upcoming": 4
+      "upcoming": 3
     },
     {
       "code": "mi",
@@ -176,7 +176,7 @@
       "ics": "mi.ics",
       "meetings": 13,
       "name": "Michigan",
-      "upcoming": 2
+      "upcoming": 0
     },
     {
       "code": "mn",
@@ -184,7 +184,7 @@
       "ics": "mn.ics",
       "meetings": 22,
       "name": "Minnesota",
-      "upcoming": 14
+      "upcoming": 11
     },
     {
       "code": "mo",
@@ -192,7 +192,7 @@
       "ics": "mo.ics",
       "meetings": 4,
       "name": "Missouri",
-      "upcoming": 4
+      "upcoming": 0
     },
     {
       "code": "mp",
@@ -200,13 +200,13 @@
       "ics": "mp.ics",
       "meetings": 6,
       "name": "Northern Mariana Islands",
-      "upcoming": 2
+      "upcoming": 0
     },
     {
       "code": "ms",
       "csv": "hearings-ms.csv",
       "ics": "ms.ics",
-      "meetings": 2,
+      "meetings": 3,
       "name": "Mississippi",
       "upcoming": 0
     },
@@ -216,7 +216,7 @@
       "ics": "mt.ics",
       "meetings": 26,
       "name": "Montana",
-      "upcoming": 15
+      "upcoming": 14
     },
     {
       "code": "nc",
@@ -246,17 +246,17 @@
       "code": "nh",
       "csv": "hearings-nh.csv",
       "ics": "nh.ics",
-      "meetings": 132,
+      "meetings": 138,
       "name": "New Hampshire",
-      "upcoming": 37
+      "upcoming": 41
     },
     {
       "code": "nj",
       "csv": "hearings-nj.csv",
       "ics": "nj.ics",
-      "meetings": 422,
+      "meetings": 423,
       "name": "New Jersey",
-      "upcoming": 17
+      "upcoming": 5
     },
     {
       "code": "ny",
@@ -270,9 +270,9 @@
       "code": "oh",
       "csv": "hearings-oh.csv",
       "ics": "oh.ics",
-      "meetings": 50,
+      "meetings": 51,
       "name": "Ohio",
-      "upcoming": 0
+      "upcoming": 1
     },
     {
       "code": "ok",
@@ -296,7 +296,7 @@
       "ics": "pa.ics",
       "meetings": 6,
       "name": "Pennsylvania",
-      "upcoming": 4
+      "upcoming": 2
     },
     {
       "code": "pr",
@@ -320,7 +320,7 @@
       "ics": "sc.ics",
       "meetings": 27,
       "name": "South Carolina",
-      "upcoming": 13
+      "upcoming": 1
     },
     {
       "code": "sd",
@@ -336,21 +336,21 @@
       "ics": "tn.ics",
       "meetings": 11,
       "name": "Tennessee",
-      "upcoming": 10
+      "upcoming": 9
     },
     {
       "code": "usa",
       "csv": "hearings-usa.csv",
       "ics": "usa.ics",
-      "meetings": 70,
+      "meetings": 76,
       "name": "U.S. Congress",
-      "upcoming": 37
+      "upcoming": 18
     },
     {
       "code": "ut",
       "csv": "hearings-ut.csv",
       "ics": "ut.ics",
-      "meetings": 578,
+      "meetings": 579,
       "name": "Utah",
       "upcoming": 3
     },
@@ -358,9 +358,9 @@
       "code": "va",
       "csv": "hearings-va.csv",
       "ics": "va.ics",
-      "meetings": 71,
+      "meetings": 75,
       "name": "Virginia",
-      "upcoming": 52
+      "upcoming": 53
     },
     {
       "code": "wa",
@@ -368,7 +368,7 @@
       "ics": "wa.ics",
       "meetings": 43,
       "name": "Washington",
-      "upcoming": 25
+      "upcoming": 14
     },
     {
       "code": "wi",
@@ -392,7 +392,7 @@
       "ics": "wy.ics",
       "meetings": 40,
       "name": "Wyoming",
-      "upcoming": 6
+      "upcoming": 5
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=12/18/2026",
+  "chamber": "other",
+  "committee": "TACIR",
+  "first_seen": "2026-12-11T00:19:38Z",
+  "id": "tn-os-56bdfc2bb8f7",
+  "jurisdiction": "tn",
+  "location": "House Hearing Room I, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",
+  "scheduled_display": "2026-12-17T08:30:00",
+  "scheduled_iso": "2026-12-17T08:30:00",
+  "source": "wapp.capitol.tn.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://www.arkleg.state.ar.us/Calendars/Meetings",
   "chamber": "other",
   "committee": "ALC-Executive Subcommittee",
+  "details_url": "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F045%2F28150%2F28150.pdf",
   "first_seen": "2026-12-09T22:37:18Z",
   "id": "ar-os-61bcae62212d",
   "jurisdiction": "ar",
@@ -12,6 +12,6 @@
   "source": "www.arkleg.state.ar.us",
   "status": "scheduled",
   "timezone": "America/Chicago",
-  "title": "",
+  "title": "On the agenda: Consideration of a Waiver Request for Cooperative Purchasing Construction Services; North Little Rock School District - Mr. Brian Brown, Chief Financial Officer, NLRSD",
   "witness_slip_url": null
 }

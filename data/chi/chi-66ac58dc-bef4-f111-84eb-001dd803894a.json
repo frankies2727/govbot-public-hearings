@@ -1,0 +1,50 @@
+{
+  "bills": [
+    {
+      "id": "O2026-0029407",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=164A2B79-48C7-F111-AAAE-001DD80B58E5"
+    },
+    {
+      "id": "O2026-0030377",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=BB00F9D7-85E7-F111-84E9-001DD80B58E5"
+    },
+    {
+      "id": "O2026-0030564",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=0E9BF9C9-F8EF-F111-84E9-001DD80AA3CC"
+    },
+    {
+      "id": "O2026-0030606",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=B4CC8226-57F2-F111-84E9-001DD800CF87"
+    },
+    {
+      "id": "O2026-0030221",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=DD0FDFD1-B4E2-F111-84EA-001DD80EFCF5"
+    },
+    {
+      "id": "O2026-0030604",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=1C5BC094-55F2-F111-84EB-001DD803894A"
+    },
+    {
+      "id": "O2026-0030674",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=9FA171D2-2BF3-F111-84EB-001DD80B58E5"
+    },
+    {
+      "id": "O2026-0030672",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=C3443C7D-2BF3-F111-84EB-001DD80B58E5"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Committee on License and Consumer Protection",
+  "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=66AC58DC-BEF4-F111-84EB-001DD803894A",
+  "first_seen": "2026-12-11T00:19:38Z",
+  "id": "chi-66ac58dc-bef4-f111-84eb-001dd803894a",
+  "jurisdiction": "chi",
+  "location": "201A, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+  "scheduled_display": "2026-12-15T11:00:00",
+  "scheduled_iso": "2026-12-15T11:00:00",
+  "source": "chicityclerkelms.chicago.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

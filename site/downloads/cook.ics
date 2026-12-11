@@ -7,42 +7,6 @@ X-WR-CALNAME:Cook County Board hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:cook-lg-9640@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20261210T160000Z
-SUMMARY:Finance Committee of the Board of Directors of the Cook County Heal
- th and Hospitals System
-DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9640&
- GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
-LOCATION:1950 West Polk Street\, Room 5301\, Chicago Illinois
-URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9640&GID=301&
- G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
-END:VEVENT
-BEGIN:VEVENT
-UID:cook-lg-9642@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261210T160000Z
-SUMMARY:Cook County Commission on Human Rights
-DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9642&
- GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
-LOCATION:69 W Washington\, 22nd Floor\, Conference Room F\, Chicago\, IlL 6
- 0602
-URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9642&GID=301&
- G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
-END:VEVENT
-BEGIN:VEVENT
-UID:cook-lg-9643@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261210T200000Z
-SUMMARY:Board of Ethics
-DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9643&
- GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
-LOCATION:69 W. Washington\, 22nd Floor\, Conference Room F\, Chicago\, IL 6
- 0602
-URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9643&GID=301&
- G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
-END:VEVENT
-BEGIN:VEVENT
 UID:cook-lg-9641@govbot-public-hearings
 DTSTAMP:20261205T015921Z
 DTSTART:20261211T150000Z
@@ -66,6 +30,33 @@ URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9644&GID=301&
  G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
 END:VEVENT
 BEGIN:VEVENT
+UID:cook-lg-9634@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261216T153000Z
+SUMMARY:Rules and Administration Committee
+DESCRIPTION:Bills: 27-0264\, 27-0118\, 27-0261\, 27-0262\, 27-0263\nhttps:/
+ /cook-county.legistar.com/MeetingDetail.aspx?LEGID=9634&GID=301&G=F1990FE7
+ -FDB2-4981-9F7C-83B7F1CFD59A
+LOCATION:Cook County Building\, Board Room\, 118 North Clark Street\, Chica
+ go\, Illinois
+URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9634&GID=301&
+ G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+END:VEVENT
+BEGIN:VEVENT
+UID:cook-lg-9635@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261216T153000Z
+SUMMARY:Finance Committee
+DESCRIPTION:Bills: 27-0235\, 27-0020\, 27-0179\, 27-0201\, 27-0202\, 27-020
+ 3\, 27-0204\, 26-2767\, 27-0126\, 27-0173\, 27-0155\, 27-0131\, 27-0141\, 
+ 27-0174\nhttps://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9635&GI
+ D=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+LOCATION:Cook County Building\, Board Room\, 118 North Clark Street\, Chica
+ go\, Illinois
+URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9635&GID=301&
+ G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+END:VEVENT
+BEGIN:VEVENT
 UID:cook-lg-9636@govbot-public-hearings
 DTSTAMP:20261209T223718Z
 DTSTART:20261216T153000Z
@@ -76,6 +67,32 @@ DESCRIPTION:Bills: 27-0250\, 26-2794\, 27-0206\nhttps://cook-county.legista
 LOCATION:Cook County Building\, Board Room\, 118 North Clark Street\, Chica
  go\, Illinois
 URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9636&GID=301&
+ G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+END:VEVENT
+BEGIN:VEVENT
+UID:cook-lg-9637@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261216T160000Z
+SUMMARY:Finance Subcommittee on Litigation and Workers' Compensation
+DESCRIPTION:Bills: 27-0246\, 27-0216\, 27-0247\, 27-0248\nhttps://cook-coun
+ ty.legistar.com/MeetingDetail.aspx?LEGID=9637&GID=301&G=F1990FE7-FDB2-4981
+ -9F7C-83B7F1CFD59A
+LOCATION:Cook County Building\, Board Room\, 118 North Clark Street\, Chica
+ go\, Illinois
+URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9637&GID=301&
+ G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+END:VEVENT
+BEGIN:VEVENT
+UID:cook-lg-9188@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261217T170000Z
+SUMMARY:Board of Commissioners
+DESCRIPTION:Consent Meeting\nBills: 27-0105\, 27-0104\, 27-0259\, 27-0032\,
+  27-0019\, 27-0031\, 27-0029\nhttps://cook-county.legistar.com/MeetingDeta
+ il.aspx?LEGID=9188&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+LOCATION:Cook County Building\, Board Room\, 118 North Clark Street\, Chica
+ go\, Illinois
+URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9188&GID=301&
  G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
 END:VEVENT
 END:VCALENDAR

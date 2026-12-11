@@ -7,30 +7,6 @@ X-WR-CALNAME:Colorado hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:co-os-4a6e18d31ffe@govbot-public-hearings
-DTSTAMP:20261207T205745Z
-DTSTART:20261209T160000Z
-SUMMARY:Commission on Medicaid
-DESCRIPTION:On the agenda: Final Report Review\; Next Steps and Final Vote\
- nhttps://leg.colorado.gov/agenda/committee/202612712104608
-LOCATION:LSB A\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/202612712104608
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-d8c3033c586d@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261210T160000Z
-SUMMARY:Joint Budget Committee
-DESCRIPTION:On the agenda: Briefing for the Department of Health Care Polic
- y and Financing (Executive Director’s Office/ Medical…\; Presentation 
- by the Office of the State Auditor (State Auditor: Kerri Hunter) Concernin
- g Report on Audit…\; Briefing for the Department of Health Care Policy a
- nd Financing (Office of Community Living)\nhttps://leg.colorado.gov/agenda
- /committee/2026111615162813
-LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026111615162813
-END:VEVENT
-BEGIN:VEVENT
 UID:co-os-53fdb732a09d@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261211T160000Z
@@ -100,8 +76,11 @@ UID:co-os-f9a6ce56b992@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261215T160000Z
 SUMMARY:Joint Technology Committee
-DESCRIPTION:On the agenda: FY 2027-28 IT Capital Hearings\nhttps://leg.colo
- rado.gov/agenda/committee/202692207585511
+DESCRIPTION:On the agenda: Presentation from the Office of State Planning a
+ nd Budgeting\; Presentation from the Colorado Commission on Higher Educati
+ on/Colorado Department of Higher Education\; Presentation from Metropolita
+ n State University Denver\; Presentation from Colorado Mesa University …
+ \nhttps://leg.colorado.gov/agenda/committee/202692207585511
 LOCATION:SCR 352\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/202692207585511
 END:VEVENT
@@ -110,8 +89,11 @@ UID:co-os-190666ea78e0@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261216T160000Z
 SUMMARY:Joint Technology Committee
-DESCRIPTION:On the agenda: FY 2027-28 IT Capital Hearings Continued\nhttps:
- //leg.colorado.gov/agenda/committee/202692207590707
+DESCRIPTION:On the agenda: Presentation from the Colorado Department of Cor
+ rections\; Presentation from the Colorado Department of Health Care Policy
+  and Financing\; Presentation from the Colorado Department of Personnel an
+ d Administration\; Presentation from the Colorado Community College System
+ \nhttps://leg.colorado.gov/agenda/committee/202692207590707
 LOCATION:SCR 352\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/202692207590707
 END:VEVENT
@@ -161,8 +143,8 @@ SUMMARY:Joint Budget Committee
 DESCRIPTION:On the agenda: Hearing for Treasury\; Hearing for the Departmen
  t of Personnel\; Briefing for the Department of Public Safety (Division of
   Criminal Justice)\; Briefings for the Office of the Governor (Office of I
- nformation Technology)\, and Capital Construction…\nhttps://leg.colorado
- .gov/agenda/committee/2026112711453822
+ nformation Technology)\, and Capital Construction… …\nhttps://leg.colo
+ rado.gov/agenda/committee/2026112711453822
 LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/2026112711453822
 END:VEVENT
@@ -172,8 +154,10 @@ DTSTAMP:20261203T091311Z
 DTSTART:20261218T160000Z
 SUMMARY:Joint Budget Committee
 DESCRIPTION:On the agenda: Presentation of the December Economic and Revenu
- e Forecast by Legislative Council Staff & Office of State…\nhttps://leg.
- colorado.gov/agenda/committee/2026112711455819
+ e Forecast by Legislative Council Staff & Office of State…\; Discussion 
+ of the Impact of Ballot Measures With Legislative Council Staff\, JBC Staf
+ f\, Office of Legislative…\nhttps://leg.colorado.gov/agenda/committee/20
+ 26112711455819
 LOCATION:LSB B\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/2026112711455819
 END:VEVENT

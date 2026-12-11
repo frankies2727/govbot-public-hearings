@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://house.mo.gov/HearingsTimeOrder.aspx",
   "chamber": "joint",
   "committee": "Joint Committee on Administrative Rules",
+  "details_url": "https://house.mo.gov/HearingsTimeOrder.aspx",
   "first_seen": "2026-12-05T01:59:21Z",
   "id": "mo-os-a1ffcb3cc6af",
   "jurisdiction": "mo",

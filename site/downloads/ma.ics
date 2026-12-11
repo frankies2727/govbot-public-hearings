@@ -7,27 +7,6 @@ X-WR-CALNAME:Massachusetts hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ma-other-5827@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261209T160000Z
-SUMMARY:Committee
-DESCRIPTION:Massachusetts Commission on LGBTQ Aging - Quarterly Meeting\nht
- tps://malegislature.gov/Events/Hearings/Detail/5827
-LOCATION:Room 428 · 24 Beacon Street · Boston\, MA
-URL:https://malegislature.gov/Events/Hearings/Detail/5827
-END:VEVENT
-BEGIN:VEVENT
-UID:ma-joint-5826@govbot-public-hearings
-DTSTAMP:20261130T202548Z
-DTSTART:20261210T140000Z
-SUMMARY:Joint Committee on Public Service
-DESCRIPTION:Miscellaneous Bills\nBills: S3288\, S3303\, S3304\, H5705\, H57
- 14\, H5716\, H5717\, H5722\, H5723\, S3042\nhttps://malegislature.gov/Even
- ts/Hearings/Detail/5826
-LOCATION:Written Testimony Only · 24 Beacon Street · Boston\, MA
-URL:https://malegislature.gov/Events/Hearings/Detail/5826
-END:VEVENT
-BEGIN:VEVENT
 UID:ma-joint-5829@govbot-public-hearings
 DTSTAMP:20261208T194310Z
 DTSTART:20261215T140000Z
@@ -46,5 +25,15 @@ DESCRIPTION:Federal Changes to the 2030 Census Part II: Racial and Demograp
  hic Data\nhttps://malegislature.gov/Events/Hearings/Detail/5793
 LOCATION:A-1 · 24 Beacon Street · Boston\, MA
 URL:https://malegislature.gov/Events/Hearings/Detail/5793
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-joint-5830@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261221T140000Z
+SUMMARY:Joint Committee on Consumer Protection and Professional Licensure
+DESCRIPTION:Late-referred Local Alcohol Petition\nBills: H5735\nhttps://mal
+ egislature.gov/Events/Hearings/Detail/5830
+LOCATION:Written Testimony Only · 24 Beacon Street · Boston\, MA
+URL:https://malegislature.gov/Events/Hearings/Detail/5830
 END:VEVENT
 END:VCALENDAR

@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://lis.virginia.gov/schedule",
   "chamber": "other",
   "committee": "Virginia Board of Workforce Development",
+  "details_url": "https://go.boarddocs.com/va/vbwd/Board.nsf/Public",
   "first_seen": "2026-12-09T22:37:18Z",
   "id": "va-os-fe90f235a9ce",
   "jurisdiction": "va",

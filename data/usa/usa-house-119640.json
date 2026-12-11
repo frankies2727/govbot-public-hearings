@@ -1,7 +1,7 @@
 {
   "bills": [],
   "chamber": "house",
-  "committee": "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party",
+  "committee": "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa",
   "details_url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119640",
   "first_seen": "2026-12-08T19:43:10Z",
   "id": "usa-house-119640",
@@ -12,6 +12,6 @@
   "source": "docs.house.gov",
   "status": "scheduled",
   "timezone": "America/New_York",
-  "title": "HEARING",
+  "title": "American Strength and Our Enduring Competition with the CCP",
   "witness_slip_url": null
 }

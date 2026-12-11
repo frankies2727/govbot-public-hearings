@@ -1,9 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://apps.legislature.ky.gov/legislativecalendar",
   "chamber": "other",
   "committee": "Tobacco Settlement Agreement FUND Oversight Committee",
-  "details_url": null,
+  "details_url": "https://apps.legislature.ky.gov/CommitteeDocuments/44450/December%2010%202026%20Agenda.pdf",
   "first_seen": "2026-12-05T01:59:21Z",
   "id": "ky-os-db16291de045",
   "jurisdiction": "ky",

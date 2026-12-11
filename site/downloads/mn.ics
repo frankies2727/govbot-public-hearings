@@ -7,42 +7,16 @@ X-WR-CALNAME:Minnesota hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:mn-os-0fb80a1e0dc9@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20261209T160000Z
-SUMMARY:Senate Legislative Commission on Pensions and Retirement - Work Gro
- up on Vesting and Emergency Medical Providers in Relief Associations and t
- he SVF Plan
-DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2340
-URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2340
-END:VEVENT
-BEGIN:VEVENT
-UID:mn-os-9daf9302d5b3@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261210T190000Z
-SUMMARY:Senate Legislative Inspector General Advisory Commission
-DESCRIPTION:On the agenda: Update on Inspector General Recruitment and Scre
- ening Process\; Merging the Financial Crimes and Fraud Section of DPS into
-  the OIG Office of the Legislative Auditor…\; Commission Discussion\; Ot
- her Items as Determined by the Chair\nhttps://www.leg.mn.gov/cal?type=sing
- le&mtgid=c_2344
-URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2344
-END:VEVENT
-BEGIN:VEVENT
-UID:mn-os-e38807ec4854@govbot-public-hearings
-DTSTAMP:20261205T015921Z
-DTSTART:20261210T190000Z
-SUMMARY:Senate Legislative Commission on Pensions and Retirement - Work Gro
- up on Duty Disability and the Public Safety Officer's Benefit Account
-DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2347
-URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2347
-END:VEVENT
-BEGIN:VEVENT
 UID:mn-os-bffa58c754d8@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261211T160000Z
 SUMMARY:Senate Regent Candidate Advisory Council
-DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2343
+DESCRIPTION:On the agenda: Input from 2027-28 Higher Education Committee Ch
+ airs\; Discussion with Regent Penny Wheeler and Executive Director Brian S
+ teeves\, Office of the Board of Regents\; Review of Procedures for Selecti
+ on of Interviewees\; Selection of Interviewees First Congressional Distric
+ t Fourth Congressional District Sixth Congressional… …\nhttps://www.le
+ g.mn.gov/cal?type=single&mtgid=c_2343
 URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2343
 END:VEVENT
 BEGIN:VEVENT
@@ -58,12 +32,11 @@ UID:mn-os-1026dc6cf267@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261216T150000Z
 SUMMARY:Senate Legislative-Citizen Commission on Minnesota Resources
-DESCRIPTION:On the agenda: Director's Report\; Action: Emerging Issues Acco
- unt 2026 Round #2 Funding Recommendations\; U of MN- NRRI\, Post-Fire Wild
- erness Recovery: Mapping Hazards and Forest Regeneration in the BWCA\, Ale
- xis…\; U of MN\, In depth analysis of a hotspot of highly pathogenic avi
- an influenza virus activity in Minnesota\,… …\nhttps://www.leg.mn.gov/
- cal?type=single&mtgid=c_2227
+DESCRIPTION:On the agenda: Director's Report - FY26 ENRTF Project Final Rep
+ orts 6\; U of MN- NRRI\, Post-Fire Wilderness Recovery: Mapping Hazards an
+ d Forest Regeneration in the BWCA\, Alexis…\; U of MN\, In depth analysi
+ s of a hotspot of highly pathogenic avian influenza virus activity in Minn
+ esota\,…\nhttps://www.leg.mn.gov/cal?type=single&mtgid=c_2227
 URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2227
 END:VEVENT
 BEGIN:VEVENT

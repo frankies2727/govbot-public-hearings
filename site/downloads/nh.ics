@@ -7,30 +7,6 @@ X-WR-CALNAME:New Hampshire hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:nh-os-8c1eb438b115@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261210T140000Z
-SUMMARY:Current USE Board
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3159&et=2
-LOCATION:Department of Revenue Administration- Training Room 109 Pleasant S
- treet Concord NH
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=315
- 9&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-bd3e1d5725c7@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261210T140000Z
-SUMMARY:Current USE Board
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3159&et=2
-LOCATION:Department of Revenue Administration- Training Room 109 Pleasant S
- treet Concord NH
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=31
- 59&et=2
-END:VEVENT
-BEGIN:VEVENT
 UID:nh-os-979bd7d8c327@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261211T143000Z
@@ -209,6 +185,78 @@ DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
 LOCATION:Brown Building 129 Pleasant St Concord\, NH 03301
 URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
  08&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-4ae5039e5a17@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261217T190000Z
+SUMMARY:House Legislative Facilities Subcommittee
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=3258&et=2
+LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
+ 3301\, Room 100
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
+ 58&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-b15049258331@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261217T190000Z
+SUMMARY:House Legislative Facilities Subcommittee
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=3258&et=2
+LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
+ 3301\, Room 100
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=325
+ 8&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-5e41879959cb@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261217T191000Z
+SUMMARY:Joint Committee on Legislative Facilities
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=3259&et=2
+LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
+ 3301\, Room 100
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
+ 59&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-839ac1aa07b9@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261217T191000Z
+SUMMARY:Joint Committee on Legislative Facilities
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=3259&et=2
+LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
+ 3301\, Room 100
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=325
+ 9&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-57b313631ab3@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261217T192000Z
+SUMMARY:Senate Legislative Facilities Subcommittee
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=3256&et=2
+LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
+ 3301\, Room 100
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=325
+ 6&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-880b7faff839@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261217T192000Z
+SUMMARY:Senate Legislative Facilities Subcommittee
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=3256&et=2
+LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
+ 3301\, Room 100
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
+ 56&et=2
 END:VEVENT
 BEGIN:VEVENT
 UID:nh-os-c2075f7b6f0f@govbot-public-hearings

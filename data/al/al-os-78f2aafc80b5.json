@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://alaleg.gov/schedule/meetings",
+  "chamber": "other",
+  "committee": "License Plates, Legislative Oversight Committee Meeting",
+  "first_seen": "2026-12-11T00:19:38Z",
+  "id": "al-os-78f2aafc80b5",
+  "jurisdiction": "al",
+  "location": "Capitol Auditorium",
+  "scheduled_display": "2026-12-17T14:00:00",
+  "scheduled_iso": "2026-12-17T14:00:00",
+  "source": "alaleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

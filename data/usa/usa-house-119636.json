@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "house",
+  "committee": "House Committee on Homeland Security · Subcommittee on Transportation and Maritime Security",
+  "details_url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119636",
+  "first_seen": "2026-12-11T00:19:38Z",
+  "id": "usa-house-119636",
+  "jurisdiction": "usa",
+  "location": "310 · Cannon House Office Building · Washington, DC",
+  "scheduled_display": "2026-12-10T14:00:00",
+  "scheduled_iso": "2026-12-10T14:00:00",
+  "source": "docs.house.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "“Emerging Drone Threats and the Security of America’s Critical Infrastructure: Lessons from Ukraine, Iran, and the World Cup”",
+  "witness_slip_url": null
+}

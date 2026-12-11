@@ -1,0 +1,42 @@
+{
+  "bills": [
+    {
+      "id": "27-0246",
+      "slips": null,
+      "title": "Government Advocacy and Counsel Section",
+      "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81747&GUID=869CEF78-0ADC-4926-A389-9CAA17D46D04"
+    },
+    {
+      "id": "27-0216",
+      "slips": null,
+      "title": "PROPOSED LITIGATION PENDING Department: State’s Attorney’s Office, Civil Actions Bureau Request: Refer to the Board and/or the Finance Subcommittee on Workers’ Compensation Case Name: Deborah Sheridan v. Cook County…",
+      "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81722&GUID=67383CAC-80E4-4B31-9EE0-EF98858F76EC"
+    },
+    {
+      "id": "27-0247",
+      "slips": null,
+      "title": "REPORT Department: Civil Actions Bureau Report Title: Outside Counsel Invoice Report Period: 11-12-2026 - 12-09-2026 Summary: Special State’s Attorneys and Special Assistant State’s Attorneys’ Invoices for Approval",
+      "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81748&GUID=3FBD9A8F-94AE-4AA5-8FD5-8AADE45408F7"
+    },
+    {
+      "id": "27-0248",
+      "slips": null,
+      "title": "PROPOSED LITIGATION PENDING Department: State’s Attorney’s Office, Civil Actions Bureau Request: Refer to the Board and/or the Finance Subcommittee on Litigation Case Name: Appointment of Outside Counsel Case Number: N/A",
+      "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81749&GUID=D0AAC950-1153-48F8-9271-18C35064FC6C"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Finance Subcommittee on Litigation and Workers' Compensation",
+  "details_url": "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9637&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A",
+  "first_seen": "2026-12-11T00:19:38Z",
+  "id": "cook-lg-9637",
+  "jurisdiction": "cook",
+  "location": "Cook County Building, Board Room, 118 North Clark Street, Chicago, Illinois",
+  "scheduled_display": "2026-12-16T10:00:00",
+  "scheduled_iso": "2026-12-16T10:00:00",
+  "source": "cook-county.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

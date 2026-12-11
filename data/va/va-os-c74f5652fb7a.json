@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://lis.virginia.gov/schedule",
+  "chamber": "other",
+  "committee": "Advisory Council on Pediatric Autoimmune Neuropsychiatric Disorders (PANS)",
+  "first_seen": "2026-12-11T00:19:38Z",
+  "id": "va-os-c74f5652fb7a",
+  "jurisdiction": "va",
+  "location": "Associated with Streptococcal Infections and Pediatric Acute-Onset Neuropsychiatric Syndrome (PANDAS) Virtual Meeting",
+  "scheduled_display": "2027-11-09T13:00:00",
+  "scheduled_iso": "2027-11-09T13:00:00",
+  "source": "lis.virginia.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

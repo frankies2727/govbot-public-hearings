@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://lis.virginia.gov/schedule",
   "chamber": "other",
   "committee": "Chesapeake Bay Restoration Fund Advisory Committee",
+  "details_url": "https://lis.blob.core.windows.net/files/1232339.PDF",
   "first_seen": "2026-12-02T04:39:15Z",
   "id": "va-os-791d011fbb18",
   "jurisdiction": "va",

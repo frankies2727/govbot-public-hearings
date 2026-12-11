@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "27-0264",
+      "slips": null,
+      "title": "COMMITTEE MINUTES Approval of the minutes from the meeting of 11/18/2026",
+      "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81765&GUID=A0D537EB-464F-4465-A8D8-C53517DFCE7E"
+    },
+    {
+      "id": "27-0118",
+      "slips": null,
+      "title": "JOURNAL OF PROCEEDINGS COOK COUNTY CLERK, Monica Gordon, presented in printed form a record of the Journal of Proceedings of the special meeting held on October 29, 2026.",
+      "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81645&GUID=60DBE403-154B-4867-A10E-31127DD6C04A"
+    },
+    {
+      "id": "27-0261",
+      "slips": null,
+      "title": "JOURNAL OF PROCEEDINGS COOK COUNTY CLERK, Monica Gordon, presented in printed form a record of the Journal of Proceedings of the special meeting held on November 19, 2026.",
+      "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81762&GUID=D3193073-AF7A-48C9-B2BA-CEF0093E45D4"
+    },
+    {
+      "id": "27-0262",
+      "slips": null,
+      "title": "JOURNAL OF PROCEEDINGS COOK COUNTY CLERK, Monica Gordon, presented in printed form a record of the Journal of Proceedings of the regular meeting held on November 19, 2026.",
+      "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81763&GUID=2AD8572E-338C-4B89-B8A2-195FE6F3520E"
+    },
+    {
+      "id": "27-0263",
+      "slips": null,
+      "title": "JOURNAL OF PROCEEDINGS COOK COUNTY CLERK, Monica Gordon, presented in printed form a record of the Journal of Proceedings of the consent calendar meeting held on November 19, 2026.",
+      "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81764&GUID=A50207E1-E23D-4694-94EE-925334E0EE25"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Rules and Administration Committee",
+  "details_url": "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9634&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A",
+  "first_seen": "2026-12-11T00:19:38Z",
+  "id": "cook-lg-9634",
+  "jurisdiction": "cook",
+  "location": "Cook County Building, Board Room, 118 North Clark Street, Chicago, Illinois",
+  "scheduled_display": "2026-12-16T09:30:00",
+  "scheduled_iso": "2026-12-16T09:30:00",
+  "source": "cook-county.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

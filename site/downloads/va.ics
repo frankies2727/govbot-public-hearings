@@ -7,39 +7,13 @@ X-WR-CALNAME:Virginia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:va-os-121a297ccfeb@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261210T173000Z
-SUMMARY:Virginia Board of Workforce Development - Reports and Special Initi
- atives Committee
-DESCRIPTION:
-LOCATION:2221 Edward Holland Drive\, Ste 500\, Richmond
-END:VEVENT
-BEGIN:VEVENT
-UID:va-os-b86146e96907@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261210T190000Z
-SUMMARY:Virginia Board of Workforce Development - Customer Opportunity and 
- Success Committee
-DESCRIPTION:
-LOCATION:and Operations and Performance Committee Virginia Works\, 2221 Edw
- ard Holland Drive\, Richmond
-END:VEVENT
-BEGIN:VEVENT
-UID:va-os-5922e8273908@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261210T203000Z
-SUMMARY:Virginia Board of Workforce Development - Executive Committee
-DESCRIPTION:
-LOCATION:2221 Edward Holland Drive\, Richmond
-END:VEVENT
-BEGIN:VEVENT
 UID:va-os-fe90f235a9ce@govbot-public-hearings
 DTSTAMP:20261209T223718Z
 DTSTART:20261211T140000Z
 SUMMARY:Virginia Board of Workforce Development
-DESCRIPTION:
+DESCRIPTION:https://go.boarddocs.com/va/vbwd/Board.nsf/Public
 LOCATION:2221 Edward Holland Drive\, Richmond
+URL:https://go.boarddocs.com/va/vbwd/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-dfb3f76d914d@govbot-public-hearings
@@ -55,8 +29,9 @@ UID:va-os-791d011fbb18@govbot-public-hearings
 DTSTAMP:20261202T043915Z
 DTSTART:20261211T180000Z
 SUMMARY:Chesapeake Bay Restoration Fund Advisory Committee
-DESCRIPTION:
+DESCRIPTION:https://lis.blob.core.windows.net/files/1232339.PDF
 LOCATION:Senate Room C\, Room 311\, General Assembly Building
+URL:https://lis.blob.core.windows.net/files/1232339.PDF
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-4ce1513c6556@govbot-public-hearings
@@ -65,6 +40,15 @@ DTSTART:20261214T150000Z
 SUMMARY:Joint Legislative Audit and Review Commission
 DESCRIPTION:
 LOCATION:Senate Room B\, Room 306\, General Assembly Building
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-19951dcc3439@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261214T180000Z
+SUMMARY:Cannabis Equity Reinvestment Board
+DESCRIPTION:https://lis.blob.core.windows.net/files/1232340.PDF
+LOCATION:Patrick Henry Building\, 1111 East Broad Street\, Richmond
+URL:https://lis.blob.core.windows.net/files/1232340.PDF
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-907a3bcf9b51@govbot-public-hearings
@@ -469,5 +453,35 @@ SUMMARY:Hampton Roads Caucus
 DESCRIPTION:
 LOCATION:House South Subcommittee Room\, Room 210\, General Assembly Buildi
  ng
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-f9879027d401@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20270527T170000Z
+SUMMARY:Advisory Council on Pediatric Autoimmune Neuropsychiatric Disorders
+  (PANS)
+DESCRIPTION:
+LOCATION:Associated with Streptococcal Infections and Pediatric Acute-Onset
+  Neuropsychiatric Syndrome (PANDAS) Virtual Meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-80f2f42d1812@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20270720T170000Z
+SUMMARY:Advisory Council on Pediatric Autoimmune Neuropsychiatric Disorders
+  (PANS)
+DESCRIPTION:
+LOCATION:Associated with Streptococcal Infections and Pediatric Acute-Onset
+  Neuropsychiatric Syndrome (PANDAS) Location to be determined
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-c74f5652fb7a@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20271109T180000Z
+SUMMARY:Advisory Council on Pediatric Autoimmune Neuropsychiatric Disorders
+  (PANS)
+DESCRIPTION:
+LOCATION:Associated with Streptococcal Infections and Pediatric Acute-Onset
+  Neuropsychiatric Syndrome (PANDAS) Virtual Meeting
 END:VEVENT
 END:VCALENDAR

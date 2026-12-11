@@ -7,12 +7,16 @@ X-WR-CALNAME:Chicago Transit Board hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:cta-20261209-board@govbot-public-hearings
-DTSTAMP:20261129T181048Z
-DTSTART:20261209T060000Z
+UID:cta-20261214-chicago-transit-board@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261214T143000Z
 SUMMARY:Chicago Transit Board
-DESCRIPTION:Regular board meeting
-LOCATION:CTA headquarters\, 567 W. Lake St.\, 2nd floor Board Room
+DESCRIPTION:Regular board meeting\nhttps://www.transitchicago.com/assets/1/
+ 21/December_2026_-_Notice_-_Regular_Board.pdf?44819
+LOCATION:CTA Headquarters\, 567 West Lake Street\, Boardroom\, 2nd Floor\, 
+ Chicago\, IL \, 60661
+URL:https://www.transitchicago.com/assets/1/21/December_2026_-_Notice_-_Reg
+ ular_Board.pdf?44819
 END:VEVENT
 BEGIN:VEVENT
 UID:cta-20261214-regular-board-meeting-of-chicago-transit@govbot-public-hea
@@ -26,5 +30,17 @@ LOCATION:CTA Headquarters\, 567 West Lake Street\, Boardroom\, 2nd Floor\,
  Chicago\, IL \, 60661
 URL:https://www.transitchicago.com/assets/1/21/ChangeofDate_TimePublication
  _-Dec2026.pdf?44755
+END:VEVENT
+BEGIN:VEVENT
+UID:cta-20261214-committee-on-finance-audit-budget@govbot-public-hearings
+DTSTAMP:20261211T001938Z
+DTSTART:20261214T143500Z
+SUMMARY:Committee on Finance\, Audit & Budget
+DESCRIPTION:https://www.transitchicago.com/assets/1/21/December_2026_-_Noti
+ ce_-_FAB.pdf?44818
+LOCATION:CTA Headquarters\, 567 West Lake Street\, Boardroom\, 2nd Floor\, 
+ Chicago\, IL \, 60661
+URL:https://www.transitchicago.com/assets/1/21/December_2026_-_Notice_-_FAB
+ .pdf?44818
 END:VEVENT
 END:VCALENDAR

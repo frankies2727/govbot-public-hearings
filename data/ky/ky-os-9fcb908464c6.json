@@ -1,9 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://apps.legislature.ky.gov/legislativecalendar",
   "chamber": "other",
   "committee": "Administrative Regulation Review Subcommittee",
-  "details_url": null,
+  "details_url": "https://apps.legislature.ky.gov/CommitteeDocuments/45931/December_2026%20Detailed%20Agenda.pdf",
   "first_seen": "2026-12-05T01:59:21Z",
   "id": "ky-os-9fcb908464c6",
   "jurisdiction": "ky",

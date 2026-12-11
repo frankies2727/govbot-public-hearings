@@ -1,5 +1,5 @@
 ﻿jurisdiction,place,date,time,timezone,committee,chamber,title,location,status,bills,details_url,first_seen,id
 mo,Missouri,2026-12-09,11:00,America/Chicago,Joint Committee on Public Employee Retirement,joint,,Joint Hearing Room (117),scheduled,,,2026-12-02T04:39:15Z,mo-os-4ca4f37b49af
 mo,Missouri,2026-12-09,11:00,America/Chicago,Joint Committee on Public Employee Retirement,joint,,"Joint Committee Room - 117, 201 W Capitol Ave, Jefferson City, MO 65101",scheduled,,,2026-12-02T04:39:15Z,mo-os-78a00f3be10b
-mo,Missouri,2026-12-10,10:00,America/Chicago,Joint Committee on Administrative Rules,joint,,Joint Hearing Room (117),scheduled,,,2026-12-05T01:59:21Z,mo-os-a1ffcb3cc6af
+mo,Missouri,2026-12-10,10:00,America/Chicago,Joint Committee on Administrative Rules,joint,,Joint Hearing Room (117),scheduled,,https://house.mo.gov/HearingsTimeOrder.aspx,2026-12-05T01:59:21Z,mo-os-a1ffcb3cc6af
 mo,Missouri,2026-12-10,10:00,America/Chicago,Joint Committee on Administrative Rules,joint,,"JCR-117, 201 W Capitol Ave, Jefferson City, MO 65101",scheduled,,,2026-12-05T01:59:21Z,mo-os-db5a39759a0b

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.azleg.gov/Alis-Today/",
+  "chamber": "other",
+  "committee": "AzPPO Advocacy & Education Luncheon",
+  "first_seen": "2026-12-11T00:19:38Z",
+  "id": "az-os-0fa9bd362f9c",
+  "jurisdiction": "az",
+  "location": "Historic Senate Chamber",
+  "scheduled_display": "2027-02-09T09:15:00",
+  "scheduled_iso": "2027-02-09T09:15:00",
+  "source": "www.azleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Phoenix",
+  "title": "",
+  "witness_slip_url": null
+}

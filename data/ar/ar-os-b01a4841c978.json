@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://www.arkleg.state.ar.us/Calendars/Meetings",
   "chamber": "other",
   "committee": "ALC - Lottery Oversight Subcommittee",
+  "details_url": "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F041%2F28093%2F28093.pdf",
   "first_seen": "2026-11-28T05:04:21Z",
   "id": "ar-os-b01a4841c978",
   "jurisdiction": "ar",
@@ -12,6 +12,6 @@
   "source": "www.arkleg.state.ar.us",
   "status": "scheduled",
   "timezone": "America/Chicago",
-  "title": "",
+  "title": "On the agenda: Office of Arkansas Lottery Director’s Monthly Disclosures Report; Office of Arkansas Lottery Director’s Annual Report (A.C.A. 23-115-302(b)(9)); ADHE Report on Scholarship Recipients (A.C.A. § 6-85-219 (c)); Recommendations for the Arkansas Academic Challenge Scholarship Program (A.C.A. § 6-85-219) …",
   "witness_slip_url": null
 }

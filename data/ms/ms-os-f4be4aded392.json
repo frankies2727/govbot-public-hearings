@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+  "chamber": "other",
+  "committee": "Rules AR+10",
+  "first_seen": "2026-12-11T00:19:38Z",
+  "id": "ms-os-f4be4aded392",
+  "jurisdiction": "ms",
+  "location": "400 High St, Jackson, MS 39201, 105",
+  "scheduled_display": "Dec 9, 2026 · time not posted",
+  "scheduled_iso": "2026-12-09T00:00:00",
+  "source": "billstatus.ls.state.ms.us",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

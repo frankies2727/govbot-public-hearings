@@ -6,28 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Northern Mariana Islands hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:mp-9491@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20261208T233000Z
-SUMMARY:Senate Standing Committee on Rules & Procedure
-DESCRIPTION:https://www.cnmileg.net/resources/files/24th%20Senate/RULES%20A
- ND%20PROCEDURES%20NOTICE%20OF%20COMMITTEE%20MEETING%20-%2012.04.26.pdf
-LOCATION:Senate Chamber at the Vice Speaker Jesus P. Mafnas Memorial Buildi
- ng\, Capitol Hill\, Saipan
-URL:https://www.cnmileg.net/resources/files/24th%20Senate/RULES%20AND%20PRO
- CEDURES%20NOTICE%20OF%20COMMITTEE%20MEETING%20-%2012.04.26.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:mp-9492@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20261210T000000Z
-SUMMARY:Senate Standing Committee on Fiscal Affairs
-DESCRIPTION:https://www.cnmileg.net/resources/files/24th%20Senate/FA%20Comm
- ittee%20Meeting%20121026.pdf
-LOCATION:Senate Chamber at the Vice Speaker Jesus P. Mafnas Memorial Buildi
- ng\, Capitol Hill\, Saipan
-URL:https://www.cnmileg.net/resources/files/24th%20Senate/FA%20Committee%20
- Meeting%20121026.pdf
-END:VEVENT
 END:VCALENDAR

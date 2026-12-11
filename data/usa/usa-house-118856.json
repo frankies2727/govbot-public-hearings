@@ -1,0 +1,36 @@
+{
+  "bills": [
+    {
+      "id": "S4668",
+      "slips": null,
+      "title": "Protect College Sports Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
+    },
+    {
+      "id": "HR11244",
+      "slips": null,
+      "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11244"
+    },
+    {
+      "id": "HR11245",
+      "slips": null,
+      "title": "Foreign Intelligence Accountability Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11245"
+    }
+  ],
+  "chamber": "house",
+  "committee": "House Committee on Rules",
+  "details_url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118856",
+  "first_seen": "2026-12-11T00:19:38Z",
+  "id": "usa-house-118856",
+  "jurisdiction": "usa",
+  "location": "H-313 · U.S. Capitol · Washington, DC",
+  "scheduled_display": "2026-12-14T16:00:00",
+  "scheduled_iso": "2026-12-14T16:00:00",
+  "source": "docs.house.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}
