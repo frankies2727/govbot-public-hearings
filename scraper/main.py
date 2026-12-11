@@ -3166,18 +3166,23 @@ def place_data(doc):
     return index, files
 
 
-def write_place_data(doc, out_dir):
+def write_place_data(doc, out_dir, federal=None):
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     index, files = place_data(doc)
     for old in out.glob("*.json"):              # a place with nothing left loses its file
-        if old.stem not in ("index", "search") and old.stem not in files:
+        if old.stem not in ("index", "search", "search-federal") and old.stem not in files:
             old.unlink()
     dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")) + "\n"
     (out / "index.json").write_text(dump(index))
     for code, f in files.items():
         (out / f"{code}.json").write_text(dump(f))
     (out / "search.json").write_text(dump(search_index(doc)))
+    # Every open federal comment period, for search (the page lists the soonest few): its own
+    # file, loaded after search.json, so state and local results never wait on it.
+    if federal is not None:
+        rows = [r for r in search_index(doc, federal)["rows"] if r["p"] == "us"]
+        (out / "search-federal.json").write_text(dump({"generated_at": doc.get("generated_at"), "rows": rows}))
     return len(files)
 
 
@@ -3240,13 +3245,20 @@ def _clip(text, n):
     return text if len(text) <= n else text[:n - 1].rstrip(" ,;:") + "…"
 
 
-def search_index(doc):
+def search_index(doc, federal=None):
     """hearings.json -> the search index. Pure. Rows keep the feed's order (the page sorts).
     A place's name, code and usual time zone are said once, in `places`: its words match every
-    one of its rows, and a row names its time zone (`z`) only when it differs."""
+    one of its rows, and a row names its time zone (`z`) only when it differs.
+    `federal`: every open federal comment period (the page shows only the soonest few). Those
+    the page doesn't list carry `f` (the result opens the Federal Register's page itself), and
+    paperwork reviews carry `n` (ranked below rules and hearings)."""
     names = {j["code"]: j.get("name") or j["code"].upper() for j in doc.get("jurisdictions") or []}
+    hearings = doc.get("hearings") or []
+    on_page = {h["id"] for h in hearings}
+    if federal is not None:
+        hearings = [h for h in hearings if h["jurisdiction"] != "us"] + list(federal)
     by = {}
-    for h in doc.get("hearings") or []:
+    for h in hearings:
         by.setdefault(h["jurisdiction"], []).append(h)
     places, rows = {}, []
     for code in sorted(by):
@@ -3256,7 +3268,7 @@ def search_index(doc):
                         "h": fold_words(names.get(code, code), code)}
         if tz:
             places[code]["z"] = tz
-    for h in doc.get("hearings") or []:
+    for h in hearings:
         code = h["jurisdiction"]
         bills = h.get("bills") or []
         btitle = lambda b: b.get("govbot_title") or b.get("title") or ""
@@ -3282,6 +3294,10 @@ def search_index(doc):
         link = h.get("details_url") or h.get("witness_slip_url")
         if link:
             r["u"] = link
+        if code == "us" and h["id"] not in on_page and link:
+            r["f"] = 1
+        if h.get("category") == "paperwork":
+            r["n"] = 1
         rows.append(r)
     return {"generated_at": doc.get("generated_at"), "places": places, "rows": rows}
 
@@ -4222,6 +4238,11 @@ def main():
                   file=sys.stderr)
 
     doc = assemble(hearings, codes, source, now)
+    # Search covers every open federal comment period, not only the few the page lists.
+    today = now.strftime("%Y-%m-%d")
+    federal = [h for h in hearings if h["jurisdiction"] == "us"
+               and (not h.get("scheduled_iso") or h["scheduled_iso"][:10] >= today)]
+    federal.sort(key=lambda h: (h.get("scheduled_iso") or "9999", h["id"]))
     text = json.dumps(doc, indent=2, ensure_ascii=False) + "\n"
     if args.output == "-":
         sys.stdout.write(text)
@@ -4232,7 +4253,7 @@ def main():
               f"to {args.output}", file=sys.stderr)
 
     if args.place_data_dir:
-        n = write_place_data(doc, args.place_data_dir)
+        n = write_place_data(doc, args.place_data_dir, federal)
         print(f"wrote the page's data for {n} places to {args.place_data_dir}", file=sys.stderr)
 
     if args.rss:

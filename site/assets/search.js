@@ -185,7 +185,8 @@
       maps[0].forEach((s, i) => {
         let tot = s;
         for (let k = 1; k < maps.length; k++) { const v = maps[k].get(i); if (!v) return; tot += v; }
-        hits.set(i, tot);
+        // A federal paperwork review ("Agency Information Collection Activities…") ranks below rules and hearings.
+        hits.set(i, data.rows[i].n ? tot / 2 : tot);
       });
     } else hits = new Map(data.rows.map((r, i) => [i, 0]));
     const clocks = {};
@@ -285,13 +286,23 @@
   }
 
   let dataP = null;
-  function load(base) {
+  // search.json first; then search-federal.json (every open federal comment period, ~100 KB
+  // compressed), merged in when it lands: `onFull` gets the fuller index then. Without it,
+  // federal results are the few the page lists.
+  let fullP = null;
+  function load(base, onFull) {
     if (!dataP) {
-      dataP = fetch((base || "") + "hearings-data/search.json")
-        .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-        .then(prepare)
-        .catch((e) => { dataP = null; throw e; });
+      const raw = fetch((base || "") + "hearings-data/search.json")
+        .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+      dataP = raw.then(prepare).catch((e) => { dataP = fullP = null; throw e; });
+      fullP = raw.then((main) => fetch((base || "") + "hearings-data/search-federal.json")
+        .then((r) => (r.ok ? r.json() : null))
+        .then((fed) => (fed && fed.rows && fed.rows.length
+          ? prepare(Object.assign({}, main, { rows: main.rows.filter((r) => r.p !== "us").concat(fed.rows) }))
+          : null)))
+        .catch(() => null);
     }
+    if (onFull) fullP.then((d) => { if (d) onFull(d); });
     return dataP;
   }
 
@@ -309,8 +320,9 @@
   }
   function forget() { try { localStorage.removeItem(RECENT_KEY); } catch (e) { /* fine */ } }
 
-  // Where a result opens: its place on the main page, with the hearing found and flashed there.
-  const hearingHref = (home, r) => home + "#hg-" + r.p + "/" + encodeURIComponent(r.i);
+  // Where a result opens: its place on the main page, with the hearing found and flashed there;
+  // a federal comment period the page doesn't list (`f`) opens its own Federal Register page.
+  const hearingHref = (home, r) => (r.f ? r.u : home + "#hg-" + r.p + "/" + encodeURIComponent(r.i));
 
   // One result card. Its main link opens the hearing in its place's panel; its own official
   // page (when it has one) is a separate link beside it.
@@ -319,6 +331,10 @@
     const li = el("li", "hs-item" + (r.x ? " is-canceled" : ""));
     const a = el("a", "hs-card");
     a.href = hearingHref(home, r);
+    if (r.f) {
+      a.target = "_blank"; a.rel = "noopener";
+      a.setAttribute("aria-label", (r.c || P.n || "") + ": " + (r.s || "") + " (Federal Register, opens in a new tab)");
+    }
     const top = el("span", "hs-top");
     top.append(el("span", "hs-when", r.w || prettyDue(r.d)));
     if (r.x) top.append(el("span", "hs-pill is-canceled", "Canceled"));
@@ -351,7 +367,7 @@
     }
     a.addEventListener("click", () => onOpen && onOpen(r));
     li.append(a);
-    if (r.u) {
+    if (r.u && !r.f) {
       li.classList.add("has-own");
       const own = el("a", "hs-own", r.p === "us" ? "Read the rule ↗" : "Official page ↗");
       own.href = r.u; own.target = "_blank"; own.rel = "noopener";
@@ -482,7 +498,8 @@
     // Leave the box and its results: they fold away.
     form.addEventListener("focusout", (e) => { if (!form.contains(e.relatedTarget)) setTimeout(() => { if (!form.contains(document.activeElement)) close(); }, 0); });
     document.addEventListener("pointerdown", (e) => { if (!form.contains(e.target)) close(); });
-    return load("").then((d) => { data = d; if (document.activeElement === input) render(); })
+    const got = (d) => { data = d; if (document.activeElement === input) render(); };
+    return load("", got).then(got)
       .catch(() => { if (input.value.trim()) { drop.replaceChildren(el("p", "hs-wait", "Search didn’t load right now. Please try again shortly.")); drop.hidden = false; } });
   }
 
@@ -617,12 +634,13 @@
     slashFocus(input);
     if (input.value.trim()) remember(input.value.trim());
     render(false);
-    return load(opts.base || "").then((d) => { data = d; render(false); })
+    const got = (d) => { data = d; render(false); };
+    return load(opts.base || "", got).then(got)
       .catch(() => { failed = true; render(false); });
   }
 
   const api = { fold, parse, edit1, lev, prepare, search, top, suggest, matcher, nowIn, addDays, prettyDue,
-    load, dropdown, page, slashFocus, recent, remember, forget };
+    load, dropdown, page, slashFocus, recent, remember, forget, hearingHref };
   if (typeof module === "object" && module.exports) module.exports = api;
   else root.HearingSearch = api;
 })(typeof window !== "undefined" ? window : globalThis);
