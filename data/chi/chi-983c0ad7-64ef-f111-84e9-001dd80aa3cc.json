@@ -1,5 +1,10 @@
 {
-  "bills": [],
+  "bills": [
+    {
+      "id": "R2026-0027168",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=F84833D7-6680-F111-AB0E-001DD80216AA"
+    }
+  ],
   "chamber": "other",
   "committee": "Committee on Workforce Development",
   "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=983C0AD7-64EF-F111-84E9-001DD80AA3CC",

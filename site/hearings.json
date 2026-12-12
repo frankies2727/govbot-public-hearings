@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:41:19Z",
+  "generated_at": "2026-12-12T23:17:17Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -270,7 +270,8 @@
       "code": "wy",
       "name": "Wyoming",
       "participation": "contact_only",
-      "portal_url": "https://www.wyoleg.gov/"
+      "portal_url": "https://www.wyoleg.gov/",
+      "last_confirmed": "2026-12-12T00:41:19Z"
     }
   ],
   "counts": {
@@ -2714,39 +2715,82 @@
       "bills": [
         {
           "id": "O2026-0029416",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=213A1FE5-D8C7-F111-AAAE-001DD80B58E5",
+          "govbot_title": "Permit fee waivers for Chicago Board of Education, its contractors or contracting vendors, for buildings, facilities and improvements operated for public or government use for Year 2027",
+          "govbot_tags": [
+            "budget & taxes",
+            "education",
+            "government operations"
+          ]
         },
         {
           "id": "O2026-0030641",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=DCC25AFB-84F2-F111-84E9-001DD800CF87",
+          "govbot_title": "Intergovernmental agreement with Chicago Board of Education to provide tax increment financing (TIF) assistance for improvements at John T. McCutcheon Elementary School at 4865 N Sheridan Rd",
+          "govbot_tags": [
+            "budget & taxes",
+            "education"
+          ]
         },
         {
           "id": "O2026-0030639",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=D82B8F4C-83F2-F111-84E9-001DD800CF87",
+          "govbot_title": "Intergovernmental agreement with Chicago Board of Education to provide tax increment financing (TIF) assistance for improvements at Theodore Roosevelt High School at 3436 W Wilson Ave",
+          "govbot_tags": [
+            "budget & taxes",
+            "education"
+          ]
         },
         {
           "id": "O2026-0030642",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=9A8ACDE3-85F2-F111-84E9-001DD800CF87",
+          "govbot_title": "Intergovernmental agreement with Chicago Board of Education to provide tax increment financing (TIF) assistance for improvements at Military Leadership Academy at 1920 N Hamlin Ave",
+          "govbot_tags": [
+            "budget & taxes",
+            "education"
+          ]
         },
         {
           "id": "O2026-0030643",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=C4C2CEF5-85F2-F111-84E9-001DD800CF87",
+          "govbot_title": "Intergovernmental agreement with Chicago Board of Education to provide tax increment financing (TIF) assistance for improvements at Madigan Park at 4707 W Marquette Rd",
+          "govbot_tags": [
+            "budget & taxes",
+            "education"
+          ]
         },
         {
           "id": "O2026-0030635",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=7DF17B53-80F2-F111-84E9-001DD800CF87",
+          "govbot_title": "Sixty-seventh amending agreement with SomerCor 504, Inc. to increase funding to select tax increment financing (TIF) redevelopment project areas, amend Small Business Improvement Fund (SBIF) program rules and retain SomerCor 504, Inc. as provider of administrative services",
+          "govbot_tags": [
+            "budget & taxes",
+            "health care"
+          ]
         },
         {
           "id": "SO2026-0029411",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=19E47CC4-D2C7-F111-AAAE-001DD80B58E5",
+          "govbot_title": "Establishment of Tax Increment Financing (TIF) Neighborhood Improvement Program to provide TIF assistance for Home Repair Program for Year 2027",
+          "govbot_tags": [
+            "budget & taxes"
+          ]
         },
         {
           "id": "O2026-0029643",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=C6CDA0AA-AECC-F111-A05C-001DD80B58E5",
+          "govbot_title": "Amendment of Municipal Code Titles 2, 3, 4, 9, 10, 16 and 18 (2027 Revenue Ordinance)",
+          "govbot_tags": [
+            "budget & taxes"
+          ]
         },
         {
           "id": "O2026-0030617",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=21A094FD-5BF2-F111-84EB-001DD80AA3CC",
+          "govbot_title": "Amendment of Municipal Code Title 3 by removing Chapter 3-57 (\"Chicago Packaging Waste Tax\") in its entirety",
+          "govbot_tags": [
+            "budget & taxes"
+          ]
         }
       ],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=DE8DE804-76DF-F111-84EA-001DD80EFCF5",
@@ -2768,131 +2812,248 @@
       "bills": [
         {
           "id": "O2026-0030367",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=AF9CDCEF-5EE7-F111-84E9-001DD803894A",
+          "govbot_title": "Amendment of Municipal Code Section 17-12-1105-B allowing approval for event-activated and static roof signs on certain Team Buildings located within Wrigley Field Adjacent Special Sign District"
         },
         {
           "id": "O2026-0030521",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=393FD87B-48EF-F111-84E9-001DD80B58E5",
+          "govbot_title": "Historical landmark designation for First Immanuel Lutheran Church located at 1124 S Ashland Ave"
         },
         {
           "id": "O2026-0030523",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=050B5D45-4AEF-F111-84E9-001DD80B58E5",
+          "govbot_title": "Historical landmark designation for De Paul University Loop Building located 70 E Lake St",
+          "govbot_tags": [
+            "education"
+          ]
         },
         {
           "id": "Or2026-0028250",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=64B350A7-4FAD-F111-AAAB-001DD80EFCF5",
+          "govbot_title": "Historical landmark fee waiver for property at 208 S LaSalle St",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "O2026-0030647",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=BBA33B69-87F2-F111-84E9-001DD800CF87",
+          "govbot_title": "Adopt-a-Landmark grant funding agreement with Pentecostal Church of Holiness for preservation work at 4208 W 15th St"
         },
         {
           "id": "Or2026-0030597",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=5C54ECF5-41F2-F111-84EB-001DD80B58E5",
+          "govbot_title": "Demolition of non-contributing building at 2243 W Rice St (Ukrainian Village District Extension II)"
         },
         {
           "id": "Or2026-0030226",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=A8B4AC03-BDE2-F111-84EA-001DD80AA3CC",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 10100 S Western Ave - Permit No. 101090562",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0030361",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=8574CC0F-2AE5-F111-84EA-001DD803894A",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 555 W Roosevelt Rd - Permit No. 101090274",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0030358",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=D22BA73D-29E5-F111-84EA-001DD803894A",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 555 W Roosevelt Rd - Permit No. 101090272",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0030357",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=72BDF4DD-28E5-F111-84EA-001DD803894A",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 555 W Roosevelt Rd - Permit No. 101090271",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0030354",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=D4DF9DF2-27E5-F111-84EA-001DD803894A",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 555 W Roosevelt Rd - Permit No. 101090269",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0030360",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=5D5DF2C1-29E5-F111-84EA-001DD803894A",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 555 W Roosevelt Rd - Permit No. 101090273",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0030356",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=8E9CDE8F-28E5-F111-84EA-001DD803894A",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 555 W Roosevelt Rd - Permit No. 101090270",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0030544",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=F102C543-6CEF-F111-84E9-001DD803894A",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 3115 N Harlem Ave - Permit No. 101091416",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0030443",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=2C7DDB52-6EEE-F111-84E9-001DD80B58E5",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 631 W Randolph St - Permit No. 101090947",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0030442",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=11176516-6EEE-F111-84E9-001DD80B58E5",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 549 W Randolph St - Permit No. DOB101090162",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0029729",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=A55613F1-B3D7-F111-A05C-001DD80AA3CC",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 1 N State St - Permit No. 101090017",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0029727",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=3125FB0F-B3D7-F111-A05C-001DD80AA3CC",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 1 N State St - Permit No. 101090019",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0029689",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=B0FBA0A3-C2D3-F111-A05C-001DD80FDA55",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 2449 W Lawrence Ave - Permit No. 101088934",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0029660",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=9C4A341A-F7CE-F111-A05C-001DD80AA3CC",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 165 E Ontario St - Permit No. 101089730",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0029661",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=45F93B5B-F8CE-F111-A05C-001DD80AA3CC",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 165 E Ontario St - Permit No. 101089732",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0029662",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=43387EC8-F8CE-F111-A05C-001DD80AA3CC",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 165 E Ontario St - Permit No. 101089733",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "Or2026-0030275",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=FE36DCC3-9EE3-F111-84EA-001DD80B58E5",
+          "govbot_title": "Issuance of permits for sign(s)/signboard(s) at 1037 N Rush St - Permit No. 101086213",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "O2026-0025471",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=73E9595A-7454-F111-BEC5-001DD801AB0F",
+          "govbot_title": "Zoning Reclassification Map No. 12-J at 4970 S Archer Ave - App No. A-9125",
+          "govbot_tags": [
+            "housing"
+          ]
         },
         {
           "id": "O2026-0028741",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=23FEC488-BDB6-F111-AAAC-001DD80FDA55",
+          "govbot_title": "Zoning Reclassification Map No. 16-E at 370 E Garfield Blvd - App No. 23174",
+          "govbot_tags": [
+            "housing"
+          ]
         },
         {
           "id": "O2026-0027372",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=EACD5DFC-F681-F111-AB0E-001DD80216AA",
+          "govbot_title": "Zoning Reclassification Map No. 10-E at 3927-3933 S Martin Luther King, Jr. Dr. - App No. 23135",
+          "govbot_tags": [
+            "housing"
+          ]
         },
         {
           "id": "O2026-0029414",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=644DA64C-D5C7-F111-AAAE-001DD80FDA55",
+          "govbot_title": "Zoning Reclassification Map No. 18-F at 7215 S Union Ave - App No. 23199",
+          "govbot_tags": [
+            "housing",
+            "labor & workers"
+          ]
         },
         {
           "id": "O2026-0029363",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=E28FD3EC-FAC3-F111-AAAE-001DD80AA3CC",
+          "govbot_title": "Zoning Reclassification Map No. 28-J at 3857 W 111th St - App No. 23183",
+          "govbot_tags": [
+            "housing"
+          ]
         },
         {
           "id": "O2024-0011145",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=6836A624-904A-EF11-A316-001DD8306DF0",
+          "govbot_title": "Zoning Reclassification Map No. 5-J at 3939-3941 W Dickens Ave - App No. 22521T1",
+          "govbot_tags": [
+            "housing"
+          ]
         },
         {
           "id": "O2026-0028742",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=9AE4233B-C0B6-F111-AAAC-001DD80FDA55",
+          "govbot_title": "Zoning Reclassification Map No. 5-H at 1933 N Winchester Ave - App No. 23175T1",
+          "govbot_tags": [
+            "housing"
+          ]
         },
         {
           "id": "O2026-0027091",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=764CF365-E47E-F111-AB0E-001DD8013458",
+          "govbot_title": "Zoning Reclassification Map No. 7-F at 2800-2828 N Sheridan Rd/400-418 W Diversey Pkwy and 2714-2750 N Lakeview Ave/401-419 W Diversey Pkwy - App No. 23117",
+          "govbot_tags": [
+            "housing"
+          ]
         },
         {
           "id": "O2026-0027096",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=179AC65F-EA7E-F111-AB0E-001DD8013458",
+          "govbot_title": "Zoning Reclassification Map No. 7-F at 2823-2844 N Sheridan Rd, 331-359 W Surf St, 2824-2844 and 2819-2937 N Commonwealth Ave, 301-323 W Oakdale Ave, 2820-2936 N Lake Shore Dr, 400-418 W Diversey Pkwy and 2800-2828 N Sheridan Rd - App No. 23118",
+          "govbot_tags": [
+            "housing"
+          ]
         }
       ],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=E47D115D-3DE4-F111-84EA-001DD80AA3CC",
@@ -2911,7 +3072,13 @@
       "timezone": "America/Chicago",
       "location": "201A, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
       "status": "scheduled",
-      "bills": [],
+      "bills": [
+        {
+          "id": "R2026-0027168",
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=F84833D7-6680-F111-AB0E-001DD80216AA",
+          "govbot_title": "Call on Mayor Brandon Johnson and Board of Illinois International Port District to terminate all leases between QSL America and Illinois International Port District"
+        }
+      ],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=983C0AD7-64EF-F111-84E9-001DD80AA3CC",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov"
@@ -2930,35 +3097,67 @@
       "bills": [
         {
           "id": "O2026-0029407",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=164A2B79-48C7-F111-AAAE-001DD80B58E5",
+          "govbot_title": "Amendment of Municipal Code 4-168 regarding business licenses for bicycle messenger services",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "O2026-0030377",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=BB00F9D7-85E7-F111-84E9-001DD80B58E5",
+          "govbot_title": "Amendment of Municipal Code Section 4-60-022 (1.64) to allow additional alcoholic liquor licenses on portion(s) of W North Ave",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "O2026-0030564",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=0E9BF9C9-F8EF-F111-84E9-001DD80AA3CC",
+          "govbot_title": "Amendment of Municipal Code Section 4-60-023(42.215) to disallow additional package goods licenses on portion(s) of Huron St and Lake Shore Dr",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "O2026-0030606",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=B4CC8226-57F2-F111-84E9-001DD800CF87",
+          "govbot_title": "Amendment of Municipal Code Section 4-60-023 (12.68) to allow additional package goods licenses on portion(s) of S Archer Ave",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "O2026-0030221",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=DD0FDFD1-B4E2-F111-84EA-001DD80EFCF5",
+          "govbot_title": "Amendment of Municipal Code Sections 4-60-022 and 4-60-023 to disallow additional alcoholic liquor and package goods licenses on portion(s) on S Halsted St",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "O2026-0030604",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=1C5BC094-55F2-F111-84EB-001DD803894A",
+          "govbot_title": "Designation of 34th Precinct of 19th Ward as Restricted Residential Zone prohibiting additional shared housing units and vacation rentals",
+          "govbot_tags": [
+            "housing"
+          ]
         },
         {
           "id": "O2026-0030674",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=9FA171D2-2BF3-F111-84EB-001DD80B58E5",
+          "govbot_title": "Amendment of Municipal Code Section 4-60-023 (27.168) to allow additional package goods licenses on portions of W Carroll Ave",
+          "govbot_tags": [
+            "government operations"
+          ]
         },
         {
           "id": "O2026-0030672",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=C3443C7D-2BF3-F111-84EB-001DD80B58E5",
+          "govbot_title": "Amendment of Municipal Code Section 4-60-022 (27.152) to allow additional alcoholic liquor licenses on portion of W Kinzie St",
+          "govbot_tags": [
+            "government operations"
+          ]
         }
       ],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=66AC58DC-BEF4-F111-84EB-001DD803894A",
@@ -2995,15 +3194,24 @@
       "bills": [
         {
           "id": "O2026-0029643",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=C6CDA0AA-AECC-F111-A05C-001DD80B58E5",
+          "govbot_title": "Amendment of Municipal Code Titles 2, 3, 4, 9, 10, 16 and 18 (2027 Revenue Ordinance)",
+          "govbot_tags": [
+            "budget & taxes"
+          ]
         },
         {
           "id": "O2026-0029645",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=820D9F70-AFCC-F111-A05C-001DD80B58E5",
+          "govbot_title": "Fiscal Year 2027 Tax Levy",
+          "govbot_tags": [
+            "budget & taxes"
+          ]
         },
         {
           "id": "O2026-0029650",
-          "url": null
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=9390D125-B1CC-F111-A05C-001DD80B58E5",
+          "govbot_title": "Issuance of general obligation bonds (2027-2028 General Obligation Borrowing Ordinance) and Amendment of Municipal Code Section 2-32-130 regarding bond transaction reporting"
         }
       ],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=B5F82D34-71F5-F111-84EB-001DD80EFCF5",
@@ -4861,13 +5069,15 @@
           "id": "H5721",
           "slips": null,
           "url": "https://malegislature.gov/Bills/194/H5721",
-          "title": "An Act increasing the capital expenditure fund for the town of Mendon"
+          "title": "An Act increasing the capital expenditure fund for the town of Mendon",
+          "govbot_title": "An Act increasing the capital expenditure fund for the town of Mendon"
         },
         {
           "id": "S3314",
           "slips": null,
           "url": "https://malegislature.gov/Bills/194/S3314",
-          "title": "An Act authorizing the town of Sutton to convey certain real property located at 38 Main Street"
+          "title": "An Act authorizing the town of Sutton to convey certain real property located at 38 Main Street",
+          "govbot_title": "An Act authorizing the town of Sutton to convey certain real property located at 38 Main Street"
         }
       ],
       "details_url": "https://malegislature.gov/Events/Hearings/Detail/5829",
@@ -4906,7 +5116,11 @@
           "id": "H5735",
           "slips": null,
           "url": "https://malegislature.gov/Bills/194/H5735",
-          "title": "An Act authorizing the town of Milford to grant an additional license for the sale of wine and malt beverages not to be consumed on the premises"
+          "title": "An Act authorizing the town of Milford to grant an additional license for the sale of wine and malt beverages not to be consumed on the premises",
+          "govbot_title": "An Act authorizing the town of Milford to grant an additional license for the sale of wine and malt beverages not to be consumed on the premises",
+          "govbot_tags": [
+            "government operations"
+          ]
         }
       ],
       "details_url": "https://malegislature.gov/Events/Hearings/Detail/5830",
@@ -6162,8 +6376,9 @@
         },
         {
           "id": "S5095",
-          "url": null,
-          "slips": null
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/S5095",
+          "slips": null,
+          "govbot_title": "Directs EDA to disburse grants to farmers affected by April 2026 crop freeze; appropriates $10 million."
         },
         {
           "id": "A2232",
@@ -6190,7 +6405,10 @@
           "id": "S1583",
           "url": "https://www.njleg.state.nj.us/bill-search/2026/S1583",
           "slips": null,
-          "govbot_title": "Provides access to periodic cancer screening examinations for volunteer firefighters through SHBP physicians and other providers."
+          "govbot_title": "Provides access to periodic cancer screening examinations for volunteer firefighters through SHBP physicians and other providers.",
+          "govbot_tags": [
+            "health care"
+          ]
         },
         {
           "id": "S2165",
@@ -6224,7 +6442,10 @@
           "id": "S3234",
           "url": "https://www.njleg.state.nj.us/bill-search/2026/S3234",
           "slips": null,
-          "govbot_title": "Requires maintenance of roadways surrounding State capitol complex."
+          "govbot_title": "Requires maintenance of roadways surrounding State capitol complex.",
+          "govbot_tags": [
+            "transportation"
+          ]
         },
         {
           "id": "S3421",
@@ -6282,6 +6503,7 @@
           "slips": null,
           "govbot_title": "Concerns penalties for assault of motorbus and rail passenger service employees.",
           "govbot_tags": [
+            "labor & workers",
             "transportation"
           ]
         },
@@ -6300,7 +6522,6 @@
           "slips": null,
           "govbot_title": "Concerns school district finances regarding unanticipated cost increases and unused leave liabilities.",
           "govbot_tags": [
-            "budget & taxes",
             "education"
           ]
         },
@@ -6320,7 +6541,7 @@
           "id": "S5076",
           "url": "https://www.njleg.state.nj.us/bill-search/2026/S5076",
           "slips": null,
-          "govbot_title": "Amends certain cannabis statutes concerning sales, product handling, and employee practices; establishes retailer trade credit compliance system.",
+          "govbot_title": "Amends and supplements certain cannabis statutes concerning Cannabis Regulatory Commission member appointments and cannabis sales, product handling, and employee practices; establishes retailer credit compliance system for licensed businesses.*",
           "govbot_tags": [
             "labor & workers"
           ]
@@ -6376,7 +6597,7 @@
           "id": "A5916",
           "url": "https://www.njleg.state.nj.us/bill-search/2026/A5916",
           "slips": null,
-          "govbot_title": "Extends and revises property tax exemption and payment in lieu of tax obligations for casino gaming properties in Atlantic City; modifies allocation of investment alternative tax revenue.",
+          "govbot_title": "Extends and revises property tax exemption and payment in lieu of tax obligations for casino gaming properties in Atlantic City; modifies allocation of investment alternative tax revenue.*",
           "govbot_tags": [
             "budget & taxes"
           ]
@@ -6392,67 +6613,68 @@
         },
         {
           "id": "A5940",
-          "url": "https://www.njleg.state.nj.us/bill-search/2024/A5940",
+          "url": "https://pub.njleg.state.nj.us/leg-databases/",
           "slips": null,
-          "govbot_title": "Establishes \"New Jersey Born-Alive Abortion Survivors Protection Act.\"",
-          "govbot_tags": [
-            "reproductive rights"
-          ]
+          "govbot_title": "Directs EDA to disburse grants to farmers affected by April 2026 crop freeze; appropriates $10 million."
         },
         {
           "id": "A5941",
-          "url": "https://www.njleg.state.nj.us/bill-search/2024/A5941",
+          "url": "https://pub.njleg.state.nj.us/leg-databases/",
           "slips": null,
-          "govbot_title": "Allows juvenile to be tried as adult regardless of age for certain drug offenses resulting in death; imposes life imprisonment for conviction of strict liability for drug induced deaths if victim was under age 18."
-        },
-        {
-          "id": "A5942",
-          "url": "https://www.njleg.state.nj.us/bill-search/2024/A5942",
-          "slips": null,
-          "govbot_title": "Permits member of New Jersey National Guard to transfer certain tuition benefit to spouse of dependent child.",
+          "govbot_title": "Appropriates $7,663,000 to DEP from constitutionally dedicated CBT revenues for grants to certain nonprofit entities to develop lands for recreation and conservation purposes, and for certain administrative expenses.",
           "govbot_tags": [
-            "education",
-            "government operations"
+            "environment & climate"
           ]
         },
         {
-          "id": "A5943",
-          "url": "https://www.njleg.state.nj.us/bill-search/2024/A5943",
+          "id": "A5942",
+          "url": "https://pub.njleg.state.nj.us/leg-databases/",
           "slips": null,
-          "govbot_title": "\"Vehicle Choice Protection Act\"; prohibits State agencies from adopting rules, regulations, or policies that restrict or prohibit sale, registration, or use of new internal combustion vehicles in State.",
+          "govbot_title": "Appropriates $17,301,458 from constitutionally dedicated CBT revenues to NJ Historic Trust for grants for certain historic preservation projects and associated administrative expenses."
+        },
+        {
+          "id": "A5943",
+          "url": "https://pub.njleg.state.nj.us/leg-databases/",
+          "slips": null,
+          "govbot_title": "Appropriates $44,250,000 from constitutionally dedicated CBT revenues for recreation and conservation purposes to DEP for State capital and park development projects.",
           "govbot_tags": [
-            "environment & climate",
-            "transportation"
+            "environment & climate"
           ]
         },
         {
           "id": "A5944",
-          "url": "https://www.njleg.state.nj.us/bill-search/2024/A5944",
+          "url": "https://pub.njleg.state.nj.us/leg-databases/",
           "slips": null,
-          "govbot_title": "\"Affordable Home Energy Protection Act\"; prohibits adoption of State or local rules that restrict the use of certain fossil-fuel powered appliances or heating systems.",
+          "govbot_title": "Appropriates $38.15 million from constitutionally dedicated CBT revenues to DEP for State acquisition of lands for recreation and conservation purposes, including Blue Acres projects, and Green Acres and Blue Acres Program administrative costs.",
           "govbot_tags": [
             "environment & climate"
           ]
         },
         {
           "id": "A5945",
-          "url": "https://www.njleg.state.nj.us/bill-search/2024/A5945",
+          "url": "https://pub.njleg.state.nj.us/leg-databases/",
           "slips": null,
-          "govbot_title": "Establishes maximum size for lands leased as shellfisheries areas along the Atlantic Coast by Shellfisheries Council."
+          "govbot_title": "Amends lists of environmental infrastructure projects approved for long-term funding by DEP under FY2027 environmental infrastructure funding program.",
+          "govbot_tags": [
+            "transportation"
+          ]
         },
         {
           "id": "A5946",
-          "url": "https://www.njleg.state.nj.us/bill-search/2024/A5946",
+          "url": "https://pub.njleg.state.nj.us/leg-databases/",
           "slips": null,
-          "govbot_title": "Requires juvenile charged with delinquent act to be prosecuted in county where incident giving rise to complaint occurred."
+          "govbot_title": "Amends lists of projects eligible to receive loans for environmental infrastructure projects from NJ Infrastructure Bank for FY2027.",
+          "govbot_tags": [
+            "transportation"
+          ]
         },
         {
           "id": "A5947",
-          "url": "https://www.njleg.state.nj.us/bill-search/2024/A5947",
+          "url": "https://pub.njleg.state.nj.us/leg-databases/",
           "slips": null,
-          "govbot_title": "\"Public Charge Transparency Act\"; requires State entities which provide government assistance to inquire and record beneficiary's citizenship or immigration status and report cost of government assistance to illegal aliens.",
+          "govbot_title": "Amends list of hazard mitigation and resilience projects approved for funding by NJ Infrastructure Bank under FY2027 Community Hazard Assistance Mitigation Program.",
           "govbot_tags": [
-            "immigration"
+            "transportation"
           ]
         },
         {
@@ -6491,7 +6713,7 @@
           "id": "A2409",
           "url": "https://www.njleg.state.nj.us/bill-search/2026/A2409",
           "slips": null,
-          "govbot_title": "Requires all revenue generated by casino hotel parking fee to be provided to CRDA; expands permitted uses of parking fee revenues by CRDA.",
+          "govbot_title": "Expands permitted uses of parking fee revenues by CRDA.*",
           "govbot_tags": [
             "budget & taxes"
           ]
@@ -6625,7 +6847,10 @@
           "id": "A4954",
           "url": "https://www.njleg.state.nj.us/bill-search/2026/A4954",
           "slips": null,
-          "govbot_title": "Modifies certain provisions of law concerning speech-language specialists."
+          "govbot_title": "Modifies certain provisions of law concerning speech-language specialists.",
+          "govbot_tags": [
+            "education"
+          ]
         },
         {
           "id": "A5110",
@@ -6680,10 +6905,7 @@
           "id": "A5535",
           "url": "https://www.njleg.state.nj.us/bill-search/2026/A5535",
           "slips": null,
-          "govbot_title": "Concerns UI employer contribution reports.",
-          "govbot_tags": [
-            "labor & workers"
-          ]
+          "govbot_title": "Revises certain employer UI contribution report requirements; \"Efficient Income Verification Act.\"*"
         },
         {
           "id": "A5600",
@@ -6691,6 +6913,7 @@
           "slips": null,
           "govbot_title": "Concerns penalties for assault of motorbus and rail passenger service employees.",
           "govbot_tags": [
+            "labor & workers",
             "transportation"
           ]
         },
@@ -6700,6 +6923,7 @@
           "slips": null,
           "govbot_title": "Establishes content and data privacy requirements for chatbot providers.",
           "govbot_tags": [
+            "health care",
             "technology & AI"
           ]
         },
@@ -6707,7 +6931,7 @@
           "id": "A5658",
           "url": "https://www.njleg.state.nj.us/bill-search/2026/A5658",
           "slips": null,
-          "govbot_title": "Requires schools to serve free breakfast to all students in public schools.",
+          "govbot_title": "\"Feed to Succeed Act\"; requires public schools and certain private schools to serve free school breakfasts.*",
           "govbot_tags": [
             "education"
           ]
@@ -7032,6 +7256,12 @@
           "slips": null,
           "title": "Enter into the Athletic Trainer Compact",
           "url": "https://www.ohiosenate.gov/legislation/136/sb320"
+        },
+        {
+          "id": "SB225",
+          "slips": null,
+          "title": "Expand the Address Confidentiality Program",
+          "url": "https://www.ohiosenate.gov/legislation/136/sb225"
         },
         {
           "id": "SB111",
@@ -9227,84 +9457,84 @@
       "details_url": "https://docs.legis.wisconsin.gov/raw/cid/2019537"
     },
     {
-      "id": "wy-os-367fc1bbfd86",
-      "jurisdiction": "wy",
+      "bills": [],
       "chamber": "joint",
       "committee": "Joint Select Committee on School Facilities",
-      "title": "The purpose of this meeting is to consider draft legislation defining minor capital construction for K-12 school facilities; authorizing a portion of major maintenance funding to be used for minor capital construction projects; and providing for the identification, prioritization and funding of minor capital construction and other component projects. The meeting will be held remotely, with a live video stream available on the Legislature's Website (www.wyoleg.gov). A limited number of participants can sign up to provide public comment virtually for a specified agenda item during the Committee…",
-      "scheduled_iso": "2026-12-14T08:30:00",
-      "scheduled_display": "2026-12-14T08:30:00",
-      "timezone": "America/Denver",
+      "details_url": "https://www.wyoleg.gov/Calendar/20261201/Meeting?type=committee&id=15198",
+      "id": "wy-os-367fc1bbfd86",
+      "jurisdiction": "wy",
       "location": "Capitol Extension E003 for public comment & online 200 West 24th Street",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-14T08:30:00",
+      "scheduled_iso": "2026-12-14T08:30:00",
       "source": "www.wyoleg.gov",
-      "details_url": "https://www.wyoleg.gov/Calendar/20261201/Meeting?type=committee&id=15198"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "The purpose of this meeting is to consider draft legislation defining minor capital construction for K-12 school facilities; authorizing a portion of major maintenance funding to be used for minor capital construction projects; and providing for the identification, prioritization and funding of minor capital construction and other component projects. The meeting will be held remotely, with a live video stream available on the Legislature's Website (www.wyoleg.gov). A limited number of participants can sign up to provide public comment virtually for a specified agenda item during the Committee…",
+      "witness_slip_url": null
     },
     {
-      "id": "wy-os-992b4bdd2566",
-      "jurisdiction": "wy",
+      "bills": [],
       "chamber": "joint",
       "committee": "Joint Select Committee on School Finance Recalibration",
-      "title": "The purpose of this meeting is to consider proposed legislation regarding school resource officer grants and food service program reimbursements and receive information from the Wyoming Community College Commission regarding the implementation of the dual enrollment program created in the 2026 Budget Bill. The meeting will be held in person and remotely, with a live video stream available on the Legislature's Website (www.wyoleg.gov). A limited number of participants can sign up to provide public comment virtually for a specified agenda item during the Committee's upcoming meeting. The total…",
-      "scheduled_iso": "2026-12-14T13:00:00",
-      "scheduled_display": "2026-12-14T13:00:00",
-      "timezone": "America/Denver",
+      "details_url": "https://www.wyoleg.gov/Calendar/20261201/Meeting?type=committee&id=15195",
+      "id": "wy-os-992b4bdd2566",
+      "jurisdiction": "wy",
       "location": "Capitol Extension E005 200 West 24th Street",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-14T13:00:00",
+      "scheduled_iso": "2026-12-14T13:00:00",
       "source": "www.wyoleg.gov",
-      "details_url": "https://www.wyoleg.gov/Calendar/20261201/Meeting?type=committee&id=15195"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "The purpose of this meeting is to consider proposed legislation regarding school resource officer grants and food service program reimbursements and receive information from the Wyoming Community College Commission regarding the implementation of the dual enrollment program created in the 2026 Budget Bill. The meeting will be held in person and remotely, with a live video stream available on the Legislature's Website (www.wyoleg.gov). A limited number of participants can sign up to provide public comment virtually for a specified agenda item during the Committee's upcoming meeting. The total…",
+      "witness_slip_url": null
     },
     {
-      "id": "wy-os-94eb2dafa249",
-      "jurisdiction": "wy",
+      "bills": [],
       "chamber": "joint",
       "committee": "Joint Capitol Square Governance Committee",
-      "title": "The purpose of this meeting is to discuss and receive updates on visitor services, Capitol curation, exhibit and wayfinding projects, grounds and landscaping, acoustics project, Capitol Extension work, and future Governance Committee work. The meeting will be held in-person in Cheyenne and remotely with a live video stream available on the Legislature's Website (www.wyoleg.gov). A limited number of participants can sign up to provide public comment virtually for a specified agenda item during the Committee's upcoming meeting. The total amount of time dedicated to virtual public comment is set…",
-      "scheduled_iso": "2026-12-15T08:30:00",
-      "scheduled_display": "2026-12-15T08:30:00",
-      "timezone": "America/Denver",
+      "details_url": "https://www.wyoleg.gov/Calendar/20261201/Meeting?type=committee&id=15192",
+      "id": "wy-os-94eb2dafa249",
+      "jurisdiction": "wy",
       "location": "Capitol Extension, Capitol Classroom E026 200 West 24th Street",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-15T08:30:00",
+      "scheduled_iso": "2026-12-15T08:30:00",
       "source": "www.wyoleg.gov",
-      "details_url": "https://www.wyoleg.gov/Calendar/20261201/Meeting?type=committee&id=15192"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "The purpose of this meeting is to discuss and receive updates on visitor services, Capitol curation, exhibit and wayfinding projects, grounds and landscaping, acoustics project, Capitol Extension work, and future Governance Committee work. The meeting will be held in-person in Cheyenne and remotely with a live video stream available on the Legislature's Website (www.wyoleg.gov). A limited number of participants can sign up to provide public comment virtually for a specified agenda item during the Committee's upcoming meeting. The total amount of time dedicated to virtual public comment is set…",
+      "witness_slip_url": null
     },
     {
-      "id": "wy-os-3eabb9dfd84b",
-      "jurisdiction": "wy",
+      "bills": [],
       "chamber": "joint",
       "committee": "Joint Select Natural Resource Funding Committee",
-      "title": "The purpose of this meeting is to conclude the Select Committee's interim work. The Select Committee will discuss the following bills: (1) WWNRT large project bill, and (2) ORTTF large project bill. The meeting will be held online with a live video stream available on the Legislature's Website (www.wyoleg.gov). A limited number of participants can sign up to provide public comment virtually for a specified agenda item during the Committee's upcoming meeting. The total amount of time dedicated to virtual public comment is set by the Committee Chairmen per Management Council Policy. Please fill…",
-      "scheduled_iso": "2026-12-16T08:30:00",
-      "scheduled_display": "2026-12-16T08:30:00",
-      "timezone": "America/Denver",
+      "details_url": "https://www.wyoleg.gov/Calendar/20261201/Meeting?type=committee&id=15194",
+      "id": "wy-os-3eabb9dfd84b",
+      "jurisdiction": "wy",
       "location": "Online Online",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-16T08:30:00",
+      "scheduled_iso": "2026-12-16T08:30:00",
       "source": "www.wyoleg.gov",
-      "details_url": "https://www.wyoleg.gov/Calendar/20261201/Meeting?type=committee&id=15194"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "The purpose of this meeting is to conclude the Select Committee's interim work. The Select Committee will discuss the following bills: (1) WWNRT large project bill, and (2) ORTTF large project bill. The meeting will be held online with a live video stream available on the Legislature's Website (www.wyoleg.gov). A limited number of participants can sign up to provide public comment virtually for a specified agenda item during the Committee's upcoming meeting. The total amount of time dedicated to virtual public comment is set by the Committee Chairmen per Management Council Policy. Please fill…",
+      "witness_slip_url": null
     },
     {
-      "id": "wy-os-c424f619304c",
-      "jurisdiction": "wy",
+      "bills": [],
       "chamber": "joint",
       "committee": "Joint Select Water Committee",
-      "title": "The purpose of this meeting is to finalize its interim work. The Select Committee will review bill drafts and hear testimony on: 1) planning omnibus bill; 2) construction omnibus bill; 3) Belle Fourche River Compact; and 4) stormwater study update. The meeting will be held in-person in Cheyenne and remotely with a live video stream available on the Legislature's Website (www.wyoleg.gov). A limited number of participants can sign up to provide public comment virtually for a specified agenda item during the Committee's upcoming meeting. The total amount of time dedicated to virtual public comme…",
-      "scheduled_iso": "2026-12-17T08:30:00",
-      "scheduled_display": "2026-12-17T08:30:00",
-      "timezone": "America/Denver",
+      "details_url": "https://www.wyoleg.gov/Calendar/20261201/Meeting?type=committee&id=15130",
+      "id": "wy-os-c424f619304c",
+      "jurisdiction": "wy",
       "location": "Capitol Extension Room E005 200 W 24th Street",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-17T08:30:00",
+      "scheduled_iso": "2026-12-17T08:30:00",
       "source": "www.wyoleg.gov",
-      "details_url": "https://www.wyoleg.gov/Calendar/20261201/Meeting?type=committee&id=15130"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "The purpose of this meeting is to finalize its interim work. The Select Committee will review bill drafts and hear testimony on: 1) planning omnibus bill; 2) construction omnibus bill; 3) Belle Fourche River Compact; and 4) stormwater study update. The meeting will be held in-person in Cheyenne and remotely with a live video stream available on the Legislature's Website (www.wyoleg.gov). A limited number of participants can sign up to provide public comment virtually for a specified agenda item during the Committee's upcoming meeting. The total amount of time dedicated to virtual public comme…",
+      "witness_slip_url": null
     }
   ]
 }
