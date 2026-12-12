@@ -11,6 +11,17 @@
   "cleanUrls": false,
   "redirects": [
     {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "govbot-public-hearings.vercel.app"
+        }
+      ],
+      "destination": "https://publichearings.getgovbot.org/:path",
+      "permanent": true
+    },
+    {
       "source": "/hearings.html",
       "destination": "/",
       "permanent": true
