@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "SB102",
+      "slips": null,
+      "title": "Enact the Gus Frangos Act",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb102"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Development",
+  "details_url": "https://www.ohiohouse.gov/committees/development/meetings/cmte_h_development_1_2026-12-16-0945_1611",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_h_development_1_2026-12-16-0945_1611",
+  "jurisdiction": "oh",
+  "location": "Room 122, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-16T09:45:00",
+  "scheduled_iso": "2026-12-16T09:45:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

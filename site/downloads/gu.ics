@@ -7,23 +7,6 @@ X-WR-CALNAME:Guam hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:gu-os-8a85df79502a@govbot-public-hearings
-DTSTAMP:20261211T001938Z
-DTSTART:20261210T231500Z
-SUMMARY:* Presentation of Resolution No. 240-38 (COR) - Senator Jesse Lujan
-DESCRIPTION:Buenas yan Håfa Adai! Please join me in presenting Resolution 
- No. 240-38 (COR) – Jesse A. Lujan relative to recognizing Goodwind Devel
- opment Corporation and PowerUP on the grand opening of the PowerUP Family 
- Entertainment Center at Micronesia Mall\; and commending its leadership an
- d team on this milestone for Guam’s tourism\, entertainment and workforc
- e. The presentation will take place on Friday\, December 11\, 2026 \, at 9
- :15 a.m. at the PowerUP Family Entertainment Center at the Micronesia Mall
-  Food Court level in Harmon. We look forward to your attendance and partic
- ipation. Si Yu’os Ma’åse’. 1…\nBills: R24038
-LOCATION:PowerUP Family Entertainment Center at the Micronesia Mall Food Co
- urt level in Harmon.
-END:VEVENT
-BEGIN:VEVENT
 UID:gu-os-8ee0796ed4cb@govbot-public-hearings
 DTSTAMP:20261209T223718Z
 DTSTART:20261212T003000Z
@@ -73,6 +56,30 @@ DESCRIPTION:Please be advised that we will be resuming Session on Tuesday\,
  ts an important moment in our…
 LOCATION:Speaker Antonio R. Unpingco Legislative Session Hall in the Guam C
  ongress Building.
+END:VEVENT
+BEGIN:VEVENT
+UID:gu-os-b1afb9783abf@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261217T050000Z
+SUMMARY:*Education Financial Supervisory Commission Meeting
+DESCRIPTION:Buenas yan Hafa Adai! Education Financial Supervisory Commissio
+ n Meeting Thursday\, December 17\, 2026 3:00pm GDOE Building A Conference 
+ Room Please find the attached meeting agenda. If you require any special a
+ ccommodations\, auxiliary aids\, or other special services\, or for more i
+ nformation\, please let me know. Si Yu'us Ma'ase. -- Best Regards\, Vaness
+ a Valencia Senior Budget Analyst Office of Finance and Budget I Mina'trent
+ ai Ocho Na Liheslaturan Guahan 38th Guam Legislature 671-646-4416 12/11/26
+  12:13PM (FN)
+LOCATION:GDOE Building A Conference Room
+END:VEVENT
+BEGIN:VEVENT
+UID:gu-os-371c51b311cb@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261218T020000Z
+SUMMARY:PRESENTATION for Resolution No. 246-38 (LS) - Senator Sabina Flores
+  Perez
+DESCRIPTION:Presentation of Resolution No. 246-38\nBills: R24638
+LOCATION:Guam Congress Building\, Public Hearing Room.
 END:VEVENT
 BEGIN:VEVENT
 UID:gu-os-a5a5e160b3b5@govbot-public-hearings

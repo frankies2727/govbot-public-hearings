@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.azleg.gov/Alis-Today/",
+  "chamber": "other",
+  "committee": "The People's Opening Day",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "az-os-e1ef97e2e080",
+  "jurisdiction": "az",
+  "location": "Senate Lawn",
+  "scheduled_display": "2027-01-14T16:30:00",
+  "scheduled_iso": "2027-01-14T16:30:00",
+  "source": "www.azleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Phoenix",
+  "title": "",
+  "witness_slip_url": null
+}

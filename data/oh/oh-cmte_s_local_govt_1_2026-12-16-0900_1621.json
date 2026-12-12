@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "HB428",
+      "slips": null,
+      "title": "Remove residency requirements for certain city director positions",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb428"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Local Government",
+  "details_url": "https://www.ohiosenate.gov/committees/local-government/meetings/cmte_s_local_govt_1_2026-12-16-0900_1621",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_s_local_govt_1_2026-12-16-0900_1621",
+  "jurisdiction": "oh",
+  "location": "Grant Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-16T09:00:00",
+  "scheduled_iso": "2026-12-16T09:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

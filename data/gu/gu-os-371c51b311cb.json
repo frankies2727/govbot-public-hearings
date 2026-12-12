@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "R24638",
+      "slips": null,
+      "title": "Relative to recognizing the observance of “World Wildlife Conservation Day” on December 04, 2026; and commending the Guam Department of Agriculture, Division of Aquatic and Wildlife Resources, its administration, wildlife biologists, technicians, and partner organizations for their efforts in sustaining our native fauna, habitats, ecosystem, and culture through nurturing and restoring generations of Guåhan’s native and endangered wildlife species",
+      "url": null
+    }
+  ],
+  "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/",
+  "chamber": "other",
+  "committee": "PRESENTATION for Resolution No. 246-38 (LS) - Senator Sabina Flores Perez",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "gu-os-371c51b311cb",
+  "jurisdiction": "gu",
+  "location": "Guam Congress Building, Public Hearing Room.",
+  "scheduled_display": "2026-12-18T12:00:00",
+  "scheduled_iso": "2026-12-18T12:00:00",
+  "source": "guamlegislature.com",
+  "status": "scheduled",
+  "timezone": "Pacific/Guam",
+  "title": "Presentation of Resolution No. 246-38",
+  "witness_slip_url": null
+}

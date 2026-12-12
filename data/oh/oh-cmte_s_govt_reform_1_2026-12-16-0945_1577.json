@@ -1,0 +1,36 @@
+{
+  "bills": [
+    {
+      "id": "HB59",
+      "slips": null,
+      "title": "Revise and streamline the state’s occupational regulations",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb59"
+    },
+    {
+      "id": "HB582",
+      "slips": null,
+      "title": "Regards embalmers, funeral directors, and crematories",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb582"
+    },
+    {
+      "id": "HB860",
+      "slips": null,
+      "title": "Adopt the Zebra Swallowtail as the state butterfly",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb860"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Government Oversight and Reform",
+  "details_url": "https://www.ohiosenate.gov/committees/government-oversight-and-reform/meetings/cmte_s_govt_reform_1_2026-12-16-0945_1577",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_s_govt_reform_1_2026-12-16-0945_1577",
+  "jurisdiction": "oh",
+  "location": "Grant Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-16T09:45:00",
+  "scheduled_iso": "2026-12-16T09:45:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

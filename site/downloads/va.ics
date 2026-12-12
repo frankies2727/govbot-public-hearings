@@ -7,39 +7,13 @@ X-WR-CALNAME:Virginia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:va-os-fe90f235a9ce@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261211T140000Z
-SUMMARY:Virginia Board of Workforce Development
-DESCRIPTION:https://go.boarddocs.com/va/vbwd/Board.nsf/Public
-LOCATION:2221 Edward Holland Drive\, Richmond
-URL:https://go.boarddocs.com/va/vbwd/Board.nsf/Public
-END:VEVENT
-BEGIN:VEVENT
-UID:va-os-dfb3f76d914d@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261211T150000Z
-SUMMARY:Child Support Guidelines Review Panel
-DESCRIPTION:
-LOCATION:Virginia Department of Social Services\, 5600 Cox Road\, Glen Alle
- n
-END:VEVENT
-BEGIN:VEVENT
-UID:va-os-791d011fbb18@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261211T180000Z
-SUMMARY:Chesapeake Bay Restoration Fund Advisory Committee
-DESCRIPTION:https://lis.blob.core.windows.net/files/1232339.PDF
-LOCATION:Senate Room C\, Room 311\, General Assembly Building
-URL:https://lis.blob.core.windows.net/files/1232339.PDF
-END:VEVENT
-BEGIN:VEVENT
 UID:va-os-4ce1513c6556@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261214T150000Z
 SUMMARY:Joint Legislative Audit and Review Commission
-DESCRIPTION:
+DESCRIPTION:https://lis.blob.core.windows.net/files/1232349.PDF
 LOCATION:Senate Room B\, Room 306\, General Assembly Building
+URL:https://lis.blob.core.windows.net/files/1232349.PDF
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-19951dcc3439@govbot-public-hearings
@@ -73,16 +47,23 @@ UID:va-os-6b4b5dd6ea56@govbot-public-hearings
 DTSTAMP:20261208T194310Z
 DTSTART:20261216T143000Z
 SUMMARY:Dr. Martin Luther King\, Jr. Memorial Commission
-DESCRIPTION:
+DESCRIPTION:On the agenda: Presentation of MLK Collection- Reverend Tyler C
+ . Millner\; Tribute to Senator Yvonne Miller Artist Discussion\; Vote on P
+ ortrait Artist Selection\nhttps://lis.blob.core.windows.net/files/1232351.
+ PDF
 LOCATION:House Room B\, Room 205\, General Assembly Building
+URL:https://lis.blob.core.windows.net/files/1232351.PDF
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-df2ea257dc2f@govbot-public-hearings
 DTSTAMP:20261130T202548Z
 DTSTART:20261216T180000Z
 SUMMARY:Joint Subcommittee on Tax Policy
-DESCRIPTION:
+DESCRIPTION:On the agenda: The Honorable Luke E. Torian\, Chair U.S. and Vi
+ rginia Economic Outlook: The Role of AI\nhttps://lis.blob.core.windows.net
+ /files/1232350.PDF
 LOCATION:House Appropriations Room\, Room 1200\, General Assembly Building
+URL:https://lis.blob.core.windows.net/files/1232350.PDF
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-b3f5772b5411@govbot-public-hearings

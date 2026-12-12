@@ -1,0 +1,90 @@
+{
+  "bills": [
+    {
+      "id": "HB446",
+      "slips": null,
+      "title": "Modify trust and probate laws",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb446"
+    },
+    {
+      "id": "HB565",
+      "slips": null,
+      "title": "Enact the Grand Jury Privacy and Protection Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb565"
+    },
+    {
+      "id": "HB689",
+      "slips": null,
+      "title": "Align and modernize fingerprinting and disposition reporting",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb689"
+    },
+    {
+      "id": "HB507",
+      "slips": null,
+      "title": "Prohibit a person from receiving proceeds of prostitution",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb507"
+    },
+    {
+      "id": "HB654",
+      "slips": null,
+      "title": "Enact Amanda Dean's Law",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb654"
+    },
+    {
+      "id": "HB203",
+      "slips": null,
+      "title": "Enact Aspen Runnels' Law",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb203"
+    },
+    {
+      "id": "HB132",
+      "slips": null,
+      "title": "Enact Philip Wigal's Law",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb132"
+    },
+    {
+      "id": "HB639",
+      "slips": null,
+      "title": "Create defense to nuisance claims re: racing facilities",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb639"
+    },
+    {
+      "id": "HB441",
+      "slips": null,
+      "title": "Regards the one-year limitations period for libel or slander",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb441"
+    },
+    {
+      "id": "SR359",
+      "slips": null,
+      "title": "Urge Court to encourage remote testimony of sexual assault nurses",
+      "url": "https://www.ohiosenate.gov/legislation/136/sr359"
+    },
+    {
+      "id": "SB133",
+      "slips": null,
+      "title": "Abolish the death penalty; revise number of juror challenges",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb133"
+    },
+    {
+      "id": "SB134",
+      "slips": null,
+      "title": "Abolish death penalty; regards funding of lethal injection drugs",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb134"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Judiciary",
+  "details_url": "https://www.ohiosenate.gov/committees/judiciary/meetings/cmte_s_judiciary_1_2026-12-16-0945_1590",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_s_judiciary_1_2026-12-16-0945_1590",
+  "jurisdiction": "oh",
+  "location": "North Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-16T09:45:00",
+  "scheduled_iso": "2026-12-16T09:45:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Confirmation hearings for 11 appointees to state boards",
+  "witness_slip_url": null
+}

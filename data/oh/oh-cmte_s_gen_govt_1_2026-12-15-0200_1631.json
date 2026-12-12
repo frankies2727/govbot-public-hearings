@@ -1,0 +1,42 @@
+{
+  "bills": [
+    {
+      "id": "SB379",
+      "slips": null,
+      "title": "Enact Hailey's Law",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb379"
+    },
+    {
+      "id": "SB82",
+      "slips": null,
+      "title": "Specify election official status for public records law purposes",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb82"
+    },
+    {
+      "id": "SJR3",
+      "slips": null,
+      "title": "Apply to Congress: Constitutional Convention for certain purposes",
+      "url": "https://www.ohiosenate.gov/legislation/136/sjr3"
+    },
+    {
+      "id": "HB176",
+      "slips": null,
+      "title": "Establish a universal regulatory sandbox program",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb176"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "General Government",
+  "details_url": "https://www.ohiosenate.gov/committees/general-government/meetings/cmte_s_gen_govt_1_2026-12-15-0200_1631",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_s_gen_govt_1_2026-12-15-0200_1631",
+  "jurisdiction": "oh",
+  "location": "North Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-15T14:00:00",
+  "scheduled_iso": "2026-12-15T14:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

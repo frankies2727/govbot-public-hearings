@@ -7,14 +7,6 @@ X-WR-CALNAME:Arizona hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:az-os-53754a4537da@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20261211T180000Z
-SUMMARY:Snowflake Orchestra
-DESCRIPTION:
-LOCATION:Capitol Museum\; Historic Senate Chamber
-END:VEVENT
-BEGIN:VEVENT
 UID:az-os-51c727424483@govbot-public-hearings
 DTSTAMP:20261209T223718Z
 DTSTART:20261214T200000Z
@@ -35,6 +27,19 @@ DTSTART:20261214T230000Z
 SUMMARY:Our Voice Our Vote Press Conference
 DESCRIPTION:
 LOCATION:Rose Garden
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-15c598852c41@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261216T180000Z
+SUMMARY:Substance Use Disorder Treatment Standards and Oversight Study Comm
+ ittee (2R)
+DESCRIPTION:On the agenda: Presentations\; Review and adoption of committee
+  recommendations\nhttps://www.azleg.gov/iagenda/Senate/12162026substanceus
+ edisordertreatmentstandardsoversightstudycommittee.1.2r.pdf
+LOCATION:1700 W. Washington St.\, Phoenix\, Arizona\, 85007
+URL:https://www.azleg.gov/iagenda/Senate/12162026substanceusedisordertreatm
+ entstandardsoversightstudycommittee.1.2r.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:az-os-232cf9c69a0a@govbot-public-hearings
@@ -141,6 +146,14 @@ DESCRIPTION:
 LOCATION:Capitol Museum
 END:VEVENT
 BEGIN:VEVENT
+UID:az-os-0211c187e3dc@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20270111T163000Z
+SUMMARY:Joint House & Senate Democratic Press Conference
+DESCRIPTION:
+LOCATION:Rose Garden
+END:VEVENT
+BEGIN:VEVENT
 UID:az-os-abe11b0e65dd@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20270112T150000Z
@@ -227,6 +240,14 @@ DTSTART:20270114T183000Z
 SUMMARY:JAG's Legislative Day
 DESCRIPTION:
 LOCATION:House Lawn
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-e1ef97e2e080@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20270114T233000Z
+SUMMARY:The People's Opening Day
+DESCRIPTION:
+LOCATION:Senate Lawn
 END:VEVENT
 BEGIN:VEVENT
 UID:az-os-e3b70959a93c@govbot-public-hearings
@@ -555,5 +576,29 @@ DTSTART:20270209T170000Z
 SUMMARY:Early Childhood Day at the Legislature
 DESCRIPTION:
 LOCATION:Wesley Bolin Plaza
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-bbb369af76e4@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20270210T170000Z
+SUMMARY:EPDPA Legislative Luncheon & Popcorn Day
+DESCRIPTION:
+LOCATION:Historic Senate Chamber
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-c01d6f2bb0f9@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20270210T170000Z
+SUMMARY:Frank Lloyd Wright Day at the Capitol
+DESCRIPTION:
+LOCATION:Wesley Bolin Plaza
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-d7463ada3c19@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20270210T190000Z
+SUMMARY:Arizona Day at the Capitol
+DESCRIPTION:
+LOCATION:House lawn
 END:VEVENT
 END:VCALENDAR

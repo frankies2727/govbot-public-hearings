@@ -1,0 +1,36 @@
+{
+  "bills": [
+    {
+      "id": "HB849",
+      "slips": null,
+      "title": "Regards electronic smoking, tobacco, nicotine, vapor products",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb849"
+    },
+    {
+      "id": "SB321",
+      "slips": null,
+      "title": "Regards carrying of firearms by certain special police officers",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb321"
+    },
+    {
+      "id": "SB357",
+      "slips": null,
+      "title": "Expand violent offender database; revise database availability",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb357"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Public Safety",
+  "details_url": "https://www.ohiohouse.gov/committees/public-safety/meetings/cmte_h_pub_safety_1_2026-12-15-0930_1612",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_h_pub_safety_1_2026-12-15-0930_1612",
+  "jurisdiction": "oh",
+  "location": "Room 114, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-15T09:30:00",
+  "scheduled_iso": "2026-12-15T09:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://apps.legislature.ky.gov/legislativecalendar",
+  "chamber": "other",
+  "committee": "Public Pension Oversight Board",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "ky-os-555dd6116fde",
+  "jurisdiction": "ky",
+  "location": "Annex Room 154",
+  "scheduled_display": "2026-12-15T14:30:00",
+  "scheduled_iso": "2026-12-15T14:30:00",
+  "source": "apps.legislature.ky.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

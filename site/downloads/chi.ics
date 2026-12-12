@@ -42,7 +42,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chi-983c0ad7-64ef-f111-84e9-001dd80aa3cc@govbot-public-hearings
 DTSTAMP:20261204T100847Z
-DTSTART:20261215T163000Z
+DTSTART:20261215T161500Z
 SUMMARY:Committee on Workforce Development
 DESCRIPTION:Written Public Comment Deadline: December 14th at 10:30 AM\nhtt
  ps://chicityclerkelms.chicago.gov/Meeting/?meetingId=983C0AD7-64EF-F111-84
@@ -65,6 +65,32 @@ LOCATION:201A\, 2nd Floor\, City Hall\, 121 North LaSalle Street - Chicago\
  , IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=66AC58DC-BEF4-F
  111-84EB-001DD803894A
+END:VEVENT
+BEGIN:VEVENT
+UID:chi-141e9355-86f5-f111-84eb-001dd80aa3cc@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261215T183000Z
+SUMMARY:Committee on Budget and Government Operations
+DESCRIPTION:Votes may be taken. Written public comment deadline is December
+  14\, 2026\, 9:00 AM\nhttps://chicityclerkelms.chicago.gov/Meeting/?meetin
+ gId=141E9355-86F5-F111-84EB-001DD80AA3CC
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=141E9355-86F5-F
+ 111-84EB-001DD80AA3CC
+END:VEVENT
+BEGIN:VEVENT
+UID:chi-b5f82d34-71f5-f111-84eb-001dd80efcf5@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261216T150000Z
+SUMMARY:Committee on Finance
+DESCRIPTION:Bills: O2026-0029643\, O2026-0029645\, O2026-0029650\nhttps://c
+ hicityclerkelms.chicago.gov/Meeting/?meetingId=B5F82D34-71F5-F111-84EB-001
+ DD80EFCF5
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=B5F82D34-71F5-F
+ 111-84EB-001DD80EFCF5
 END:VEVENT
 BEGIN:VEVENT
 UID:chi-6e641cf7-3af3-f111-84eb-001dd80b58e5@govbot-public-hearings

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "house",
+  "committee": "Study Committee to Evaluate the Placement of Delinquent Children in Residential Facilities",
+  "details_url": "https://www.ohiohouse.gov/committees/study-committee-to-evaluate-the-placement-of-delinquent-children-in-residential-facilities/meetings/cmte_spec_delinquent_children_1_2026-12-14-0100_1594",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_spec_delinquent_children_1_2026-12-14-0100_1594",
+  "jurisdiction": "oh",
+  "location": "Room 313, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-14T13:00:00",
+  "scheduled_iso": "2026-12-14T13:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

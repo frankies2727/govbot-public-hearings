@@ -7,32 +7,6 @@ X-WR-CALNAME:U.S. Congress hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:usa-senate-338941@govbot-public-hearings
-DTSTAMP:20261205T015921Z
-DTSTART:20261211T143000Z
-SUMMARY:Senate Homeland Security and Governmental Affairs
-DESCRIPTION:Open Business Meeting: Business meeting to consider the nominat
- ions of Michael Chamberlain\, of Virginia\, to be Director of the Office o
- f Government Ethics\, Kirsten Davies\, of Tennessee\, to be National Cyber
-  Director\, and Michael LoSapio\, of New Jersey\, to be Director of the Cy
- bersecurity and Infrastructure Security Agency\, Department of Homeland Se
- curity.\nhttps://www.senate.gov/isvp/?comm=govtaff&filename=govtaff121126
-LOCATION:SD-342 · U.S. Capitol complex\, Washington\, DC
-URL:https://www.senate.gov/isvp/?comm=govtaff&filename=govtaff121126
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338942@govbot-public-hearings
-DTSTAMP:20261205T015921Z
-DTSTART:20261211T163000Z
-SUMMARY:Senate Commission on Security and Cooperation in Europe
-DESCRIPTION:Open Hearing: Hearings to examine governing after Orban\, focus
- ing on how Hungary's new leadership is reforming\, rebuilding\, and naviga
- ting foreign relationships.\nhttps://www.senate.gov/isvp/?comm=csce&filena
- me=csce121126
-LOCATION:CHOB-210 · U.S. Capitol complex\, Washington\, DC
-URL:https://www.senate.gov/isvp/?comm=csce&filename=csce121126
-END:VEVENT
-BEGIN:VEVENT
 UID:usa-house-118856@govbot-public-hearings
 DTSTAMP:20261211T001938Z
 DTSTART:20261214T210000Z
@@ -122,6 +96,15 @@ LOCATION:SD-342 · U.S. Capitol complex\, Washington\, DC
 URL:https://www.senate.gov/isvp/?comm=govtaff&filename=govtaff121526
 END:VEVENT
 BEGIN:VEVENT
+UID:usa-senate-338971@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261215T204500Z
+SUMMARY:Senate Intelligence
+DESCRIPTION:Closed Hearing: To receive a closed briefing on certain intelli
+ gence matters.
+LOCATION:SH-219 · U.S. Capitol complex\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
 UID:usa-house-119640@govbot-public-hearings
 DTSTAMP:20261208T194310Z
 DTSTART:20261216T150000Z
@@ -188,6 +171,15 @@ LOCATION:SD-562 · U.S. Capitol complex\, Washington\, DC
 URL:https://www.senate.gov/isvp/?comm=judiciary&filename=judiciary121626
 END:VEVENT
 BEGIN:VEVENT
+UID:usa-senate-338972@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261216T200000Z
+SUMMARY:Senate Intelligence
+DESCRIPTION:Closed Hearing: To receive a closed briefing on certain intelli
+ gence matters.
+LOCATION:SH-219 · U.S. Capitol complex\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
 UID:usa-senate-338964@govbot-public-hearings
 DTSTAMP:20261209T223718Z
 DTSTART:20261217T140000Z
@@ -206,5 +198,37 @@ DESCRIPTION:Open Hearing: Hearings to examine another winter of Russian ter
  ror in Ukraine.\nhttps://www.senate.gov/isvp/?comm=csce&filename=csce121726
 LOCATION:SR-220 · U.S. Capitol complex\, Washington\, DC
 URL:https://www.senate.gov/isvp/?comm=csce&filename=csce121726
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338970@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261217T160000Z
+SUMMARY:Senate Foreign Relations
+DESCRIPTION:Closed Hearing: To receive a closed briefing on an update on Gr
+ eenland and the Arctic.
+LOCATION:SVC-217 · U.S. Capitol complex\, Washington\, DC
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-senate-338973@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261217T160000Z
+SUMMARY:Senate Appropriations · Commerce\, Justice\, Science\, and Related
+  Agencies Subcommittee
+DESCRIPTION:Open Hearing: Hearings to examine a review of the Center for Ad
+ vancing Innovation and Standards for Super Intelligence.\nhttps://www.sena
+ te.gov/isvp/?comm=approps&filename=appropsA121726
+LOCATION:SD-138 · U.S. Capitol complex\, Washington\, DC
+URL:https://www.senate.gov/isvp/?comm=approps&filename=appropsA121726
+END:VEVENT
+BEGIN:VEVENT
+UID:usa-house-119644@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261223T150000Z
+SUMMARY:House Committee on Science\, Space\, and Technology
+DESCRIPTION:The Next Generation of Weather Satellites: Optimizing America's
+  Orbital Architecture\nhttps://docs.house.gov/Committee/Calendar/ByEvent.a
+ spx?EventID=119644
+LOCATION:2318 · Rayburn House Office Building · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119644
 END:VEVENT
 END:VCALENDAR

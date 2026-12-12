@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "SB378",
+      "slips": null,
+      "title": "Enact the Responsible Water Use by Data Centers Act",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb378"
+    },
+    {
+      "id": "SB381",
+      "slips": null,
+      "title": "Require PUCO approval to connect data centers to electrical grid",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb381"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Public Utilities",
+  "details_url": "https://www.ohiosenate.gov/committees/public-utilities/meetings/cmte_s_pub_utilities_1_2026-12-16-0900_1613",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_s_pub_utilities_1_2026-12-16-0900_1613",
+  "jurisdiction": "oh",
+  "location": "Finance Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-16T09:00:00",
+  "scheduled_iso": "2026-12-16T09:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Confirmation hearings for 4 appointees to state boards",
+  "witness_slip_url": null
+}

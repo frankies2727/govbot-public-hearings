@@ -7,18 +7,6 @@ X-WR-CALNAME:Cook County Board hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:cook-lg-9641@govbot-public-hearings
-DTSTAMP:20261205T015921Z
-DTSTART:20261211T150000Z
-SUMMARY:Quality and Patient Safety Committee of the Board of Directors of t
- he Cook County Health and Hospitals System
-DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9641&
- GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
-LOCATION:1950 West Polk Street\, Room 5301\, Chicago Illinois
-URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9641&GID=301&
- G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
-END:VEVENT
-BEGIN:VEVENT
 UID:cook-lg-9644@govbot-public-hearings
 DTSTAMP:20261209T223718Z
 DTSTART:20261215T143000Z
@@ -83,6 +71,27 @@ URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9637&GID=301&
  G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
 END:VEVENT
 BEGIN:VEVENT
+UID:cook-lg-9123@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261217T150000Z
+SUMMARY:Board of Commissioners
+DESCRIPTION:On the agenda: The name of the Vendor\; A brief description of 
+ the product or service provided\; The name of the Using Department and bud
+ getary account from which the funds are being drawn\; and\; The contract n
+ umber under which the payment is being made\nBills: 27-0026\, 27-0027\, 27
+ -0028\, 27-0030\, 27-0111\, 27-0178\, 27-0128\, 27-0153\, 27-0022\, 27-003
+ 4\, 27-0119\, 27-0033\, 27-0120\, 27-0012\, 27-0112\, 27-0136\, 27-0007\, 
+ 27-0159\, 27-0164\, 27-0165\, 27-0166\, 27-0167\, 27-0168\, 27-0172\, 27-0
+ 249\, 27-0011\, 27-0124\, 27-0015\, 27-0240\, 27-0135\, 27-0148\, 27-0149\
+ , 27-0150\, 27-0151\, 27-0152\, 27-0154\, 27-0156\, 27-0157\, 27-0158\, 27
+ -0208\nhttps://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9123&GID=
+ 301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+LOCATION:Cook County Building\, Board Room\, 118 North Clark Street\, Chica
+ go\, Illinois
+URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9123&GID=301&
+ G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+END:VEVENT
+BEGIN:VEVENT
 UID:cook-lg-9188@govbot-public-hearings
 DTSTAMP:20261211T001938Z
 DTSTART:20261217T170000Z
@@ -93,6 +102,17 @@ DESCRIPTION:Consent Meeting\nBills: 27-0105\, 27-0104\, 27-0259\, 27-0032\,
 LOCATION:Cook County Building\, Board Room\, 118 North Clark Street\, Chica
  go\, Illinois
 URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9188&GID=301&
+ G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+END:VEVENT
+BEGIN:VEVENT
+UID:cook-lg-9646@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261218T150000Z
+SUMMARY:Board of Directors of the Cook County Health and Hospitals System
+DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9646&
+ GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
+LOCATION:1950 West Polk Street\, Room 5301\, Chicago Illinois
+URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9646&GID=301&
  G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
 END:VEVENT
 END:VCALENDAR

@@ -7,24 +7,6 @@ X-WR-CALNAME:Arkansas hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ar-os-b5aab757e12d@govbot-public-hearings
-DTSTAMP:20261203T091311Z
-DTSTART:20261211T170000Z
-SUMMARY:Public Health\, Welfare and Labor Committee - Senate and House
-DESCRIPTION:On the agenda: Consideration for Adoption of Interim Study Prop
- osals (ISP)\; ISP 2025-115 by Representative Ennett – To Expand Healthca
- re Providers Who Can Diagnose Autism Spectrum…\; ISP 2025-116 by Represe
- ntative Wooldridge – To Authorize Licensed Psychological Practitioners a
- nd Certain…\; ISP 2025-117 by Senator Irvin – To Authorize Healthcare 
- Providers to Sell or Dispense Drugs and Medicine…\nhttps://www.arkleg.st
- ate.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F430%2F
- 28142%2F28142.pdf
-LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F430%2F28142%2F28142.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:ar-os-95c868910847@govbot-public-hearings
 DTSTAMP:20261203T091311Z
 DTSTART:20261214T160000Z
@@ -157,9 +139,15 @@ UID:ar-os-9da5fea480e3@govbot-public-hearings
 DTSTAMP:20261208T194310Z
 DTSTART:20261216T160000Z
 SUMMARY:Arkansas Legislative Black Caucus
-DESCRIPTION:
+DESCRIPTION:On the agenda: Discussion on Litigation Concerning 1890 Land Gr
+ ant Institutions\; Discussion on Tennessee State University’s Funding Ap
+ proach and Strategies\; Update on Intern\; Discussion on the Upcoming 2027
+  Regular Session\nhttps://www.arkleg.state.ar.us/Home/FTPDocument?path=%2F
+ Assembly%2FMeeting+Attachments%2F949%2F28148%2F28148.pdf
 LOCATION:Room 171\, Arkansas State Capitol\, 500 Woodlane St\, Little Rock\
  , AR 72201
+URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
+ ing+Attachments%2F949%2F28148%2F28148.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-os-c11860f5ef12@govbot-public-hearings
@@ -213,9 +201,9 @@ SUMMARY:ALC - Administrative Rules
 DESCRIPTION:On the agenda: Reports from ALC Subcommittees Concerning the Re
  view of Rules\; Rules Filed Pursuant to Arkansas Code § 10-3-309\; Arkans
  as Unclaimed Property Administrative Rules\, 18 CAR § 21-404\; Arkansas E
- gg Marketing Rule\, 2 CAR pt. 157 …\nhttps://www.arkleg.state.ar.us/Home
- /FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F040%2F28078%2F28078.
- pdf
+ gg Marketing Rule\, 2 CAR pt. 157 (p.2) …\nhttps://www.arkleg.state.ar.u
+ s/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F040%2F28078%2F
+ 28078.pdf
 LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
  ock\, AR 72201
 URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
@@ -260,8 +248,33 @@ UID:ar-os-5396b31bc61f@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261218T150000Z
 SUMMARY:Arkansas Legislative Council (ALC)
-DESCRIPTION:
+DESCRIPTION:On the agenda: Presentation of the November 2026 Revenue Report
+  – Dr. Carlos Silva\, Legislative Economist\; Report of the Executive Su
+ bcommittee — Sen. Justin Boyd\, Rep. Les D. Eaves\, Co-Chairs\; Reports 
+ of Standing Subcommittees\; Reports of Interim or Special Committees …\n
+ https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting
+ +Attachments%2F000%2F28147%2F28147.pdf
 LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
  ock\, AR 72201
+URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
+ ing+Attachments%2F000%2F28147%2F28147.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-os-32ea5c043d81@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261218T190000Z
+SUMMARY:Senate Efficiency
+DESCRIPTION:
+LOCATION:Room 309\, Arkansas State Capitol\, 500 Woodlane St\, Little Rock\
+ , AR 72201
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-os-cb482a3405af@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261218T190000Z
+SUMMARY:Senate Business Meeting
+DESCRIPTION:
+LOCATION:Senate Chamber\, Arkansas State Capitol\, 500 Woodlane St\, Little
+  Rock\, AR 72201
 END:VEVENT
 END:VCALENDAR

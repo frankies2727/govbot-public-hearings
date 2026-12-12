@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "house",
+  "committee": "Homeland Security and Foreign Influence",
+  "details_url": "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6225",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "mi-6225",
+  "jurisdiction": "mi",
+  "location": "Room 308, House Office Building",
+  "scheduled_display": "2026-12-16T08:30:00",
+  "scheduled_iso": "2026-12-16T08:30:00",
+  "source": "legislature.mi.gov",
+  "status": "scheduled",
+  "timezone": "America/Detroit",
+  "title": "Presentation by Matt Rybar, President and Founder of the Michigan Drone Association",
+  "witness_slip_url": null
+}

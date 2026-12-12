@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.scstatehouse.gov/meetings.php?chamber=H",
+  "chamber": "other",
+  "committee": "Test Meeting -- Please disregard",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "sc-os-c1d27e0b37ce",
+  "jurisdiction": "sc",
+  "location": "Blatt Building, 1105 Pendleton St, Columbia, SC 29201 Room 305",
+  "scheduled_display": "2026-12-11T16:00:00",
+  "scheduled_iso": "2026-12-11T16:00:00",
+  "source": "www.scstatehouse.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

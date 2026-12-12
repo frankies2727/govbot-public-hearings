@@ -1,0 +1,18 @@
+{
+  "bills": [],
+  "calendar_url": "https://apps.legislature.ky.gov/legislativecalendar",
+  "chamber": "other",
+  "committee": "Capital Projects and BOND Oversight Committee",
+  "details_url": null,
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "ky-os-777fd3317224",
+  "jurisdiction": "ky",
+  "location": "Annex Room 131",
+  "scheduled_display": "2026-12-15T11:00:00",
+  "scheduled_iso": "2026-12-15T11:00:00",
+  "source": "apps.legislature.ky.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

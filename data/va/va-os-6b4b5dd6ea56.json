@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://lis.virginia.gov/schedule",
   "chamber": "other",
   "committee": "Dr. Martin Luther King, Jr. Memorial Commission",
+  "details_url": "https://lis.blob.core.windows.net/files/1232351.PDF",
   "first_seen": "2026-12-08T19:43:10Z",
   "id": "va-os-6b4b5dd6ea56",
   "jurisdiction": "va",
@@ -12,6 +12,6 @@
   "source": "lis.virginia.gov",
   "status": "scheduled",
   "timezone": "America/New_York",
-  "title": "",
+  "title": "On the agenda: Presentation of MLK Collection- Reverend Tyler C. Millner; Tribute to Senator Yvonne Miller Artist Discussion; Vote on Portrait Artist Selection",
   "witness_slip_url": null
 }

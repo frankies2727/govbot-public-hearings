@@ -6,4 +6,26 @@ METHOD:PUBLISH
 X-WR-CALNAME:Michigan hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:mi-6226@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261215T151000Z
+SUMMARY:Child Welfare System
+DESCRIPTION:Reports on the Child Welfare System\nhttps://www.legislature.mi
+ .gov/Committees/Meeting?meetingID=6226
+LOCATION:Room 308\, House Office Building · Or after committees are given 
+ leave by the House to meet\, whichever time is later
+URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6226
+END:VEVENT
+BEGIN:VEVENT
+UID:mi-6225@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261216T133000Z
+SUMMARY:Homeland Security and Foreign Influence
+DESCRIPTION:Presentation by Matt Rybar\, President and Founder of the Michi
+ gan Drone Association\nhttps://www.legislature.mi.gov/Committees/Meeting?m
+ eetingID=6225
+LOCATION:Room 308\, House Office Building
+URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6225
+END:VEVENT
 END:VCALENDAR

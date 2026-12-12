@@ -1,0 +1,72 @@
+{
+  "bills": [
+    {
+      "id": "SB224",
+      "slips": null,
+      "title": "Make changes to the telemarketing law",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb224"
+    },
+    {
+      "id": "SB422",
+      "slips": null,
+      "title": "Prohibit certain offenders from school or child care premises",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb422"
+    },
+    {
+      "id": "SB146",
+      "slips": null,
+      "title": "Codify the common law action for piercing the corporate veil",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb146"
+    },
+    {
+      "id": "SB55",
+      "slips": null,
+      "title": "Regards operating under the influence of marihuana, OVI evidence",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb55"
+    },
+    {
+      "id": "HB90",
+      "slips": null,
+      "title": "Define antisemitism for certain purposes",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb90"
+    },
+    {
+      "id": "HB177",
+      "slips": null,
+      "title": "Allow motion for new trial, other relief based on new evidence",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb177"
+    },
+    {
+      "id": "HB136",
+      "slips": null,
+      "title": "Prohibit sexual orientation or gender identity discrimination",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb136"
+    },
+    {
+      "id": "HB352",
+      "slips": null,
+      "title": "Expand offense of domestic violence, weapons under disability",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb352"
+    },
+    {
+      "id": "HB670",
+      "slips": null,
+      "title": "Repeal law that authorizes a person who is 17 to marry",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb670"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Judiciary",
+  "details_url": "https://www.ohiohouse.gov/committees/judiciary/meetings/cmte_h_judiciary_1_2026-12-15-1000_1607",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_h_judiciary_1_2026-12-15-1000_1607",
+  "jurisdiction": "oh",
+  "location": "Room 313, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-16T09:00:00",
+  "scheduled_iso": "2026-12-16T09:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

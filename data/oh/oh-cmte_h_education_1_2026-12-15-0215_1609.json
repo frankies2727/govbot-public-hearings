@@ -1,0 +1,54 @@
+{
+  "bills": [
+    {
+      "id": "SB113",
+      "slips": null,
+      "title": "Prohibit diversity, equity, and inclusion in public schools",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb113"
+    },
+    {
+      "id": "HB643",
+      "slips": null,
+      "title": "Limit EdChoice expansion scholarship based on income",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb643"
+    },
+    {
+      "id": "HB874",
+      "slips": null,
+      "title": "Enact the Charter School Sponsor and Operator Rating Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb874"
+    },
+    {
+      "id": "HB875",
+      "slips": null,
+      "title": "Prohibit for-profit operators of community schools",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb875"
+    },
+    {
+      "id": "HB880",
+      "slips": null,
+      "title": "Reimburse teacher stipends for science of reading education",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb880"
+    },
+    {
+      "id": "HB884",
+      "slips": null,
+      "title": "Regards cost calculation of and GA intent for school financing",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb884"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Education",
+  "details_url": "https://www.ohiohouse.gov/committees/education/meetings/cmte_h_education_1_2026-12-15-0215_1609",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_h_education_1_2026-12-15-0215_1609",
+  "jurisdiction": "oh",
+  "location": "Room 121, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-15T15:30:00",
+  "scheduled_iso": "2026-12-15T15:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "house",
+  "committee": "Child Welfare System",
+  "details_url": "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6226",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "mi-6226",
+  "jurisdiction": "mi",
+  "location": "Room 308, House Office Building · Or after committees are given leave by the House to meet, whichever time is later",
+  "scheduled_display": "2026-12-15T10:10:00",
+  "scheduled_iso": "2026-12-15T10:10:00",
+  "source": "legislature.mi.gov",
+  "status": "scheduled",
+  "timezone": "America/Detroit",
+  "title": "Reports on the Child Welfare System",
+  "witness_slip_url": null
+}

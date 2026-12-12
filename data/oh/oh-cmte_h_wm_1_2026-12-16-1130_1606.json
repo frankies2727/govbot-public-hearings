@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "id": "SB307",
+      "slips": null,
+      "title": "Allow tax increment financing for police, firefighting facilities",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb307"
+    },
+    {
+      "id": "HB977",
+      "slips": null,
+      "title": "Exempt sales of aircraft to nonresidents from sales tax",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb977"
+    },
+    {
+      "id": "HB756",
+      "slips": null,
+      "title": "Expand research, development tax credit to apply to income tax",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb756"
+    },
+    {
+      "id": "HB909",
+      "slips": null,
+      "title": "Enact the Keep Every Home Safe Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb909"
+    },
+    {
+      "id": "HB889",
+      "slips": null,
+      "title": "Authorize income tax credit for fertility treatment expenses",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb889"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Ways and Means",
+  "details_url": "https://www.ohiohouse.gov/committees/ways-and-means/meetings/cmte_h_wm_1_2026-12-16-1130_1606",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_h_wm_1_2026-12-16-1130_1606",
+  "jurisdiction": "oh",
+  "location": "Room 116, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-16T11:30:00",
+  "scheduled_iso": "2026-12-16T11:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

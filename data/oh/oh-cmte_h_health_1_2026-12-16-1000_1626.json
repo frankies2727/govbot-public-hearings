@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "SB230",
+      "slips": null,
+      "title": "Authorize pharmacists to test, treat certain health conditions",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb230"
+    },
+    {
+      "id": "SB354",
+      "slips": null,
+      "title": "Enact the Interstate Podiatric Medical Licensure Compact",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb354"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Health",
+  "details_url": "https://www.ohiohouse.gov/committees/health/meetings/cmte_h_health_1_2026-12-16-1000_1626",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_h_health_1_2026-12-16-1000_1626",
+  "jurisdiction": "oh",
+  "location": "Room 121, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-16T10:00:00",
+  "scheduled_iso": "2026-12-16T10:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

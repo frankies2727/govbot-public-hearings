@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Budget Committee",
+  "details_url": "https://leg.colorado.gov/agenda/committee/2026121015345721",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "co-os-dd0cada8ed78",
+  "jurisdiction": "co",
+  "location": "JBC, 200 E Colfax Ave, Denver, CO 80203",
+  "scheduled_display": "2027-01-04T09:30:00",
+  "scheduled_iso": "2027-01-04T09:30:00",
+  "source": "leg.colorado.gov",
+  "status": "scheduled",
+  "timezone": "America/Denver",
+  "title": "On the agenda: Hearing for the Department of Higher Education; Panel 1: History Colorado Center, and Cumbres & Toltec Rail Road; Hearing for the Parole Board; Hearing for the Department of Corrections …",
+  "witness_slip_url": null
+}

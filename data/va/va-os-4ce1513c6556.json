@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://lis.virginia.gov/schedule",
   "chamber": "joint",
   "committee": "Joint Legislative Audit and Review Commission",
+  "details_url": "https://lis.blob.core.windows.net/files/1232349.PDF",
   "first_seen": "2026-11-28T05:04:21Z",
   "id": "va-os-4ce1513c6556",
   "jurisdiction": "va",

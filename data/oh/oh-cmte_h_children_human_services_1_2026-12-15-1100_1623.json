@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "HB1043",
+      "slips": null,
+      "title": "Measure the performance of public children services agencies",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb1043"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Children and Human Services",
+  "details_url": "https://www.ohiohouse.gov/committees/children-and-human-services/meetings/cmte_h_children_human_services_1_2026-12-15-1100_1623",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_h_children_human_services_1_2026-12-15-1100_1623",
+  "jurisdiction": "oh",
+  "location": "Room 121, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-15T11:00:00",
+  "scheduled_iso": "2026-12-15T11:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

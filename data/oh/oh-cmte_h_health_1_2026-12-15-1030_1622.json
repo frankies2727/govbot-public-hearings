@@ -1,0 +1,36 @@
+{
+  "bills": [
+    {
+      "id": "HB809",
+      "slips": null,
+      "title": "Regards electronic monitoring in long-term care facility",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb809"
+    },
+    {
+      "id": "HB870",
+      "slips": null,
+      "title": "Enact Mental Health Systems Coord., Crisis Prevention Comm. Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb870"
+    },
+    {
+      "id": "HB892",
+      "slips": null,
+      "title": "Enact the Ohio-Made Prescription Drug Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb892"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Health",
+  "details_url": "https://www.ohiohouse.gov/committees/health/meetings/cmte_h_health_1_2026-12-15-1030_1622",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_h_health_1_2026-12-15-1030_1622",
+  "jurisdiction": "oh",
+  "location": "Room 115, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-15T10:30:00",
+  "scheduled_iso": "2026-12-15T10:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

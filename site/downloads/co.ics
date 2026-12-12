@@ -7,35 +7,6 @@ X-WR-CALNAME:Colorado hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:co-os-53fdb732a09d@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261211T160000Z
-SUMMARY:Joint Budget Committee
-DESCRIPTION:On the agenda: Briefing for the Department of Health Care Polic
- y and Financing (Behavioral Health Community Programs)\; Briefing for the 
- Department of Health Care Policy and Financing (Indigent Care Program/ Oth
- er Medical…\; Briefing for the Office of the Governor (Office of the Gov
- ernor/ Office of the Lieutenant Governor/ Office…\; Briefing for the Dep
- artment of Public Health and Environment (Center for Health & Environment 
- Data/ Disease…\nhttps://leg.colorado.gov/agenda/committee/20261116151635
- 13
-LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026111615163513
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-f14243620019@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261211T203000Z
-SUMMARY:Colorado Commission on Uniform State Laws
-DESCRIPTION:On the agenda: Unif. Guardianship\, Conservatorship\, & Other P
- rotective Arrangements Act (2017)\; Uniform Consumer Debt Default Judgment
- s Act (2023)\; Uniform Health-Care Decisions Act (2023)\; Uniform Occupati
- onal Licenses of Servicemembers and Military Spouses Act …\nhttps://leg.
- colorado.gov/agenda/committee/2026102909570519
-LOCATION:HCR 0112\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026102909570519
-END:VEVENT
-BEGIN:VEVENT
 UID:co-os-947ed30ff927@govbot-public-hearings
 DTSTAMP:20261202T043915Z
 DTSTART:20261214T160000Z
@@ -174,6 +145,18 @@ LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/2026112711461412
 END:VEVENT
 BEGIN:VEVENT
+UID:co-os-dd0cada8ed78@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20270104T163000Z
+SUMMARY:Joint Budget Committee
+DESCRIPTION:On the agenda: Hearing for the Department of Higher Education\;
+  Panel 1: History Colorado Center\, and Cumbres & Toltec Rail Road\; Heari
+ ng for the Parole Board\; Hearing for the Department of Corrections …\nh
+ ttps://leg.colorado.gov/agenda/committee/2026121015345721
+LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026121015345721
+END:VEVENT
+BEGIN:VEVENT
 UID:co-os-95f468b9fda4@govbot-public-hearings
 DTSTAMP:20261205T015921Z
 DTSTART:20270104T210000Z
@@ -181,5 +164,43 @@ SUMMARY:Black Coloradan Racial Equity Study Commission
 DESCRIPTION:https://leg.colorado.gov/agenda/committee/202612416083609
 LOCATION:Old Supreme Court\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/202612416083609
+END:VEVENT
+BEGIN:VEVENT
+UID:co-os-bdb266baabf4@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20270105T160000Z
+SUMMARY:Joint Budget Committee
+DESCRIPTION:On the agenda: Hearing for the Judicial Department (Supreme Cou
+ rt and Court of Appeals/ State Courts Administration/ Trial…\; Hearing f
+ or the Office of the Governor\nhttps://leg.colorado.gov/agenda/committee/2
+ 026121015353721
+LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026121015353721
+END:VEVENT
+BEGIN:VEVENT
+UID:co-os-2a2ed396770e@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20270106T160000Z
+SUMMARY:Joint Budget Committee
+DESCRIPTION:On the agenda: Presentation by the State Architect\; Hearing fo
+ r the Department of Health Care Policy and Financing (Executive Director
+ ’s Office/ Medical…\; Continued - Hearing for the Department of Health
+  Care Policy and Financing\nhttps://leg.colorado.gov/agenda/committee/2026
+ 121015360920
+LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026121015360920
+END:VEVENT
+BEGIN:VEVENT
+UID:co-os-3466edf45bfe@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20270107T163000Z
+SUMMARY:Joint Budget Committee
+DESCRIPTION:On the agenda: Hearing for the Department of Public Safety (Div
+ ision of Criminal Justice)\; Hearing for the Department of Higher Educatio
+ n\; Panel 2: Auraria Higher Education Campus\; Panel 3: Colorado Departmen
+ t of Higher Education and Colorado Commission on Higher Education …\nhtt
+ ps://leg.colorado.gov/agenda/committee/2026121015362316
+LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026121015362316
 END:VEVENT
 END:VCALENDAR

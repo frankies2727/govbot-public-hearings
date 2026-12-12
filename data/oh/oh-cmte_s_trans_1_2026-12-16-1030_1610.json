@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "HB339",
+      "slips": null,
+      "title": "Allow surviving spouse to retain Purple Heart license plate",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb339"
+    },
+    {
+      "id": "HB258",
+      "slips": null,
+      "title": "Require notice before driver's license expires, instead of after",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb258"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Transportation",
+  "details_url": "https://www.ohiosenate.gov/committees/transportation/meetings/cmte_s_trans_1_2026-12-16-1030_1610",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_s_trans_1_2026-12-16-1030_1610",
+  "jurisdiction": "oh",
+  "location": "Finance Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-16T10:30:00",
+  "scheduled_iso": "2026-12-16T10:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

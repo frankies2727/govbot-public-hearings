@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://apps.legislature.ky.gov/legislativecalendar",
+  "chamber": "other",
+  "committee": "Medicaid Oversight and Advisory Board",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "ky-os-2ed2972f0098",
+  "jurisdiction": "ky",
+  "location": "Annex Room 154",
+  "scheduled_display": "2026-12-16T13:00:00",
+  "scheduled_iso": "2026-12-16T13:00:00",
+  "source": "apps.legislature.ky.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

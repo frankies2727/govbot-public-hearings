@@ -7,29 +7,6 @@ X-WR-CALNAME:District of Columbia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:dc-3521@govbot-public-hearings
-DTSTAMP:20261211T001938Z
-DTSTART:20261211T143000Z
-SUMMARY:Transportation and the Environment
-DESCRIPTION:Council Period 26 Committee Activity Report of the Committee on
-  Transportation and the Environment\nhttps://lims.dccouncil.gov/Hearings/h
- earings/3521
-LOCATION:Room 123 (Track C)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
- 4
-URL:https://lims.dccouncil.gov/Hearings/hearings/3521
-END:VEVENT
-BEGIN:VEVENT
-UID:dc-3461@govbot-public-hearings
-DTSTAMP:20261129T024038Z
-DTSTART:20261211T150000Z
-SUMMARY:Committee of the Whole
-DESCRIPTION:Bills: B260420\, B260856\nhttps://lims.dccouncil.gov/Hearings/h
- earings/3461
-LOCATION:Room 412 (Track B)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
- 4
-URL:https://lims.dccouncil.gov/Hearings/hearings/3461
-END:VEVENT
-BEGIN:VEVENT
 UID:dc-3471@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261214T200000Z
@@ -56,7 +33,8 @@ UID:dc-2048@govbot-public-hearings
 DTSTAMP:20261129T024038Z
 DTSTART:20261215T170000Z
 SUMMARY:Legislative Meeting
-DESCRIPTION:https://lims.dccouncil.gov/Hearings/hearings/2048
+DESCRIPTION:Forty-Second Legislative Meeting\nhttps://lims.dccouncil.gov/He
+ arings/hearings/2048
 LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
  4
 URL:https://lims.dccouncil.gov/Hearings/hearings/2048
@@ -66,7 +44,8 @@ UID:dc-3512@govbot-public-hearings
 DTSTAMP:20261209T223718Z
 DTSTART:20261216T170000Z
 SUMMARY:Legislative Meeting
-DESCRIPTION:https://lims.dccouncil.gov/Hearings/hearings/3512
+DESCRIPTION:Forty-Third Legislative Meeting\nhttps://lims.dccouncil.gov/Hea
+ rings/hearings/3512
 LOCATION:Room 500 (Track A)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
  4
 URL:https://lims.dccouncil.gov/Hearings/hearings/3512
@@ -81,6 +60,17 @@ DESCRIPTION:Council Period 26 Committee Activity Report?\nhttps://lims.dcco
 LOCATION:Room 123 (Track C)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
  4
 URL:https://lims.dccouncil.gov/Hearings/hearings/3510
+END:VEVENT
+BEGIN:VEVENT
+UID:dc-3523@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261217T190000Z
+SUMMARY:Facilities
+DESCRIPTION:Council Period 26 Committee Activity Report of the Committee on
+  Facilities\nhttps://lims.dccouncil.gov/Hearings/hearings/3523
+LOCATION:Room 120 (Track D)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
+ 4
+URL:https://lims.dccouncil.gov/Hearings/hearings/3523
 END:VEVENT
 BEGIN:VEVENT
 UID:dc-3494@govbot-public-hearings

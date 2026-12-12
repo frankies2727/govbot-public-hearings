@@ -7,19 +7,6 @@ X-WR-CALNAME:Minnesota hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:mn-os-bffa58c754d8@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261211T160000Z
-SUMMARY:Senate Regent Candidate Advisory Council
-DESCRIPTION:On the agenda: Input from 2027-28 Higher Education Committee Ch
- airs\; Discussion with Regent Penny Wheeler and Executive Director Brian S
- teeves\, Office of the Board of Regents\; Review of Procedures for Selecti
- on of Interviewees\; Selection of Interviewees First Congressional Distric
- t Fourth Congressional District Sixth Congressional… …\nhttps://www.le
- g.mn.gov/cal?type=single&mtgid=c_2343
-URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2343
-END:VEVENT
-BEGIN:VEVENT
 UID:mn-os-f4974aafb0c2@govbot-public-hearings
 DTSTAMP:20261208T194310Z
 DTSTART:20261214T170000Z
@@ -81,6 +68,38 @@ DTSTART:20261217T190000Z
 SUMMARY:Senate Legislative Inspector General Advisory Commission
 DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2337
 URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2337
+END:VEVENT
+BEGIN:VEVENT
+UID:mn-os-64e207960a96@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261224T140000Z
+SUMMARY:Senate
+DESCRIPTION:
+LOCATION:Minnesota Senate Bldg. 1150
+END:VEVENT
+BEGIN:VEVENT
+UID:mn-os-ccd18b1c4213@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261225T140000Z
+SUMMARY:Senate
+DESCRIPTION:
+LOCATION:Minnesota Senate Bldg. 1150
+END:VEVENT
+BEGIN:VEVENT
+UID:mn-os-51c518fef734@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261231T140000Z
+SUMMARY:Senate
+DESCRIPTION:
+LOCATION:Minnesota Senate Bldg. 1150
+END:VEVENT
+BEGIN:VEVENT
+UID:mn-os-0280a7f6bf98@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20270101T140000Z
+SUMMARY:Senate
+DESCRIPTION:
+LOCATION:Minnesota Senate Bldg. 1150
 END:VEVENT
 BEGIN:VEVENT
 UID:mn-os-f3c9aa6fe261@govbot-public-hearings

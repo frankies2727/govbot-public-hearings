@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "house",
+  "committee": "House Committee on Science, Space, and Technology",
+  "details_url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119644",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "usa-house-119644",
+  "jurisdiction": "usa",
+  "location": "2318 · Rayburn House Office Building · Washington, DC",
+  "scheduled_display": "2026-12-23T10:00:00",
+  "scheduled_iso": "2026-12-23T10:00:00",
+  "source": "docs.house.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture",
+  "witness_slip_url": null
+}

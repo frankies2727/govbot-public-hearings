@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.azleg.gov/Alis-Today/",
+  "chamber": "other",
+  "committee": "Frank Lloyd Wright Day at the Capitol",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "az-os-c01d6f2bb0f9",
+  "jurisdiction": "az",
+  "location": "Wesley Bolin Plaza",
+  "scheduled_display": "2027-02-10T10:00:00",
+  "scheduled_iso": "2027-02-10T10:00:00",
+  "source": "www.azleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Phoenix",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,5 +1,16 @@
 {
-  "bills": [],
+  "bills": [
+    {
+      "id": "HB2",
+      "slips": null,
+      "url": "https://bills.legmt.gov/#/laws/bill/2/LC0708?open_tab=sum"
+    },
+    {
+      "id": "HB156",
+      "slips": null,
+      "url": "https://bills.legmt.gov/#/laws/bill/2/LC1204?open_tab=sum"
+    }
+  ],
   "chamber": "joint",
   "committee": "Education Interim Budget Committee",
   "details_url": "https://www.legmt.gov/event/education-interim-budget-committee/",

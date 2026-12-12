@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "HB141",
+      "slips": null,
+      "title": "Regards prescribed pediatric extended care centers",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb141"
+    },
+    {
+      "id": "HB207",
+      "slips": null,
+      "title": "Designate Male Wellness Month and Take Your Dad to the Doctor Day",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb207"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Health",
+  "details_url": "https://www.ohiosenate.gov/committees/health/meetings/cmte_s_health_1_2026-12-16-1030_1629",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_s_health_1_2026-12-16-1030_1629",
+  "jurisdiction": "oh",
+  "location": "South Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-16T10:30:00",
+  "scheduled_iso": "2026-12-16T10:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,5 +1,11 @@
 {
-  "bills": [],
+  "bills": [
+    {
+      "id": "HB2",
+      "slips": null,
+      "url": "https://bills.legmt.gov/#/laws/bill/2/LC0708?open_tab=sum"
+    }
+  ],
   "chamber": "joint",
   "committee": "Natural Resources Interim Budget Committee",
   "details_url": "https://www.legmt.gov/event/natural-resources-interim-budget-committee-8/",

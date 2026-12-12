@@ -1,0 +1,42 @@
+{
+  "bills": [
+    {
+      "id": "SB320",
+      "slips": null,
+      "title": "Enter into the Athletic Trainer Compact",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb320"
+    },
+    {
+      "id": "SB111",
+      "slips": null,
+      "title": "Designate Henrietta Lacks Day",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb111"
+    },
+    {
+      "id": "SB331",
+      "slips": null,
+      "title": "Allow certain public hospitality employees to accept gratuities",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb331"
+    },
+    {
+      "id": "HJR5",
+      "slips": null,
+      "title": "CA: Prohibit slavery, involuntary servitude as criminal penalty",
+      "url": "https://www.ohiohouse.gov/legislation/136/hjr5"
+    }
+  ],
+  "chamber": "house",
+  "committee": "General Government",
+  "details_url": "https://www.ohiohouse.gov/committees/general-government/meetings/cmte_h_gen_govt_1_2026-12-15-1030_1614",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_h_gen_govt_1_2026-12-15-1030_1614",
+  "jurisdiction": "oh",
+  "location": "Room 122, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-15T10:30:00",
+  "scheduled_iso": "2026-12-15T10:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Budget Committee",
+  "details_url": "https://leg.colorado.gov/agenda/committee/2026121015362316",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "co-os-3466edf45bfe",
+  "jurisdiction": "co",
+  "location": "JBC, 200 E Colfax Ave, Denver, CO 80203",
+  "scheduled_display": "2027-01-07T09:30:00",
+  "scheduled_iso": "2027-01-07T09:30:00",
+  "source": "leg.colorado.gov",
+  "status": "scheduled",
+  "timezone": "America/Denver",
+  "title": "On the agenda: Hearing for the Department of Public Safety (Division of Criminal Justice); Hearing for the Department of Higher Education; Panel 2: Auraria Higher Education Campus; Panel 3: Colorado Department of Higher Education and Colorado Commission on Higher Education …",
+  "witness_slip_url": null
+}

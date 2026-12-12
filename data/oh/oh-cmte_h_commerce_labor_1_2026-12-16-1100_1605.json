@@ -1,0 +1,42 @@
+{
+  "bills": [
+    {
+      "id": "HB225",
+      "slips": null,
+      "title": "Phase out subminimum wage for individuals with disabilities",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb225"
+    },
+    {
+      "id": "HB637",
+      "slips": null,
+      "title": "Regards use of recycled asphalt roofing shingles for construction",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb637"
+    },
+    {
+      "id": "HB547",
+      "slips": null,
+      "title": "Enact the Kid Influencer Protection Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb547"
+    },
+    {
+      "id": "HB588",
+      "slips": null,
+      "title": "Apply employment portions of Civil Rights Law to unpaid interns",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb588"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Commerce and Labor",
+  "details_url": "https://www.ohiohouse.gov/committees/commerce-and-labor/meetings/cmte_h_commerce_labor_1_2026-12-16-1100_1605",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "oh-cmte_h_commerce_labor_1_2026-12-16-1100_1605",
+  "jurisdiction": "oh",
+  "location": "Room 113, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-16T11:00:00",
+  "scheduled_iso": "2026-12-16T11:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

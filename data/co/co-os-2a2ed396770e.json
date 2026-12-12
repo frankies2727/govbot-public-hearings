@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint Budget Committee",
+  "details_url": "https://leg.colorado.gov/agenda/committee/2026121015360920",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "co-os-2a2ed396770e",
+  "jurisdiction": "co",
+  "location": "JBC, 200 E Colfax Ave, Denver, CO 80203",
+  "scheduled_display": "2027-01-06T09:00:00",
+  "scheduled_iso": "2027-01-06T09:00:00",
+  "source": "leg.colorado.gov",
+  "status": "scheduled",
+  "timezone": "America/Denver",
+  "title": "On the agenda: Presentation by the State Architect; Hearing for the Department of Health Care Policy and Financing (Executive Director’s Office/ Medical…; Continued - Hearing for the Department of Health Care Policy and Financing",
+  "witness_slip_url": null
+}

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Facilities",
+  "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3523",
+  "first_seen": "2026-12-12T00:41:19Z",
+  "id": "dc-3523",
+  "jurisdiction": "dc",
+  "location": "Room 120 (Track D), 1350 Pennsylvania Ave NW, Washington DC 20004",
+  "scheduled_display": "2026-12-17T14:00:00",
+  "scheduled_iso": "2026-12-17T14:00:00",
+  "source": "lims.dccouncil.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Council Period 26 Committee Activity Report of the Committee on Facilities",
+  "witness_slip_url": null
+}

@@ -6,17 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Oregon hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:or-2025i1-jtfmsw-202612111300@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20261211T210000Z
-SUMMARY:Municipal Solid Waste in the Willamette Valley
-DESCRIPTION:This is a virtual meeting. A livestream can be watched at the S
- tate Capitol.\; Task Force Report Overview\; Adoption of Task Force Report
- \; Task Force Member Reflections …\nhttps://olis.oregonlegislature.gov/l
- iz/2025I1/Downloads/CommitteeAgenda/JTFMSW/2026-12-11-13-00
-LOCATION:Virtual HR 50 · Oregon State Capitol\, Salem
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda
- /JTFMSW/2026-12-11-13-00
-END:VEVENT
 END:VCALENDAR
