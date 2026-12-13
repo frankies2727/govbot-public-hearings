@@ -7,22 +7,6 @@ X-WR-CALNAME:Guam hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:gu-os-8ee0796ed4cb@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261212T003000Z
-SUMMARY:* Presentation - Resolution No. 183-38 (COR) -Senator William A. Pa
- rkinson
-DESCRIPTION:Håfa Adai! Please join us for the presentation of Resolution N
- o. 183-38 (COR) - William A. Parkinson. Relative to: Recognizing and comme
- nding the Filipino Community of Guam for its community beautification init
- iative and bench installation project at the Governor Joseph Flores Memori
- al Park. The presentation will take place on Saturday\, December 12\, 2026
-  at 10:30AM in front of the amphitheatre at the Governor Joseph Flores Mem
- orial Park in Tumon. We look forward to your attendance and participation.
-  12.9.26 9:47am (FN)\nBills: R18338
-LOCATION:Governor Joseph Flores Memorial Park in Tumon.
-END:VEVENT
-BEGIN:VEVENT
 UID:gu-os-1638ba4b0eea@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261214T040000Z
