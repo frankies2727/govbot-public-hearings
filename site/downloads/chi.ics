@@ -7,20 +7,6 @@ X-WR-CALNAME:Chicago City Council hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:chi-de8de804-76df-f111-84ea-001dd80efcf5@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261214T160000Z
-SUMMARY:Committee on Finance
-DESCRIPTION:Bills: O2026-0029416\, O2026-0030641\, O2026-0030639\, O2026-00
- 30642\, O2026-0030643\, O2026-0030635\, SO2026-0029411\, O2026-0029643\, O
- 2026-0030617\nhttps://chicityclerkelms.chicago.gov/Meeting/?meetingId=DE8D
- E804-76DF-F111-84EA-001DD80EFCF5
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=DE8DE804-76DF-F
- 111-84EA-001DD80EFCF5
-END:VEVENT
-BEGIN:VEVENT
 UID:chi-e47d115d-3de4-f111-84ea-001dd80aa3cc@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261215T160000Z
@@ -78,6 +64,7 @@ LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=141E9355-86F5-F
  111-84EB-001DD80AA3CC
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:chi-b5f82d34-71f5-f111-84eb-001dd80efcf5@govbot-public-hearings
@@ -91,6 +78,7 @@ LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=B5F82D34-71F5-F
  111-84EB-001DD80EFCF5
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:chi-6e641cf7-3af3-f111-84eb-001dd80b58e5@govbot-public-hearings

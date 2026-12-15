@@ -1,17 +1,17 @@
 {
   "bills": [
     {
+      "id": "B36038",
+      "slips": null,
+      "url": "https://guamlegislature.gov/bills-page4/"
+    },
+    {
       "id": "B36438",
       "slips": null,
       "url": "https://guamlegislature.gov/bills-page4/"
     },
     {
       "id": "B36338",
-      "slips": null,
-      "url": "https://guamlegislature.gov/bills-page4/"
-    },
-    {
-      "id": "B36038",
       "slips": null,
       "url": "https://guamlegislature.gov/bills-page4/"
     }

@@ -7,14 +7,6 @@ X-WR-CALNAME:Minnesota hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:mn-os-f4974aafb0c2@govbot-public-hearings
-DTSTAMP:20261208T194310Z
-DTSTART:20261214T170000Z
-SUMMARY:Senate Mississippi River Parkway Commission - Executive Committee
-DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2348
-URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2348
-END:VEVENT
-BEGIN:VEVENT
 UID:mn-os-1026dc6cf267@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261216T150000Z

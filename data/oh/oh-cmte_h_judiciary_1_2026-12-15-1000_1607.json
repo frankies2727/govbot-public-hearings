@@ -13,6 +13,12 @@
       "url": "https://www.ohiosenate.gov/legislation/136/sb422"
     },
     {
+      "id": "SB393",
+      "slips": null,
+      "title": "Regards sexually oriented offenses involving juveniles, animals",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb393"
+    },
+    {
       "id": "SB146",
       "slips": null,
       "title": "Codify the common law action for piercing the corporate veil",
@@ -23,6 +29,12 @@
       "slips": null,
       "title": "Regards operating under the influence of marihuana, OVI evidence",
       "url": "https://www.ohiosenate.gov/legislation/136/sb55"
+    },
+    {
+      "id": "HB670",
+      "slips": null,
+      "title": "Repeal law that authorizes a person who is 17 to marry",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb670"
     },
     {
       "id": "HB90",
@@ -47,12 +59,6 @@
       "slips": null,
       "title": "Expand offense of domestic violence, weapons under disability",
       "url": "https://www.ohiohouse.gov/legislation/136/hb352"
-    },
-    {
-      "id": "HB670",
-      "slips": null,
-      "title": "Repeal law that authorizes a person who is 17 to marry",
-      "url": "https://www.ohiohouse.gov/legislation/136/hb670"
     }
   ],
   "chamber": "house",

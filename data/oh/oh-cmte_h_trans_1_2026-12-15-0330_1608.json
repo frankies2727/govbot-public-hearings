@@ -1,5 +1,42 @@
 {
-  "bills": [],
+  "bills": [
+    {
+      "id": "SB119",
+      "slips": null,
+      "title": "Designate the Freedom Parkway",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb119"
+    },
+    {
+      "id": "HB776",
+      "slips": null,
+      "title": "Regards motorcycle lane filtering and lane splitting",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb776"
+    },
+    {
+      "id": "SB281",
+      "slips": null,
+      "title": "Allow county comm to award a franchise for public transit system",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb281"
+    },
+    {
+      "id": "SB419",
+      "slips": null,
+      "title": "Revise temporary instruction permit eligibility, requirements",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb419"
+    },
+    {
+      "id": "SB280",
+      "slips": null,
+      "title": "Allow registration of a humvee as a historical motor vehicle",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb280"
+    },
+    {
+      "id": "HB894",
+      "slips": null,
+      "title": "Regards financial responsibility, debt-related license suspension",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb894"
+    }
+  ],
   "chamber": "house",
   "committee": "Transportation",
   "details_url": "https://www.ohiohouse.gov/committees/transportation/meetings/cmte_h_trans_1_2026-12-15-0330_1608",

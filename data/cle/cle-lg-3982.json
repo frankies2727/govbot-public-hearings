@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "1578-2026",
+      "slips": null,
+      "title": "AN EMERGENCY RESOLUTION Approving the appointment of Robert C. Smith to the Gateway Economic Development Corporation.",
+      "url": "https://cityofcleveland.legistar.com/LegislationDetail.aspx?ID=38002&GUID=4AAC22CE-3462-40D3-9D4D-C317EF65BD67"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Mayor's Appointments Committee",
+  "details_url": "https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3982&GID=635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD",
+  "first_seen": "2026-12-15T03:48:15Z",
+  "id": "cle-lg-3982",
+  "jurisdiction": "cle",
+  "location": "Mercedes Cotner Committee Room 217, Cleveland City Hall, 601 Lakeside Ave E",
+  "scheduled_display": "2026-12-15T12:30:00",
+  "scheduled_iso": "2026-12-15T12:30:00",
+  "source": "cityofcleveland.legistar.com",
+  "status": "canceled",
+  "timezone": "America/New_York",
+  "title": "The meeting is Canceled",
+  "witness_slip_url": null
+}

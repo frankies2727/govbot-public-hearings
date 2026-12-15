@@ -7,15 +7,15 @@ X-WR-CALNAME:Puerto Rico hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:pr-senado-737@govbot-public-hearings
-DTSTAMP:20261205T015921Z
-DTSTART:20261214T140000Z
-SUMMARY:Comisión de Salud
-DESCRIPTION:Public hearing (Vista Pública)\nBills: RS107\nhttps://senado.p
- r.gov/calendariolegislativo?id=737
+UID:pr-senado-739@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261216T140000Z
+SUMMARY:Comisión de Trabajo y Relaciones Laborales
+DESCRIPTION:Public hearing (Vista Pública)\nBills: RS393\nhttps://senado.p
+ r.gov/calendariolegislativo?id=739
 LOCATION:Salón María Martínez de Pérez Almiroty\, El Capitolio\, San Ju
  an
-URL:https://senado.pr.gov/calendariolegislativo?id=737
+URL:https://senado.pr.gov/calendariolegislativo?id=739
 END:VEVENT
 BEGIN:VEVENT
 UID:pr-senado-738@govbot-public-hearings

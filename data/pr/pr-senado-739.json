@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "RS393",
+      "slips": null,
+      "title": "Para ordenar a la Comisión de Trabajo y Relaciones Laborales del Senado de Puerto Rico a realizar una investigación exhaustiva sobre el examen práctico requerido para la obtención de la licencia de perito electricista…",
+      "url": null
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Comisión de Trabajo y Relaciones Laborales",
+  "details_url": "https://senado.pr.gov/calendariolegislativo?id=739",
+  "first_seen": "2026-12-15T03:48:15Z",
+  "id": "pr-senado-739",
+  "jurisdiction": "pr",
+  "location": "Salón María Martínez de Pérez Almiroty, El Capitolio, San Juan",
+  "scheduled_display": "2026-12-16T10:00:00",
+  "scheduled_iso": "2026-12-16T10:00:00",
+  "source": "senado.pr.gov",
+  "status": "scheduled",
+  "timezone": "America/Puerto_Rico",
+  "title": "Public hearing (Vista Pública)",
+  "witness_slip_url": null
+}

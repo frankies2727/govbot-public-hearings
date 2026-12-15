@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Current USE Board",
+  "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2951&et=2",
+  "first_seen": "2026-12-15T03:48:15Z",
+  "id": "nh-os-2b5bafcd0de3",
+  "jurisdiction": "nh",
+  "location": "Washington Town Hall, 7 HalfmoonPond Rd, Waashington NH",
+  "scheduled_display": "2026-11-19T18:00:00",
+  "scheduled_iso": "2026-11-19T18:00:00",
+  "source": "gencourt.state.nh.us",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

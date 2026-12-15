@@ -81,9 +81,9 @@
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A1730"
     },
     {
-      "id": "A1766",
+      "id": "A1894",
       "slips": null,
-      "url": "https://www.njleg.state.nj.us/bill-search/2026/A1766"
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A1894"
     },
     {
       "id": "A2409",
@@ -176,6 +176,11 @@
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A5185"
     },
     {
+      "id": "A5241",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5241"
+    },
+    {
       "id": "A5276",
       "slips": null,
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A5276"
@@ -209,6 +214,11 @@
       "id": "A5607",
       "slips": null,
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A5607"
+    },
+    {
+      "id": "A5641",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5641"
     },
     {
       "id": "A5658",
@@ -256,11 +266,6 @@
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A5868"
     },
     {
-      "id": "S219",
-      "slips": null,
-      "url": "https://www.njleg.state.nj.us/bill-search/2026/S219"
-    },
-    {
       "id": "S2782",
       "slips": null,
       "url": "https://www.njleg.state.nj.us/bill-search/2026/S2782"
@@ -269,6 +274,11 @@
       "id": "S4107",
       "slips": null,
       "url": "https://www.njleg.state.nj.us/bill-search/2026/S4107"
+    },
+    {
+      "id": "S4309",
+      "slips": null,
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4309"
     }
   ],
   "chamber": "house",

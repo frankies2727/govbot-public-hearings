@@ -7,18 +7,6 @@ X-WR-CALNAME:Colorado hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:co-os-947ed30ff927@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261214T160000Z
-SUMMARY:Joint Budget Committee
-DESCRIPTION:On the agenda: Briefing for the Judicial Department (Supreme Co
- urt and Court of Appeals/ State Courts Administration/ Trial…\; Briefing
-  for the Department of Higher Education\nhttps://leg.colorado.gov/agenda/c
- ommittee/2026112711445920
-LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026112711445920
-END:VEVENT
-BEGIN:VEVENT
 UID:co-os-a43f1e8394ec@govbot-public-hearings
 DTSTAMP:20261202T043915Z
 DTSTART:20261215T160000Z
@@ -100,9 +88,10 @@ DTSTAMP:20261128T050421Z
 DTSTART:20261217T160000Z
 SUMMARY:Capital Development Committee
 DESCRIPTION:On the agenda: Department of Human Services FY 27-28 Requests\;
-  Department of Natural Resources FY 27-28 Requests\; Colorado Parks & Wild
- life Property Transaction Proposal Requests\; History Colorado FY 27-28 Re
- quests …\nhttps://leg.colorado.gov/agenda/committee/202661514273018
+  Department of Natural Resources FY 27-28 Requests\; Consideration of Colo
+ rado Parks & Wildlife Property Transaction Proposal Requests\; History Col
+ orado FY 27-28 Requests …\nhttps://leg.colorado.gov/agenda/committee/202
+ 661514273018
 LOCATION:SCR 357\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/202661514273018
 END:VEVENT

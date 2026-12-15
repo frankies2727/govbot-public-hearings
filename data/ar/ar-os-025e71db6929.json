@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.arkleg.state.ar.us/Calendars/Meetings",
+  "chamber": "senate",
+  "committee": "Senate Rules, Resolutions & Memorials",
+  "first_seen": "2026-12-15T03:48:15Z",
+  "id": "ar-os-025e71db6929",
+  "jurisdiction": "ar",
+  "location": "Room 309, Arkansas State Capitol, 500 Woodlane St, Little Rock, AR 72201",
+  "scheduled_display": "2026-12-18T08:30:00",
+  "scheduled_iso": "2026-12-18T08:30:00",
+  "source": "www.arkleg.state.ar.us",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

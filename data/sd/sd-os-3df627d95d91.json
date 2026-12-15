@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://sdlegislature.gov/Session/Committee/1344/Detail",
+  "chamber": "joint",
+  "committee": "Joint Committee on Appropriations",
+  "first_seen": "2026-12-15T03:48:15Z",
+  "id": "sd-os-3df627d95d91",
+  "jurisdiction": "sd",
+  "location": "Room 362, 500 E Capitol Ave, Pierre, SD 57501",
+  "scheduled_display": "2027-01-14T07:45:00",
+  "scheduled_iso": "2027-01-14T07:45:00",
+  "source": "sdlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

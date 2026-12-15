@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://www.legis.ga.gov/schedule/all",
   "chamber": "joint",
   "committee": "Joint Senate Finance Committee and House Ways and Means Committee",
+  "details_url": "https://www.legis.ga.gov/api/document/agendas/senate/FinanceAgenda12.17.26.pdf",
   "first_seen": "2026-12-12T00:41:19Z",
   "id": "ga-os-955c9e895f86",
   "jurisdiction": "ga",
@@ -12,6 +12,6 @@
   "source": "www.legis.ga.gov",
   "status": "scheduled",
   "timezone": "America/New_York",
-  "title": "",
+  "title": "On the agenda: The House Ways & Means Committee and Senate Finance Committee shall hear a presentation from the Department…",
   "witness_slip_url": null
 }

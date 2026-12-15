@@ -28,4 +28,16 @@ DESCRIPTION:Presentation by Matt Rybar\, President and Founder of the Michi
 LOCATION:Room 308\, House Office Building
 URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6225
 END:VEVENT
+BEGIN:VEVENT
+UID:mi-6230@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261216T190000Z
+SUMMARY:House Fiscal Agency Governing Committee
+DESCRIPTION:Quarterly Report Presented by Mary Ann Cleary\, Director of the
+  House Fiscal Agency\nhttps://www.legislature.mi.gov/Committees/Meeting?me
+ etingID=6230
+LOCATION:Room 352\, State Capitol Building · Or after committees are given
+  leave by the House to meet\, whichever time is later
+URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6230
+END:VEVENT
 END:VCALENDAR

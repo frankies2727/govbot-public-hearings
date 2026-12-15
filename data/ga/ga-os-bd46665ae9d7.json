@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "joint",
+  "committee": "Joint House Ways and Means and Senate Finance",
+  "details_url": "https://www.legis.ga.gov/api/document/agendas/house/Ways%20and%20Means%2F12.17.26%20Meeting%20Notice.pdf",
+  "first_seen": "2026-12-15T03:48:15Z",
+  "id": "ga-os-bd46665ae9d7",
+  "jurisdiction": "ga",
+  "location": "State Capitol, 3402 LOB, 206 Washington St SW, Atlanta, GA 30334",
+  "scheduled_display": "2026-12-17T13:00:00",
+  "scheduled_iso": "2026-12-17T13:00:00",
+  "source": "www.legis.ga.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

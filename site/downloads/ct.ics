@@ -7,32 +7,10 @@ X-WR-CALNAME:Connecticut hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ct-cal-82822@govbot-public-hearings
-DTSTAMP:20261208T194310Z
-DTSTART:20261214T160000Z
-SUMMARY:AI Working Group
-DESCRIPTION:
-LOCATION:Room 2B · Legislative Office Building\, Hartford · Zoom and YouT
- ube Live
-END:VEVENT
-BEGIN:VEVENT
-UID:ct-cal-83283@govbot-public-hearings
-DTSTAMP:20261128T235735Z
-DTSTART:20261214T180000Z
-SUMMARY:Appropriations and Human Services Committees Joint Public Hearing f
- ollowed by Committee Meetings
-DESCRIPTION:Public hearing\nhttps://www.cga.ct.gov/2026/APPdata/pha/pdf/202
- 6pha01214-R001300APP-pha.pdf
-LOCATION:Room 2C · Legislative Office Building\, Hartford · Zoom and YouT
- ube Live
-URL:https://www.cga.ct.gov/2026/APPdata/pha/pdf/2026pha01214-R001300APP-pha
- .pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ct-cal-83405@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261215T000000Z
-SUMMARY:Veterinary Telemedicine Working Group Meeting
+UID:ct-cal-83427@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261215T150000Z
+SUMMARY:Voter Participation Task Force Meeting in Room 3803 of the LOB
 DESCRIPTION:
 LOCATION:Zoom and YouTube Live
 END:VEVENT
@@ -60,8 +38,11 @@ UID:ct-cal-83420@govbot-public-hearings
 DTSTAMP:20261212T004119Z
 DTSTART:20261215T180000Z
 SUMMARY:DVCJREAC: Court Based Issues Subcommittee Meeting
-DESCRIPTION:
+DESCRIPTION:https://www.cga.ct.gov/2026/JUDdata/oa/pdf/2026oa-01215-R001300
+ JUD-oa.pdf
 LOCATION:Zoom and YouTube Live
+URL:https://www.cga.ct.gov/2026/JUDdata/oa/pdf/2026oa-01215-R001300JUD-oa.p
+ df
 END:VEVENT
 BEGIN:VEVENT
 UID:ct-cal-83339@govbot-public-hearings

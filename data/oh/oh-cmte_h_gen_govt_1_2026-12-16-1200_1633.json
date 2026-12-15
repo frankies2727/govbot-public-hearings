@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "SB320",
+      "slips": null,
+      "title": "Enter into the Athletic Trainer Compact",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb320"
+    }
+  ],
+  "chamber": "house",
+  "committee": "General Government",
+  "details_url": "https://www.ohiohouse.gov/committees/general-government/meetings/cmte_h_gen_govt_1_2026-12-16-1200_1633",
+  "first_seen": "2026-12-15T03:48:15Z",
+  "id": "oh-cmte_h_gen_govt_1_2026-12-16-1200_1633",
+  "jurisdiction": "oh",
+  "location": "Room 122, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-16T12:00:00",
+  "scheduled_iso": "2026-12-16T12:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

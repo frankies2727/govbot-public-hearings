@@ -7,74 +7,6 @@ X-WR-CALNAME:Arkansas hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ar-os-95c868910847@govbot-public-hearings
-DTSTAMP:20261203T091311Z
-DTSTART:20261214T160000Z
-SUMMARY:* Christmas in the Capitol TOY Drive
-DESCRIPTION:
-LOCATION:OSC
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-f554307a5c57@govbot-public-hearings
-DTSTAMP:20261203T091311Z
-DTSTART:20261214T163000Z
-SUMMARY:ALC - Hospital\, Medicaid\, & Developmental Disabilities Study Subc
- ommittee
-DESCRIPTION:On the agenda: Discussion and Adoption of Department of Human S
- ervices Final Report Pursuant to Act 1004 of 2025\; Update on Draft Legisl
- ation for Arkansas EARNS\nhttps://www.arkleg.state.ar.us/Home/FTPDocument?
- path=%2FAssembly%2FMeeting+Attachments%2F083%2F28130%2F28130.pdf
-LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F083%2F28130%2F28130.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-ec6796a9922d@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261214T190000Z
-SUMMARY:Judiciary Committee - Senate and House
-DESCRIPTION:On the agenda: Discussion of How to Add More Prison Beds and Re
- duce Recidivism\; Jim Bell\, Owner\, Hidden Creek Reentry Center\; Nathan 
- Lee\, Vice Chairman\, BOC\; Dr. William “Dubs” Byers\, Member\, BOC\nh
- ttps://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+
- Attachments%2F420%2F28076%2F28076.pdf
-LOCATION:Ouachita River Correctional Unit\, 100 Walco Lane\, Malvern
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F420%2F28076%2F28076.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-720da71e5e95@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261214T193000Z
-SUMMARY:ALC - Claims Review/Litigation Reports Oversight
-DESCRIPTION:On the agenda: Litigation Reports\; Department of Labor and Lic
- ensing v. Larry Cotton and Equipsource LLC\; Bradley Braziel v. Board of T
- rustees of the University of Arkansas\; Reissuance of Warrants/Unpaid Bill
- s …\nhttps://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2F
- Meeting+Attachments%2F004%2F28064%2F28064.pdf
-LOCATION:Room B\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F004%2F28064%2F28064.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-c1acddb1c6c6@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261214T210000Z
-SUMMARY:ALC-Game & Fish/State Police
-DESCRIPTION:On the agenda: Discussion of Recommendations for Emergency Syst
- ems Report to ALC\; Thanking Director of Arkansas Game and Fish\, Doug Sch
- oenrock for His Services to the State\; Presentation by Arkansas State Pol
- ice Thanking Arkansas State Legislators\nhttps://www.arkleg.state.ar.us/Ho
- me/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F008%2F28084%2F2808
- 4.pdf
-LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F008%2F28084%2F28084.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:ar-os-9188febac845@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261215T160000Z
@@ -225,23 +157,13 @@ URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
  ing+Attachments%2F045%2F28150%2F28150.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:ar-os-8b2397c8f403@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261217T190000Z
-SUMMARY:Energy - Joint
+UID:ar-os-025e71db6929@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261218T143000Z
+SUMMARY:Senate Rules\, Resolutions & Memorials
 DESCRIPTION:
-LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-7db874aa4f88@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261217T210000Z
-SUMMARY:ALC - Hospital\, Medicaid\, & Developmental Disabilities Study Subc
- ommittee
-DESCRIPTION:
-LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
+LOCATION:Room 309\, Arkansas State Capitol\, 500 Woodlane St\, Little Rock\
+ , AR 72201
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-os-5396b31bc61f@govbot-public-hearings

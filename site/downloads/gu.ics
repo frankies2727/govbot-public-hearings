@@ -7,39 +7,23 @@ X-WR-CALNAME:Guam hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:gu-os-1638ba4b0eea@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20261214T040000Z
-SUMMARY:RECONVENE Public Hearing on Monday\, December 14\, 2026 at 2:00 p.m
- . -Senator Telo T. Taitague
-DESCRIPTION:Håfa Adai! The Committee on Economic Investment\, Military Bui
- ldup\, Regional Relations\, Regulatory Affairs\, Technology\, Justice\, El
- ections\, and Retiremen t will reconvene the Informational Briefing held a
- nd recessed on Monday\, October 26\, 2026 at 3:25 P.M. on Monday December 
- 14\, 2026 at 2:00 p.m. in the Guam Congress Building\, Public Hearing Room
- \, on the following agenda item (s): INFORMATIONAL BRIEFING ON MILITARY BU
- ILDUP/DEFENSE: I. Congressional Delegate James Moylan a. Status of the inc
- lusion of Guam into the United States’ overall national strategies b. Im
- pact of the potential deployment…
-LOCATION:uam Congress Building\, Public Hearing Room
-END:VEVENT
-BEGIN:VEVENT
 UID:gu-os-ff9fd41ea4cd@govbot-public-hearings
 DTSTAMP:20261208T194310Z
 DTSTART:20261214T230000Z
 SUMMARY:Session-Governor Lou Leon Guerrero’s Final Address to the People 
  of Guam -Speaker Frank F. Blas Jr.
-DESCRIPTION:Please be advised that we will be resuming Session on Tuesday\,
-  December 15\, 2026\, at 9:00 a.m. \, for the purpose of receiving the Hon
- orable Governor Lourdes A. Leon Guerrero’s final address to the People o
- f Guam at 10:00 a.m.. As Governor Leon Guerrero prepares to conclude her t
- enure as Guam’s Chief Executive\, this will provide an appropriate and d
- istinguished occasion for her to address the people of Guam\, reflect upon
-  her administration's accomplishments and challenges\, and share her final
-  remarks before her service to our island concludes. The occasion represen
- ts an important moment in our…
+DESCRIPTION:ARCHIVE: SESSION AM: https://youtube.com/live/PB3ZqXHrBA4 FINAL
+  ADDRESS: https://youtube.com/live/Xqa72tHg1no Please be advised that we w
+ ill be resuming Session on Tuesday\, December 15\, 2026\, at 9:00 a.m. \, 
+ for the purpose of receiving the Honorable Governor Lourdes A. Leon Guerre
+ ro’s final address to the People of Guam at 10:00 a.m.. As Governor Leon
+  Guerrero prepares to conclude her tenure as Guam’s Chief Executive\, th
+ is will provide an appropriate and distinguished occasion for her to addre
+ ss the people of Guam\, reflect upon her administration's accomplishments 
+ and challenges\, and share he…\nhttps://youtube.com/live/PB3ZqXHrBA4
 LOCATION:Speaker Antonio R. Unpingco Legislative Session Hall in the Guam C
  ongress Building.
+URL:https://youtube.com/live/PB3ZqXHrBA4
 END:VEVENT
 BEGIN:VEVENT
 UID:gu-os-b1afb9783abf@govbot-public-hearings
@@ -64,6 +48,23 @@ SUMMARY:PRESENTATION for Resolution No. 246-38 (LS) - Senator Sabina Flores
   Perez
 DESCRIPTION:Presentation of Resolution No. 246-38\nBills: R24638
 LOCATION:Guam Congress Building\, Public Hearing Room.
+END:VEVENT
+BEGIN:VEVENT
+UID:gu-os-50274d2179b9@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261221T040000Z
+SUMMARY:Public Hearing Roundtable- GPT/SHPO - Office of Senator Shelly Calv
+ o
+DESCRIPTION:Buenas yan Håfa Adai! Please be advised that the Committee on 
+ Child Welfare\, Youth Affairs\, Senior Citizens\, Women’s Affairs\, Disa
+ bility Services\, the Arts\, Culture\, Historic Preservation\, and Hagåt
+ ña Restoration (“Committee”) will host a Public Roundtable Hearing on
+  Monday\, December 21\, 2026\, beginning at 2:00 PM for GPT/SHPO in the Pu
+ blic Hearing Room\, Guam Congress Building. GPT/SHPO Roundtable will cover
+ : Governance and Legal Requirements Administrative and Operational Barrier
+ s Public notice and Transparency Identifying Needed Changes Potential Legi
+ slative Solutions How to Participate Ind…
+LOCATION:Public Hearing Room\, Guam Congress Building
 END:VEVENT
 BEGIN:VEVENT
 UID:gu-os-a5a5e160b3b5@govbot-public-hearings

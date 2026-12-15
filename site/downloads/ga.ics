@@ -50,8 +50,24 @@ UID:ga-os-955c9e895f86@govbot-public-hearings
 DTSTAMP:20261212T004119Z
 DTSTART:20261217T180000Z
 SUMMARY:Joint Senate Finance Committee and House Ways and Means Committee
-DESCRIPTION:
+DESCRIPTION:On the agenda: The House Ways & Means Committee and Senate Fina
+ nce Committee shall hear a presentation from the Department…\nhttps://ww
+ w.legis.ga.gov/api/document/agendas/senate/FinanceAgenda12.17.26.pdf
 LOCATION:State Capitol\, 3402 LOB\, 206 Washington St SW\, Atlanta\, GA 303
  34
+URL:https://www.legis.ga.gov/api/document/agendas/senate/FinanceAgenda12.17
+ .26.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-os-bd46665ae9d7@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261217T180000Z
+SUMMARY:Joint House Ways and Means and Senate Finance
+DESCRIPTION:https://www.legis.ga.gov/api/document/agendas/house/Ways%20and%
+ 20Means%2F12.17.26%20Meeting%20Notice.pdf
+LOCATION:State Capitol\, 3402 LOB\, 206 Washington St SW\, Atlanta\, GA 303
+ 34
+URL:https://www.legis.ga.gov/api/document/agendas/house/Ways%20and%20Means%
+ 2F12.17.26%20Meeting%20Notice.pdf
 END:VEVENT
 END:VCALENDAR

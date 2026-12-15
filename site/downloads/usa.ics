@@ -7,16 +7,6 @@ X-WR-CALNAME:U.S. Congress hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:usa-house-118856@govbot-public-hearings
-DTSTAMP:20261211T001938Z
-DTSTART:20261214T210000Z
-SUMMARY:House Committee on Rules
-DESCRIPTION:Bills: S4668\, HR11244\, HR11245\nhttps://docs.house.gov/Commit
- tee/Calendar/ByEvent.aspx?EventID=118856
-LOCATION:H-313 · U.S. Capitol · Washington\, DC
-URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118856
-END:VEVENT
-BEGIN:VEVENT
 UID:usa-house-119641@govbot-public-hearings
 DTSTAMP:20261208T194310Z
 DTSTART:20261215T150000Z
@@ -66,8 +56,8 @@ DTSTAMP:20261208T194310Z
 DTSTART:20261215T190000Z
 SUMMARY:Senate Commission on Security and Cooperation in Europe
 DESCRIPTION:Open Hearing: To receive a briefing on the cold front\, focusin
- g on deterring Russia in the Artic and defending NATO's northern flank.\nh
- ttps://www.senate.gov/isvp/?comm=csce&filename=csce121526
+ g on deterring Russia in the Arctic and defending NATO's northern flank.\n
+ https://www.senate.gov/isvp/?comm=csce&filename=csce121526
 LOCATION:CHOB-360 · U.S. Capitol complex\, Washington\, DC
 URL:https://www.senate.gov/isvp/?comm=csce&filename=csce121526
 END:VEVENT
@@ -128,6 +118,17 @@ LOCATION:1300 · Longworth House Office Building · Washington\, DC
 URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119643
 END:VEVENT
 BEGIN:VEVENT
+UID:usa-house-119644@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261216T150000Z
+SUMMARY:House Committee on Science\, Space\, and Technology
+DESCRIPTION:The Next Generation of Weather Satellites: Optimizing America's
+  Orbital Architecture\nhttps://docs.house.gov/Committee/Calendar/ByEvent.a
+ spx?EventID=119644
+LOCATION:2318 · Rayburn House Office Building · Washington\, DC
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119644
+END:VEVENT
+BEGIN:VEVENT
 UID:usa-senate-338966@govbot-public-hearings
 DTSTAMP:20261209T223718Z
 DTSTART:20261216T150000Z
@@ -173,7 +174,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:usa-senate-338972@govbot-public-hearings
 DTSTAMP:20261212T004119Z
-DTSTART:20261216T200000Z
+DTSTART:20261216T203000Z
 SUMMARY:Senate Intelligence
 DESCRIPTION:Closed Hearing: To receive a closed briefing on certain intelli
  gence matters.
@@ -219,16 +220,5 @@ DESCRIPTION:Open Hearing: Hearings to examine a review of the Center for Ad
  te.gov/isvp/?comm=approps&filename=appropsA121726
 LOCATION:SD-138 · U.S. Capitol complex\, Washington\, DC
 URL:https://www.senate.gov/isvp/?comm=approps&filename=appropsA121726
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-house-119644@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261223T150000Z
-SUMMARY:House Committee on Science\, Space\, and Technology
-DESCRIPTION:The Next Generation of Weather Satellites: Optimizing America's
-  Orbital Architecture\nhttps://docs.house.gov/Committee/Calendar/ByEvent.a
- spx?EventID=119644
-LOCATION:2318 · Rayburn House Office Building · Washington\, DC
-URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119644
 END:VEVENT
 END:VCALENDAR

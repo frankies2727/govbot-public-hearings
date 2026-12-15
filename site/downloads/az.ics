@@ -7,28 +7,6 @@ X-WR-CALNAME:Arizona hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:az-os-51c727424483@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261214T200000Z
-SUMMARY:Public Property Towing and Impound Practices Study Committee (2R)
-DESCRIPTION:On the agenda: Discussion on Future Towing Legislation\; Update
-  from DPS and Discussion on Electric Vehicle Insurance requirements Listed
-  in the DPS Tow Service…\; Review and Adoption of Committee Recommendati
- ons\nhttps://www.azleg.gov/iagenda/Senate/12142026publicpropertytowingimpo
- undpracticesstudycommittee.1.2r.pdf
-LOCATION:1700 W. Washington St.\, Phoenix\, Arizona\, 85007
-URL:https://www.azleg.gov/iagenda/Senate/12142026publicpropertytowingimpoun
- dpracticesstudycommittee.1.2r.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:az-os-1426b3cdf4f4@govbot-public-hearings
-DTSTAMP:20261211T001938Z
-DTSTART:20261214T230000Z
-SUMMARY:Our Voice Our Vote Press Conference
-DESCRIPTION:
-LOCATION:Rose Garden
-END:VEVENT
-BEGIN:VEVENT
 UID:az-os-15c598852c41@govbot-public-hearings
 DTSTAMP:20261212T004119Z
 DTSTART:20261216T180000Z
@@ -64,6 +42,18 @@ DTSTART:20261219T180000Z
 SUMMARY:Buffalo Soldiers Arizona Territory Monument Groundbreaking
 DESCRIPTION:
 LOCATION:Wesley Bolin Plaza
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-8d78f8bfb1d6@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261221T170000Z
+SUMMARY:House Ad Hoc Committee on Fire District Funding (2R)
+DESCRIPTION:On the agenda: Presentation from Relevant Stakeholders and Expe
+ rts\nhttps://www.azleg.gov/iagenda/House/12212026houseahocfiredistrictfund
+ ing.1.2r.pdf
+LOCATION:1700 W. Washington St.\, Phoenix\, Arizona\, 85007
+URL:https://www.azleg.gov/iagenda/House/12212026houseahocfiredistrictfundin
+ g.1.2r.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:az-os-b166ba10c706@govbot-public-hearings
@@ -624,5 +614,21 @@ DTSTART:20270211T170000Z
 SUMMARY:Justic Reform Advocacy Day
 DESCRIPTION:
 LOCATION:Historic Senate Chamber
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-8e020506a3b9@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270212T150000Z
+SUMMARY:Legislative Day
+DESCRIPTION:
+LOCATION:House & Senate lawns
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-2289aed8634c@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270213T150000Z
+SUMMARY:Legislative Day
+DESCRIPTION:
+LOCATION:Wesley Bolin Plaza
 END:VEVENT
 END:VCALENDAR

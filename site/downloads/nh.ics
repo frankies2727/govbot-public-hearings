@@ -7,415 +7,433 @@ X-WR-CALNAME:New Hampshire hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:nh-os-6bfaef148bcb@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261214T150000Z
-SUMMARY:New Hampshire Council on Suicide Prevention
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3213&et=2
-LOCATION:National Guard Edward Cross Training Center 722 Riverwood Drive Pe
- mbroke\, NH
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=321
- 3&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-8707645e2b2d@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261214T150000Z
-SUMMARY:New Hampshire Council on Suicide Prevention
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3213&et=2
-LOCATION:National Guard Edward Cross Training Center 722 Riverwood Drive Pe
- mbroke\, NH
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 13&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-08cb8f1178e5@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261214T190000Z
-SUMMARY:New Hampshire DRUG Overdose Fatality Review Commission
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3234&et=2
-LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
- 3301\, Room 100
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=323
- 4&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-a15e7447aceb@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261214T190000Z
-SUMMARY:New Hampshire DRUG Overdose Fatality Review Commission
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3234&et=2
-LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
- 3301\, Room 100
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 34&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-da8657aaae8d@govbot-public-hearings
-DTSTAMP:20261204T100847Z
+UID:nh-os-27ec3c0ffddf@govbot-public-hearings
+DTSTAMP:20261215T034815Z
 DTSTART:20261215T150000Z
 SUMMARY:Rules
 DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3252&et=2
+ vent=2976&et=2
 LOCATION:Legislative Office Building\, 33 North State Street\, Concord\, NH
   03301\, Room 202-204
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=325
- 2&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-903f8b2f2d1e@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261217T140000Z
-SUMMARY:Administrative Rules
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3245&et=2
-LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
- 3301\, Room 100
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=324
- 5&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-935d3a347ffe@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261217T140000Z
-SUMMARY:Administrative Rules
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3245&et=2
-LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
- 3301\, Room 100
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 45&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-81dbdff6d8c9@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261217T150000Z
-SUMMARY:County-State Finance Commission
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3208&et=2
-LOCATION:Brown Building 129 Pleasant St Concord\, NH 03301
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=320
- 8&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-8da8eac61551@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261217T150000Z
-SUMMARY:County-State Finance Commission
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3208&et=2
-LOCATION:Brown Building 129 Pleasant St Concord\, NH 03301
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 08&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-4ae5039e5a17@govbot-public-hearings
-DTSTAMP:20261211T001938Z
-DTSTART:20261217T190000Z
-SUMMARY:House Legislative Facilities Subcommittee
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3258&et=2
-LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
- 3301\, Room 100
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 58&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-b15049258331@govbot-public-hearings
-DTSTAMP:20261211T001938Z
-DTSTART:20261217T190000Z
-SUMMARY:House Legislative Facilities Subcommittee
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3258&et=2
-LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
- 3301\, Room 100
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=325
- 8&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-5e41879959cb@govbot-public-hearings
-DTSTAMP:20261211T001938Z
-DTSTART:20261217T191000Z
-SUMMARY:Joint Committee on Legislative Facilities
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3259&et=2
-LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
- 3301\, Room 100
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 59&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-839ac1aa07b9@govbot-public-hearings
-DTSTAMP:20261211T001938Z
-DTSTART:20261217T191000Z
-SUMMARY:Joint Committee on Legislative Facilities
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3259&et=2
-LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
- 3301\, Room 100
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=325
- 9&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-57b313631ab3@govbot-public-hearings
-DTSTAMP:20261211T001938Z
-DTSTART:20261217T192000Z
-SUMMARY:Senate Legislative Facilities Subcommittee
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3256&et=2
-LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
- 3301\, Room 100
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=325
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=297
  6&et=2
 END:VEVENT
 BEGIN:VEVENT
-UID:nh-os-880b7faff839@govbot-public-hearings
-DTSTAMP:20261211T001938Z
+UID:nh-os-6cd81635ed6b@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261217T140000Z
+SUMMARY:Administrative Rules
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=2979&et=2
+LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
+ 3301\, Room 100
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 79&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-f80cea965a66@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261217T140000Z
+SUMMARY:Administrative Rules
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=2979&et=2
+LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
+ 3301\, Room 100
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=297
+ 9&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-a76fd36e3153@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261217T150000Z
+SUMMARY:County-State Finance Commission
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=2977&et=2
+LOCATION:Brown Building 129 Pleasant St Concord\, NH 03301
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 77&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-d3aafad4de11@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261217T150000Z
+SUMMARY:County-State Finance Commission
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=2977&et=2
+LOCATION:Brown Building 129 Pleasant St Concord\, NH 03301
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=297
+ 7&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-7344765a8b5c@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261217T190000Z
+SUMMARY:House Legislative Facilities Subcommittee
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=2981&et=2
+LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
+ 3301\, Room 100
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=298
+ 1&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-9425e86b08f1@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261217T190000Z
+SUMMARY:House Legislative Facilities Subcommittee
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=2981&et=2
+LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
+ 3301\, Room 100
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 81&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-319e1fff7f3d@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261217T191000Z
+SUMMARY:Joint Committee on Legislative Facilities
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=2978&et=2
+LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
+ 3301\, Room 100
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 78&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-3e79677f8d48@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261217T191000Z
+SUMMARY:Joint Committee on Legislative Facilities
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=2978&et=2
+LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
+ 3301\, Room 100
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=297
+ 8&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-d28aa3f11813@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261217T192000Z
+SUMMARY:Senate Legislative Facilities Subcommittee
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=2980&et=2
+LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
+ 3301\, Room 100
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=298
+ 0&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-efcaf022d798@govbot-public-hearings
+DTSTAMP:20261215T034815Z
 DTSTART:20261217T192000Z
 SUMMARY:Senate Legislative Facilities Subcommittee
 DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3256&et=2
+ event=2980&et=2
 LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
  3301\, Room 100
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 56&et=2
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 80&et=2
 END:VEVENT
 BEGIN:VEVENT
-UID:nh-os-c2075f7b6f0f@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:nh-os-0f8b71fb4e3b@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261218T140000Z
+SUMMARY:New Hampshire-Ireland Trade Council
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=2982&et=2
+LOCATION:Department of Business and Economic Affairs\, 100 North Main Stree
+ t\, Suite 100\, Concord\, NH 03301
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 82&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-be58cefce00b@govbot-public-hearings
+DTSTAMP:20261215T034815Z
 DTSTART:20261218T140000Z
 SUMMARY:New Hampshire-Ireland Trade Council
 DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3243&et=2
+ vent=2982&et=2
 LOCATION:Department of Business and Economic Affairs\, 100 North Main Stree
  t\, Suite 100\, Concord\, NH 03301
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=324
- 3&et=2
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=298
+ 2&et=2
 END:VEVENT
 BEGIN:VEVENT
-UID:nh-os-f5952ebe3f42@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261218T140000Z
-SUMMARY:New Hampshire-Ireland Trade Council
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3243&et=2
-LOCATION:Department of Business and Economic Affairs\, 100 North Main Stree
- t\, Suite 100\, Concord\, NH 03301
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 43&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-02de26220094@govbot-public-hearings
-DTSTAMP:20261130T202548Z
-DTSTART:20261218T180000Z
-SUMMARY:Cyanobacteria Mitigation LOAN and Grant FUND TASK Force
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3250&et=2
-LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
- 3301\, Room 100
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 50&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-3064af106ee3@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:nh-os-0d5440f50e12@govbot-public-hearings
+DTSTAMP:20261215T034815Z
 DTSTART:20261218T180000Z
 SUMMARY:Working Group for the Study of Nursing HOME RATE Medicaid Methodolo
  gy
 DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3222&et=2
+ vent=2983&et=2
 LOCATION:DHHS Brown Building\, Conference Room 468\, 129 Pleasant Street\, 
  Concord\, NH 03301
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=322
- 2&et=2
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=298
+ 3&et=2
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
-UID:nh-os-3e6325875c77@govbot-public-hearings
-DTSTAMP:20261130T202548Z
-DTSTART:20261218T180000Z
-SUMMARY:Cyanobacteria Mitigation LOAN and Grant FUND TASK Force
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3250&et=2
-LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
- 3301\, Room 100
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=325
- 0&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-d4238e29a23a@govbot-public-hearings
-DTSTAMP:20261128T050421Z
+UID:nh-os-3f8f52bbfa0e@govbot-public-hearings
+DTSTAMP:20261215T034815Z
 DTSTART:20261218T180000Z
 SUMMARY:Working Group for the Study of Nursing HOME RATE Medicaid Methodolo
  gy
 DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3222&et=2
+ event=2983&et=2
 LOCATION:DHHS Brown Building\, Conference Room 468\, 129 Pleasant Street\, 
  Concord\, NH 03301
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 22&et=2
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 83&et=2
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
-UID:nh-os-4793d7cb574b@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261221T150000Z
-SUMMARY:State Commission on Aging
+UID:nh-os-6f721a9c584e@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261218T180000Z
+SUMMARY:Cyanobacteria Mitigation LOAN and Grant FUND TASK Force
 DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3020&et=2
-LOCATION:NH Hospital Association 125 Airport Rd Concord\, NH
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=302
- 0&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-5cb3fb3578f6@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261221T150000Z
-SUMMARY:State Commission on Aging
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3020&et=2
-LOCATION:NH Hospital Association 125 Airport Rd Concord\, NH
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=30
- 20&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-8b5bed3e0e2e@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20270108T150000Z
-SUMMARY:Commission to Study the USE of Ohrvs in New Hampshire
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3229&et=2
-LOCATION:Remote
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=322
- 9&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-f4e9dd3dae2c@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20270108T150000Z
-SUMMARY:Commission to Study the USE of Ohrvs in New Hampshire
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3229&et=2
-LOCATION:Remote
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 29&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-6e89a7627e8f@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20270111T140000Z
-SUMMARY:Advisory Council on Career and Technical Education
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3240&et=2
-LOCATION:25 Hall Street\, Concord
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=324
- 0&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-7145eb9aa0ed@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20270111T140000Z
-SUMMARY:Advisory Council on Career and Technical Education
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3240&et=2
-LOCATION:25 Hall Street\, Concord
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 40&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-2240fa764731@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20270203T160000Z
-SUMMARY:Workers' Compensation Advisory Council
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3253&et=2
-LOCATION:Spaulding Building\, NH Department of Labor 95 Pleasant St Concord
- \, NH 03301
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=325
- 3&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-d5a61a8e4b54@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20270203T160000Z
-SUMMARY:Workers' Compensation Advisory Council
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3253&et=2
-LOCATION:Spaulding Building\, NH Department of Labor 95 Pleasant St Concord
- \, NH 03301
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 53&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-5ec70af3f29f@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20270208T150000Z
-SUMMARY:New Hampshire Drinking Water and Groundwater Advisory Commission
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3226&et=2
-LOCATION:NHDES 29 Hazen Dr Concord NH
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 26&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-cb3271dff2ef@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20270208T150000Z
-SUMMARY:New Hampshire Drinking Water and Groundwater Advisory Commission
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3226&et=2
-LOCATION:NHDES 29 Hazen Dr Concord NH
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=322
- 6&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-bfb00a5021fb@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20270312T150000Z
-SUMMARY:Commission to Study the USE of Ohrvs in New Hampshire
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3228&et=2
-LOCATION:Remote
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 28&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-d580d6b5bd58@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20270312T150000Z
-SUMMARY:Commission to Study the USE of Ohrvs in New Hampshire
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3228&et=2
-LOCATION:Remote
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=322
- 8&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-38b53a526890@govbot-public-hearings
-DTSTAMP:20261204T100847Z
-DTSTART:20270505T150000Z
-SUMMARY:Workers' Compensation Advisory Council
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=3254&et=2
-LOCATION:Spaulding Building\, NH Department of Labor 95 Pleasant St Concord
- \, NH 03301
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=325
+ vent=2984&et=2
+LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
+ 3301\, Room 100
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=298
  4&et=2
 END:VEVENT
 BEGIN:VEVENT
-UID:nh-os-d52ba3b0a8e9@govbot-public-hearings
-DTSTAMP:20261204T100847Z
+UID:nh-os-fb3e0e87fe11@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261218T180000Z
+SUMMARY:Cyanobacteria Mitigation LOAN and Grant FUND TASK Force
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=2984&et=2
+LOCATION:New Hampshire State House\, 107 North Main Street\, Concord\, NH 0
+ 3301\, Room 100
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 84&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-8e6b74c776b4@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261221T150000Z
+SUMMARY:State Commission on Aging
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=2985&et=2
+LOCATION:NH Hospital Association 125 Airport Rd Concord\, NH
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 85&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-f6a7c2d133e2@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20261221T150000Z
+SUMMARY:State Commission on Aging
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=2985&et=2
+LOCATION:NH Hospital Association 125 Airport Rd Concord\, NH
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=298
+ 5&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-6a7725aebc3a@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270105T220000Z
+SUMMARY:State Veterans Advisory Committee
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=2992&et=2
+LOCATION:Edward Cross Training Complex 722 Riverwood Drive Pembroke\, NH
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 92&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-c63f5c111d73@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270105T220000Z
+SUMMARY:State Veterans Advisory Committee
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=2992&et=2
+LOCATION:Edward Cross Training Complex 722 Riverwood Drive Pembroke\, NH
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=299
+ 2&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-a9db270e101f@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270108T150000Z
+SUMMARY:Commission to Study the USE of Ohrvs in New Hampshire
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=2986&et=2
+LOCATION:Remote
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 86&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-d3df5a70d503@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270108T150000Z
+SUMMARY:Commission to Study the USE of Ohrvs in New Hampshire
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=2986&et=2
+LOCATION:Remote
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=298
+ 6&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-8661c97e00bb@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270111T140000Z
+SUMMARY:Advisory Council on Career and Technical Education
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=2987&et=2
+LOCATION:25 Hall Street\, Concord
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 87&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-c2c77b70fdeb@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270111T140000Z
+SUMMARY:Advisory Council on Career and Technical Education
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=2987&et=2
+LOCATION:25 Hall Street\, Concord
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=298
+ 7&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-655aa9af67c1@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270202T220000Z
+SUMMARY:State Veterans Advisory Committee
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=2993&et=2
+LOCATION:Edward Cross Training Complex 722 Riverwood Drive Pembroke\, NH
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=299
+ 3&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-7c11bddf6e4c@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270202T220000Z
+SUMMARY:State Veterans Advisory Committee
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=2993&et=2
+LOCATION:Edward Cross Training Complex 722 Riverwood Drive Pembroke\, NH
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 93&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-9ed14b3258c4@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270203T160000Z
+SUMMARY:Workers' Compensation Advisory Council
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=2988&et=2
+LOCATION:Spaulding Building\, NH Department of Labor 95 Pleasant St Concord
+ \, NH 03301
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=298
+ 8&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-f6bafdd7abd6@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270203T160000Z
+SUMMARY:Workers' Compensation Advisory Council
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=2988&et=2
+LOCATION:Spaulding Building\, NH Department of Labor 95 Pleasant St Concord
+ \, NH 03301
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 88&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-0982cb11dde0@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270208T150000Z
+SUMMARY:New Hampshire Drinking Water and Groundwater Advisory Commission
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=2989&et=2
+LOCATION:NHDES 29 Hazen Dr Concord NH
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 89&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-a5d2cf7cf60e@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270208T150000Z
+SUMMARY:New Hampshire Drinking Water and Groundwater Advisory Commission
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=2989&et=2
+LOCATION:NHDES 29 Hazen Dr Concord NH
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=298
+ 9&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-5e03d0cb0d99@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270302T220000Z
+SUMMARY:State Veterans Advisory Committee
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=2998&et=2
+LOCATION:Edward Cross Training Complex 722 Riverwood Drive Pembroke\, NH
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 98&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-c5bcefa3bf73@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270302T220000Z
+SUMMARY:State Veterans Advisory Committee
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=2998&et=2
+LOCATION:Edward Cross Training Complex 722 Riverwood Drive Pembroke\, NH
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=299
+ 8&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-936c0d4bfc69@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270312T150000Z
+SUMMARY:Commission to Study the USE of Ohrvs in New Hampshire
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=2990&et=2
+LOCATION:Remote
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 90&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-bed48f7a747c@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270312T150000Z
+SUMMARY:Commission to Study the USE of Ohrvs in New Hampshire
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=2990&et=2
+LOCATION:Remote
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=299
+ 0&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-0e34e27583cd@govbot-public-hearings
+DTSTAMP:20261215T034815Z
 DTSTART:20270505T150000Z
 SUMMARY:Workers' Compensation Advisory Council
 DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=3254&et=2
+ event=2991&et=2
 LOCATION:Spaulding Building\, NH Department of Labor 95 Pleasant St Concord
  \, NH 03301
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=32
- 54&et=2
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
+ 91&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-2b5daa9dccb9@govbot-public-hearings
+DTSTAMP:20261215T034815Z
+DTSTART:20270505T150000Z
+SUMMARY:Workers' Compensation Advisory Council
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=2991&et=2
+LOCATION:Spaulding Building\, NH Department of Labor 95 Pleasant St Concord
+ \, NH 03301
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=299
+ 1&et=2
 END:VEVENT
 END:VCALENDAR

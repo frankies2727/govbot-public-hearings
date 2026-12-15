@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Commission to Study the USE of Ohrvs in New Hampshire",
+  "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2990&et=2",
+  "first_seen": "2026-12-15T03:48:15Z",
+  "id": "nh-os-936c0d4bfc69",
+  "jurisdiction": "nh",
+  "location": "Remote",
+  "scheduled_display": "2027-03-12T10:00:00",
+  "scheduled_iso": "2027-03-12T10:00:00",
+  "source": "gencourt.state.nh.us",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}
