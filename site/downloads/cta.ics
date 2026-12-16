@@ -6,4 +6,117 @@ METHOD:PUBLISH
 X-WR-CALNAME:Chicago Transit Board hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:cta-20261217-employee-retirement-review-committee@govbot-public-hearing
+ s
+DTSTAMP:20261216T180941Z
+DTSTART:20261217T190000Z
+SUMMARY:Employee Retirement Review Committee
+DESCRIPTION:
+LOCATION:Zoom and 567 W. Lake St\, Conf Rm 7A
+END:VEVENT
+BEGIN:VEVENT
+UID:cta-20261217-deferred-compensation-committee@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261217T200000Z
+SUMMARY:Deferred Compensation Committee
+DESCRIPTION:
+LOCATION:Zoom and 567 W. Lake St\, Conf Rm 7A
+END:VEVENT
+BEGIN:VEVENT
+UID:cta-20270120-board@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270120T060000Z
+SUMMARY:Chicago Transit Board
+DESCRIPTION:Regular board meeting
+LOCATION:CTA headquarters\, 567 W. Lake St.\, 2nd floor Board Room
+END:VEVENT
+BEGIN:VEVENT
+UID:cta-20270217-board@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270217T060000Z
+SUMMARY:Chicago Transit Board
+DESCRIPTION:Regular board meeting
+LOCATION:CTA headquarters\, 567 W. Lake St.\, 2nd floor Board Room
+END:VEVENT
+BEGIN:VEVENT
+UID:cta-20270317-board@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270317T050000Z
+SUMMARY:Chicago Transit Board
+DESCRIPTION:Regular board meeting
+LOCATION:CTA headquarters\, 567 W. Lake St.\, 2nd floor Board Room
+END:VEVENT
+BEGIN:VEVENT
+UID:cta-20270421-board@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270421T050000Z
+SUMMARY:Chicago Transit Board
+DESCRIPTION:Regular board meeting
+LOCATION:CTA headquarters\, 567 W. Lake St.\, 2nd floor Board Room
+END:VEVENT
+BEGIN:VEVENT
+UID:cta-20270519-board@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270519T050000Z
+SUMMARY:Chicago Transit Board
+DESCRIPTION:Regular board meeting
+LOCATION:CTA headquarters\, 567 W. Lake St.\, 2nd floor Board Room
+END:VEVENT
+BEGIN:VEVENT
+UID:cta-20270616-board@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270616T050000Z
+SUMMARY:Chicago Transit Board
+DESCRIPTION:Regular board meeting
+LOCATION:CTA headquarters\, 567 W. Lake St.\, 2nd floor Board Room
+END:VEVENT
+BEGIN:VEVENT
+UID:cta-20270721-board@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270721T050000Z
+SUMMARY:Chicago Transit Board
+DESCRIPTION:Regular board meeting
+LOCATION:CTA headquarters\, 567 W. Lake St.\, 2nd floor Board Room
+END:VEVENT
+BEGIN:VEVENT
+UID:cta-20270818-board@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270818T050000Z
+SUMMARY:Chicago Transit Board
+DESCRIPTION:Regular board meeting
+LOCATION:CTA headquarters\, 567 W. Lake St.\, 2nd floor Board Room
+END:VEVENT
+BEGIN:VEVENT
+UID:cta-20270915-board@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270915T050000Z
+SUMMARY:Chicago Transit Board
+DESCRIPTION:Regular board meeting
+LOCATION:CTA headquarters\, 567 W. Lake St.\, 2nd floor Board Room
+END:VEVENT
+BEGIN:VEVENT
+UID:cta-20271020-board@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20271020T050000Z
+SUMMARY:Chicago Transit Board
+DESCRIPTION:Regular board meeting
+LOCATION:CTA headquarters\, 567 W. Lake St.\, 2nd floor Board Room
+END:VEVENT
+BEGIN:VEVENT
+UID:cta-20271117-board@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20271117T060000Z
+SUMMARY:Chicago Transit Board
+DESCRIPTION:Regular board meeting
+LOCATION:CTA headquarters\, 567 W. Lake St.\, 2nd floor Board Room
+END:VEVENT
+BEGIN:VEVENT
+UID:cta-20271215-board@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20271215T060000Z
+SUMMARY:Chicago Transit Board
+DESCRIPTION:Regular board meeting
+LOCATION:CTA headquarters\, 567 W. Lake St.\, 2nd floor Board Room
+END:VEVENT
 END:VCALENDAR

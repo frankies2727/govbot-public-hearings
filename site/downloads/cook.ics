@@ -7,17 +7,6 @@ X-WR-CALNAME:Cook County Board hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:cook-lg-9644@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261215T143000Z
-SUMMARY:Cook County Economic Development Advisory Committee
-DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9644&
- GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
-LOCATION:69 W. Washington 22nd Floor\, Room A and B Chicago\, IL 60602
-URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9644&GID=301&
- G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
-END:VEVENT
-BEGIN:VEVENT
 UID:cook-lg-9634@govbot-public-hearings
 DTSTAMP:20261211T001938Z
 DTSTART:20261216T153000Z

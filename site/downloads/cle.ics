@@ -6,18 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Cleveland City Council hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:cle-lg-3982@govbot-public-hearings
-DTSTAMP:20261215T034815Z
-DTSTART:20261215T173000Z
-SUMMARY:Mayor's Appointments Committee
-DESCRIPTION:The meeting is Canceled\nBills: 1578-2026\nhttps://cityofclevel
- and.legistar.com/MeetingDetail.aspx?LEGID=3982&GID=635&G=2EB18EF1-2C21-4D1
- D-85C9-B38100AB8FFD
-LOCATION:Mercedes Cotner Committee Room 217\, Cleveland City Hall\, 601 Lak
- eside Ave E
-URL:https://cityofcleveland.legistar.com/MeetingDetail.aspx?LEGID=3982&GID=
- 635&G=2EB18EF1-2C21-4D1D-85C9-B38100AB8FFD
-STATUS:CANCELLED
-END:VEVENT
 END:VCALENDAR

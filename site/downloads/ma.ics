@@ -7,26 +7,6 @@ X-WR-CALNAME:Massachusetts hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ma-joint-5829@govbot-public-hearings
-DTSTAMP:20261208T194310Z
-DTSTART:20261215T140000Z
-SUMMARY:Joint Committee on Municipalities and Regional Government
-DESCRIPTION:Late-filed home rule petitions\nBills: H5721\, S3314\nhttps://m
- alegislature.gov/Events/Hearings/Detail/5829
-LOCATION:Written Testimony Only · 24 Beacon Street · Boston\, MA
-URL:https://malegislature.gov/Events/Hearings/Detail/5829
-END:VEVENT
-BEGIN:VEVENT
-UID:ma-senate-5793@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261215T180000Z
-SUMMARY:Senate Committee on the Census 
-DESCRIPTION:Federal Changes to the 2030 Census Part II: Racial and Demograp
- hic Data\nhttps://malegislature.gov/Events/Hearings/Detail/5793
-LOCATION:A-1 · 24 Beacon Street · Boston\, MA
-URL:https://malegislature.gov/Events/Hearings/Detail/5793
-END:VEVENT
-BEGIN:VEVENT
 UID:ma-joint-5830@govbot-public-hearings
 DTSTAMP:20261211T001938Z
 DTSTART:20261221T140000Z
@@ -35,5 +15,15 @@ DESCRIPTION:Late-referred Local Alcohol Petition\nBills: H5735\nhttps://mal
  egislature.gov/Events/Hearings/Detail/5830
 LOCATION:Written Testimony Only · 24 Beacon Street · Boston\, MA
 URL:https://malegislature.gov/Events/Hearings/Detail/5830
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-joint-5832@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261228T140000Z
+SUMMARY:Joint Committee on Environment and Natural Resources
+DESCRIPTION:Late Files\nBills: H5741\nhttps://malegislature.gov/Events/Hear
+ ings/Detail/5832
+LOCATION:Written Testimony Only · 24 Beacon Street · Boston\, MA
+URL:https://malegislature.gov/Events/Hearings/Detail/5832
 END:VEVENT
 END:VCALENDAR

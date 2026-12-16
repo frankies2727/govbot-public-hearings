@@ -7,6 +7,12 @@
       "url": "https://www.ohiosenate.gov/legislation/136/sb224"
     },
     {
+      "id": "SB174",
+      "slips": null,
+      "title": "Regards allocation of parenting responsibilities",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb174"
+    },
+    {
       "id": "SB422",
       "slips": null,
       "title": "Prohibit certain offenders from school or child care premises",
@@ -67,7 +73,7 @@
   "first_seen": "2026-12-12T00:41:19Z",
   "id": "oh-cmte_h_judiciary_1_2026-12-15-1000_1607",
   "jurisdiction": "oh",
-  "location": "Room 313, Ohio Statehouse, Columbus",
+  "location": "Room 115, Ohio Statehouse, Columbus",
   "scheduled_display": "2026-12-16T09:00:00",
   "scheduled_iso": "2026-12-16T09:00:00",
   "source": "legislature.ohio.gov",

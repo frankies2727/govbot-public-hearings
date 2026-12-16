@@ -7,53 +7,6 @@ X-WR-CALNAME:Arkansas hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ar-os-9188febac845@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261215T160000Z
-SUMMARY:ALC - PEER
-DESCRIPTION:On the agenda: Various Temporary Appropriation Requests\; Infra
- structure Investment and Jobs Act Appropriation Requests\; Appropriation a
- nd/or Fund Transfer Request\; Cash Fund Appropriation Requests …\nhttps:
- //www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attac
- hments%2F020%2F28083%2F28083.pdf
-LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F020%2F28083%2F28083.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-6693785c2708@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261215T193000Z
-SUMMARY:ALC - Review
-DESCRIPTION:On the agenda: Methods of Finance\; General Contractors Constru
- ction Projects exceeding Five Million Dollars\; Discretionary Grants\; Ser
- vices Contracts for Legislative Review/RFQ Approvals …\nhttps://www.arkl
- eg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F0
- 10%2F28092%2F28092.pdf
-LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F010%2F28092%2F28092.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-419adc2052c9@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261215T210000Z
-SUMMARY:ALC-Highway Commission Review and Advisory Subcommittee
-DESCRIPTION:On the agenda: Report of 2027 1st Quarter Report on the Progres
- s of Each Highway Construction Project of $10 million or…\; Infrastructu
- re Investment and Jobs Act (IIJA) Reports\; Report of Annual Expenditure o
- f Revenues as Required by A.C.A. § 26-64-104(b)\; Proposed legislation fo
- r filing during the Regular Session as required by A.C.A. 27-65-146\nhttps
- ://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Atta
- chments%2F081%2F28055%2F28055.pdf
-LOCATION:Room B\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F081%2F28055%2F28055.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:ar-os-536ce0a044cf@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261216T150000Z
@@ -72,23 +25,14 @@ DTSTAMP:20261208T194310Z
 DTSTART:20261216T160000Z
 SUMMARY:Arkansas Legislative Black Caucus
 DESCRIPTION:On the agenda: Discussion on Litigation Concerning 1890 Land Gr
- ant Institutions\; Discussion on Tennessee State University’s Funding Ap
- proach and Strategies\; Update on Intern\; Discussion on the Upcoming 2027
-  Regular Session\nhttps://www.arkleg.state.ar.us/Home/FTPDocument?path=%2F
- Assembly%2FMeeting+Attachments%2F949%2F28148%2F28148.pdf
+ ant Institutions\; Presentation on Land Grant Institutions\; Update on Int
+ ern\; Discussion on the Upcoming 2027 Regular Session\nhttps://www.arkleg.
+ state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F949%
+ 2F28148%2F28148.pdf
 LOCATION:Room 171\, Arkansas State Capitol\, 500 Woodlane St\, Little Rock\
  , AR 72201
 URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
  ing+Attachments%2F949%2F28148%2F28148.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-c11860f5ef12@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261216T170000Z
-SUMMARY:ALC - State Insurance Programs Oversight Subcommittee
-DESCRIPTION:
-LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-os-1e91d8ea0baa@govbot-public-hearings

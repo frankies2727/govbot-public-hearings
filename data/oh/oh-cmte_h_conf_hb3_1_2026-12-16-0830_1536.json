@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "HB3",
+      "slips": null,
+      "title": "Enact the School Bus Safety Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb3"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Conference Committee on H.B. 3",
+  "details_url": "https://www.ohiohouse.gov/committees/conference-committee-on-h-b-3/meetings/cmte_h_conf_hb3_1_2026-12-16-0830_1536",
+  "first_seen": "2026-12-16T18:09:41Z",
+  "id": "oh-cmte_h_conf_hb3_1_2026-12-16-0830_1536",
+  "jurisdiction": "oh",
+  "location": "Room 017, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-16T08:30:00",
+  "scheduled_iso": "2026-12-16T08:30:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

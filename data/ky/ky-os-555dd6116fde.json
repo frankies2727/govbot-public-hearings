@@ -1,9 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://apps.legislature.ky.gov/legislativecalendar",
   "chamber": "other",
   "committee": "Public Pension Oversight Board",
-  "details_url": null,
+  "details_url": "https://apps.legislature.ky.gov/CommitteeDocuments/44481/12%2015%202026%20Agenda%20PPOB.pdf",
   "first_seen": "2026-12-12T00:41:19Z",
   "id": "ky-os-555dd6116fde",
   "jurisdiction": "ky",

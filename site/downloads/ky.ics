@@ -7,28 +7,15 @@ X-WR-CALNAME:Kentucky hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ky-os-777fd3317224@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T160000Z
-SUMMARY:Capital Projects and BOND Oversight Committee
-DESCRIPTION:
-LOCATION:Annex Room 131
-END:VEVENT
-BEGIN:VEVENT
-UID:ky-os-555dd6116fde@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T193000Z
-SUMMARY:Public Pension Oversight Board
-DESCRIPTION:
-LOCATION:Annex Room 154
-END:VEVENT
-BEGIN:VEVENT
 UID:ky-os-51afe6aa589c@govbot-public-hearings
 DTSTAMP:20261212T004119Z
 DTSTART:20261216T150000Z
 SUMMARY:Information Technology Oversight Committee
-DESCRIPTION:
+DESCRIPTION:https://apps.legislature.ky.gov/CommitteeDocuments/46042/01%20I
+ TOC%20Agenda%2012-16-2026.pdf
 LOCATION:Annex Room 129
+URL:https://apps.legislature.ky.gov/CommitteeDocuments/46042/01%20ITOC%20Ag
+ enda%2012-16-2026.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ky-os-72da106376bb@govbot-public-hearings

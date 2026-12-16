@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.azleg.gov/Alis-Today/",
+  "chamber": "other",
+  "committee": "Lunch with Legislators Hosted by DAPA",
+  "first_seen": "2026-12-16T18:09:41Z",
+  "id": "az-os-d7b50f47a06c",
+  "jurisdiction": "az",
+  "location": "Historic Senate Chamber",
+  "scheduled_display": "2027-01-13T11:00:00",
+  "scheduled_iso": "2027-01-13T11:00:00",
+  "source": "www.azleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Phoenix",
+  "title": "",
+  "witness_slip_url": null
+}

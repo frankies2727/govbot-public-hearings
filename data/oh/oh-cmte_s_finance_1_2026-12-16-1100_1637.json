@@ -1,0 +1,30 @@
+{
+  "bills": [
+    {
+      "id": "HB413",
+      "slips": null,
+      "title": "Regards Ohio State, Local Government Expenditure Databases",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb413"
+    },
+    {
+      "id": "HB645",
+      "slips": null,
+      "title": "Require the use of zero-based budgeting every ten years",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb645"
+    }
+  ],
+  "chamber": "senate",
+  "committee": "Finance",
+  "details_url": "https://www.ohiosenate.gov/committees/finance/meetings/cmte_s_finance_1_2026-12-16-1100_1637",
+  "first_seen": "2026-12-16T18:09:41Z",
+  "id": "oh-cmte_s_finance_1_2026-12-16-1100_1637",
+  "jurisdiction": "oh",
+  "location": "Finance Hearing Room, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-16T11:00:00",
+  "scheduled_iso": "2026-12-16T11:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

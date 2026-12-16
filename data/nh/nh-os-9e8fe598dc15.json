@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "NH Land and Community Heritage Authority Board of Directors",
+  "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3000&et=2",
+  "first_seen": "2026-12-16T18:09:41Z",
+  "id": "nh-os-9e8fe598dc15",
+  "jurisdiction": "nh",
+  "location": "Fish and Game Department 11 Hazen Drive Concord, NH",
+  "scheduled_display": "2027-03-01T14:00:00",
+  "scheduled_iso": "2027-03-01T14:00:00",
+  "source": "gencourt.state.nh.us",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

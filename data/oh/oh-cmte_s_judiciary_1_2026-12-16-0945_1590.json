@@ -1,6 +1,24 @@
 {
   "bills": [
     {
+      "id": "SB133",
+      "slips": null,
+      "title": "Abolish the death penalty; revise number of juror challenges",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb133"
+    },
+    {
+      "id": "SB134",
+      "slips": null,
+      "title": "Abolish death penalty; regards funding of lethal injection drugs",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb134"
+    },
+    {
+      "id": "SR359",
+      "slips": null,
+      "title": "Urge Court to encourage remote testimony of sexual assault nurses",
+      "url": "https://www.ohiosenate.gov/legislation/136/sr359"
+    },
+    {
       "id": "HB446",
       "slips": null,
       "title": "Modify trust and probate laws",
@@ -55,22 +73,16 @@
       "url": "https://www.ohiohouse.gov/legislation/136/hb441"
     },
     {
-      "id": "SR359",
+      "id": "HB260",
       "slips": null,
-      "title": "Urge Court to encourage remote testimony of sexual assault nurses",
-      "url": "https://www.ohiosenate.gov/legislation/136/sr359"
+      "title": "Regards courts and court procedures",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb260"
     },
     {
-      "id": "SB133",
+      "id": "HB5",
       "slips": null,
-      "title": "Abolish the death penalty; revise number of juror challenges",
-      "url": "https://www.ohiosenate.gov/legislation/136/sb133"
-    },
-    {
-      "id": "SB134",
-      "slips": null,
-      "title": "Abolish death penalty; regards funding of lethal injection drugs",
-      "url": "https://www.ohiosenate.gov/legislation/136/sb134"
+      "title": "Enact the Repeat Offender Act",
+      "url": "https://www.ohiohouse.gov/legislation/136/hb5"
     }
   ],
   "chamber": "senate",
@@ -80,8 +92,8 @@
   "id": "oh-cmte_s_judiciary_1_2026-12-16-0945_1590",
   "jurisdiction": "oh",
   "location": "North Hearing Room, Ohio Statehouse, Columbus",
-  "scheduled_display": "2026-12-16T09:45:00",
-  "scheduled_iso": "2026-12-16T09:45:00",
+  "scheduled_display": "2026-12-16T10:45:00",
+  "scheduled_iso": "2026-12-16T10:45:00",
   "source": "legislature.ohio.gov",
   "status": "scheduled",
   "timezone": "America/New_York",

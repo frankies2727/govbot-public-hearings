@@ -7,25 +7,6 @@ X-WR-CALNAME:Guam hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:gu-os-ff9fd41ea4cd@govbot-public-hearings
-DTSTAMP:20261208T194310Z
-DTSTART:20261214T230000Z
-SUMMARY:Session-Governor Lou Leon Guerrero’s Final Address to the People 
- of Guam -Speaker Frank F. Blas Jr.
-DESCRIPTION:ARCHIVE: SESSION AM: https://youtube.com/live/PB3ZqXHrBA4 FINAL
-  ADDRESS: https://youtube.com/live/Xqa72tHg1no Please be advised that we w
- ill be resuming Session on Tuesday\, December 15\, 2026\, at 9:00 a.m. \, 
- for the purpose of receiving the Honorable Governor Lourdes A. Leon Guerre
- ro’s final address to the People of Guam at 10:00 a.m.. As Governor Leon
-  Guerrero prepares to conclude her tenure as Guam’s Chief Executive\, th
- is will provide an appropriate and distinguished occasion for her to addre
- ss the people of Guam\, reflect upon her administration's accomplishments 
- and challenges\, and share he…\nhttps://youtube.com/live/PB3ZqXHrBA4
-LOCATION:Speaker Antonio R. Unpingco Legislative Session Hall in the Guam C
- ongress Building.
-URL:https://youtube.com/live/PB3ZqXHrBA4
-END:VEVENT
-BEGIN:VEVENT
 UID:gu-os-b1afb9783abf@govbot-public-hearings
 DTSTAMP:20261212T004119Z
 DTSTART:20261217T050000Z
@@ -37,8 +18,66 @@ DESCRIPTION:Buenas yan Hafa Adai! Education Financial Supervisory Commissio
  nformation\, please let me know. Si Yu'us Ma'ase. -- Best Regards\, Vaness
  a Valencia Senior Budget Analyst Office of Finance and Budget I Mina'trent
  ai Ocho Na Liheslaturan Guahan 38th Guam Legislature 671-646-4416 12/11/26
-  12:13PM (FN)
+  12:13PM (FN) 12.15.26 3:55 PM (SN)
 LOCATION:GDOE Building A Conference Room
+END:VEVENT
+BEGIN:VEVENT
+UID:gu-os-0b41681bafe8@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261217T070000Z
+SUMMARY:Certificate Presentation: Certificate No. 502-38 (LS) - Senator She
+ lly V. Calvo
+DESCRIPTION:The presentation of Certificate No. 502-38 (LS) : Relative to r
+ ecognizing your dedication and leadership to public service throughout you
+ r term as a member of the 35th Guam Youth Congress\; and to commend you on
+  your contributions to our island community. The presentation will take pl
+ ace on: Date: Thursday\, December 17\, 2026 Time: 5:00 P.M. Location: Guam
+  Congress Building Session Hall We look forward to your attendance and par
+ ticipation. We look forward to your attendance and participation. 12.15.26
+  4:20 PM (FN) 12.15.26 4:37 PM (RN)
+LOCATION:Guam Congress Building Session Hall
+END:VEVENT
+BEGIN:VEVENT
+UID:gu-os-77eef3d60a63@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261217T080000Z
+SUMMARY:36th Guam Youth Congress Inauguration Ceremony\, December 17\, 2026
+DESCRIPTION:Hafa Adai Senators of the 38th Guam Legislature\, On behalf of 
+ Senator Shelly V. Calvo and the 35th Guam Youth Congress (GYC)\, we are ho
+ nored to extend a formal invitation for you to attend the 36th Guam Youth 
+ Congress Inauguration Ceremony on Thursday\, December 17\, 2026\, at 6:00 
+ p.m. at the Hafa Adai Senators of the 38th Guam Legislature\, On behalf of
+  Senator Shelly V. Calvo and the 35th Guam Youth Congress (GYC)\, we are h
+ onored to extend a formal invitation for you to attend the 36th Guam Youth
+  Congress Inauguration Ceremony on Thursday\, December 17\, 2026\, at 6:00
+  p.m. at the Guam Congress B…
+LOCATION:Hafa Adai Senators of the 38th Guam Legislature\, On behalf of Sen
+ ator Shelly V. Calvo and the 35th Guam Youth Congress (GYC)\, we are honor
+ ed to extend a formal invitation for you to attend the 36th Guam Youth Con
+ gress Inauguration Ceremony on Thursday\, December 17\, 2026\, at 6:00 p.m
+ . at the Guam Congress Building. This ceremony marks an important mileston
+ e as we welcome our newly elected youth representatives and celebrate thei
+ r commitment to public service\, leadership\, and civic engagement. Your p
+ resence would be a tremendous honor and a meaningful demonstration of supp
+ ort for Guam's emerging leaders as they embark on their journey of serving
+  our island community. We sincerely hope you will join us in commemorating
+  this important milestone and celebrating the next generation of Guam's le
+ aders. Si Yu'os Ma'åse' for your consideration.
+END:VEVENT
+BEGIN:VEVENT
+UID:gu-os-8c3a8ad5cda5@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261217T080000Z
+SUMMARY:Certificate Presentation: Certificate No. 503-38 (LS) -Senator Shel
+ ly V. Calvo
+DESCRIPTION:The presentation of Certificate No. 503-38 (LS) : Relative to r
+ ecognizing your dedication and leadership to public service and contributi
+ ons to our island community\; and to congratulate you on being elected as 
+ a member of the 36th Guam Youth Congress. The presentation will take place
+  on: Date: Thursday\, December 17\, 2026 Time: 6:00 P.M. Location: Guam Co
+ ngress Building Session Hall We look forward to your attendance and partic
+ ipation. 12.15.26 4:39 p.m (FN)
+LOCATION:See Agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:gu-os-371c51b311cb@govbot-public-hearings

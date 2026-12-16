@@ -7,19 +7,6 @@ X-WR-CALNAME:Georgia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ga-os-56a97fe46f01@govbot-public-hearings
-DTSTAMP:20261207T205745Z
-DTSTART:20261215T170000Z
-SUMMARY:Senate Urban Affairs Committee
-DESCRIPTION:On the agenda: Community Forum on the Impact of AI on Film and 
- TV The chairman reserves the right to alter agenda at his…\nhttps://www.
- legis.ga.gov/api/document/agendas/senate/UAAgenda12.15.26.pdf
-LOCATION:Lionsgate/Great Point Studio\, Stage B1\, 2553 Fairburn Rd\, Dougl
- asville\, GA 30135
-URL:https://www.legis.ga.gov/api/document/agendas/senate/UAAgenda12.15.26.p
- df
-END:VEVENT
-BEGIN:VEVENT
 UID:ga-os-57bcf90e308f@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261217T150000Z

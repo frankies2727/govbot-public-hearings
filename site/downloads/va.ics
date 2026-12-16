@@ -7,14 +7,15 @@ X-WR-CALNAME:Virginia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:va-os-4cb24b964871@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261215T180000Z
-SUMMARY:Interstate 81 Committee
-DESCRIPTION:https://lis.blob.core.windows.net/files/1232212.PDF
-LOCATION:Blue Ridge Community College\, Houff Student Center (G)\, One Coll
- ege Lane\, Weyers Cave
-URL:https://lis.blob.core.windows.net/files/1232212.PDF
+UID:va-os-6a2d9c109a3a@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261216T143000Z
+SUMMARY:Lieutenant Governor Hashmi: Press Conference with Virginia Faith Le
+ aders
+DESCRIPTION:
+LOCATION:and Community Members to Address Safety of Houses of Worship and R
+ ising Religious Hatred Senate Briefing Room\, Room 400\, General Assembly 
+ Building
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-6b4b5dd6ea56@govbot-public-hearings
@@ -53,8 +54,10 @@ UID:va-os-e1685e3bd37e@govbot-public-hearings
 DTSTAMP:20261205T015921Z
 DTSTART:20261217T140000Z
 SUMMARY:Booker T. Washington Joint Commemorative Commission
-DESCRIPTION:
+DESCRIPTION:On the agenda: Request for Proposals Review and Approval\nhttps
+ ://lis.blob.core.windows.net/files/1232356.PDF
 LOCATION:Senate Room C\, Room 311\, General Assembly Building
+URL:https://lis.blob.core.windows.net/files/1232356.PDF
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-2188f6a62f8e@govbot-public-hearings
@@ -73,9 +76,15 @@ DTSTAMP:20261128T050421Z
 DTSTART:20261217T143000Z
 SUMMARY:Joint Meeting of Senate Finance and Appropriations Committee\, Hous
  e Appropriations Committee\,
-DESCRIPTION:
+DESCRIPTION:On the agenda: Economic Outlook and Revenue Forecast The Honora
+ ble Mark D. Sickles Secretary of Finance\; Governor Spanberger’s Propose
+ d Amendments to the 2026-2028 Biennial Budget Michael Maul\, Director Depa
+ rtment…\nhttps://sfac.virginia.gov/documents/2026-jt-money-committee-dec
+ ember/12172026_Joint%20Money%20Committee%20Agenda.pdf
 LOCATION:and House Finance Committee House Room A\, Room 008\, General Asse
  mbly Building Committee Info Committee Info Committee Info
+URL:https://sfac.virginia.gov/documents/2026-jt-money-committee-december/12
+ 172026_Joint%20Money%20Committee%20Agenda.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-34f390f03639@govbot-public-hearings

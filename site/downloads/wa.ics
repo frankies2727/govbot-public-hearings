@@ -7,17 +7,6 @@ X-WR-CALNAME:Washington hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wa-other-34145@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261215T180000Z
-SUMMARY:Select Committee on Pension Policy
-DESCRIPTION:Joint · Select Committee on Pension Policy\nhttps://app.leg.wa
- .gov/committeeschedules/Home/Agenda/34145
-LOCATION:Senate Hearing Rm 1 · J.A. Cherberg Building · Olympia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34145
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
 UID:wa-other-34325@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261217T220000Z
@@ -40,6 +29,20 @@ DESCRIPTION:Joint · Joint Committee on Employment Relations\nhttps://app.l
 LOCATION:Virtual
 URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34317
 STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-senate-34329@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270107T180000Z
+SUMMARY:Business\, Trade & Economic Development
+DESCRIPTION:Meeting is scheduled to end at 11:30 a.m.\n\nSee https://app.le
+ g.wa.gov/csi/house for information about viewing and providing public test
+ imony at committee meetings.\n\nTo view committee meetings or access the c
+ ommittee meeting documents\, visit the Legislature's committee schedules\,
+  agendas\, and documents website:  https://app.leg.wa.gov/committeeschedul
+ es\nhttps://app.leg.wa.gov/committeeschedules/Home/Agenda/34329
+LOCATION:Virtual
+URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34329
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-other-34348@govbot-public-hearings

@@ -7,16 +7,6 @@ X-WR-CALNAME:Utah hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ut-os-19d71de4b132@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261215T200000Z
-SUMMARY:Senate Judicial Confirmation Committee
-DESCRIPTION:https://le.utah.gov/Interim/2026/html/00004260.htm
-LOCATION:120 Senate Building\, Utah State Capitol\, 350 State St\, Salt Lak
- e City\, UT 84103
-URL:https://le.utah.gov/Interim/2026/html/00004260.htm
-END:VEVENT
-BEGIN:VEVENT
 UID:ut-os-2580a6469460@govbot-public-hearings
 DTSTAMP:20261202T043915Z
 DTSTART:20261216T210000Z

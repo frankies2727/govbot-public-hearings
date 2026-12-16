@@ -7,16 +7,22 @@ X-WR-CALNAME:North Carolina hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:nc-cal-135637@govbot-public-hearings
-DTSTAMP:20261215T034815Z
-DTSTART:20261215T150000Z
-SUMMARY:Rules\, Calendar\, and Operations of the House H308: 2026 Criminal 
- Law Changes. (Conference Report) S69: Various Local Provisions V. (Chair a
- nticipates to be added\, Conference Report anticipated) S507: Auto Enrollm
- ent in Advanced ELA Courses. (PCS – To Be Considered)
-DESCRIPTION:https://www.ncleg.gov/LegislativeCalendarEvent/135637
-LOCATION:Auditorium LB
-URL:https://www.ncleg.gov/LegislativeCalendarEvent/135637
+UID:nc-cal-135642@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261218T150000Z
+SUMMARY:Blue Ribbon Commission on Public Education
+DESCRIPTION:https://www.ncleg.gov/LegislativeCalendarEvent/135642
+LOCATION:Friday Institute for Educational Innovation
+URL:https://www.ncleg.gov/LegislativeCalendarEvent/135642
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-cal-135643@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261221T193000Z
+SUMMARY:Blue Ribbon Commission on Public Education
+DESCRIPTION:https://www.ncleg.gov/LegislativeCalendarEvent/135643
+LOCATION:Friday Institute for Educational Innovation
+URL:https://www.ncleg.gov/LegislativeCalendarEvent/135643
 END:VEVENT
 BEGIN:VEVENT
 UID:nc-cal-134384@govbot-public-hearings

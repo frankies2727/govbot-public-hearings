@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "SB120",
+      "slips": null,
+      "title": "Establish the Urban Farmer Youth Initiative Pilot Program",
+      "url": "https://www.ohiosenate.gov/legislation/136/sb120"
+    }
+  ],
+  "chamber": "house",
+  "committee": "Finance",
+  "details_url": "https://www.ohiohouse.gov/committees/finance/meetings/cmte_h_finance_1_2026-12-16-1000_1634",
+  "first_seen": "2026-12-16T18:09:41Z",
+  "id": "oh-cmte_h_finance_1_2026-12-16-1000_1634",
+  "jurisdiction": "oh",
+  "location": "Room 313, Ohio Statehouse, Columbus",
+  "scheduled_display": "2026-12-16T10:00:00",
+  "scheduled_iso": "2026-12-16T10:00:00",
+  "source": "legislature.ohio.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

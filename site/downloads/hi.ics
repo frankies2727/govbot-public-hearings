@@ -18,4 +18,16 @@ LOCATION:Room 309\, Hawaii State Capitol\, Honolulu · also by videoconfere
 URL:https://www.capitol.hawaii.gov/sessions/session2026/hearingnotices/HEAR
  ING_HED_12-16-26_INFO_.HTM
 END:VEVENT
+BEGIN:VEVENT
+UID:hi-os-ffdce1889aac@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270105T233000Z
+SUMMARY:House Finance
+DESCRIPTION:https://www.capitol.hawaii.gov/sessions/session2027/hearingnoti
+ ces/HEARING_FIN_2027_SUMMARY_INFO_.HTM
+LOCATION:Room 308\, Hawaii State Capitol\, Honolulu · also by videoconfere
+ nce
+URL:https://www.capitol.hawaii.gov/sessions/session2027/hearingnotices/HEAR
+ ING_FIN_2027_SUMMARY_INFO_.HTM
+END:VEVENT
 END:VCALENDAR

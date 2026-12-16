@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.senate.mo.gov/hearingsschedule/hrings.htm",
+  "chamber": "joint",
+  "committee": "Joint Committee on Public Employee Retirement",
+  "first_seen": "2026-12-16T18:09:41Z",
+  "id": "mo-os-f6abd8e4f112",
+  "jurisdiction": "mo",
+  "location": "Joint Committee Room - 117, 201 W Capitol Ave, Jefferson City, MO 65101",
+  "scheduled_display": "2026-12-21T10:00:00",
+  "scheduled_iso": "2026-12-21T10:00:00",
+  "source": "www.senate.mo.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

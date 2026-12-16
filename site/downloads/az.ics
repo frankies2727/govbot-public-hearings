@@ -56,6 +56,14 @@ URL:https://www.azleg.gov/iagenda/House/12212026houseahocfiredistrictfundin
  g.1.2r.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:az-os-d469794f9205@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261231T150000Z
+SUMMARY:Inauguration prep
+DESCRIPTION:
+LOCATION:See Agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:az-os-b166ba10c706@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20270104T160000Z
@@ -198,6 +206,14 @@ DTSTART:20270113T180000Z
 SUMMARY:Lunch on the Plaza\, Hosted by UA Local 469 Plumbers & Pipefitters
 DESCRIPTION:
 LOCATION:Wesley Bolin Plaza
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-d7b50f47a06c@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270113T180000Z
+SUMMARY:Lunch with Legislators Hosted by DAPA
+DESCRIPTION:
+LOCATION:Historic Senate Chamber
 END:VEVENT
 BEGIN:VEVENT
 UID:az-os-77c2b167b183@govbot-public-hearings
@@ -628,6 +644,14 @@ UID:az-os-2289aed8634c@govbot-public-hearings
 DTSTAMP:20261215T034815Z
 DTSTART:20270213T150000Z
 SUMMARY:Legislative Day
+DESCRIPTION:
+LOCATION:Wesley Bolin Plaza
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-0e07efc9b410@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270214T140000Z
+SUMMARY:35th Annual Valley of the Sun Bike Race
 DESCRIPTION:
 LOCATION:Wesley Bolin Plaza
 END:VEVENT

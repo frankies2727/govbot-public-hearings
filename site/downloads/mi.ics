@@ -7,17 +7,6 @@ X-WR-CALNAME:Michigan hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:mi-6226@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T151000Z
-SUMMARY:Child Welfare System
-DESCRIPTION:Reports on the Child Welfare System\nhttps://www.legislature.mi
- .gov/Committees/Meeting?meetingID=6226
-LOCATION:Room 308\, House Office Building · Or after committees are given 
- leave by the House to meet\, whichever time is later
-URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6226
-END:VEVENT
-BEGIN:VEVENT
 UID:mi-6225@govbot-public-hearings
 DTSTAMP:20261212T004119Z
 DTSTART:20261216T133000Z
@@ -27,6 +16,26 @@ DESCRIPTION:Presentation by Matt Rybar\, President and Founder of the Michi
  eetingID=6225
 LOCATION:Room 308\, House Office Building
 URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6225
+END:VEVENT
+BEGIN:VEVENT
+UID:mi-6228@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261216T140000Z
+SUMMARY:Appropriations
+DESCRIPTION:Future Budget Outlook\nhttps://www.legislature.mi.gov/Committee
+ s/Meeting?meetingID=6228
+LOCATION:Room 352\, State Capitol Building
+URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6228
+END:VEVENT
+BEGIN:VEVENT
+UID:mi-6231@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261216T140000Z
+SUMMARY:Corporate Subsidies and State Investments
+DESCRIPTION:Closing Remarks\nhttps://www.legislature.mi.gov/Committees/Meet
+ ing?meetingID=6231
+LOCATION:Room 326\, House Office Building
+URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6231
 END:VEVENT
 BEGIN:VEVENT
 UID:mi-6230@govbot-public-hearings
@@ -39,5 +48,16 @@ DESCRIPTION:Quarterly Report Presented by Mary Ann Cleary\, Director of the
 LOCATION:Room 352\, State Capitol Building · Or after committees are given
   leave by the House to meet\, whichever time is later
 URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6230
+END:VEVENT
+BEGIN:VEVENT
+UID:mi-6229@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261217T140000Z
+SUMMARY:Higher Education and Community Colleges
+DESCRIPTION:Presentations from Northern Michigan University\, Eastern Michi
+ gan University\, Michigan…\nhttps://www.legislature.mi.gov/Committees/Me
+ eting?meetingID=6229
+LOCATION:Room 352\, State Capitol Building
+URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6229
 END:VEVENT
 END:VCALENDAR

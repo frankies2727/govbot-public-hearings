@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://lis.virginia.gov/schedule",
   "chamber": "joint",
   "committee": "Joint Meeting of Senate Finance and Appropriations Committee, House Appropriations Committee,",
+  "details_url": "https://sfac.virginia.gov/documents/2026-jt-money-committee-december/12172026_Joint%20Money%20Committee%20Agenda.pdf",
   "first_seen": "2026-11-28T05:04:21Z",
   "id": "va-os-34db2425df17",
   "jurisdiction": "va",
@@ -12,6 +12,6 @@
   "source": "lis.virginia.gov",
   "status": "scheduled",
   "timezone": "America/New_York",
-  "title": "",
+  "title": "On the agenda: Economic Outlook and Revenue Forecast The Honorable Mark D. Sickles Secretary of Finance; Governor Spanberger’s Proposed Amendments to the 2026-2028 Biennial Budget Michael Maul, Director Department…",
   "witness_slip_url": null
 }

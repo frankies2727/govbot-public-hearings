@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://apps.legislature.ky.gov/legislativecalendar",
   "chamber": "other",
   "committee": "Information Technology Oversight Committee",
+  "details_url": "https://apps.legislature.ky.gov/CommitteeDocuments/46042/01%20ITOC%20Agenda%2012-16-2026.pdf",
   "first_seen": "2026-12-12T00:41:19Z",
   "id": "ky-os-51afe6aa589c",
   "jurisdiction": "ky",

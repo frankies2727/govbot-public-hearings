@@ -7,43 +7,6 @@ X-WR-CALNAME:Colorado hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:co-os-a43f1e8394ec@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261215T160000Z
-SUMMARY:Joint Budget Committee
-DESCRIPTION:On the agenda: Hearing for the Department of Human Services\; C
- ontinued - Hearing for the Department of Human Services\nhttps://leg.color
- ado.gov/agenda/committee/2026112711451213
-LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026112711451213
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-c80cd9c31352@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261215T160000Z
-SUMMARY:Capital Development Committee
-DESCRIPTION:On the agenda: Election of Chair and Vice-Chair\; Capital Devel
- opment Committee Staff Overview of FY 2027-28 Capital Requests\; Office of
-  State Planning and Budgeting FY 2027-28 Capital Recommendations\; Departm
- ent of Higher Education FY 2027-28 Capital Recommendations …\nhttps://le
- g.colorado.gov/agenda/committee/202661514270807
-LOCATION:SCR 357\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/202661514270807
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-f9a6ce56b992@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261215T160000Z
-SUMMARY:Joint Technology Committee
-DESCRIPTION:On the agenda: Presentation from the Office of State Planning a
- nd Budgeting\; Presentation from the Colorado Commission on Higher Educati
- on/Colorado Department of Higher Education\; Presentation from Metropolita
- n State University Denver\; Presentation from Colorado Mesa University …
- \nhttps://leg.colorado.gov/agenda/committee/202692207585511
-LOCATION:SCR 352\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/202692207585511
-END:VEVENT
-BEGIN:VEVENT
 UID:co-os-190666ea78e0@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261216T160000Z
@@ -134,6 +97,16 @@ LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/2026112711461412
 END:VEVENT
 BEGIN:VEVENT
+UID:co-os-8f454a2b8c2c@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261218T210000Z
+SUMMARY:Committee on Legal Services
+DESCRIPTION:On the agenda: Discussion of Pending Litigation\nhttps://leg.co
+ lorado.gov/agenda/committee/2026121514201411
+LOCATION:HCR 0112\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026121514201411
+END:VEVENT
+BEGIN:VEVENT
 UID:co-os-dd0cada8ed78@govbot-public-hearings
 DTSTAMP:20261212T004119Z
 DTSTART:20270104T163000Z
@@ -192,5 +165,59 @@ DESCRIPTION:On the agenda: Hearing for the Department of Public Safety (Div
  ps://leg.colorado.gov/agenda/committee/2026121015362316
 LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/2026121015362316
+END:VEVENT
+BEGIN:VEVENT
+UID:co-os-7ed182874c63@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270120T140000Z
+SUMMARY:Legislative Audit Committee
+DESCRIPTION:https://leg.colorado.gov/agenda/committee/2026121521291513
+LOCATION:Old Supreme Court\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026121521291513
+END:VEVENT
+BEGIN:VEVENT
+UID:co-os-342a7467faa5@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270127T140000Z
+SUMMARY:Legislative Audit Committee
+DESCRIPTION:https://leg.colorado.gov/agenda/committee/2026121521292816
+LOCATION:Old Supreme Court\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026121521292816
+END:VEVENT
+BEGIN:VEVENT
+UID:co-os-c4d828ede4b7@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270210T140000Z
+SUMMARY:Legislative Audit Committee
+DESCRIPTION:https://leg.colorado.gov/agenda/committee/2026121521293919
+LOCATION:Old Supreme Court\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026121521293919
+END:VEVENT
+BEGIN:VEVENT
+UID:co-os-7e7c52d1f246@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270224T140000Z
+SUMMARY:Legislative Audit Committee
+DESCRIPTION:https://leg.colorado.gov/agenda/committee/2026121521295010
+LOCATION:Old Supreme Court\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026121521295010
+END:VEVENT
+BEGIN:VEVENT
+UID:co-os-f3c9f635a491@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270310T140000Z
+SUMMARY:Legislative Audit Committee
+DESCRIPTION:https://leg.colorado.gov/agenda/committee/2026121521295912
+LOCATION:Old Supreme Court\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026121521295912
+END:VEVENT
+BEGIN:VEVENT
+UID:co-os-54550c6e0b63@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20270324T130000Z
+SUMMARY:Legislative Audit Committee
+DESCRIPTION:https://leg.colorado.gov/agenda/committee/2026121521301119
+LOCATION:Old Supreme Court\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026121521301119
 END:VEVENT
 END:VCALENDAR

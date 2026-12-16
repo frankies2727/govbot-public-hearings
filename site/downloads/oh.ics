@@ -7,226 +7,25 @@ X-WR-CALNAME:Ohio hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:oh-cmte_h_pub_safety_1_2026-12-15-0930_1612@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T143000Z
-SUMMARY:Public Safety
-DESCRIPTION:Bills: HB849\, SB321\, SB357\nhttps://www.ohiohouse.gov/committ
- ees/public-safety/meetings/cmte_h_pub_safety_1_2026-12-15-0930_1612
-LOCATION:Room 114\, Ohio Statehouse\, Columbus
-URL:https://www.ohiohouse.gov/committees/public-safety/meetings/cmte_h_pub_
- safety_1_2026-12-15-0930_1612
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_h_finance_1_2026-12-15-1000_1600@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T150000Z
-SUMMARY:Finance
-DESCRIPTION:Bills: SB120\nhttps://www.ohiohouse.gov/committees/finance/meet
- ings/cmte_h_finance_1_2026-12-15-1000_1600
-LOCATION:Room 313\, Ohio Statehouse\, Columbus
-URL:https://www.ohiohouse.gov/committees/finance/meetings/cmte_h_finance_1_
- 2026-12-15-1000_1600
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_h_tech_innovation_1_2026-12-15-1000_1625@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T150000Z
-SUMMARY:Technology and Innovation
-DESCRIPTION:Bills: HB392\, HB480\, SB163\nhttps://www.ohiohouse.gov/committ
- ees/technology-and-innovation/meetings/cmte_h_tech_innovation_1_2026-12-15
- -1000_1625
-LOCATION:Room 116\, Ohio Statehouse\, Columbus
-URL:https://www.ohiohouse.gov/committees/technology-and-innovation/meetings
- /cmte_h_tech_innovation_1_2026-12-15-1000_1625
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_s_energy_1_2026-12-15-1000_1601@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T150000Z
-SUMMARY:Energy
-DESCRIPTION:Bills: HB646\nhttps://www.ohiosenate.gov/committees/energy/meet
- ings/cmte_s_energy_1_2026-12-15-1000_1601
-LOCATION:Finance Hearing Room\, Ohio Statehouse\, Columbus
-URL:https://www.ohiosenate.gov/committees/energy/meetings/cmte_s_energy_1_2
- 026-12-15-1000_1601
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_h_gen_govt_1_2026-12-15-1030_1614@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T153000Z
-SUMMARY:General Government
-DESCRIPTION:Bills: SB320\, SB225\, SB111\, SB331\, HJR5\nhttps://www.ohioho
- use.gov/committees/general-government/meetings/cmte_h_gen_govt_1_2026-12-1
- 5-1030_1614
-LOCATION:Room 122\, Ohio Statehouse\, Columbus
-URL:https://www.ohiohouse.gov/committees/general-government/meetings/cmte_h
- _gen_govt_1_2026-12-15-1030_1614
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_h_health_1_2026-12-15-1030_1622@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T153000Z
-SUMMARY:Health
-DESCRIPTION:Bills: HB809\, HB870\, HB892\nhttps://www.ohiohouse.gov/committ
- ees/health/meetings/cmte_h_health_1_2026-12-15-1030_1622
-LOCATION:Room 115\, Ohio Statehouse\, Columbus
-URL:https://www.ohiohouse.gov/committees/health/meetings/cmte_h_health_1_20
- 26-12-15-1030_1622
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_h_children_human_services_1_2026-12-15-1100_1623@govbot-public-
- hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T160000Z
-SUMMARY:Children and Human Services
-DESCRIPTION:Bills: HB1043\nhttps://www.ohiohouse.gov/committees/children-an
- d-human-services/meetings/cmte_h_children_human_services_1_2026-12-15-1100
- _1623
-LOCATION:Room 121\, Ohio Statehouse\, Columbus
-URL:https://www.ohiohouse.gov/committees/children-and-human-services/meetin
- gs/cmte_h_children_human_services_1_2026-12-15-1100_1623
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_s_gaming_1_2026-12-15-1100_1627@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T160000Z
-SUMMARY:Select Committee on Gaming
-DESCRIPTION:Bills: HB476\nhttps://www.ohiosenate.gov/committees/select-comm
- ittee-on-gaming/meetings/cmte_s_gaming_1_2026-12-15-1100_1627
-LOCATION:South Hearing Room\, Ohio Statehouse\, Columbus
-URL:https://www.ohiosenate.gov/committees/select-committee-on-gaming/meetin
- gs/cmte_s_gaming_1_2026-12-15-1100_1627
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_s_rules_ref_1_2026-12-15-1145_1597@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T164500Z
-SUMMARY:Rules and Reference
-DESCRIPTION:https://www.ohiosenate.gov/committees/rules-and-reference/meeti
- ngs/cmte_s_rules_ref_1_2026-12-15-1145_1597
-LOCATION:Senate Chamber\, Ohio Statehouse\, Columbus
-URL:https://www.ohiosenate.gov/committees/rules-and-reference/meetings/cmte
- _s_rules_ref_1_2026-12-15-1145_1597
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_s_finance_1_2026-12-15-0200_1591@govbot-public-hearings
-DTSTAMP:20261215T034815Z
-DTSTART:20261215T190000Z
-SUMMARY:Finance
-DESCRIPTION:Confirmation hearings for 102 appointees to state boards\nBills
- : HB188\, HB284\, HB645\nhttps://www.ohiosenate.gov/committees/finance/mee
- tings/cmte_s_finance_1_2026-12-15-0200_1591
-LOCATION:Finance Hearing Room\, Ohio Statehouse\, Columbus
-URL:https://www.ohiosenate.gov/committees/finance/meetings/cmte_s_finance_1
- _2026-12-15-0200_1591
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_s_gen_govt_1_2026-12-15-0200_1631@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T190000Z
-SUMMARY:General Government
-DESCRIPTION:Bills: SB379\, SB82\, SJR3\, HB176\, HB463\nhttps://www.ohiosen
- ate.gov/committees/general-government/meetings/cmte_s_gen_govt_1_2026-12-1
- 5-0200_1631
-LOCATION:North Hearing Room\, Ohio Statehouse\, Columbus
-URL:https://www.ohiosenate.gov/committees/general-government/meetings/cmte_
- s_gen_govt_1_2026-12-15-0200_1631
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_s_ag_nat_res_1_2026-12-15-0300_1624@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T200000Z
-SUMMARY:Agriculture and Natural Resources
-DESCRIPTION:Confirmation hearings for 2 appointees to state boards\nBills: 
- HCR40\, HB733\, HB603\nhttps://www.ohiosenate.gov/committees/agriculture-a
- nd-natural-resources/meetings/cmte_s_ag_nat_res_1_2026-12-15-0300_1624
-LOCATION:North Hearing Room\, Ohio Statehouse\, Columbus
-URL:https://www.ohiosenate.gov/committees/agriculture-and-natural-resources
- /meetings/cmte_s_ag_nat_res_1_2026-12-15-0300_1624
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_s_education_1_2026-12-15-0300_1619@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T200000Z
-SUMMARY:Education
-DESCRIPTION:Bills: HB127\nhttps://www.ohiosenate.gov/committees/education/m
- eetings/cmte_s_education_1_2026-12-15-0300_1619
-LOCATION:South Hearing Room\, Ohio Statehouse\, Columbus
-URL:https://www.ohiosenate.gov/committees/education/meetings/cmte_s_educati
- on_1_2026-12-15-0300_1619
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_h_education_1_2026-12-15-0215_1609@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T203000Z
-SUMMARY:Education
-DESCRIPTION:Bills: SB113\, HB643\, HB874\, HB875\, HB880\, HB884\nhttps://w
- ww.ohiohouse.gov/committees/education/meetings/cmte_h_education_1_2026-12-
- 15-0215_1609
-LOCATION:Room 121\, Ohio Statehouse\, Columbus
-URL:https://www.ohiohouse.gov/committees/education/meetings/cmte_h_educatio
- n_1_2026-12-15-0215_1609
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_h_trans_1_2026-12-15-0330_1608@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T203000Z
-SUMMARY:Transportation
-DESCRIPTION:Bills: SB119\, HB776\, SB281\, SB419\, SB280\, HB894\nhttps://w
- ww.ohiohouse.gov/committees/transportation/meetings/cmte_h_trans_1_2026-12
- -15-0330_1608
-LOCATION:Room 122\, Ohio Statehouse\, Columbus
-URL:https://www.ohiohouse.gov/committees/transportation/meetings/cmte_h_tra
- ns_1_2026-12-15-0330_1608
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_s_financial_institutions_1_2026-12-15-0330_1630@govbot-public-h
- earings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T203000Z
-SUMMARY:Financial Institutions\, Insurance and Technology
-DESCRIPTION:Bills: HB21\, HB332\, HB757\, HB220\nhttps://www.ohiosenate.gov
- /committees/financial-institutions-insurance-and-technology/meetings/cmte_
- s_financial_institutions_1_2026-12-15-0330_1630
-LOCATION:Finance Hearing Room\, Ohio Statehouse\, Columbus
-URL:https://www.ohiosenate.gov/committees/financial-institutions-insurance-
- and-technology/meetings/cmte_s_financial_institutions_1_2026-12-15-0330_16
- 30
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_s_armed_services_1_2026-12-15-0345_1618@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T204500Z
-SUMMARY:Armed Services\, Veterans Affairs and Public Safety
-DESCRIPTION:Confirmation hearings for 1 appointee to state boards\nBills: H
- B217\, HB630\nhttps://www.ohiosenate.gov/committees/armed-services-veteran
- s-affairs-and-public-safety/meetings/cmte_s_armed_services_1_2026-12-15-03
- 45_1618
-LOCATION:Grant Hearing Room\, Ohio Statehouse\, Columbus
-URL:https://www.ohiosenate.gov/committees/armed-services-veterans-affairs-a
- nd-public-safety/meetings/cmte_s_armed_services_1_2026-12-15-0345_1618
-END:VEVENT
-BEGIN:VEVENT
-UID:oh-cmte_s_energy_1_2026-12-15-0615_1602@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261215T231500Z
-SUMMARY:Energy
-DESCRIPTION:Bills: HB646\nhttps://www.ohiosenate.gov/committees/energy/meet
- ings/cmte_s_energy_1_2026-12-15-0615_1602
-LOCATION:Finance Hearing Room\, Ohio Statehouse\, Columbus
-URL:https://www.ohiosenate.gov/committees/energy/meetings/cmte_s_energy_1_2
- 026-12-15-0615_1602
+UID:oh-cmte_h_conf_hb3_1_2026-12-16-0830_1536@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261216T133000Z
+SUMMARY:Conference Committee on H.B. 3
+DESCRIPTION:Bills: HB3\nhttps://www.ohiohouse.gov/committees/conference-com
+ mittee-on-h-b-3/meetings/cmte_h_conf_hb3_1_2026-12-16-0830_1536
+LOCATION:Room 017\, Ohio Statehouse\, Columbus
+URL:https://www.ohiohouse.gov/committees/conference-committee-on-h-b-3/meet
+ ings/cmte_h_conf_hb3_1_2026-12-16-0830_1536
 END:VEVENT
 BEGIN:VEVENT
 UID:oh-cmte_h_judiciary_1_2026-12-15-1000_1607@govbot-public-hearings
 DTSTAMP:20261212T004119Z
 DTSTART:20261216T140000Z
 SUMMARY:Judiciary
-DESCRIPTION:Bills: SB224\, SB422\, SB393\, SB146\, SB55\, HB670\, HB90\, HB
- 177\, HB136\, HB352\nhttps://www.ohiohouse.gov/committees/judiciary/meetin
- gs/cmte_h_judiciary_1_2026-12-15-1000_1607
-LOCATION:Room 313\, Ohio Statehouse\, Columbus
+DESCRIPTION:Bills: SB224\, SB174\, SB422\, SB393\, SB146\, SB55\, HB670\, H
+ B90\, HB177\, HB136\, HB352\nhttps://www.ohiohouse.gov/committees/judiciar
+ y/meetings/cmte_h_judiciary_1_2026-12-15-1000_1607
+LOCATION:Room 115\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/judiciary/meetings/cmte_h_judiciar
  y_1_2026-12-15-1000_1607
 END:VEVENT
@@ -303,25 +102,23 @@ UID:oh-cmte_s_govt_reform_1_2026-12-16-0945_1577@govbot-public-hearings
 DTSTAMP:20261212T004119Z
 DTSTART:20261216T144500Z
 SUMMARY:Government Oversight and Reform
-DESCRIPTION:Bills: HB59\, HB582\, HB860\nhttps://www.ohiosenate.gov/committ
- ees/government-oversight-and-reform/meetings/cmte_s_govt_reform_1_2026-12-
- 16-0945_1577
+DESCRIPTION:Bills: HB59\, HB582\, HB860\, HB732\nhttps://www.ohiosenate.gov
+ /committees/government-oversight-and-reform/meetings/cmte_s_govt_reform_1_
+ 2026-12-16-0945_1577
 LOCATION:Grant Hearing Room\, Ohio Statehouse\, Columbus
 URL:https://www.ohiosenate.gov/committees/government-oversight-and-reform/m
  eetings/cmte_s_govt_reform_1_2026-12-16-0945_1577
 END:VEVENT
 BEGIN:VEVENT
-UID:oh-cmte_s_judiciary_1_2026-12-16-0945_1590@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261216T144500Z
-SUMMARY:Judiciary
-DESCRIPTION:Confirmation hearings for 11 appointees to state boards\nBills:
-  HB446\, HB565\, HB689\, HB507\, HB654\, HB203\, HB132\, HB639\, HB441\, S
- R359\, SB133\, SB134\nhttps://www.ohiosenate.gov/committees/judiciary/meet
- ings/cmte_s_judiciary_1_2026-12-16-0945_1590
-LOCATION:North Hearing Room\, Ohio Statehouse\, Columbus
-URL:https://www.ohiosenate.gov/committees/judiciary/meetings/cmte_s_judicia
- ry_1_2026-12-16-0945_1590
+UID:oh-cmte_h_finance_1_2026-12-16-1000_1634@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261216T150000Z
+SUMMARY:Finance
+DESCRIPTION:Bills: SB120\nhttps://www.ohiohouse.gov/committees/finance/meet
+ ings/cmte_h_finance_1_2026-12-16-1000_1634
+LOCATION:Room 313\, Ohio Statehouse\, Columbus
+URL:https://www.ohiohouse.gov/committees/finance/meetings/cmte_h_finance_1_
+ 2026-12-16-1000_1634
 END:VEVENT
 BEGIN:VEVENT
 UID:oh-cmte_h_govt_1_2026-12-16-1000_1615@govbot-public-hearings
@@ -339,8 +136,8 @@ UID:oh-cmte_h_health_1_2026-12-16-1000_1626@govbot-public-hearings
 DTSTAMP:20261212T004119Z
 DTSTART:20261216T150000Z
 SUMMARY:Health
-DESCRIPTION:Bills: SB230\, SB354\nhttps://www.ohiohouse.gov/committees/heal
- th/meetings/cmte_h_health_1_2026-12-16-1000_1626
+DESCRIPTION:Bills: SB230\, SB354\, SB324\nhttps://www.ohiohouse.gov/committ
+ ees/health/meetings/cmte_h_health_1_2026-12-16-1000_1626
 LOCATION:Room 121\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/health/meetings/cmte_h_health_1_20
  26-12-16-1000_1626
@@ -390,6 +187,19 @@ URL:https://www.ohiosenate.gov/committees/transportation/meetings/cmte_s_tr
  ans_1_2026-12-16-1030_1610
 END:VEVENT
 BEGIN:VEVENT
+UID:oh-cmte_s_judiciary_1_2026-12-16-0945_1590@govbot-public-hearings
+DTSTAMP:20261212T004119Z
+DTSTART:20261216T154500Z
+SUMMARY:Judiciary
+DESCRIPTION:Confirmation hearings for 11 appointees to state boards\nBills:
+  SB133\, SB134\, SR359\, HB446\, HB565\, HB689\, HB507\, HB654\, HB203\, H
+ B132\, HB639\, HB441\, HB260\, HB5\nhttps://www.ohiosenate.gov/committees/
+ judiciary/meetings/cmte_s_judiciary_1_2026-12-16-0945_1590
+LOCATION:North Hearing Room\, Ohio Statehouse\, Columbus
+URL:https://www.ohiosenate.gov/committees/judiciary/meetings/cmte_s_judicia
+ ry_1_2026-12-16-0945_1590
+END:VEVENT
+BEGIN:VEVENT
 UID:oh-cmte_h_commerce_labor_1_2026-12-16-1100_1605@govbot-public-hearings
 DTSTAMP:20261212T004119Z
 DTSTART:20261216T160000Z
@@ -400,6 +210,17 @@ DESCRIPTION:Bills: HB225\, HB637\, HB547\, HB588\nhttps://www.ohiohouse.gov
 LOCATION:Room 113\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/commerce-and-labor/meetings/cmte_h
  _commerce_labor_1_2026-12-16-1100_1605
+END:VEVENT
+BEGIN:VEVENT
+UID:oh-cmte_s_finance_1_2026-12-16-1100_1637@govbot-public-hearings
+DTSTAMP:20261216T180941Z
+DTSTART:20261216T160000Z
+SUMMARY:Finance
+DESCRIPTION:Bills: HB413\, HB645\nhttps://www.ohiosenate.gov/committees/fin
+ ance/meetings/cmte_s_finance_1_2026-12-16-1100_1637
+LOCATION:Finance Hearing Room\, Ohio Statehouse\, Columbus
+URL:https://www.ohiosenate.gov/committees/finance/meetings/cmte_s_finance_1
+ _2026-12-16-1100_1637
 END:VEVENT
 BEGIN:VEVENT
 UID:oh-cmte_s_gen_govt_1_2026-12-16-1100_1632@govbot-public-hearings
@@ -429,8 +250,10 @@ UID:oh-cmte_s_rules_ref_1_2026-12-16-1130_1598@govbot-public-hearings
 DTSTAMP:20261212T004119Z
 DTSTART:20261216T163000Z
 SUMMARY:Rules and Reference
-DESCRIPTION:https://www.ohiosenate.gov/committees/rules-and-reference/meeti
- ngs/cmte_s_rules_ref_1_2026-12-16-1130_1598
+DESCRIPTION:On the agenda: C. R. No. 40 Download\; B. No. 630 Download\; B.
+  No. 141 Download\; B. No. 258 Download …\nhttps://www.ohiosenate.gov/co
+ mmittees/rules-and-reference/meetings/cmte_s_rules_ref_1_2026-12-16-1130_1
+ 598
 LOCATION:Senate Chamber\, Ohio Statehouse\, Columbus
 URL:https://www.ohiosenate.gov/committees/rules-and-reference/meetings/cmte
  _s_rules_ref_1_2026-12-16-1130_1598
@@ -440,8 +263,8 @@ UID:oh-cmte_h_gen_govt_1_2026-12-16-1200_1633@govbot-public-hearings
 DTSTAMP:20261215T034815Z
 DTSTART:20261216T170000Z
 SUMMARY:General Government
-DESCRIPTION:Bills: SB320\nhttps://www.ohiohouse.gov/committees/general-gove
- rnment/meetings/cmte_h_gen_govt_1_2026-12-16-1200_1633
+DESCRIPTION:Bills: SB320\, SB225\nhttps://www.ohiohouse.gov/committees/gene
+ ral-government/meetings/cmte_h_gen_govt_1_2026-12-16-1200_1633
 LOCATION:Room 122\, Ohio Statehouse\, Columbus
 URL:https://www.ohiohouse.gov/committees/general-government/meetings/cmte_h
  _gen_govt_1_2026-12-16-1200_1633

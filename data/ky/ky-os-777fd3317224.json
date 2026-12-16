@@ -1,9 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://apps.legislature.ky.gov/legislativecalendar",
   "chamber": "other",
   "committee": "Capital Projects and BOND Oversight Committee",
-  "details_url": null,
+  "details_url": "https://apps.legislature.ky.gov/CommitteeDocuments/44483/0.%20Agenda.pdf",
   "first_seen": "2026-12-12T00:41:19Z",
   "id": "ky-os-777fd3317224",
   "jurisdiction": "ky",
