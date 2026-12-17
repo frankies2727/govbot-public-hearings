@@ -11,9 +11,9 @@ UID:va-os-b3f5772b5411@govbot-public-hearings
 DTSTAMP:20261204T100847Z
 DTSTART:20261217T133000Z
 SUMMARY:Joint Rules Committee
-DESCRIPTION:https://lis.blob.core.windows.net/files/1232328.PDF
+DESCRIPTION:https://lis.blob.core.windows.net/files/1232377.PDF
 LOCATION:House Room B\, Room 205\, General Assembly Building
-URL:https://lis.blob.core.windows.net/files/1232328.PDF
+URL:https://lis.blob.core.windows.net/files/1232377.PDF
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-e1685e3bd37e@govbot-public-hearings
@@ -51,6 +51,15 @@ LOCATION:and House Finance Committee House Room A\, Room 008\, General Asse
  mbly Building Committee Info Committee Info Committee Info
 URL:https://sfac.virginia.gov/documents/2026-jt-money-committee-december/12
  172026_Joint%20Money%20Committee%20Agenda.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-89b4b1bbc1fe@govbot-public-hearings
+DTSTAMP:20261217T143027Z
+DTSTART:20261221T150000Z
+SUMMARY:Joint Legislative Audit and Review Commission - Subcommittee for Di
+ rector Recruitment
+DESCRIPTION:
+LOCATION:Truist Building\, 919 East Main Street\, Suite 2101\, Richmond
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-34f390f03639@govbot-public-hearings
@@ -155,7 +164,8 @@ DTSTAMP:20261128T050421Z
 DTSTART:20270122T130000Z
 SUMMARY:Cancer Caucus
 DESCRIPTION:
-LOCATION:House Room B\, Room 205\, General Assembly Building
+LOCATION:See Agenda
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-b2364c84e1c4@govbot-public-hearings

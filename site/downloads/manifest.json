@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (credit Govbot Public Hearings)",
-  "meetings": 5275,
+  "meetings": 5276,
   "places": [
     {
       "code": "ak",
@@ -366,9 +366,9 @@
       "code": "va",
       "csv": "hearings-va.csv",
       "ics": "va.ics",
-      "meetings": 78,
+      "meetings": 79,
       "name": "Virginia",
-      "upcoming": 46
+      "upcoming": 47
     },
     {
       "code": "wa",

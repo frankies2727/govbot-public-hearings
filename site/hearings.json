@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:06:32Z",
+  "generated_at": "2026-12-17T14:30:27Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -7,9 +7,9 @@
       "name": "USA (Federal)",
       "participation": "public_comment",
       "portal_url": "https://www.regulations.gov/",
-      "open_total": 227,
+      "open_total": 233,
       "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F17%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
-      "notice_total": 807,
+      "notice_total": 839,
       "notice_categories": [
         {
           "key": "rfi",
@@ -24,7 +24,7 @@
         {
           "key": "permits",
           "label": "Permits, licenses & approvals",
-          "total": 99
+          "total": 102
         },
         {
           "key": "meetings",
@@ -34,17 +34,17 @@
         {
           "key": "privacy",
           "label": "Privacy & government records",
-          "total": 12
+          "total": 13
         },
         {
           "key": "paperwork",
           "label": "Forms & paperwork reviews",
-          "total": 548
+          "total": 572
         },
         {
           "key": "other",
           "label": "Other notices",
-          "total": 99
+          "total": 103
         }
       ],
       "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F17%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
@@ -177,12 +177,6 @@
       "portal_url": "https://www.mainelegislature.org/testimony/"
     },
     {
-      "code": "mi",
-      "name": "Michigan",
-      "participation": "contact_only",
-      "portal_url": "https://www.legislature.mi.gov/"
-    },
-    {
       "code": "mn",
       "name": "Minnesota",
       "participation": "written_testimony",
@@ -276,7 +270,8 @@
       "code": "wi",
       "name": "Wisconsin",
       "participation": "written_testimony",
-      "portal_url": "https://docs.legis.wisconsin.gov/"
+      "portal_url": "https://docs.legis.wisconsin.gov/",
+      "last_confirmed": "2026-12-17T01:06:32Z"
     },
     {
       "code": "wy",
@@ -296,7 +291,7 @@
     "co": 17,
     "cook": 4,
     "cps": 1,
-    "ct": 18,
+    "ct": 17,
     "cta": 14,
     "dc": 7,
     "ga": 4,
@@ -306,7 +301,6 @@
     "la": 3,
     "ma": 2,
     "me": 1,
-    "mi": 1,
     "mn": 8,
     "mo": 2,
     "mt": 2,
@@ -320,7 +314,7 @@
     "sd": 4,
     "tn": 11,
     "ut": 1,
-    "va": 46,
+    "va": 47,
     "wa": 4,
     "wi": 2,
     "wy": 1
@@ -3271,22 +3265,6 @@
       "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
     },
     {
-      "id": "ct-cal-83343",
-      "jurisdiction": "ct",
-      "chamber": "joint",
-      "committee": "CT Council for Advancing Nuclear Energy Development",
-      "title": "",
-      "scheduled_iso": "2026-12-30T09:00:00",
-      "scheduled_display": "2026-12-30T09:00:00",
-      "timezone": "America/New_York",
-      "location": "Room 2B · Legislative Office Building, Hartford · Zoom and YouTube Live",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
-    },
-    {
       "id": "ct-cal-83259",
       "jurisdiction": "ct",
       "chamber": "joint",
@@ -3927,7 +3905,7 @@
       "jurisdiction": "gu",
       "chamber": "other",
       "committee": "Certificate Presentation: Certificate No. 502-38 (LS) - Senator Shelly V. Calvo",
-      "title": "The presentation of Certificate No. 502-38 (LS) : Relative to recognizing your dedication and leadership to public service throughout your term as a member of the 35th Guam Youth Congress; and to commend you on your contributions to our island community. The presentation will take place on: Date: Thursday, December 17, 2026 Time: 5:00 P.M. Location: Guam Congress Building Session Hall We look forward to your attendance and participation. We look forward to your attendance and participation. 12.15.26 4:20 PM (FN) 12.15.26 4:37 PM (RN)",
+      "title": "VIDEO ARCHIVE: https://youtube.com/live/z6UJczP69wg The presentation of Certificate No. 502-38 (LS) : Relative to recognizing your dedication and leadership to public service throughout your term as a member of the 35th Guam Youth Congress; and to commend you on your contributions to our island community. The presentation will take place on: Date: Thursday, December 17, 2026 Time: 5:00 P.M. Location: Guam Congress Building Session Hall We look forward to your attendance and participation. We look forward to your attendance and participation. 12.15.26 4:20 PM (FN) 12.15.26 4:37 PM (RN)",
       "scheduled_iso": "2026-12-17T17:00:00",
       "scheduled_display": "2026-12-17T17:00:00",
       "timezone": "Pacific/Guam",
@@ -3936,14 +3914,14 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "guamlegislature.com",
-      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/"
+      "details_url": "https://youtube.com/live/z6UJczP69wg"
     },
     {
       "id": "gu-os-77eef3d60a63",
       "jurisdiction": "gu",
       "chamber": "other",
       "committee": "36th Guam Youth Congress Inauguration Ceremony, December 17, 2026",
-      "title": "Hafa Adai Senators of the 38th Guam Legislature, On behalf of Senator Shelly V. Calvo and the 35th Guam Youth Congress (GYC), we are honored to extend a formal invitation for you to attend the 36th Guam Youth Congress Inauguration Ceremony on Thursday, December 17, 2026, at 6:00 p.m. at the Hafa Adai Senators of the 38th Guam Legislature, On behalf of Senator Shelly V. Calvo and the 35th Guam Youth Congress (GYC), we are honored to extend a formal invitation for you to attend the 36th Guam Youth Congress Inauguration Ceremony on Thursday, December 17, 2026, at 6:00 p.m. at the Guam Congress B…",
+      "title": "VIDEO ARCHIVE: https://youtube.com/live/jI8ulrPxVvE Hafa Adai Senators of the 38th Guam Legislature, On behalf of Senator Shelly V. Calvo and the 35th Guam Youth Congress (GYC), we are honored to extend a formal invitation for you to attend the 36th Guam Youth Congress Inauguration Ceremony on Thursday, December 17, 2026, at 6:00 p.m. at the Hafa Adai Senators of the 38th Guam Legislature, On behalf of Senator Shelly V. Calvo and the 35th Guam Youth Congress (GYC), we are honored to extend a formal invitation for you to attend the 36th Guam Youth Congress Inauguration Ceremony on Thursday, De…",
       "scheduled_iso": "2026-12-17T18:00:00",
       "scheduled_display": "2026-12-17T18:00:00",
       "timezone": "Pacific/Guam",
@@ -3952,7 +3930,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "guamlegislature.com",
-      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/"
+      "details_url": "https://youtube.com/live/jI8ulrPxVvE"
     },
     {
       "id": "gu-os-8c3a8ad5cda5",
@@ -4219,22 +4197,6 @@
       "witness_slip_url": null,
       "source": "legislature.maine.gov",
       "details_url": "https://legislature.maine.gov/audio/#228?event=98156&startDate=2026-12-21T09:30:00-05:00"
-    },
-    {
-      "id": "mi-6229",
-      "jurisdiction": "mi",
-      "chamber": "house",
-      "committee": "Higher Education and Community Colleges",
-      "title": "Presentations from Northern Michigan University, Eastern Michigan University, Michigan…",
-      "scheduled_iso": "2026-12-17T09:00:00",
-      "scheduled_display": "2026-12-17T09:00:00",
-      "timezone": "America/Detroit",
-      "location": "Room 352, State Capitol Building",
-      "status": "scheduled",
-      "bills": [],
-      "details_url": "https://www.legislature.mi.gov/Committees/Meeting?meetingID=6229",
-      "witness_slip_url": null,
-      "source": "legislature.mi.gov"
     },
     {
       "id": "mn-os-92edc06fe27c",
@@ -5569,7 +5531,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "details_url": "https://lis.blob.core.windows.net/files/1232328.PDF"
+      "details_url": "https://lis.blob.core.windows.net/files/1232377.PDF"
     },
     {
       "id": "va-os-e1685e3bd37e",
@@ -5618,6 +5580,22 @@
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
       "details_url": "https://sfac.virginia.gov/documents/2026-jt-money-committee-december/12172026_Joint%20Money%20Committee%20Agenda.pdf"
+    },
+    {
+      "id": "va-os-89b4b1bbc1fe",
+      "jurisdiction": "va",
+      "chamber": "joint",
+      "committee": "Joint Legislative Audit and Review Commission - Subcommittee for Director Recruitment",
+      "title": "",
+      "scheduled_iso": "2026-12-21T10:00:00",
+      "scheduled_display": "2026-12-21T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Truist Building, 919 East Main Street, Suite 2101, Richmond",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "lis.virginia.gov",
+      "calendar_url": "https://lis.virginia.gov/schedule"
     },
     {
       "id": "va-os-34f390f03639",
@@ -5804,8 +5782,8 @@
       "scheduled_iso": "2027-01-22T08:00:00",
       "scheduled_display": "2027-01-22T08:00:00",
       "timezone": "America/New_York",
-      "location": "House Room B, Room 205, General Assembly Building",
-      "status": "scheduled",
+      "location": "See Agenda",
+      "status": "canceled",
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
@@ -6356,36 +6334,36 @@
       "source": "leg.wa.gov"
     },
     {
+      "bills": [],
+      "chamber": "joint",
+      "committee": "Joint Legislative Audit Committee (Joint)",
+      "details_url": "https://docs.legis.wisconsin.gov/raw/cid/2020177",
       "id": "wi-os-b81124f951d8",
       "jurisdiction": "wi",
-      "chamber": "joint",
-      "committee": "Joint Legislative Audit Committee (Joint)",
-      "title": "Public Hearing",
-      "scheduled_iso": "2026-12-22T09:00:00",
-      "scheduled_display": "2026-12-22T09:00:00",
-      "timezone": "America/Chicago",
       "location": "411 South, 2 E Main St, Madison, WI 53703",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-22T09:00:00",
+      "scheduled_iso": "2026-12-22T09:00:00",
       "source": "docs.legis.wisconsin.gov",
-      "details_url": "https://docs.legis.wisconsin.gov/raw/cid/2020177"
+      "status": "scheduled",
+      "timezone": "America/Chicago",
+      "title": "Public Hearing",
+      "witness_slip_url": null
     },
     {
-      "id": "wi-os-7ca1d8d507b1",
-      "jurisdiction": "wi",
+      "bills": [],
       "chamber": "joint",
       "committee": "Joint Legislative Audit Committee (Joint)",
-      "title": "Executive Session",
-      "scheduled_iso": "2026-12-22T09:01:00",
-      "scheduled_display": "2026-12-22T09:01:00",
-      "timezone": "America/Chicago",
+      "details_url": "https://docs.legis.wisconsin.gov/raw/cid/2020178",
+      "id": "wi-os-7ca1d8d507b1",
+      "jurisdiction": "wi",
       "location": "411 South, 2 E Main St, Madison, WI 53703",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2026-12-22T09:01:00",
+      "scheduled_iso": "2026-12-22T09:01:00",
       "source": "docs.legis.wisconsin.gov",
-      "details_url": "https://docs.legis.wisconsin.gov/raw/cid/2020178"
+      "status": "scheduled",
+      "timezone": "America/Chicago",
+      "title": "Executive Session",
+      "witness_slip_url": null
     },
     {
       "id": "wy-os-c424f619304c",

@@ -1,7 +1,12 @@
 {
   "bills": [
     {
-      "id": "B21838",
+      "id": "B14238",
+      "slips": null,
+      "url": "https://guamlegislature.gov/bills-page2/"
+    },
+    {
+      "id": "B20338",
       "slips": null,
       "url": "https://guamlegislature.gov/bills-page3/"
     },
@@ -11,14 +16,9 @@
       "url": "https://guamlegislature.gov/bills-page1/"
     },
     {
-      "id": "B20338",
+      "id": "B21838",
       "slips": null,
       "url": "https://guamlegislature.gov/bills-page3/"
-    },
-    {
-      "id": "B14238",
-      "slips": null,
-      "url": "https://guamlegislature.gov/bills-page2/"
     }
   ],
   "chamber": "other",
