@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Admnrul-20261003-08000000",
+  "details_url": "https://www.okhouse.gov/events/admnrul-20261003-08000000",
+  "first_seen": "2026-12-17T22:58:07Z",
+  "id": "ok-os-8aa89a9c967a",
+  "jurisdiction": "ok",
+  "location": "NO Room",
+  "scheduled_display": "2026-10-03T09:00:00",
+  "scheduled_iso": "2026-10-03T09:00:00",
+  "source": "www.okhouse.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

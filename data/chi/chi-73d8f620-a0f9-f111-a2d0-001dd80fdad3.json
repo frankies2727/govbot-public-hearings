@@ -1,6 +1,7 @@
 {
   "bills": [],
   "chamber": "other",
+  "comment_deadline": "2026-12-18T09:00:00",
   "committee": "Committee on Budget and Government Operations",
   "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=73D8F620-A0F9-F111-A2D0-001DD80FDAD3",
   "first_seen": "2026-12-17T01:06:32Z",
@@ -12,6 +13,6 @@
   "source": "chicityclerkelms.chicago.gov",
   "status": "scheduled",
   "timezone": "America/Chicago",
-  "title": "Votes may be taken. Written public comment deadline is December 18, 2026, 9:00 AM",
+  "title": "Votes may be taken.",
   "witness_slip_url": null
 }

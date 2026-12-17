@@ -62,6 +62,16 @@ DESCRIPTION:
 LOCATION:Truist Building\, 919 East Main Street\, Suite 2101\, Richmond
 END:VEVENT
 BEGIN:VEVENT
+UID:va-os-86c2110c07b2@govbot-public-hearings
+DTSTAMP:20261217T225807Z
+DTSTART:20261222T150000Z
+SUMMARY:Commission to Study the History of the Uprooting of Black Communiti
+ es by
+DESCRIPTION:
+LOCATION:Public Institutions of Higher Education in the Commonwealth Virtua
+ l Meeting
+END:VEVENT
+BEGIN:VEVENT
 UID:va-os-34f390f03639@govbot-public-hearings
 DTSTAMP:20261208T194310Z
 DTSTART:20270106T150000Z
@@ -211,6 +221,15 @@ SUMMARY:Hampton Roads Caucus
 DESCRIPTION:
 LOCATION:House South Conference Room\, Room 700-A\, General Assembly Buildi
  ng
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-975ca3846f74@govbot-public-hearings
+DTSTAMP:20261217T225807Z
+DTSTART:20270129T130000Z
+SUMMARY:Cancer Caucus Day
+DESCRIPTION:
+LOCATION:House 9th Floor Meeting Room\, Room 900\, General Assembly Buildin
+ g
 END:VEVENT
 BEGIN:VEVENT
 UID:va-os-22efb8515dff@govbot-public-hearings

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:30:27Z",
+  "generated_at": "2026-12-17T22:58:07Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -7,7 +7,7 @@
       "name": "USA (Federal)",
       "participation": "public_comment",
       "portal_url": "https://www.regulations.gov/",
-      "open_total": 233,
+      "open_total": 234,
       "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F17%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
       "notice_total": 839,
       "notice_categories": [
@@ -270,8 +270,7 @@
       "code": "wi",
       "name": "Wisconsin",
       "participation": "written_testimony",
-      "portal_url": "https://docs.legis.wisconsin.gov/",
-      "last_confirmed": "2026-12-17T01:06:32Z"
+      "portal_url": "https://docs.legis.wisconsin.gov/"
     },
     {
       "code": "wy",
@@ -286,8 +285,8 @@
     "ak": 1,
     "al": 3,
     "ar": 6,
-    "az": 83,
-    "chi": 8,
+    "az": 82,
+    "chi": 9,
     "co": 17,
     "cook": 4,
     "cps": 1,
@@ -314,7 +313,7 @@
     "sd": 4,
     "tn": 11,
     "ut": 1,
-    "va": 47,
+    "va": 49,
     "wa": 4,
     "wi": 2,
     "wy": 1
@@ -1088,22 +1087,6 @@
       "witness_slip_url": null,
       "source": "www.azleg.gov",
       "calendar_url": "https://www.azleg.gov/Alis-Today/"
-    },
-    {
-      "id": "az-os-8d78f8bfb1d6",
-      "jurisdiction": "az",
-      "chamber": "house",
-      "committee": "House Ad Hoc Committee on Fire District Funding (2R)",
-      "title": "On the agenda: Presentation from Relevant Stakeholders and Experts",
-      "scheduled_iso": "2026-12-21T10:00:00",
-      "scheduled_display": "2026-12-21T10:00:00",
-      "timezone": "America/Phoenix",
-      "location": "1700 W. Washington St., Phoenix, Arizona, 85007",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "www.azleg.gov",
-      "details_url": "https://www.azleg.gov/iagenda/House/12212026houseahocfiredistrictfunding.1.2r.pdf"
     },
     {
       "id": "az-os-b66dfc0412b0",
@@ -2396,7 +2379,47 @@
       "timezone": "America/Chicago",
       "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
       "status": "scheduled",
-      "bills": [],
+      "bills": [
+        {
+          "id": "O2026-0030781",
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=7A7B4E67-6FF9-F111-A2D0-001DD800CF87",
+          "govbot_title": "Amendment of Municipal Code Titles 1, 2, 3, 4, 9, 10, 14X, 16, 18 (2027 Revenue Ordinance_v2)",
+          "govbot_tags": [
+            "budget & taxes"
+          ]
+        },
+        {
+          "id": "O2026-0029643",
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=C6CDA0AA-AECC-F111-A05C-001DD80B58E5",
+          "govbot_title": "Amendment of Municipal Code Titles 2, 3, 4, 9, 10, 16 and 18 (2027 Revenue Ordinance)",
+          "govbot_tags": [
+            "budget & taxes"
+          ]
+        },
+        {
+          "id": "O2026-0029645",
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=820D9F70-AFCC-F111-A05C-001DD80B58E5",
+          "govbot_title": "Fiscal Year 2027 Tax Levy",
+          "govbot_tags": [
+            "budget & taxes"
+          ]
+        },
+        {
+          "id": "SO2026-0029650",
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=9390D125-B1CC-F111-A05C-001DD80B58E5",
+          "govbot_title": "Issuance of general obligation bonds (2027-2028 General Obligation Borrowing Ordinance) and Amendment of Municipal Code Section 2-32-130 regarding bond transaction reporting"
+        },
+        {
+          "id": "A2026-0030771",
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=2857DDB0-68F9-F111-A2D0-001DD800CF87",
+          "govbot_title": "Appointment of Ernest Lukasik as member of Northwest Home Equity Commission"
+        },
+        {
+          "id": "A2026-0028820",
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=580D1F56-6AB7-F111-AAAC-001DD80B58E5",
+          "govbot_title": "Appointment of Dan Jacobs as member of Northwest Home Equity Commission"
+        }
+      ],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
@@ -2407,7 +2430,7 @@
       "jurisdiction": "chi",
       "chamber": "other",
       "committee": "Committee on Budget and Government Operations",
-      "title": "Votes may be taken. Written public comment deadline is December 18, 2026, 9:00 AM",
+      "title": "Votes may be taken.",
       "scheduled_iso": "2026-12-21T13:00:00",
       "scheduled_display": "2026-12-21T13:00:00",
       "timezone": "America/Chicago",
@@ -2416,7 +2439,8 @@
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=73D8F620-A0F9-F111-A2D0-001DD80FDAD3",
       "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
+      "source": "chicityclerkelms.chicago.gov",
+      "comment_deadline": "2026-12-18T09:00:00"
     },
     {
       "id": "chi-99c042be-7cf9-f111-a2ce-001dd800dbb0",
@@ -2497,6 +2521,23 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9C1F24CE-7DF9-F111-A2CE-001DD800DBB0",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov"
+    },
+    {
+      "id": "chi-3220b252-41fa-f111-a2ce-001dd800dbb0",
+      "jurisdiction": "chi",
+      "chamber": "other",
+      "committee": "Committee on Zoning, Landmarks and Building Standards",
+      "title": "",
+      "scheduled_iso": "2027-01-19T10:00:00",
+      "scheduled_display": "2027-01-19T10:00:00",
+      "timezone": "America/Chicago",
+      "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=3220B252-41FA-F111-A2CE-001DD800DBB0",
+      "witness_slip_url": null,
+      "source": "chicityclerkelms.chicago.gov",
+      "comment_deadline": "2027-01-15T08:00:00"
     },
     {
       "id": "co-os-3e8668037aa6",
@@ -2786,25 +2827,25 @@
           "id": "27-0026",
           "slips": null,
           "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81527&GUID=884079B8-8215-4A67-B878-1B9493538501",
-          "title": "PROPOSED APPOINTMENT Appointee(s): Jillian Carew Position: Member Department/Board/Commission: Juvenile Temporary Detention Center Advisory Board Effective date: 12/17/2026 Expiration date: 12/17/2029"
+          "title": "PROPOSED APPOINTMENT Appointee(s): Jillian Carew Position: Member Department/Board/Commission: Juvenile Temporary Detention Center Advisory Board Effective date: 12/17/2026 1/28/2027 Expiration date: 12/17/2029 1/28/2030"
         },
         {
           "id": "27-0027",
           "slips": null,
           "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81559&GUID=F5AD9998-30C0-41CB-B700-4C23DDFE78D2",
-          "title": "PROPOSED APPOINTMENT Appointee(s): David Bettenhausen Position: Member Department/Board/Commission: Kimberley Heights Sanitary District Effective date: 12/17/26 Expiration date: 12/17/29"
+          "title": "PROPOSED APPOINTMENT Appointee(s): David Bettenhausen Position: Member Department/Board/Commission: Kimberley Heights Sanitary District Effective date: 12/17/26 1/28/2027 Expiration date: 12/17/29 1/28/2030"
         },
         {
           "id": "27-0028",
           "slips": null,
           "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81560&GUID=EDAC5246-F8BB-4CA2-9562-88A2DC4FFCBD",
-          "title": "PROPOSED APPOINTMENT Appointee(s): Mariana Osoria Position: Member Department/Board/Commission: Cook County Commission on Human Rights Effective date: 12/17/26 Expiration date: 12/17/29"
+          "title": "PROPOSED APPOINTMENT Appointee(s): Mariana Osoria Position: Member Department/Board/Commission: Cook County Commission on Human Rights Effective date: 12/17/26 1/28/2027 Expiration date: 12/17/29 1/28/2030"
         },
         {
           "id": "27-0030",
           "slips": null,
           "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=81579&GUID=9A2BB90C-C68D-4340-B821-9A79F57308AE",
-          "title": "PROPOSED APPOINTMENT Appointee(s): Liani Balasuriya Position: Member Department/Board/Commission: Cook County Board of Ethics Effective date: 12/17/26 Expiration date: 12/17/30"
+          "title": "PROPOSED APPOINTMENT Appointee(s): Liani Balasuriya Position: Member Department/Board/Commission: Cook County Board of Ethics Effective date: 12/17/26 1/28/2027 Expiration date: 12/17/30 1/28/2031"
         },
         {
           "id": "27-0111",
@@ -3185,18 +3226,18 @@
       "source": "cook-county.legistar.com"
     },
     {
-      "id": "cps-meetings-4463",
+      "id": "cps-meetings-4464",
       "jurisdiction": "cps",
       "chamber": "other",
       "committee": "Chicago Board of Education",
-      "title": "Sign up to speak from Tuesday, December 15 at 10:30 a.m. until Wednesday, December 16 at 10:30 a.m.; a lottery then picks the speakers",
-      "scheduled_iso": "2026-12-17T10:30:00",
-      "scheduled_display": "2026-12-17T10:30:00",
+      "title": "Sign up to speak from Tuesday, January 26 at 10:30 a.m. until Wednesday, January 27 at 10:30 a.m.; a lottery then picks the speakers",
+      "scheduled_iso": "2027-01-28T10:30:00",
+      "scheduled_display": "2027-01-28T10:30:00",
       "timezone": "America/Chicago",
       "location": "CPS Loop Office, 42 W. Madison Street, Chicago, IL 60602",
       "status": "scheduled",
       "bills": [],
-      "details_url": "https://www.cpsboe.org/meetings/details/4463",
+      "details_url": "https://www.cpsboe.org/meetings/details/4464",
       "witness_slip_url": null,
       "source": "cpsboe.org"
     },
@@ -5598,6 +5639,22 @@
       "calendar_url": "https://lis.virginia.gov/schedule"
     },
     {
+      "id": "va-os-86c2110c07b2",
+      "jurisdiction": "va",
+      "chamber": "other",
+      "committee": "Commission to Study the History of the Uprooting of Black Communities by",
+      "title": "",
+      "scheduled_iso": "2026-12-22T10:00:00",
+      "scheduled_display": "2026-12-22T10:00:00",
+      "timezone": "America/New_York",
+      "location": "Public Institutions of Higher Education in the Commonwealth Virtual Meeting",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "lis.virginia.gov",
+      "calendar_url": "https://lis.virginia.gov/schedule"
+    },
+    {
       "id": "va-os-34f390f03639",
       "jurisdiction": "va",
       "chamber": "other",
@@ -5863,6 +5920,22 @@
       "scheduled_display": "2027-01-28T07:30:00",
       "timezone": "America/New_York",
       "location": "House South Conference Room, Room 700-A, General Assembly Building",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "lis.virginia.gov",
+      "calendar_url": "https://lis.virginia.gov/schedule"
+    },
+    {
+      "id": "va-os-975ca3846f74",
+      "jurisdiction": "va",
+      "chamber": "other",
+      "committee": "Cancer Caucus Day",
+      "title": "",
+      "scheduled_iso": "2027-01-29T08:00:00",
+      "scheduled_display": "2027-01-29T08:00:00",
+      "timezone": "America/New_York",
+      "location": "House 9th Floor Meeting Room, Room 900, General Assembly Building",
       "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,
@@ -6334,36 +6407,36 @@
       "source": "leg.wa.gov"
     },
     {
-      "bills": [],
-      "chamber": "joint",
-      "committee": "Joint Legislative Audit Committee (Joint)",
-      "details_url": "https://docs.legis.wisconsin.gov/raw/cid/2020177",
       "id": "wi-os-b81124f951d8",
       "jurisdiction": "wi",
-      "location": "411 South, 2 E Main St, Madison, WI 53703",
-      "scheduled_display": "2026-12-22T09:00:00",
-      "scheduled_iso": "2026-12-22T09:00:00",
-      "source": "docs.legis.wisconsin.gov",
-      "status": "scheduled",
-      "timezone": "America/Chicago",
-      "title": "Public Hearing",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "joint",
       "committee": "Joint Legislative Audit Committee (Joint)",
-      "details_url": "https://docs.legis.wisconsin.gov/raw/cid/2020178",
+      "title": "Public Hearing",
+      "scheduled_iso": "2026-12-22T09:00:00",
+      "scheduled_display": "2026-12-22T09:00:00",
+      "timezone": "America/Chicago",
+      "location": "411 South, 2 E Main St, Madison, WI 53703",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "docs.legis.wisconsin.gov",
+      "details_url": "https://docs.legis.wisconsin.gov/raw/cid/2020177"
+    },
+    {
       "id": "wi-os-7ca1d8d507b1",
       "jurisdiction": "wi",
-      "location": "411 South, 2 E Main St, Madison, WI 53703",
-      "scheduled_display": "2026-12-22T09:01:00",
-      "scheduled_iso": "2026-12-22T09:01:00",
-      "source": "docs.legis.wisconsin.gov",
-      "status": "scheduled",
-      "timezone": "America/Chicago",
+      "chamber": "joint",
+      "committee": "Joint Legislative Audit Committee (Joint)",
       "title": "Executive Session",
-      "witness_slip_url": null
+      "scheduled_iso": "2026-12-22T09:01:00",
+      "scheduled_display": "2026-12-22T09:01:00",
+      "timezone": "America/Chicago",
+      "location": "411 South, 2 E Main St, Madison, WI 53703",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "docs.legis.wisconsin.gov",
+      "details_url": "https://docs.legis.wisconsin.gov/raw/cid/2020178"
     },
     {
       "id": "wy-os-c424f619304c",

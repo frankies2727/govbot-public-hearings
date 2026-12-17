@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Chicago Board of Education",
+  "details_url": "https://www.cpsboe.org/meetings/details/4464",
+  "first_seen": "2026-12-17T22:58:07Z",
+  "id": "cps-meetings-4464",
+  "jurisdiction": "cps",
+  "location": "CPS Loop Office, 42 W. Madison Street, Chicago, IL 60602",
+  "scheduled_display": "2027-01-28T10:30:00",
+  "scheduled_iso": "2027-01-28T10:30:00",
+  "source": "cpsboe.org",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "Sign up to speak from Tuesday, January 26 at 10:30 a.m. until Wednesday, January 27 at 10:30 a.m.; a lottery then picks the speakers",
+  "witness_slip_url": null
+}

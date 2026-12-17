@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (credit Govbot Public Hearings)",
-  "meetings": 5276,
+  "meetings": 5283,
   "places": [
     {
       "code": "ak",
@@ -30,17 +30,17 @@
       "code": "az",
       "csv": "hearings-az.csv",
       "ics": "az.ics",
-      "meetings": 101,
+      "meetings": 100,
       "name": "Arizona",
-      "upcoming": 83
+      "upcoming": 82
     },
     {
       "code": "chi",
       "csv": "hearings-chi.csv",
       "ics": "chi.ics",
-      "meetings": 28,
+      "meetings": 29,
       "name": "Chicago City Council",
-      "upcoming": 8
+      "upcoming": 9
     },
     {
       "code": "cle",
@@ -78,9 +78,9 @@
       "code": "cps",
       "csv": "hearings-cps.csv",
       "ics": "cps.ics",
-      "meetings": 4,
+      "meetings": 5,
       "name": "Chicago Board of Education",
-      "upcoming": 1
+      "upcoming": 2
     },
     {
       "code": "ct",
@@ -286,7 +286,7 @@
       "code": "ok",
       "csv": "hearings-ok.csv",
       "ics": "ok.ics",
-      "meetings": 60,
+      "meetings": 64,
       "name": "Oklahoma",
       "upcoming": 1
     },
@@ -366,9 +366,9 @@
       "code": "va",
       "csv": "hearings-va.csv",
       "ics": "va.ics",
-      "meetings": 79,
+      "meetings": 81,
       "name": "Virginia",
-      "upcoming": 47
+      "upcoming": 49
     },
     {
       "code": "wa",

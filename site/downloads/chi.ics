@@ -25,8 +25,9 @@ UID:chi-1b5aa8ae-94f8-f111-a2d0-001dd800cf87@govbot-public-hearings
 DTSTAMP:20261216T180941Z
 DTSTART:20261221T170000Z
 SUMMARY:Committee on Finance
-DESCRIPTION:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=1B5AA8A
- E-94F8-F111-A2D0-001DD800CF87
+DESCRIPTION:Bills: O2026-0030781\, O2026-0029643\, O2026-0029645\, SO2026-0
+ 029650\, A2026-0030771\, A2026-0028820\nhttps://chicityclerkelms.chicago.g
+ ov/Meeting/?meetingId=1B5AA8AE-94F8-F111-A2D0-001DD800CF87
 LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=1B5AA8AE-94F8-F
@@ -37,9 +38,8 @@ UID:chi-73d8f620-a0f9-f111-a2d0-001dd80fdad3@govbot-public-hearings
 DTSTAMP:20261217T010632Z
 DTSTART:20261221T190000Z
 SUMMARY:Committee on Budget and Government Operations
-DESCRIPTION:Votes may be taken. Written public comment deadline is December
-  18\, 2026\, 9:00 AM\nhttps://chicityclerkelms.chicago.gov/Meeting/?meetin
- gId=73D8F620-A0F9-F111-A2D0-001DD80FDAD3
+DESCRIPTION:Votes may be taken.\nhttps://chicityclerkelms.chicago.gov/Meeti
+ ng/?meetingId=73D8F620-A0F9-F111-A2D0-001DD80FDAD3
 LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=73D8F620-A0F9-F
@@ -103,6 +103,18 @@ DESCRIPTION:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9C1F24C
 LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9C1F24CE-7DF9-F
+ 111-A2CE-001DD800DBB0
+END:VEVENT
+BEGIN:VEVENT
+UID:chi-3220b252-41fa-f111-a2ce-001dd800dbb0@govbot-public-hearings
+DTSTAMP:20261217T225807Z
+DTSTART:20270119T160000Z
+SUMMARY:Committee on Zoning\, Landmarks and Building Standards
+DESCRIPTION:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=3220B25
+ 2-41FA-F111-A2CE-001DD800DBB0
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=3220B252-41FA-F
  111-A2CE-001DD800DBB0
 END:VEVENT
 END:VCALENDAR
