@@ -7,45 +7,6 @@ X-WR-CALNAME:Colorado hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:co-os-190666ea78e0@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261216T160000Z
-SUMMARY:Joint Technology Committee
-DESCRIPTION:On the agenda: Presentation from the Colorado Department of Cor
- rections\; Presentation from the Colorado Department of Health Care Policy
-  and Financing\; Presentation from the Colorado Department of Personnel an
- d Administration\; Presentation from the Colorado Community College System
- \nhttps://leg.colorado.gov/agenda/committee/202692207590707
-LOCATION:SCR 352\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/202692207590707
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-663942d002c0@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261216T160000Z
-SUMMARY:Capital Development Committee
-DESCRIPTION:On the agenda: University of Northern Colorado FY 27-28 Request
- s\; Department of Corrections FY 27-28 Requests\; Adams State University F
- Y 27-28 Requests\; Colorado Community Colleges System FY 27-28 Requests 
- …\nhttps://leg.colorado.gov/agenda/committee/202661514271911
-LOCATION:SCR 357\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/202661514271911
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-cf1fd65dc5d3@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261216T160000Z
-SUMMARY:Joint Budget Committee
-DESCRIPTION:On the agenda: Hearing for the Department of Revenue\; Hearing 
- for the Judicial Department Independent Agencies (Office of State Public D
- efender/ Office of…\; Hearing for the Department of Labor & Employment\;
-  Hearing for the Department of Public Safety (Executive Director’s Offic
- e/ Colorado State Patrol/ Division of…\nhttps://leg.colorado.gov/agenda/
- committee/2026112711452619
-LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026112711452619
-END:VEVENT
-BEGIN:VEVENT
 UID:co-os-3e8668037aa6@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261217T160000Z
@@ -165,6 +126,16 @@ DESCRIPTION:On the agenda: Hearing for the Department of Public Safety (Div
  ps://leg.colorado.gov/agenda/committee/2026121015362316
 LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
 URL:https://leg.colorado.gov/agenda/committee/2026121015362316
+END:VEVENT
+BEGIN:VEVENT
+UID:co-os-f31a9513f920@govbot-public-hearings
+DTSTAMP:20261217T010632Z
+DTSTART:20270113T150000Z
+SUMMARY:Joint Technology Committee
+DESCRIPTION:On the agenda: Consideration of Department of Corrections Suppl
+ emental Request\nhttps://leg.colorado.gov/agenda/committee/2026121614265320
+LOCATION:SCR 352\, 200 E Colfax Ave\, Denver\, CO 80203
+URL:https://leg.colorado.gov/agenda/committee/2026121614265320
 END:VEVENT
 BEGIN:VEVENT
 UID:co-os-7ed182874c63@govbot-public-hearings

@@ -7,18 +7,6 @@ X-WR-CALNAME:New York hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ny-hearing-1530@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261216T150000Z
-SUMMARY:Assembly Standing Committee on Judiciary · Assembly Standing Commi
- ttee on Housing
-DESCRIPTION:Deed Theft\nhttps://nyassembly.gov/comm/?id=22&sec=story&story=
- 120116
-LOCATION:Hamilton Hearing Room B\, Legislative Office Building\, 2nd Floor\
- , Albany\, New York
-URL:https://nyassembly.gov/comm/?id=22&sec=story&story=120116
-END:VEVENT
-BEGIN:VEVENT
 UID:ny-hearing-1529@govbot-public-hearings
 DTSTAMP:20261128T183627Z
 DTSTART:20261217T150000Z

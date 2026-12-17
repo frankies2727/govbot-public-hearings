@@ -7,17 +7,6 @@ X-WR-CALNAME:Utah hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ut-os-2580a6469460@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261216T210000Z
-SUMMARY:Senate Natural Resources\, Agriculture\, and Environment Confirmati
- on Committee
-DESCRIPTION:https://le.utah.gov/Interim/2026/html/00004263.htm
-LOCATION:110 Senate Building\, Utah State Capitol\, 350 State St\, Salt Lak
- e City\, UT 84103
-URL:https://le.utah.gov/Interim/2026/html/00004263.htm
-END:VEVENT
-BEGIN:VEVENT
 UID:ut-os-3452050fe39a@govbot-public-hearings
 DTSTAMP:20261215T034815Z
 DTSTART:20261221T160000Z

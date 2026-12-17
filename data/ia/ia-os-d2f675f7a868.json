@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=12/07/2026&eDate=12/27/2026",
+  "chamber": "other",
+  "committee": "Administrative Rules Review Committee",
+  "first_seen": "2026-12-17T01:06:32Z",
+  "id": "ia-os-d2f675f7a868",
+  "jurisdiction": "ia",
+  "location": "Room 116",
+  "scheduled_display": "2027-01-12T15:00:00",
+  "scheduled_iso": "2027-01-12T15:00:00",
+  "source": "www.legis.iowa.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

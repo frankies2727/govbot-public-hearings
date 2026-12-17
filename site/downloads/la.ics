@@ -17,6 +17,16 @@ LOCATION:Room 1
 URL:https://www.legis.la.gov/legis/Agenda.aspx?m=6256
 END:VEVENT
 BEGIN:VEVENT
+UID:la-os-9cb1d9003353@govbot-public-hearings
+DTSTAMP:20261217T010632Z
+DTSTART:20261218T160000Z
+SUMMARY:Illegal Dumping Task Force
+DESCRIPTION:Meeting on December 18\, 2026 of the Illegal Dumping Task Force
+ \nhttps://www.legis.la.gov/legis/Agenda.aspx?m=6272
+LOCATION:Room 1
+URL:https://www.legis.la.gov/legis/Agenda.aspx?m=6272
+END:VEVENT
+BEGIN:VEVENT
 UID:la-os-ee2e90692297@govbot-public-hearings
 DTSTAMP:20261216T180941Z
 DTSTART:20270127T160000Z

@@ -1,9 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://www.transitchicago.com/board/",
   "chamber": "other",
   "committee": "Deferred Compensation Committee",
-  "details_url": null,
+  "details_url": "https://www.transitchicago.com/assets/1/21/12172026_Deferred_Comp_Notice_WEB.pdf?44827",
   "first_seen": "2026-12-16T18:09:41Z",
   "id": "cta-20261217-deferred-compensation-committee",
   "jurisdiction": "cta",

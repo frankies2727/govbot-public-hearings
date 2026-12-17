@@ -7,69 +7,6 @@ X-WR-CALNAME:Arkansas hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ar-os-536ce0a044cf@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261216T150000Z
-SUMMARY:ALC-Medical Marijuana Oversight Subcommittee
-DESCRIPTION:On the agenda: Rules Governing Medical Marijuana Registration\,
-  Testing\, and Labeling in Arkansas\nhttps://www.arkleg.state.ar.us/Home/F
- TPDocument?path=%2FAssembly%2FMeeting+Attachments%2F051%2F28127%2F28127.pdf
-LOCATION:Room B\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F051%2F28127%2F28127.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-9da5fea480e3@govbot-public-hearings
-DTSTAMP:20261208T194310Z
-DTSTART:20261216T160000Z
-SUMMARY:Arkansas Legislative Black Caucus
-DESCRIPTION:On the agenda: Discussion on Litigation Concerning 1890 Land Gr
- ant Institutions\; Presentation on Land Grant Institutions\; Update on Int
- ern\; Discussion on the Upcoming 2027 Regular Session\nhttps://www.arkleg.
- state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F949%
- 2F28148%2F28148.pdf
-LOCATION:Room 171\, Arkansas State Capitol\, 500 Woodlane St\, Little Rock\
- , AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F949%2F28148%2F28148.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-1e91d8ea0baa@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261216T193000Z
-SUMMARY:ALC - Personnel
-DESCRIPTION:On the agenda: Request from Administrative Office of the Courts
-  for two (2) positions established by Arkansas Code…\; Department of Cor
- rections-Division of Community Correction Vacancy/Caseload Report\; Decemb
- er New Provisional Report thirty (31) new positions are approved for five 
- (5) Four-Year Institutions…\; Quarterly Employment Report-First Quarter 
- FY27 State Agencies and Institutions of Higher Education …\nhttps://www.
- arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments
- %2F060%2F28137%2F28137.pdf
-LOCATION:Room A\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F060%2F28137%2F28137.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ar-os-b01a4841c978@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261216T210000Z
-SUMMARY:ALC - Lottery Oversight Subcommittee
-DESCRIPTION:On the agenda: Office of Arkansas Lottery Director’s Monthly 
- Disclosures Report\; Office of Arkansas Lottery Director’s Annual Report
-  (A.C.A. 23-115-302(b)(9))\; ADHE Report on Scholarship Recipients (A.C.A.
-  § 6-85-219 (c))\; Recommendations for the Arkansas Academic Challenge Sc
- holarship Program (A.C.A. § 6-85-219) …\nhttps://www.arkleg.state.ar.us
- /Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F041%2F28093%2F2
- 8093.pdf
-LOCATION:Room B\, Arkansas Multi-Agency Complex\, 1 Capitol Mall\, Little R
- ock\, AR 72201
-URL:https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeet
- ing+Attachments%2F041%2F28093%2F28093.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:ar-os-a669a4690cc0@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261217T160000Z

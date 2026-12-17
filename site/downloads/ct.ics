@@ -7,16 +7,6 @@ X-WR-CALNAME:Connecticut hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ct-cal-83339@govbot-public-hearings
-DTSTAMP:20261202T043915Z
-DTSTART:20261216T190000Z
-SUMMARY:Transforming Children's Behavioral Health Policy and Planning Commi
- ttee
-DESCRIPTION:
-LOCATION:Room 2D · Legislative Office Building\, Hartford · Zoom and YouT
- ube Live
-END:VEVENT
-BEGIN:VEVENT
 UID:ct-cal-83342@govbot-public-hearings
 DTSTAMP:20261202T043915Z
 DTSTART:20261217T140000Z

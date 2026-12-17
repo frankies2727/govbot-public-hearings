@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/14/2027",
+  "chamber": "joint",
+  "committee": "Joint Convention - Election of Constitutional Officers",
+  "first_seen": "2026-12-17T01:06:32Z",
+  "id": "tn-os-f5d9c1efca97",
+  "jurisdiction": "tn",
+  "location": "House Chamber",
+  "scheduled_display": "2027-01-13T09:30:00",
+  "scheduled_iso": "2027-01-13T09:30:00",
+  "source": "wapp.capitol.tn.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

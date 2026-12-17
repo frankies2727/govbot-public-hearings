@@ -7,69 +7,6 @@ X-WR-CALNAME:Montana hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:mt-os-05f7f07fd9d4@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261216T150000Z
-SUMMARY:Education Interim Budget Committee
-DESCRIPTION:Bills: HB2\, HB156\nhttps://www.legmt.gov/event/education-inter
- im-budget-committee/
-LOCATION:Room 172\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
-URL:https://www.legmt.gov/event/education-interim-budget-committee/
-END:VEVENT
-BEGIN:VEVENT
-UID:mt-os-13ef5475eb16@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261216T153000Z
-SUMMARY:Health and Human Services Interim Budget Committee
-DESCRIPTION:https://www.legmt.gov/event/health-and-human-services-interim-b
- udget-committee/
-LOCATION:Room 152\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
-URL:https://www.legmt.gov/event/health-and-human-services-interim-budget-co
- mmittee/
-END:VEVENT
-BEGIN:VEVENT
-UID:mt-os-00762cafb666@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261216T160000Z
-SUMMARY:Public Safety Interim Budget Committee
-DESCRIPTION:https://www.legmt.gov/event/public-safety-interim-budget-commit
- tee-9/
-LOCATION:Room 102\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
-URL:https://www.legmt.gov/event/public-safety-interim-budget-committee-9/
-END:VEVENT
-BEGIN:VEVENT
-UID:mt-os-cdf576ca4990@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261216T160000Z
-SUMMARY:Natural Resources Interim Budget Committee
-DESCRIPTION:https://www.legmt.gov/event/natural-resources-interim-budget-co
- mmittee/
-LOCATION:Room 455\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
-URL:https://www.legmt.gov/event/natural-resources-interim-budget-committee/
-END:VEVENT
-BEGIN:VEVENT
-UID:mt-os-d74f442a77a3@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261216T160000Z
-SUMMARY:General Government Interim Budget Committee
-DESCRIPTION:https://www.legmt.gov/event/general-government-interim-budget-c
- ommittee-9/
-LOCATION:Room 154\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
-URL:https://www.legmt.gov/event/general-government-interim-budget-committee
- -9/
-END:VEVENT
-BEGIN:VEVENT
-UID:mt-os-69300488cdb2@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261216T163000Z
-SUMMARY:Long Range Planning Interim Budget Committee
-DESCRIPTION:https://www.legmt.gov/event/long-range-planning-interim-budget-
- committee/
-LOCATION:Room 472\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
-URL:https://www.legmt.gov/event/long-range-planning-interim-budget-committe
- e/
-END:VEVENT
-BEGIN:VEVENT
 UID:mt-os-a68fa60bbe9a@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261217T150000Z

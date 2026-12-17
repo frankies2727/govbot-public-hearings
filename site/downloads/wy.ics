@@ -7,25 +7,6 @@ X-WR-CALNAME:Wyoming hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wy-os-3eabb9dfd84b@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261216T153000Z
-SUMMARY:Joint Select Natural Resource Funding Committee
-DESCRIPTION:The purpose of this meeting is to conclude the Select Committee
- 's interim work. The Select Committee will discuss the following bills: (1
- ) WWNRT large project bill\, and (2) ORTTF large project bill. The meeting
-  will be held online with a live video stream available on the Legislature
- 's Website (www.wyoleg.gov). A limited number of participants can sign up 
- to provide public comment virtually for a specified agenda item during the
-  Committee's upcoming meeting. The total amount of time dedicated to virtu
- al public comment is set by the Committee Chairmen per Management Council 
- Policy. Please fill…\nhttps://www.wyoleg.gov/Calendar/20261201/Meeting?t
- ype=committee&id=15194
-LOCATION:Online Online
-URL:https://www.wyoleg.gov/Calendar/20261201/Meeting?type=committee&id=1519
- 4
-END:VEVENT
-BEGIN:VEVENT
 UID:wy-os-c424f619304c@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261217T153000Z

@@ -7,19 +7,6 @@ X-WR-CALNAME:Arizona hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:az-os-15c598852c41@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261216T180000Z
-SUMMARY:Substance Use Disorder Treatment Standards and Oversight Study Comm
- ittee (2R)
-DESCRIPTION:On the agenda: Presentations\; Review and adoption of committee
-  recommendations\nhttps://www.azleg.gov/iagenda/Senate/12162026substanceus
- edisordertreatmentstandardsoversightstudycommittee.1.2r.pdf
-LOCATION:1700 W. Washington St.\, Phoenix\, Arizona\, 85007
-URL:https://www.azleg.gov/iagenda/Senate/12162026substanceusedisordertreatm
- entstandardsoversightstudycommittee.1.2r.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:az-os-232cf9c69a0a@govbot-public-hearings
 DTSTAMP:20261209T223718Z
 DTSTART:20261218T190000Z
@@ -54,6 +41,14 @@ DESCRIPTION:On the agenda: Presentation from Relevant Stakeholders and Expe
 LOCATION:1700 W. Washington St.\, Phoenix\, Arizona\, 85007
 URL:https://www.azleg.gov/iagenda/House/12212026houseahocfiredistrictfundin
  g.1.2r.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-b66dfc0412b0@govbot-public-hearings
+DTSTAMP:20261217T010632Z
+DTSTART:20261222T180000Z
+SUMMARY:News Conference
+DESCRIPTION:
+LOCATION:Rose Garden
 END:VEVENT
 BEGIN:VEVENT
 UID:az-os-d469794f9205@govbot-public-hearings
@@ -216,6 +211,14 @@ DESCRIPTION:
 LOCATION:Historic Senate Chamber
 END:VEVENT
 BEGIN:VEVENT
+UID:az-os-e0ae29384426@govbot-public-hearings
+DTSTAMP:20261217T010632Z
+DTSTART:20270114T120000Z
+SUMMARY:RESCHEDULED: JAG's Legislative Day
+DESCRIPTION:
+LOCATION:See Agenda
+END:VEVENT
+BEGIN:VEVENT
 UID:az-os-77c2b167b183@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20270114T150000Z
@@ -238,14 +241,6 @@ DTSTART:20270114T180000Z
 SUMMARY:Solidarity with Iranian People
 DESCRIPTION:
 LOCATION:Senate Lawn
-END:VEVENT
-BEGIN:VEVENT
-UID:az-os-b067fabc1ffd@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20270114T183000Z
-SUMMARY:JAG's Legislative Day
-DESCRIPTION:
-LOCATION:House Lawn
 END:VEVENT
 BEGIN:VEVENT
 UID:az-os-e1ef97e2e080@govbot-public-hearings
@@ -334,6 +329,14 @@ DTSTART:20270121T170000Z
 SUMMARY:Motorcycle Day at the Dome
 DESCRIPTION:
 LOCATION:Wesley Bolin Plaza
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-cf4a12af90ba@govbot-public-hearings
+DTSTAMP:20261217T010632Z
+DTSTART:20270122T183000Z
+SUMMARY:JAG's Legislative Day
+DESCRIPTION:
+LOCATION:House Lawn
 END:VEVENT
 BEGIN:VEVENT
 UID:az-os-c5948e1770ab@govbot-public-hearings
@@ -652,6 +655,22 @@ UID:az-os-0e07efc9b410@govbot-public-hearings
 DTSTAMP:20261216T180941Z
 DTSTART:20270214T140000Z
 SUMMARY:35th Annual Valley of the Sun Bike Race
+DESCRIPTION:
+LOCATION:Wesley Bolin Plaza
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-53fcb2dced05@govbot-public-hearings
+DTSTAMP:20261217T010632Z
+DTSTART:20270215T163000Z
+SUMMARY:Support Public Education
+DESCRIPTION:
+LOCATION:Senate Lawn
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-0d28d3d56f3c@govbot-public-hearings
+DTSTAMP:20261217T010632Z
+DTSTART:20270215T180000Z
+SUMMARY:Arizona Fair Association Day at the Capitol
 DESCRIPTION:
 LOCATION:Wesley Bolin Plaza
 END:VEVENT

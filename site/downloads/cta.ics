@@ -12,16 +12,22 @@ UID:cta-20261217-employee-retirement-review-committee@govbot-public-hearing
 DTSTAMP:20261216T180941Z
 DTSTART:20261217T190000Z
 SUMMARY:Employee Retirement Review Committee
-DESCRIPTION:
+DESCRIPTION:https://www.transitchicago.com/assets/1/21/12172026_ERR_Notice_
+ WEB.pdf?44825
 LOCATION:Zoom and 567 W. Lake St\, Conf Rm 7A
+URL:https://www.transitchicago.com/assets/1/21/12172026_ERR_Notice_WEB.pdf?
+ 44825
 END:VEVENT
 BEGIN:VEVENT
 UID:cta-20261217-deferred-compensation-committee@govbot-public-hearings
 DTSTAMP:20261216T180941Z
 DTSTART:20261217T200000Z
 SUMMARY:Deferred Compensation Committee
-DESCRIPTION:
+DESCRIPTION:https://www.transitchicago.com/assets/1/21/12172026_Deferred_Co
+ mp_Notice_WEB.pdf?44827
 LOCATION:Zoom and 567 W. Lake St\, Conf Rm 7A
+URL:https://www.transitchicago.com/assets/1/21/12172026_Deferred_Comp_Notic
+ e_WEB.pdf?44827
 END:VEVENT
 BEGIN:VEVENT
 UID:cta-20270120-board@govbot-public-hearings
