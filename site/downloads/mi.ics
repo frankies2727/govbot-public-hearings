@@ -6,15 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Michigan hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:mi-6229@govbot-public-hearings
-DTSTAMP:20261216T180941Z
-DTSTART:20261217T140000Z
-SUMMARY:Higher Education and Community Colleges
-DESCRIPTION:Presentations from Northern Michigan University\, Eastern Michi
- gan University\, Michigan…\nhttps://www.legislature.mi.gov/Committees/Me
- eting?meetingID=6229
-LOCATION:Room 352\, State Capitol Building
-URL:https://www.legislature.mi.gov/Committees/Meeting?meetingID=6229
-END:VEVENT
 END:VCALENDAR

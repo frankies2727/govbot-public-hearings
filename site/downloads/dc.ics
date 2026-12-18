@@ -7,29 +7,6 @@ X-WR-CALNAME:District of Columbia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:dc-3526@govbot-public-hearings
-DTSTAMP:20261216T180941Z
-DTSTART:20261217T164500Z
-SUMMARY:Executive Administration and Labor
-DESCRIPTION:Council Period 26 Activity Report for the Committee on Executiv
- e Administration and Labor\nhttps://lims.dccouncil.gov/Hearings/hearings/3
- 526
-LOCATION:Room 120 (Track D)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
- 4
-URL:https://lims.dccouncil.gov/Hearings/hearings/3526
-END:VEVENT
-BEGIN:VEVENT
-UID:dc-3523@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261217T190000Z
-SUMMARY:Facilities
-DESCRIPTION:Council Period 26 Committee Activity Report of the Committee on
-  Facilities\nhttps://lims.dccouncil.gov/Hearings/hearings/3523
-LOCATION:Room 120 (Track D)\, 1350 Pennsylvania Ave NW\, Washington DC 2000
- 4
-URL:https://lims.dccouncil.gov/Hearings/hearings/3523
-END:VEVENT
-BEGIN:VEVENT
 UID:dc-3494@govbot-public-hearings
 DTSTAMP:20261202T043915Z
 DTSTART:20270104T180000Z

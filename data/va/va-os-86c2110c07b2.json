@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://lis.virginia.gov/schedule",
   "chamber": "other",
   "committee": "Commission to Study the History of the Uprooting of Black Communities by",
+  "details_url": "https://lis.blob.core.windows.net/files/1232401.PDF",
   "first_seen": "2026-12-17T22:58:07Z",
   "id": "va-os-86c2110c07b2",
   "jurisdiction": "va",
@@ -12,6 +12,6 @@
   "source": "lis.virginia.gov",
   "status": "scheduled",
   "timezone": "America/New_York",
-  "title": "",
+  "title": "On the agenda: Consultant Presentation: Interim Research Findings",
   "witness_slip_url": null
 }

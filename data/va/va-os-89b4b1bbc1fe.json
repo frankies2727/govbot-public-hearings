@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://lis.virginia.gov/schedule",
   "chamber": "joint",
   "committee": "Joint Legislative Audit and Review Commission - Subcommittee for Director Recruitment",
+  "details_url": "https://lis.blob.core.windows.net/files/1232400.PDF",
   "first_seen": "2026-12-17T14:30:27Z",
   "id": "va-os-89b4b1bbc1fe",
   "jurisdiction": "va",

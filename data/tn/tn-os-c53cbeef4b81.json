@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+  "chamber": "other",
+  "committee": "Inauguration of Governor Marsha Blackburn",
+  "first_seen": "2026-12-18T14:00:49Z",
+  "id": "tn-os-c53cbeef4b81",
+  "jurisdiction": "tn",
+  "location": "War Memorial Building Auditorium",
+  "scheduled_display": "2027-01-16T11:00:00",
+  "scheduled_iso": "2027-01-16T11:00:00",
+  "source": "wapp.capitol.tn.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

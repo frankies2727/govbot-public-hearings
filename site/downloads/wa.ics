@@ -7,19 +7,6 @@ X-WR-CALNAME:Washington hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wa-other-34325@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261217T220000Z
-SUMMARY:Joint Higher Education Committee
-DESCRIPTION:This meeting is scheduled to end at 4:00 p.m.  To view committe
- e meetings or access the committee meeting documents\, visit the Legislatu
- re's committee schedules\, agendas\, and documents website: https://app.le
- g.wa.gov/committeeschedules\nhttps://app.leg.wa.gov/committeeschedules/Hom
- e/Agenda/34325
-LOCATION:Virtual
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34325
-END:VEVENT
-BEGIN:VEVENT
 UID:wa-other-34317@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20261218T210000Z

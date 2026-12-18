@@ -7,20 +7,6 @@ X-WR-CALNAME:Chicago City Council hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:chi-5d0b2052-6eee-f111-84e9-001dd80aa3cc@govbot-public-hearings
-DTSTAMP:20261203T091311Z
-DTSTART:20261217T160000Z
-SUMMARY:Committee on Transportation and Public Way
-DESCRIPTION:Written Public Comments Deadline: December 15\, 2026 at 10:00 A
- M\nhttps://chicityclerkelms.chicago.gov/Meeting/?meetingId=5D0B2052-6EEE-F
- 111-84E9-001DD80AA3CC
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=5D0B2052-6EEE-F
- 111-84E9-001DD80AA3CC
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
 UID:chi-1b5aa8ae-94f8-f111-a2d0-001dd800cf87@govbot-public-hearings
 DTSTAMP:20261216T180941Z
 DTSTART:20261221T170000Z

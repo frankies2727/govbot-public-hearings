@@ -7,89 +7,46 @@ X-WR-CALNAME:Guam hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:gu-os-b1afb9783abf@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261217T050000Z
-SUMMARY:*Education Financial Supervisory Commission Meeting
-DESCRIPTION:Buenas yan Hafa Adai! Education Financial Supervisory Commissio
- n Meeting Thursday\, December 17\, 2026 3:00pm GDOE Building A Conference 
- Room Please find the attached meeting agenda. If you require any special a
- ccommodations\, auxiliary aids\, or other special services\, or for more i
- nformation\, please let me know. Si Yu'us Ma'ase. -- Best Regards\, Vaness
- a Valencia Senior Budget Analyst Office of Finance and Budget I Mina'trent
- ai Ocho Na Liheslaturan Guahan 38th Guam Legislature 671-646-4416 12/11/26
-  12:13PM (FN) 12.15.26 3:55 PM (SN)
-LOCATION:GDOE Building A Conference Room
-END:VEVENT
-BEGIN:VEVENT
-UID:gu-os-0b41681bafe8@govbot-public-hearings
-DTSTAMP:20261216T180941Z
-DTSTART:20261217T070000Z
-SUMMARY:Certificate Presentation: Certificate No. 502-38 (LS) - Senator She
- lly V. Calvo
-DESCRIPTION:VIDEO ARCHIVE: https://youtube.com/live/z6UJczP69wg The present
- ation of Certificate No. 502-38 (LS) : Relative to recognizing your dedica
- tion and leadership to public service throughout your term as a member of 
- the 35th Guam Youth Congress\; and to commend you on your contributions to
-  our island community. The presentation will take place on: Date: Thursday
- \, December 17\, 2026 Time: 5:00 P.M. Location: Guam Congress Building Ses
- sion Hall We look forward to your attendance and participation. We look fo
- rward to your attendance and participation. 12.15.26 4:20 PM (FN) 12.15.26
-  4:37 PM (RN)\nhttps://youtube.com/live/z6UJczP69wg
-LOCATION:Guam Congress Building Session Hall
-URL:https://youtube.com/live/z6UJczP69wg
-END:VEVENT
-BEGIN:VEVENT
-UID:gu-os-77eef3d60a63@govbot-public-hearings
-DTSTAMP:20261216T180941Z
-DTSTART:20261217T080000Z
-SUMMARY:36th Guam Youth Congress Inauguration Ceremony\, December 17\, 2026
-DESCRIPTION:VIDEO ARCHIVE: https://youtube.com/live/jI8ulrPxVvE Hafa Adai S
- enators of the 38th Guam Legislature\, On behalf of Senator Shelly V. Calv
- o and the 35th Guam Youth Congress (GYC)\, we are honored to extend a form
- al invitation for you to attend the 36th Guam Youth Congress Inauguration 
- Ceremony on Thursday\, December 17\, 2026\, at 6:00 p.m. at the Hafa Adai 
- Senators of the 38th Guam Legislature\, On behalf of Senator Shelly V. Cal
- vo and the 35th Guam Youth Congress (GYC)\, we are honored to extend a for
- mal invitation for you to attend the 36th Guam Youth Congress Inauguration
-  Ceremony on Thursday\, De…\nhttps://youtube.com/live/jI8ulrPxVvE
-LOCATION:Hafa Adai Senators of the 38th Guam Legislature\, On behalf of Sen
- ator Shelly V. Calvo and the 35th Guam Youth Congress (GYC)\, we are honor
- ed to extend a formal invitation for you to attend the 36th Guam Youth Con
- gress Inauguration Ceremony on Thursday\, December 17\, 2026\, at 6:00 p.m
- . at the Guam Congress Building. This ceremony marks an important mileston
- e as we welcome our newly elected youth representatives and celebrate thei
- r commitment to public service\, leadership\, and civic engagement. Your p
- resence would be a tremendous honor and a meaningful demonstration of supp
- ort for Guam's emerging leaders as they embark on their journey of serving
-  our island community. We sincerely hope you will join us in commemorating
-  this important milestone and celebrating the next generation of Guam's le
- aders. Si Yu'os Ma'åse' for your consideration.
-URL:https://youtube.com/live/jI8ulrPxVvE
-END:VEVENT
-BEGIN:VEVENT
-UID:gu-os-8c3a8ad5cda5@govbot-public-hearings
-DTSTAMP:20261216T180941Z
-DTSTART:20261217T080000Z
-SUMMARY:Certificate Presentation: Certificate No. 503-38 (LS) -Senator Shel
- ly V. Calvo
-DESCRIPTION:The presentation of Certificate No. 503-38 (LS) : Relative to r
- ecognizing your dedication and leadership to public service and contributi
- ons to our island community\; and to congratulate you on being elected as 
- a member of the 36th Guam Youth Congress. The presentation will take place
-  on: Date: Thursday\, December 17\, 2026 Time: 6:00 P.M. Location: Guam Co
- ngress Building Session Hall We look forward to your attendance and partic
- ipation. 12.15.26 4:39 p.m (FN)
-LOCATION:See Agenda
-END:VEVENT
-BEGIN:VEVENT
 UID:gu-os-371c51b311cb@govbot-public-hearings
 DTSTAMP:20261212T004119Z
 DTSTART:20261218T020000Z
 SUMMARY:PRESENTATION for Resolution No. 246-38 (LS) - Senator Sabina Flores
   Perez
-DESCRIPTION:Presentation of Resolution No. 246-38\nBills: R24638
+DESCRIPTION:Presentation of Resolution No. 246-38\nBills: R24638\nhttps://y
+ outube.com/live/NnUEpwQW_84
 LOCATION:Guam Congress Building\, Public Hearing Room.
+URL:https://youtube.com/live/NnUEpwQW_84
+END:VEVENT
+BEGIN:VEVENT
+UID:gu-os-4fe3748c5bc7@govbot-public-hearings
+DTSTAMP:20261218T140049Z
+DTSTART:20261218T080000Z
+SUMMARY:*Presentation-Resolution No. 247-38 (LS)- Senator Sabrina Salas Mat
+ anane
+DESCRIPTION:Hafa Adai\, Join me in presenting Legislative Resolution No. 24
+ 7-38 (LS)\, recognizing and commemorating the Eightieth (80th) Anniversary
+  of Guam Memorial Hospital. The presentation honors the hospital’s histo
+ rical significance\, eight decades of healthcare advancement and public se
+ rvice\, and the generations of dedicated individuals whose contributions h
+ ave shaped its enduring legacy in Guåhan. The presentation is scheduled f
+ or Friday\, December 18\, 2026\, at 6:00 p.m. at the Government House in A
+ gana Heights. For more information about the presentation\, contact the Of
+ fice of Legislative Secretary…\nBills: R24738
+LOCATION:Government House in Agana Heights
+END:VEVENT
+BEGIN:VEVENT
+UID:gu-os-550f8bfca92f@govbot-public-hearings
+DTSTAMP:20261218T140049Z
+DTSTART:20261220T040000Z
+SUMMARY:* PRESENTATION for Certificate No. 501-38 (LS) -Senator Vincent A.V
+ . Borja
+DESCRIPTION:Håfa Adai! Please be advised that on Sunday\, December 20\, 20
+ 26 \, at 2:00 P.M.\, at the University of Guam Calvo Field House\, Senator
+  Vincent A.V. Borja will present Certificate No. 501-38 (LS)\, recognizing
+  their dedication and commitment to their academic achievement\, and to co
+ ngratulate them as the University of Guam Fanuchånan 2026 Valedictorian. 
+ We look forward to your partic ipation. 12.18.26 6:22pm (FN)
+LOCATION:University of Guam Calvo Field House
 END:VEVENT
 BEGIN:VEVENT
 UID:gu-os-50274d2179b9@govbot-public-hearings
@@ -107,33 +64,5 @@ DESCRIPTION:Buenas yan Håfa Adai! Please be advised that the Committee on
  s Public notice and Transparency Identifying Needed Changes Potential Legi
  slative Solutions How to Participate Ind…
 LOCATION:Public Hearing Room\, Guam Congress Building
-END:VEVENT
-BEGIN:VEVENT
-UID:gu-os-a5a5e160b3b5@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20270110T060000Z
-SUMMARY:Presentation-Certificate No. 498-38 (LS)- Vice Speaker V. Anthony A
- da
-DESCRIPTION:The presentation of Certificate No. 498-38 (LS) – V. Anthony 
- Ada\, Christopher M. Dueñas - relative to recognizing the John F. Kennedy
-  High School Boys and Girls Cross Country Teams for their award-winning ac
- hievements at the 2026 Asia Pacific Invitational in Palau and the 2026 Kan
- to Invitational in Tokyo\, Japan\, will take place on Thursday\, December 
- 10\, 2026 at 4:00 pm in the Public Hearing Room of the Guam Congress Build
- ing. We look forward to your attendance and participation. Si Yu’os Ma
- ’åse’. 12/09/26 8:00 AM (FN)
-LOCATION:Public Hearing Room of the Guam Congress Building
-END:VEVENT
-BEGIN:VEVENT
-UID:gu-os-61386d618274@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20270110T083000Z
-SUMMARY:*Presentation-Cert No. 500-38 (LS)-Senator Chris Barnett
-DESCRIPTION:Buenas yan Håfa Adai\, The presentation of Certificate No. 500
- -38 (LS) relative to recognizing the Guam Women’s National Rugby Team wi
- ll take place on Thursday\, December 10\, 2026\, at 6:30 p.m. at Custom Fi
- tness Gym\, Asan. We look forward to your attendance and participation. 12
- /09/26 8:54 AM (FN)
-LOCATION:Custom Fitness Gym\, Asan
 END:VEVENT
 END:VCALENDAR

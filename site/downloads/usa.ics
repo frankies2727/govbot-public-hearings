@@ -6,45 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:U.S. Congress hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:usa-senate-338964@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261217T140000Z
-SUMMARY:Senate Banking\, Housing\, and Urban Affairs
-DESCRIPTION:Open Hearing: An oversight hearing to examine U.S. export contr
- ols.\nhttps://www.senate.gov/isvp/?comm=banking&filename=banking121726
-LOCATION:SH-216 · U.S. Capitol complex\, Washington\, DC
-URL:https://www.senate.gov/isvp/?comm=banking&filename=banking121726
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338969@govbot-public-hearings
-DTSTAMP:20261211T001938Z
-DTSTART:20261217T150000Z
-SUMMARY:Senate Commission on Security and Cooperation in Europe
-DESCRIPTION:Open Hearing: Hearings to examine another winter of Russian ter
- ror in Ukraine.\nhttps://www.senate.gov/isvp/?comm=csce&filename=csce121726
-LOCATION:SR-220 · U.S. Capitol complex\, Washington\, DC
-URL:https://www.senate.gov/isvp/?comm=csce&filename=csce121726
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338970@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261217T160000Z
-SUMMARY:Senate Foreign Relations
-DESCRIPTION:Closed Hearing: To receive a closed briefing on an update on Gr
- eenland and the Arctic.
-LOCATION:SVC-217 · U.S. Capitol complex\, Washington\, DC
-END:VEVENT
-BEGIN:VEVENT
-UID:usa-senate-338973@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261217T160000Z
-SUMMARY:Senate Appropriations · Commerce\, Justice\, Science\, and Related
-  Agencies Subcommittee
-DESCRIPTION:Open Hearing: Hearings to examine a review of the Center for Ad
- vancing Innovation and Standards for Super Intelligence.\nhttps://www.sena
- te.gov/isvp/?comm=approps&filename=appropsA121726
-LOCATION:SD-138 · U.S. Capitol complex\, Washington\, DC
-URL:https://www.senate.gov/isvp/?comm=approps&filename=appropsA121726
-END:VEVENT
 END:VCALENDAR

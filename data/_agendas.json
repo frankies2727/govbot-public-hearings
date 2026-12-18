@@ -1,11 +1,4 @@
 {
-  "https://accessible.oksenate.gov/committees/meeting-notices/legislative-office-fiscal-transparency-loft-5": [
-    [
-      "",
-      false
-    ],
-    "2026-12-17"
-  ],
   "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=1B5AA8AE-94F8-F111-A2D0-001DD800CF87": [
     [
       "",
@@ -55,13 +48,6 @@
     ],
     "2026-12-17"
   ],
-  "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9123&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A": [
-    [
-      "The name of the Vendor; A brief description of the product or service provided; The name of the Using Department and budgetary account from which the funds are being drawn; and; The contract number under which the payment is being made",
-      false
-    ],
-    "2026-12-16"
-  ],
   "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9646&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A": [
     [
       "",
@@ -75,41 +61,6 @@
       false
     ],
     "2026-12-17"
-  ],
-  "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2977&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-12-15"
-  ],
-  "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2978&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-12-15"
-  ],
-  "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2979&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-12-15"
-  ],
-  "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2980&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-12-15"
-  ],
-  "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2981&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-12-15"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2982&et=2": [
     [
@@ -223,41 +174,6 @@
     ],
     "2026-12-16"
   ],
-  "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2977&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-12-15"
-  ],
-  "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2978&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-12-15"
-  ],
-  "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2979&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-12-15"
-  ],
-  "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2980&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-12-15"
-  ],
-  "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2981&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-12-15"
-  ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2982&et=2": [
     [
       "",
@@ -370,23 +286,9 @@
     ],
     "2026-12-16"
   ],
-  "https://house.vga.virginia.gov/committees/H02/agendas/5744": [
-    [
-      "",
-      false
-    ],
-    "2026-12-17"
-  ],
   "https://le.utah.gov/Interim/2026/html/00004343.htm": [
     [
       "",
-      false
-    ],
-    "2026-12-15"
-  ],
-  "https://leg.colorado.gov/agenda/committee/2026112711453822": [
-    [
-      "Hearing for Treasury; Hearing for the Department of Personnel; Briefing for the Department of Public Safety (Division of Criminal Justice); Briefings for the Office of the Governor (Office of Information Technology), and Capital Construction… …",
       false
     ],
     "2026-12-15"
@@ -496,13 +398,6 @@
     ],
     "2026-12-17"
   ],
-  "https://leg.colorado.gov/agenda/committee/202661514273018": [
-    [
-      "Department of Human Services FY 27-28 Requests; Department of Natural Resources FY 27-28 Requests; Consideration of Colorado Parks & Wildlife Property Transaction Proposal Requests; History Colorado FY 27-28 Requests …",
-      false
-    ],
-    "2026-12-15"
-  ],
   "https://legislature.maine.gov/audio/#228?event=98156&startDate=2026-12-21T09:30:00-05:00": [
     [
       "",
@@ -531,26 +426,19 @@
     ],
     "2026-12-16"
   ],
-  "https://lis.blob.core.windows.net/files/1232356.PDF": [
-    [
-      "Request for Proposals Review and Approval",
-      false
-    ],
-    "2026-12-16"
-  ],
-  "https://lis.blob.core.windows.net/files/1232377.PDF": [
+  "https://lis.blob.core.windows.net/files/1232400.PDF": [
     [
       "",
       false
     ],
-    "2026-12-17"
+    "2026-12-18"
   ],
-  "https://sfac.virginia.gov/documents/2026-jt-money-committee-december/12172026_Joint%20Money%20Committee%20Agenda.pdf": [
+  "https://lis.blob.core.windows.net/files/1232401.PDF": [
     [
-      "Economic Outlook and Revenue Forecast The Honorable Mark D. Sickles Secretary of Finance; Governor Spanberger’s Proposed Amendments to the 2026-2028 Biennial Budget Michael Maul, Director Department…",
-      false
+      "Consultant Presentation: Interim Research Findings",
+      true
     ],
-    "2026-12-16"
+    "2026-12-18"
   ],
   "https://www.akleg.gov/basis/Meeting/Detail?Meeting=HBUD%202026-12-18%2014:00:00": [
     [
@@ -559,26 +447,12 @@
     ],
     "2026-12-16"
   ],
-  "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F000%2F28147%2F28147.pdf": [
+  "https://www.azleg.gov/iagenda/House/12212026houseahocfiredistrictfunding.1.2r.pdf": [
     [
-      "Presentation of the November 2026 Revenue Report – Dr. Carlos Silva, Legislative Economist; Report of the Executive Subcommittee — Sen. Justin Boyd, Rep. Les D. Eaves, Co-Chairs; Reports of Standing Subcommittees; Reports of Interim or Special Committees …",
+      "Presentation from Relevant Stakeholders and Experts",
       false
     ],
-    "2026-12-16"
-  ],
-  "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F040%2F28078%2F28078.pdf": [
-    [
-      "Reports from ALC Subcommittees Concerning the Review of Rules; Rules Filed Pursuant to Arkansas Code § 10-3-309; Arkansas Unclaimed Property Administrative Rules, 18 CAR § 21-404; Arkansas Egg Marketing Rule, 2 CAR pt. 157 (p.2) …",
-      true
-    ],
-    "2026-12-16"
-  ],
-  "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F045%2F28150%2F28150.pdf": [
-    [
-      "Consideration of a Waiver Request for Cooperative Purchasing Construction Services; North Little Rock School District - Mr. Brian Brown, Chief Financial Officer, NLRSD",
-      false
-    ],
-    "2026-12-15"
+    "2026-12-18"
   ],
   "https://www.leg.mn.gov/cal?type=single&mtgid=c_2228": [
     [
@@ -594,49 +468,7 @@
     ],
     "2026-12-15"
   ],
-  "https://www.leg.mn.gov/cal?type=single&mtgid=c_2337": [
-    [
-      "",
-      false
-    ],
-    "2026-12-15"
-  ],
-  "https://www.legis.ga.gov/api/document/agendas/house/Appropriations%2FJoint%20House%20and%20Senate%20Appropriations%20Committee%20Meeting%20Agenda-12-17-26.pdf": [
-    [
-      "",
-      false
-    ],
-    "2026-12-16"
-  ],
-  "https://www.legis.ga.gov/api/document/agendas/house/Ways%20and%20Means%2F12.17.26%20Meeting%20Notice.pdf": [
-    [
-      "",
-      false
-    ],
-    "2026-12-15"
-  ],
-  "https://www.legis.ga.gov/api/document/agendas/senate/FinanceAgenda12.17.26.pdf": [
-    [
-      "The House Ways & Means Committee and Senate Finance Committee shall hear a presentation from the Department…",
-      false
-    ],
-    "2026-12-15"
-  ],
-  "https://www.legis.ga.gov/api/document/agendas/senate/JtAppropsAgenda12.17.26.pdf": [
-    [
-      "",
-      false
-    ],
-    "2026-12-15"
-  ],
   "https://www.legmt.gov/event/legislative-audit-committee-12/": [
-    [
-      "",
-      false
-    ],
-    "2026-12-15"
-  ],
-  "https://www.legmt.gov/event/legislative-finance-committee-11/": [
     [
       "",
       false
@@ -670,33 +502,5 @@
       false
     ],
     "2026-12-16"
-  ],
-  "https://www.njleg.state.nj.us/live-proceedings/2026-12-17-11:00:00/SJU/Meeting": [
-    [
-      "",
-      false
-    ],
-    "2026-12-16"
-  ],
-  "https://www.njleg.state.nj.us/live-proceedings/2026-12-17-16:30:00/LRC/Meeting": [
-    [
-      "",
-      false
-    ],
-    "2026-12-15"
-  ],
-  "https://www.transitchicago.com/assets/1/21/12172026_Deferred_Comp_Notice_WEB.pdf?44827": [
-    [
-      "",
-      false
-    ],
-    "2026-12-17"
-  ],
-  "https://www.transitchicago.com/assets/1/21/12172026_ERR_Notice_WEB.pdf?44825": [
-    [
-      "",
-      false
-    ],
-    "2026-12-17"
   ]
 }

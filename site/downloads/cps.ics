@@ -7,17 +7,6 @@ X-WR-CALNAME:Chicago Board of Education hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:cps-meetings-4463@govbot-public-hearings
-DTSTAMP:20261129T181048Z
-DTSTART:20261217T163000Z
-SUMMARY:Chicago Board of Education
-DESCRIPTION:Sign up to speak from Tuesday\, December 15 at 10:30 a.m. until
-  Wednesday\, December 16 at 10:30 a.m.\; a lottery then picks the speakers
- \nhttps://www.cpsboe.org/meetings/details/4463
-LOCATION:CPS Loop Office\, 42 W. Madison Street\, Chicago\, IL 60602
-URL:https://www.cpsboe.org/meetings/details/4463
-END:VEVENT
-BEGIN:VEVENT
 UID:cps-meetings-4464@govbot-public-hearings
 DTSTAMP:20261217T225807Z
 DTSTART:20270128T163000Z

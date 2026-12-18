@@ -7,35 +7,8 @@ X-WR-CALNAME:Tennessee hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tn-os-e5569a0603a2@govbot-public-hearings
-DTSTAMP:20261215T034815Z
-DTSTART:20261217T143000Z
-SUMMARY:TACIR
-DESCRIPTION:
-LOCATION:House Hearing Room I\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvill
- e\, TN 37243
-END:VEVENT
-BEGIN:VEVENT
-UID:tn-os-8a64463da242@govbot-public-hearings
-DTSTAMP:20261215T034815Z
-DTSTART:20261217T170000Z
-SUMMARY:State Building Commission
-DESCRIPTION:
-LOCATION:House Hearing Room II\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvil
- le\, TN 37243
-END:VEVENT
-BEGIN:VEVENT
-UID:tn-os-35b5d1b111d9@govbot-public-hearings
-DTSTAMP:20261215T034815Z
-DTSTART:20261217T173000Z
-SUMMARY:State Building Commission Executive Subcommittee
-DESCRIPTION:
-LOCATION:House Hearing Room II\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvil
- le\, TN 37243
-END:VEVENT
-BEGIN:VEVENT
-UID:tn-os-90b74098236c@govbot-public-hearings
-DTSTAMP:20261217T010632Z
+UID:tn-os-bf0ee70a2b6b@govbot-public-hearings
+DTSTAMP:20261218T140049Z
 DTSTART:20270111T210000Z
 SUMMARY:Ad hoc Committee on Rules
 DESCRIPTION:
@@ -43,16 +16,16 @@ LOCATION:House Hearing Room II\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvil
  le\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-a212e686cf49@govbot-public-hearings
-DTSTAMP:20261217T010632Z
+UID:tn-os-36ec023a033d@govbot-public-hearings
+DTSTAMP:20261218T140049Z
 DTSTART:20270112T180000Z
 SUMMARY:Convening of the House
 DESCRIPTION:
 LOCATION:House Chamber
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-4d4f31bb57ae@govbot-public-hearings
-DTSTAMP:20261217T010632Z
+UID:tn-os-fabb818ab450@govbot-public-hearings
+DTSTAMP:20261218T140049Z
 DTSTART:20270112T210000Z
 SUMMARY:Joint Committee to Review the Audits & Operations of the Comptrolle
  r
@@ -61,8 +34,8 @@ LOCATION:House Hearing Room IV\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvil
  le\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-281d25233040@govbot-public-hearings
-DTSTAMP:20261217T010632Z
+UID:tn-os-d6e5fe47db20@govbot-public-hearings
+DTSTAMP:20261218T140049Z
 DTSTART:20270112T211500Z
 SUMMARY:Joint Committee to Canvass the Returns of Election for Governor
 DESCRIPTION:
@@ -70,8 +43,8 @@ LOCATION:House Hearing Room IV\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvil
  le\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-43c1c9963551@govbot-public-hearings
-DTSTAMP:20261217T010632Z
+UID:tn-os-23f13408901b@govbot-public-hearings
+DTSTAMP:20261218T140049Z
 DTSTART:20270112T220000Z
 SUMMARY:Select Committee on Rules
 DESCRIPTION:
@@ -79,24 +52,24 @@ LOCATION:House Hearing Room II\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvil
  le\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-f5d9c1efca97@govbot-public-hearings
-DTSTAMP:20261217T010632Z
+UID:tn-os-eaddd431d9b6@govbot-public-hearings
+DTSTAMP:20261218T140049Z
 DTSTART:20270113T153000Z
 SUMMARY:Joint Convention - Election of Constitutional Officers
 DESCRIPTION:
 LOCATION:House Chamber
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-be150c09ef3c@govbot-public-hearings
-DTSTAMP:20261217T010632Z
+UID:tn-os-c53cbeef4b81@govbot-public-hearings
+DTSTAMP:20261218T140049Z
 DTSTART:20270116T170000Z
 SUMMARY:Inauguration of Governor Marsha Blackburn
 DESCRIPTION:
 LOCATION:War Memorial Building Auditorium
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-ce3a2d5873c3@govbot-public-hearings
-DTSTAMP:20261217T010632Z
+UID:tn-os-e2500ed436f3@govbot-public-hearings
+DTSTAMP:20261218T140049Z
 DTSTART:20270129T143000Z
 SUMMARY:TACIR
 DESCRIPTION:

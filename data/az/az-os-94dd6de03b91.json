@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.azleg.gov/Alis-Today/",
+  "chamber": "other",
+  "committee": "Arizona Alliance for Golf",
+  "first_seen": "2026-12-18T14:00:49Z",
+  "id": "az-os-94dd6de03b91",
+  "jurisdiction": "az",
+  "location": "Senate lawn",
+  "scheduled_display": "2027-02-16T12:00:00",
+  "scheduled_iso": "2027-02-16T12:00:00",
+  "source": "www.azleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Phoenix",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -7,17 +7,6 @@ X-WR-CALNAME:New York hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ny-hearing-1529@govbot-public-hearings
-DTSTAMP:20261128T183627Z
-DTSTART:20261217T150000Z
-SUMMARY:Assembly Standing Committee on Energy
-DESCRIPTION:Energy Affordability and Efficiency Programs\nhttps://nyassembl
- y.gov/comm/?id=14&sec=story&story=120015
-LOCATION:Roosevelt Hearing Room C\, Legislative Office Building 2nd Floor\,
-  Albany\, New York
-URL:https://nyassembly.gov/comm/?id=14&sec=story&story=120015
-END:VEVENT
-BEGIN:VEVENT
 UID:ny-hearing-1531@govbot-public-hearings
 DTSTAMP:20261209T223718Z
 DTSTART:20261218T150000Z

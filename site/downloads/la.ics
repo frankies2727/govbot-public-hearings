@@ -7,16 +7,6 @@ X-WR-CALNAME:Louisiana hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:la-os-b19dfbd778d8@govbot-public-hearings
-DTSTAMP:20261216T180941Z
-DTSTART:20261217T160000Z
-SUMMARY:Gaming Control Board
-DESCRIPTION:Meeting on December 17\, 2026 of the Gaming Control Board\nhttp
- s://www.legis.la.gov/legis/Agenda.aspx?m=6256
-LOCATION:Room 1
-URL:https://www.legis.la.gov/legis/Agenda.aspx?m=6256
-END:VEVENT
-BEGIN:VEVENT
 UID:la-os-9cb1d9003353@govbot-public-hearings
 DTSTAMP:20261217T010632Z
 DTSTART:20261218T160000Z

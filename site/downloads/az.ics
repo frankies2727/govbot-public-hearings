@@ -31,6 +31,18 @@ DESCRIPTION:
 LOCATION:Wesley Bolin Plaza
 END:VEVENT
 BEGIN:VEVENT
+UID:az-os-8d78f8bfb1d6@govbot-public-hearings
+DTSTAMP:20261218T140049Z
+DTSTART:20261221T170000Z
+SUMMARY:House Ad Hoc Committee on Fire District Funding (2R)
+DESCRIPTION:On the agenda: Presentation from Relevant Stakeholders and Expe
+ rts\nhttps://www.azleg.gov/iagenda/House/12212026houseahocfiredistrictfund
+ ing.1.2r.pdf
+LOCATION:1700 W. Washington St.\, Phoenix\, Arizona\, 85007
+URL:https://www.azleg.gov/iagenda/House/12212026houseahocfiredistrictfundin
+ g.1.2r.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:az-os-b66dfc0412b0@govbot-public-hearings
 DTSTAMP:20261217T010632Z
 DTSTART:20261222T180000Z
@@ -661,5 +673,45 @@ DTSTART:20270215T180000Z
 SUMMARY:Arizona Fair Association Day at the Capitol
 DESCRIPTION:
 LOCATION:Wesley Bolin Plaza
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-b0e7c6124e27@govbot-public-hearings
+DTSTAMP:20261218T140049Z
+DTSTART:20270216T160000Z
+SUMMARY:Statehood Day
+DESCRIPTION:
+LOCATION:Rose Garden
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-f76bf0556a5d@govbot-public-hearings
+DTSTAMP:20261218T140049Z
+DTSTART:20270216T160000Z
+SUMMARY:Statehood Day Proclamation by Secretary of State Fontes
+DESCRIPTION:
+LOCATION:Capitol Museum\; 2nd Floor Rotunda
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-4c08df2872a2@govbot-public-hearings
+DTSTAMP:20261218T140049Z
+DTSTART:20270216T163000Z
+SUMMARY:Arizona Osteopathic Day at the Capitol
+DESCRIPTION:
+LOCATION:Historic Senate Chamber
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-140139eee032@govbot-public-hearings
+DTSTAMP:20261218T140049Z
+DTSTART:20270216T183000Z
+SUMMARY:Annual Legislative Luncheon
+DESCRIPTION:
+LOCATION:Wesley Bolin Plaza
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-94dd6de03b91@govbot-public-hearings
+DTSTAMP:20261218T140049Z
+DTSTART:20270216T190000Z
+SUMMARY:Arizona Alliance for Golf
+DESCRIPTION:
+LOCATION:Senate lawn
 END:VEVENT
 END:VCALENDAR

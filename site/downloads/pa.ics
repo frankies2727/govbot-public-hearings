@@ -6,23 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Pennsylvania hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:pa-os-7198b0270163@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261217T150000Z
-SUMMARY:Center for Rural Pennsylvania
-DESCRIPTION:Board of Directors Meeting The Board will meet to conduct regul
- ar business affairs of the Center. Any questions\, please contact Linda Hi
- nson at lhinson@rural.pa.gov
-LOCATION:2198 Sweet Root Rd.\,Bedford\, PA
-END:VEVENT
-BEGIN:VEVENT
-UID:pa-os-ddf6fa02f454@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261217T150000Z
-SUMMARY:Center for Rural Pennsylvania
-DESCRIPTION:any questions\, please contact Linda Hinson at lhinson@rural.pa
- .gov
-LOCATION:2198 Sweet Root Rd.\,Bedford\, PA
-END:VEVENT
 END:VCALENDAR

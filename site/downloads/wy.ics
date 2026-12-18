@@ -6,23 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Wyoming hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:wy-os-c424f619304c@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261217T153000Z
-SUMMARY:Joint Select Water Committee
-DESCRIPTION:The purpose of this meeting is to finalize its interim work. Th
- e Select Committee will review bill drafts and hear testimony on: 1) plann
- ing omnibus bill\; 2) construction omnibus bill\; 3) Belle Fourche River C
- ompact\; and 4) stormwater study update. The meeting will be held in-perso
- n in Cheyenne and remotely with a live video stream available on the Legis
- lature's Website (www.wyoleg.gov). A limited number of participants can si
- gn up to provide public comment virtually for a specified agenda item duri
- ng the Committee's upcoming meeting. The total amount of time dedicated to
-  virtual public comme…\nhttps://www.wyoleg.gov/Calendar/20261201/Meeting
- ?type=committee&id=15130
-LOCATION:Capitol Extension Room E005 200 W 24th Street
-URL:https://www.wyoleg.gov/Calendar/20261201/Meeting?type=committee&id=1513
- 0
-END:VEVENT
 END:VCALENDAR
