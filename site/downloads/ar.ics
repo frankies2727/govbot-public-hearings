@@ -36,9 +36,12 @@ UID:ar-os-32ea5c043d81@govbot-public-hearings
 DTSTAMP:20261212T004119Z
 DTSTART:20261218T190000Z
 SUMMARY:Senate Efficiency
-DESCRIPTION:
+DESCRIPTION:https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/Po
+ werBrowserV2/20261218/-1/34576?viewMode=1
 LOCATION:Room 309\, Arkansas State Capitol\, 500 Woodlane St\, Little Rock\
  , AR 72201
+URL:https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrows
+ erV2/20261218/-1/34576?viewMode=1
 END:VEVENT
 BEGIN:VEVENT
 UID:ar-os-cb482a3405af@govbot-public-hearings

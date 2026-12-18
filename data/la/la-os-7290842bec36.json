@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Select Committee on Women and Children",
+  "details_url": "https://www.legis.la.gov/legis/Agenda.aspx?m=26197",
+  "first_seen": "2026-12-18T22:56:22Z",
+  "id": "la-os-7290842bec36",
+  "jurisdiction": "la",
+  "location": "John J. Hainkel, Jr. Room",
+  "scheduled_display": "2027-01-11T10:00:00",
+  "scheduled_iso": "2027-01-11T10:00:00",
+  "source": "www.legis.la.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "Meeting on January 11, 2027 of the Senate Select Committee on Women and Children",
+  "witness_slip_url": null
+}

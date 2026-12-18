@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Developmental Disability Service Delivery Committee",
+  "details_url": "https://sdlegislature.gov/Interim/Committee/522/Detail",
+  "first_seen": "2026-12-18T22:56:22Z",
+  "id": "sd-os-cb686c337958",
+  "jurisdiction": "sd",
+  "location": "Room 414, 500 E Capitol Ave, Pierre, SD 57501",
+  "scheduled_display": "2026-12-29T09:00:00",
+  "scheduled_iso": "2026-12-29T09:00:00",
+  "source": "sdlegislature.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

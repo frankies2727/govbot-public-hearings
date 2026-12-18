@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Govbot//Public Hearings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Florida hearings · Govbot
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fl-os-bfe5e7cdb360@govbot-public-hearings
+DTSTAMP:20261218T225622Z
+DTSTART:20270106T160000Z
+SUMMARY:Senate Agriculture
+DESCRIPTION:https://www.flsenate.gov/Committees/Show/AG/2027
+LOCATION:301 Senate Building
+URL:https://www.flsenate.gov/Committees/Show/AG/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:fl-os-f379d151ef72@govbot-public-hearings
+DTSTAMP:20261218T225622Z
+DTSTART:20270106T160000Z
+SUMMARY:Senate Education
+DESCRIPTION:https://www.flsenate.gov/Committees/Show/ED/2027
+LOCATION:Toni Jennings Committee
+URL:https://www.flsenate.gov/Committees/Show/ED/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:fl-os-618031f04f3e@govbot-public-hearings
+DTSTAMP:20261218T225622Z
+DTSTART:20270106T183000Z
+SUMMARY:Senate Children\, Families\, and Elder Affairs
+DESCRIPTION:https://www.flsenate.gov/Committees/Show/CF/2027
+LOCATION:Mallory Horne Committee
+URL:https://www.flsenate.gov/Committees/Show/CF/2027
+END:VEVENT
+END:VCALENDAR

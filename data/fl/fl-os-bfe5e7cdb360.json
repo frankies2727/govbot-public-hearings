@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Agriculture",
+  "details_url": "https://www.flsenate.gov/Committees/Show/AG/2027",
+  "first_seen": "2026-12-18T22:56:22Z",
+  "id": "fl-os-bfe5e7cdb360",
+  "jurisdiction": "fl",
+  "location": "301 Senate Building",
+  "scheduled_display": "2027-01-06T11:00:00",
+  "scheduled_iso": "2027-01-06T11:00:00",
+  "source": "www.flsenate.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

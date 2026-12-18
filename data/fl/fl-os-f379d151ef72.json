@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Education",
+  "details_url": "https://www.flsenate.gov/Committees/Show/ED/2027",
+  "first_seen": "2026-12-18T22:56:22Z",
+  "id": "fl-os-f379d151ef72",
+  "jurisdiction": "fl",
+  "location": "Toni Jennings Committee",
+  "scheduled_display": "2027-01-06T11:00:00",
+  "scheduled_iso": "2027-01-06T11:00:00",
+  "source": "www.flsenate.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

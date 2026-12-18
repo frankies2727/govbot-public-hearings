@@ -7,6 +7,42 @@ X-WR-CALNAME:South Dakota hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:sd-os-f79fd6c2f659@govbot-public-hearings
+DTSTAMP:20261218T225622Z
+DTSTART:20261228T223000Z
+SUMMARY:South Dakota-Ireland Trade Commission
+DESCRIPTION:https://sdlegislature.gov/Interim/Committee/521/Detail
+LOCATION:Room 412\, 500 E Capitol Ave\, Pierre\, SD 57501
+URL:https://sdlegislature.gov/Interim/Committee/521/Detail
+END:VEVENT
+BEGIN:VEVENT
+UID:sd-os-cb686c337958@govbot-public-hearings
+DTSTAMP:20261218T225622Z
+DTSTART:20261229T150000Z
+SUMMARY:Developmental Disability Service Delivery Committee
+DESCRIPTION:https://sdlegislature.gov/Interim/Committee/522/Detail
+LOCATION:Room 414\, 500 E Capitol Ave\, Pierre\, SD 57501
+URL:https://sdlegislature.gov/Interim/Committee/522/Detail
+END:VEVENT
+BEGIN:VEVENT
+UID:sd-os-19ca939b2bad@govbot-public-hearings
+DTSTAMP:20261218T225622Z
+DTSTART;VALUE=DATE:20270106
+SUMMARY:Bonding Committee
+DESCRIPTION:https://sdlegislature.gov/Interim/Committee/497/Detail
+LOCATION:Room 414\, 500 E Capitol Ave\, Pierre\, SD 57501
+URL:https://sdlegislature.gov/Interim/Committee/497/Detail
+END:VEVENT
+BEGIN:VEVENT
+UID:sd-os-b3b61a47aa97@govbot-public-hearings
+DTSTAMP:20261218T225622Z
+DTSTART;VALUE=DATE:20270106
+SUMMARY:Executive Board
+DESCRIPTION:https://sdlegislature.gov/Interim/Committee/499/Detail
+LOCATION:Room 414\, 500 E Capitol Ave\, Pierre\, SD 57501
+URL:https://sdlegislature.gov/Interim/Committee/499/Detail
+END:VEVENT
+BEGIN:VEVENT
 UID:sd-os-8548787df805@govbot-public-hearings
 DTSTAMP:20261215T034815Z
 DTSTART:20270112T221500Z

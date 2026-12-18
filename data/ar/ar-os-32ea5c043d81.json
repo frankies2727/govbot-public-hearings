@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://www.arkleg.state.ar.us/Calendars/Meetings",
   "chamber": "senate",
   "committee": "Senate Efficiency",
+  "details_url": "https://sg001-harmony.sliq.net/00284/Harmony/en/PowerBrowser/PowerBrowserV2/20261218/-1/34576?viewMode=1",
   "first_seen": "2026-12-12T00:41:19Z",
   "id": "ar-os-32ea5c043d81",
   "jurisdiction": "ar",

@@ -15,4 +15,34 @@ DESCRIPTION:https://www.legmt.gov/event/legislative-audit-committee-12/
 LOCATION:Room 154\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
 URL:https://www.legmt.gov/event/legislative-audit-committee-12/
 END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-02bd29c4e8a4@govbot-public-hearings
+DTSTAMP:20261218T225622Z
+DTSTART:20270105T220000Z
+SUMMARY:(S) Energy and Telecommunications (ENS)
+DESCRIPTION:https://www.legmt.gov/event/s-energy-and-telecommunications-ens
+ /
+LOCATION:Room 317\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-energy-and-telecommunications-ens/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-a6ae6150c4f7@govbot-public-hearings
+DTSTAMP:20261218T225622Z
+DTSTART:20270107T220000Z
+SUMMARY:(S) Energy and Telecommunications (ENS)
+DESCRIPTION:https://www.legmt.gov/event/s-energy-and-telecommunications-ens
+ -2/
+LOCATION:Room 317\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-energy-and-telecommunications-ens-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-074a9b22f980@govbot-public-hearings
+DTSTAMP:20261218T225622Z
+DTSTART:20270112T220000Z
+SUMMARY:(S) Energy and Telecommunications (ENS)
+DESCRIPTION:https://www.legmt.gov/event/s-energy-and-telecommunications-ens
+ -3/
+LOCATION:Room 317\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-energy-and-telecommunications-ens-3/
+END:VEVENT
 END:VCALENDAR

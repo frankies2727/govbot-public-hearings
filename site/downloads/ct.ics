@@ -34,6 +34,15 @@ LOCATION:Room 2B · Legislative Office Building\, Hartford · Zoom and YouT
  ube Live
 END:VEVENT
 BEGIN:VEVENT
+UID:ct-cal-83463@govbot-public-hearings
+DTSTAMP:20261218T225622Z
+DTSTART:20270121T190000Z
+SUMMARY:Juvenile Justice Policy Oversight Committee
+DESCRIPTION:
+LOCATION:Room 1E · Legislative Office Building\, Hartford · Zoom and YouT
+ ube Live
+END:VEVENT
+BEGIN:VEVENT
 UID:ct-cal-83259@govbot-public-hearings
 DTSTAMP:20261128T235735Z
 DTSTART:20270126T160000Z

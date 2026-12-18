@@ -92,6 +92,18 @@ URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9C1F24CE-7DF9-F
  111-A2CE-001DD800DBB0
 END:VEVENT
 BEGIN:VEVENT
+UID:chi-adb72886-fafa-f111-a2d0-001dd80b58e5@govbot-public-hearings
+DTSTAMP:20261218T225622Z
+DTSTART:20270111T163000Z
+SUMMARY:Committee on Pedestrian and Traffic Safety
+DESCRIPTION:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=ADB7288
+ 6-FAFA-F111-A2D0-001DD80B58E5
+LOCATION:201A\, 2nd Floor\, City Hall\, 121 North LaSalle Street - Chicago\
+ , IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=ADB72886-FAFA-F
+ 111-A2D0-001DD80B58E5
+END:VEVENT
+BEGIN:VEVENT
 UID:chi-3220b252-41fa-f111-a2ce-001dd800dbb0@govbot-public-hearings
 DTSTAMP:20261217T225807Z
 DTSTART:20270119T160000Z

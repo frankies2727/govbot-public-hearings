@@ -26,4 +26,24 @@ DESCRIPTION:Late Files\nBills: H5741\nhttps://malegislature.gov/Events/Hear
 LOCATION:Written Testimony Only · 24 Beacon Street · Boston\, MA
 URL:https://malegislature.gov/Events/Hearings/Detail/5832
 END:VEVENT
+BEGIN:VEVENT
+UID:ma-joint-5834@govbot-public-hearings
+DTSTAMP:20261218T225622Z
+DTSTART:20261229T140000Z
+SUMMARY:Joint Committee on Transportation
+DESCRIPTION:Regarding a lately filed piece of legislation.\nBills: H5681\nh
+ ttps://malegislature.gov/Events/Hearings/Detail/5834
+LOCATION:Written Testimony Only · 24 Beacon Street · Boston\, MA
+URL:https://malegislature.gov/Events/Hearings/Detail/5834
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-joint-5835@govbot-public-hearings
+DTSTAMP:20261218T225622Z
+DTSTART:20261229T140000Z
+SUMMARY:Joint Committee on Revenue
+DESCRIPTION:Miscellaneous & Late Files VI\nBills: H5718\nhttps://malegislat
+ ure.gov/Events/Hearings/Detail/5835
+LOCATION:Written Testimony Only · 24 Beacon Street · Boston\, MA
+URL:https://malegislature.gov/Events/Hearings/Detail/5835
+END:VEVENT
 END:VCALENDAR

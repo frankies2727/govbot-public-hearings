@@ -1,0 +1,4 @@
+﻿jurisdiction,place,date,time,timezone,committee,chamber,title,location,status,bills,details_url,first_seen,id
+fl,Florida,2027-01-06,11:00,America/New_York,Senate Agriculture,senate,,301 Senate Building,scheduled,,https://www.flsenate.gov/Committees/Show/AG/2027,2026-12-18T22:56:22Z,fl-os-bfe5e7cdb360
+fl,Florida,2027-01-06,11:00,America/New_York,Senate Education,senate,,Toni Jennings Committee,scheduled,,https://www.flsenate.gov/Committees/Show/ED/2027,2026-12-18T22:56:22Z,fl-os-f379d151ef72
+fl,Florida,2027-01-06,13:30,America/New_York,"Senate Children, Families, and Elder Affairs",senate,,Mallory Horne Committee,scheduled,,https://www.flsenate.gov/Committees/Show/CF/2027,2026-12-18T22:56:22Z,fl-os-618031f04f3e
