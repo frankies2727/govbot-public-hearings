@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:24:13Z",
+  "generated_at": "2026-12-19T22:16:40Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -53,7 +53,8 @@
       "code": "al",
       "name": "Alabama",
       "participation": "contact_only",
-      "portal_url": "https://alison.legislature.state.al.us/"
+      "portal_url": "https://alison.legislature.state.al.us/",
+      "last_confirmed": "2026-12-19T13:24:13Z"
     },
     {
       "code": "az",
@@ -759,36 +760,36 @@
       "category": "meetings"
     },
     {
+      "bills": [],
+      "calendar_url": "https://alaleg.gov/schedule/meetings",
+      "chamber": "other",
+      "committee": "Contract Review Permanent Legislative Oversight Committee Meeting",
       "id": "al-os-0b7ccc730393",
       "jurisdiction": "al",
-      "chamber": "other",
-      "committee": "Contract Review Permanent Legislative Oversight Committee Meeting",
-      "title": "",
-      "scheduled_iso": "2027-01-07T13:30:00",
-      "scheduled_display": "2027-01-07T13:30:00",
-      "timezone": "America/Chicago",
       "location": "",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2027-01-07T13:30:00",
+      "scheduled_iso": "2027-01-07T13:30:00",
       "source": "alaleg.gov",
-      "calendar_url": "https://alaleg.gov/schedule/meetings"
+      "status": "scheduled",
+      "timezone": "America/Chicago",
+      "title": "",
+      "witness_slip_url": null
     },
     {
-      "id": "al-os-8547ab5501a5",
-      "jurisdiction": "al",
+      "bills": [],
+      "calendar_url": "https://alaleg.gov/schedule/meetings",
       "chamber": "other",
       "committee": "Contract Review Permanent Legislative Oversight Committee Meeting",
-      "title": "",
-      "scheduled_iso": "2027-02-04T08:30:00",
-      "scheduled_display": "2027-02-04T08:30:00",
-      "timezone": "America/Chicago",
+      "id": "al-os-8547ab5501a5",
+      "jurisdiction": "al",
       "location": "",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2027-02-04T08:30:00",
+      "scheduled_iso": "2027-02-04T08:30:00",
       "source": "alaleg.gov",
-      "calendar_url": "https://alaleg.gov/schedule/meetings"
+      "status": "scheduled",
+      "timezone": "America/Chicago",
+      "title": "",
+      "witness_slip_url": null
     },
     {
       "id": "az-os-4b3d4e3c5501",
