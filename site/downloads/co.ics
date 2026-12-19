@@ -7,41 +7,6 @@ X-WR-CALNAME:Colorado hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:co-os-2bbace277d32@govbot-public-hearings
-DTSTAMP:20261218T140049Z
-DTSTART:20261218T150000Z
-SUMMARY:Joint Budget Committee
-DESCRIPTION:On the agenda: Presentation of the December Economic and Revenu
- e Forecast by Legislative Council Staff & Office of State…\; Discussion 
- of the Impact of Ballot Measures With Legislative Council Staff\, JBC Staf
- f\, Office of Legislative…\nhttps://leg.colorado.gov/agenda/committee/20
- 26112711455819
-LOCATION:LSB B\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026112711455819
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-892c89f6e4a2@govbot-public-hearings
-DTSTAMP:20261203T091311Z
-DTSTART:20261218T203000Z
-SUMMARY:Joint Budget Committee
-DESCRIPTION:On the agenda: Briefing for Capital Construction (Controlled Ma
- intenance/ Capital Renewal and Recapitalization\, and Capital…\; Briefin
- g for the Department of Corrections\nhttps://leg.colorado.gov/agenda/commi
- ttee/2026112711461412
-LOCATION:JBC\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026112711461412
-END:VEVENT
-BEGIN:VEVENT
-UID:co-os-8f454a2b8c2c@govbot-public-hearings
-DTSTAMP:20261216T180941Z
-DTSTART:20261218T210000Z
-SUMMARY:Committee on Legal Services
-DESCRIPTION:On the agenda: Discussion of Pending Litigation\nhttps://leg.co
- lorado.gov/agenda/committee/2026121514201411
-LOCATION:HCR 0107\, 200 E Colfax Ave\, Denver\, CO 80203
-URL:https://leg.colorado.gov/agenda/committee/2026121514201411
-END:VEVENT
-BEGIN:VEVENT
 UID:co-os-dd0cada8ed78@govbot-public-hearings
 DTSTAMP:20261212T004119Z
 DTSTART:20270104T163000Z

@@ -7,17 +7,6 @@ X-WR-CALNAME:Washington hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wa-other-34317@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261218T210000Z
-SUMMARY:Joint Committee on Employment Relations
-DESCRIPTION:Joint · Joint Committee on Employment Relations\nhttps://app.l
- eg.wa.gov/committeeschedules/Home/Agenda/34317
-LOCATION:Virtual
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34317
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
 UID:wa-senate-34329@govbot-public-hearings
 DTSTAMP:20261216T180941Z
 DTSTART:20270107T180000Z

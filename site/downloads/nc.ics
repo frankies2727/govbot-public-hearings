@@ -7,15 +7,6 @@ X-WR-CALNAME:North Carolina hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:nc-cal-135642@govbot-public-hearings
-DTSTAMP:20261216T180941Z
-DTSTART:20261218T150000Z
-SUMMARY:Blue Ribbon Commission on Public Education
-DESCRIPTION:https://www.ncleg.gov/LegislativeCalendarEvent/135642
-LOCATION:Friday Institute for Educational Innovation
-URL:https://www.ncleg.gov/LegislativeCalendarEvent/135642
-END:VEVENT
-BEGIN:VEVENT
 UID:nc-cal-135643@govbot-public-hearings
 DTSTAMP:20261216T180941Z
 DTSTART:20261221T193000Z

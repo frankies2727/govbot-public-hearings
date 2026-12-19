@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027",
+  "chamber": "joint",
+  "committee": "Joint Committee to Review the Audits & Operations of the Comptroller",
+  "first_seen": "2026-12-19T13:24:13Z",
+  "id": "tn-os-576c58c1df71",
+  "jurisdiction": "tn",
+  "location": "House Hearing Room IV, 600 Dr. Martin L King, Jr. Blvd, Nashville, TN 37243",
+  "scheduled_display": "2027-01-12T15:00:00",
+  "scheduled_iso": "2027-01-12T15:00:00",
+  "source": "wapp.capitol.tn.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

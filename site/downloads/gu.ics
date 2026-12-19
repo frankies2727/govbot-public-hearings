@@ -7,34 +7,6 @@ X-WR-CALNAME:Guam hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:gu-os-371c51b311cb@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261218T020000Z
-SUMMARY:PRESENTATION for Resolution No. 246-38 (LS) - Senator Sabina Flores
-  Perez
-DESCRIPTION:Presentation of Resolution No. 246-38\nBills: R24638\nhttps://y
- outube.com/live/NnUEpwQW_84
-LOCATION:Guam Congress Building\, Public Hearing Room.
-URL:https://youtube.com/live/NnUEpwQW_84
-END:VEVENT
-BEGIN:VEVENT
-UID:gu-os-4fe3748c5bc7@govbot-public-hearings
-DTSTAMP:20261218T140049Z
-DTSTART:20261218T080000Z
-SUMMARY:*Presentation-Resolution No. 247-38 (LS)- Senator Sabrina Salas Mat
- anane
-DESCRIPTION:Hafa Adai\, Join me in presenting Legislative Resolution No. 24
- 7-38 (LS)\, recognizing and commemorating the Eightieth (80th) Anniversary
-  of Guam Memorial Hospital. The presentation honors the hospital’s histo
- rical significance\, eight decades of healthcare advancement and public se
- rvice\, and the generations of dedicated individuals whose contributions h
- ave shaped its enduring legacy in Guåhan. The presentation is scheduled f
- or Friday\, December 18\, 2026\, at 6:00 p.m. at the Government House in A
- gana Heights. For more information about the presentation\, contact the Of
- fice of Legislative Secretary…\nBills: R24738
-LOCATION:Government House in Agana Heights
-END:VEVENT
-BEGIN:VEVENT
 UID:gu-os-550f8bfca92f@govbot-public-hearings
 DTSTAMP:20261218T140049Z
 DTSTART:20261220T040000Z

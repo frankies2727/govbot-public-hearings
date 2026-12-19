@@ -7,17 +7,6 @@ X-WR-CALNAME:Cook County Board hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:cook-lg-9646@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20261218T150000Z
-SUMMARY:Board of Directors of the Cook County Health and Hospitals System
-DESCRIPTION:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9646&
- GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
-LOCATION:1950 West Polk Street\, Room 5301\, Chicago Illinois
-URL:https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9646&GID=301&
- G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A
-END:VEVENT
-BEGIN:VEVENT
 UID:cook-lg-9647@govbot-public-hearings
 DTSTAMP:20261217T010632Z
 DTSTART:20270106T170000Z

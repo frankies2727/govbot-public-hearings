@@ -6,15 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:New York hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:ny-hearing-1531@govbot-public-hearings
-DTSTAMP:20261209T223718Z
-DTSTART:20261218T150000Z
-SUMMARY:Assembly Standing Committee on People with Disabilities
-DESCRIPTION:Federal Reinterpretation of the Olmstead Community Integration 
- Mandate\nhttps://nyassembly.gov/publichearing/?sec=story&story=120137
-LOCATION:Hamilton Hearing Room B\, Legislative Office Building\, 2nd Floor\
- , Albany\, New York
-URL:https://nyassembly.gov/publichearing/?sec=story&story=120137
-END:VEVENT
 END:VCALENDAR

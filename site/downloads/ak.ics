@@ -6,15 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Alaska hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:ak-joint-BUD-2026-12-18-140000@govbot-public-hearings
-DTSTAMP:20261215T034815Z
-DTSTART:20261218T230000Z
-SUMMARY:Legislative Budget & Audit
-DESCRIPTION:https://www.akleg.gov/basis/Meeting/Detail?Meeting=HBUD%202026-
- 12-18%2014:00:00
-LOCATION:Anchorage Legislative Information Office DENALI Room
-URL:https://www.akleg.gov/basis/Meeting/Detail?Meeting=HBUD%202026-12-18%20
- 14:00:00
-END:VEVENT
 END:VCALENDAR

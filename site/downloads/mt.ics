@@ -7,15 +7,6 @@ X-WR-CALNAME:Montana hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:mt-os-28cb771e728b@govbot-public-hearings
-DTSTAMP:20261128T050421Z
-DTSTART:20261218T160000Z
-SUMMARY:Legislative Audit Committee
-DESCRIPTION:https://www.legmt.gov/event/legislative-audit-committee-12/
-LOCATION:Room 154\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
-URL:https://www.legmt.gov/event/legislative-audit-committee-12/
-END:VEVENT
-BEGIN:VEVENT
 UID:mt-os-02bd29c4e8a4@govbot-public-hearings
 DTSTAMP:20261218T225622Z
 DTSTART:20270105T220000Z
