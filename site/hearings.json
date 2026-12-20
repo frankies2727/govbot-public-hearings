@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:16:40Z",
+  "generated_at": "2026-12-20T13:27:56Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -8,8 +8,8 @@
       "participation": "public_comment",
       "portal_url": "https://www.regulations.gov/",
       "open_total": 220,
-      "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F19%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
-      "notice_total": 812,
+      "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F20%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
+      "notice_total": 811,
       "notice_categories": [
         {
           "key": "rfi",
@@ -44,10 +44,10 @@
         {
           "key": "other",
           "label": "Other notices",
-          "total": 107
+          "total": 106
         }
       ],
-      "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F19%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
+      "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F20%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
     },
     {
       "code": "al",
@@ -233,7 +233,7 @@
   "counts": {
     "us": 21,
     "al": 2,
-    "az": 89,
+    "az": 91,
     "chi": 9,
     "co": 12,
     "cook": 1,
@@ -262,30 +262,6 @@
     "wi": 2
   },
   "hearings": [
-    {
-      "id": "us-2026-23597",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Committee for Purchase From People Who Are Blind or Severely Disabled",
-      "title": "Procurement List; Proposed Additions and Deletions",
-      "scheduled_iso": "2026-12-19",
-      "scheduled_display": "Comments due Dec 19, 2026",
-      "timezone": null,
-      "location": "Online · Regulations.gov",
-      "status": "open",
-      "bills": [
-        {
-          "id": "CPPBSD_FRDOC_0001-0512",
-          "title": "Procurement List; Proposed Additions and Deletions",
-          "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23597/procurement-list-proposed-additions-and-deletions",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23597/procurement-list-proposed-additions-and-deletions",
-      "witness_slip_url": "https://www.regulations.gov/commenton/CPPBSD_FRDOC_0001-0512",
-      "source": "federalregister.gov",
-      "category": "other"
-    },
     {
       "id": "us-2026-17054",
       "jurisdiction": "us",
@@ -688,6 +664,30 @@
       "category": "environment"
     },
     {
+      "id": "us-2026-23631",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "National Oceanic and Atmospheric Administration",
+      "title": "Take of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Seabird Research Activities in the Farallon Islands, California",
+      "scheduled_iso": "2026-12-21",
+      "scheduled_display": "Comments due Dec 21, 2026",
+      "timezone": null,
+      "location": "Online · Federal Register",
+      "status": "open",
+      "bills": [
+        {
+          "id": "2026-23631",
+          "title": "Take of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Seabird Research Activities in the Farallon Islands, California",
+          "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23631/take-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/11/20/2026-23631/take-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to",
+      "witness_slip_url": "https://www.federalregister.gov/documents/2026/11/20/2026-23631/take-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to",
+      "source": "federalregister.gov",
+      "category": "other"
+    },
+    {
       "id": "us-2026-21644",
       "jurisdiction": "us",
       "chamber": "federal",
@@ -790,22 +790,6 @@
       "timezone": "America/Chicago",
       "title": "",
       "witness_slip_url": null
-    },
-    {
-      "id": "az-os-4b3d4e3c5501",
-      "jurisdiction": "az",
-      "chamber": "other",
-      "committee": "Buffalo Soldiers Arizona Territory Monument Groundbreaking",
-      "title": "",
-      "scheduled_iso": "2026-12-19T11:00:00",
-      "scheduled_display": "2026-12-19T11:00:00",
-      "timezone": "America/Phoenix",
-      "location": "Wesley Bolin Plaza",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
     },
     {
       "id": "az-os-8d78f8bfb1d6",
@@ -2216,6 +2200,54 @@
       "calendar_url": "https://www.azleg.gov/Alis-Today/"
     },
     {
+      "id": "az-os-17a456baa487",
+      "jurisdiction": "az",
+      "chamber": "other",
+      "committee": "Civics Lecture",
+      "title": "",
+      "scheduled_iso": "2027-02-18T09:00:00",
+      "scheduled_display": "2027-02-18T09:00:00",
+      "timezone": "America/Phoenix",
+      "location": "Historic Senate Chamber",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.azleg.gov",
+      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+    },
+    {
+      "id": "az-os-0be1bc098170",
+      "jurisdiction": "az",
+      "chamber": "other",
+      "committee": "Homeschool Day at the Capitol",
+      "title": "",
+      "scheduled_iso": "2027-02-18T10:00:00",
+      "scheduled_display": "2027-02-18T10:00:00",
+      "timezone": "America/Phoenix",
+      "location": "Wesley Bolin Plaza",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.azleg.gov",
+      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+    },
+    {
+      "id": "az-os-44b65e01e299",
+      "jurisdiction": "az",
+      "chamber": "other",
+      "committee": "Equality Day",
+      "title": "",
+      "scheduled_iso": "2027-02-18T12:00:00",
+      "scheduled_display": "2027-02-18T12:00:00",
+      "timezone": "America/Phoenix",
+      "location": "Senate Lawn",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.azleg.gov",
+      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+    },
+    {
       "id": "chi-1b5aa8ae-94f8-f111-a2d0-001dd800cf87",
       "jurisdiction": "chi",
       "chamber": "other",
@@ -3279,7 +3311,7 @@
       "details_url": "https://www.capitol.hawaii.gov/sessions/session2027/hearingnotices/HEARING_FIN_2027_SUMMARY_INFO_.HTM"
     },
     {
-      "id": "ia-os-774fd77ae078",
+      "id": "ia-os-0a51d3253cbf",
       "jurisdiction": "ia",
       "chamber": "other",
       "committee": "Administrative Rules Review Committee",
@@ -3292,10 +3324,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=12/09/2026&eDate=12/29/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=12/10/2026&eDate=12/30/2026"
     },
     {
-      "id": "ia-os-aeb0ceea0a31",
+      "id": "ia-os-1b303de1b00a",
       "jurisdiction": "ia",
       "chamber": "other",
       "committee": "Administrative Rules Review Committee",
@@ -3308,7 +3340,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=12/09/2026&eDate=12/29/2026"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=12/10/2026&eDate=12/30/2026"
     },
     {
       "id": "la-os-12d5d2e36199",
@@ -4271,7 +4303,7 @@
       "calendar_url": "https://sdlegislature.gov/Session/Committee/1344/Detail"
     },
     {
-      "id": "tn-os-a1b5e97bf006",
+      "id": "tn-os-c171d83094a0",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Ad hoc Committee on Rules",
@@ -4284,10 +4316,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/17/2027"
     },
     {
-      "id": "tn-os-2b53514e5dfb",
+      "id": "tn-os-526d6cb89b5f",
       "jurisdiction": "tn",
       "chamber": "house",
       "committee": "Convening of the House",
@@ -4300,10 +4332,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/17/2027"
     },
     {
-      "id": "tn-os-576c58c1df71",
+      "id": "tn-os-ee13208e621b",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Joint Committee to Review the Audits & Operations of the Comptroller",
@@ -4316,10 +4348,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/17/2027"
     },
     {
-      "id": "tn-os-62a1fd77ba46",
+      "id": "tn-os-713f8d35fbd3",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Joint Committee to Canvass the Returns of Election for Governor",
@@ -4332,10 +4364,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/17/2027"
     },
     {
-      "id": "tn-os-51c6e9c3df99",
+      "id": "tn-os-3bb1d9e7ccaf",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Select Committee on Rules",
@@ -4348,10 +4380,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/17/2027"
     },
     {
-      "id": "tn-os-e59f4315aded",
+      "id": "tn-os-2046dcc1464c",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Joint Convention - Election of Constitutional Officers",
@@ -4364,10 +4396,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/17/2027"
     },
     {
-      "id": "tn-os-3e7a2410c025",
+      "id": "tn-os-2fbd027553a2",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Inauguration of Governor Marsha Blackburn",
@@ -4380,10 +4412,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/17/2027"
     },
     {
-      "id": "tn-os-b056269dc324",
+      "id": "tn-os-2643b93a4b06",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "TACIR",
@@ -4396,7 +4428,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/30/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/31/2027"
     },
     {
       "id": "ut-os-3452050fe39a",

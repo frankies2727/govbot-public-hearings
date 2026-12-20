@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.azleg.gov/Alis-Today/",
+  "chamber": "other",
+  "committee": "Civics Lecture",
+  "first_seen": "2026-12-20T13:27:56Z",
+  "id": "az-os-17a456baa487",
+  "jurisdiction": "az",
+  "location": "Historic Senate Chamber",
+  "scheduled_display": "2027-02-18T09:00:00",
+  "scheduled_iso": "2027-02-18T09:00:00",
+  "source": "www.azleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Phoenix",
+  "title": "",
+  "witness_slip_url": null
+}
