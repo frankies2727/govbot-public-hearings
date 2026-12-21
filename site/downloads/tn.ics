@@ -7,8 +7,8 @@ X-WR-CALNAME:Tennessee hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:tn-os-c171d83094a0@govbot-public-hearings
-DTSTAMP:20261220T132756Z
+UID:tn-os-72d1f4a4672e@govbot-public-hearings
+DTSTAMP:20261221T170124Z
 DTSTART:20270111T210000Z
 SUMMARY:Ad hoc Committee on Rules
 DESCRIPTION:
@@ -16,16 +16,16 @@ LOCATION:House Hearing Room II\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvil
  le\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-526d6cb89b5f@govbot-public-hearings
-DTSTAMP:20261220T132756Z
+UID:tn-os-654e9c25040b@govbot-public-hearings
+DTSTAMP:20261221T170124Z
 DTSTART:20270112T180000Z
 SUMMARY:Convening of the House
 DESCRIPTION:
 LOCATION:House Chamber
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-ee13208e621b@govbot-public-hearings
-DTSTAMP:20261220T132756Z
+UID:tn-os-f1f0fa25bbb2@govbot-public-hearings
+DTSTAMP:20261221T170124Z
 DTSTART:20270112T210000Z
 SUMMARY:Joint Committee to Review the Audits & Operations of the Comptrolle
  r
@@ -34,8 +34,8 @@ LOCATION:House Hearing Room IV\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvil
  le\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-713f8d35fbd3@govbot-public-hearings
-DTSTAMP:20261220T132756Z
+UID:tn-os-8d38a2bd62fc@govbot-public-hearings
+DTSTAMP:20261221T170124Z
 DTSTART:20270112T211500Z
 SUMMARY:Joint Committee to Canvass the Returns of Election for Governor
 DESCRIPTION:
@@ -43,8 +43,8 @@ LOCATION:House Hearing Room IV\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvil
  le\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-3bb1d9e7ccaf@govbot-public-hearings
-DTSTAMP:20261220T132756Z
+UID:tn-os-c27a374a5ddb@govbot-public-hearings
+DTSTAMP:20261221T170124Z
 DTSTART:20270112T220000Z
 SUMMARY:Select Committee on Rules
 DESCRIPTION:
@@ -52,24 +52,24 @@ LOCATION:House Hearing Room II\, 600 Dr. Martin L King\, Jr. Blvd\, Nashvil
  le\, TN 37243
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-2046dcc1464c@govbot-public-hearings
-DTSTAMP:20261220T132756Z
+UID:tn-os-ee728453ce3d@govbot-public-hearings
+DTSTAMP:20261221T170124Z
 DTSTART:20270113T153000Z
 SUMMARY:Joint Convention - Election of Constitutional Officers
 DESCRIPTION:
 LOCATION:House Chamber
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-2fbd027553a2@govbot-public-hearings
-DTSTAMP:20261220T132756Z
+UID:tn-os-0bc82ae4ed11@govbot-public-hearings
+DTSTAMP:20261221T170124Z
 DTSTART:20270116T170000Z
 SUMMARY:Inauguration of Governor Marsha Blackburn
 DESCRIPTION:
 LOCATION:War Memorial Building Auditorium
 END:VEVENT
 BEGIN:VEVENT
-UID:tn-os-2643b93a4b06@govbot-public-hearings
-DTSTAMP:20261220T132756Z
+UID:tn-os-f3568100e642@govbot-public-hearings
+DTSTAMP:20261221T170124Z
 DTSTART:20270129T143000Z
 SUMMARY:TACIR
 DESCRIPTION:

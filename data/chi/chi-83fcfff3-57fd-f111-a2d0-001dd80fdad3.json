@@ -1,0 +1,18 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "comment_deadline": "2027-01-11T17:00:00",
+  "committee": "Committee on Police and Fire",
+  "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=83FCFFF3-57FD-F111-A2D0-001DD80FDAD3",
+  "first_seen": "2026-12-21T17:01:24Z",
+  "id": "chi-83fcfff3-57fd-f111-a2d0-001dd80fdad3",
+  "jurisdiction": "chi",
+  "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+  "scheduled_display": "2027-01-13T12:30:00",
+  "scheduled_iso": "2027-01-13T12:30:00",
+  "source": "chicityclerkelms.chicago.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

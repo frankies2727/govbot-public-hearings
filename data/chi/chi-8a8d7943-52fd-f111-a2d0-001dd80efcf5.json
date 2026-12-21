@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "City Council",
+  "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=8A8D7943-52FD-F111-A2D0-001DD80EFCF5",
+  "first_seen": "2026-12-21T17:01:24Z",
+  "id": "chi-8a8d7943-52fd-f111-a2d0-001dd80efcf5",
+  "jurisdiction": "chi",
+  "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+  "scheduled_display": "2026-12-23T09:30:00",
+  "scheduled_iso": "2026-12-23T09:30:00",
+  "source": "chicityclerkelms.chicago.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "Special Meeting for immediate consideration of various items from the Committee on Finance and the Committee on Budget and Government Operations",
+  "witness_slip_url": null
+}

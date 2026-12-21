@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (credit Govbot Public Hearings)",
-  "meetings": 5327,
+  "meetings": 5338,
   "places": [
     {
       "code": "ak",
@@ -38,9 +38,9 @@
       "code": "chi",
       "csv": "hearings-chi.csv",
       "ics": "chi.ics",
-      "meetings": 30,
+      "meetings": 32,
       "name": "Chicago City Council",
-      "upcoming": 9
+      "upcoming": 11
     },
     {
       "code": "cle",
@@ -110,9 +110,9 @@
       "code": "fl",
       "csv": "hearings-fl.csv",
       "ics": "fl.ics",
-      "meetings": 3,
+      "meetings": 2,
       "name": "Florida",
-      "upcoming": 3
+      "upcoming": 2
     },
     {
       "code": "ga",
@@ -128,7 +128,7 @@
       "ics": "gu.ics",
       "meetings": 605,
       "name": "Guam",
-      "upcoming": 3
+      "upcoming": 2
     },
     {
       "code": "hi",
@@ -142,7 +142,7 @@
       "code": "ia",
       "csv": "hearings-ia.csv",
       "ics": "ia.ics",
-      "meetings": 73,
+      "meetings": 77,
       "name": "Iowa",
       "upcoming": 2
     },
@@ -182,9 +182,9 @@
       "code": "me",
       "csv": "hearings-me.csv",
       "ics": "me.ics",
-      "meetings": 1,
+      "meetings": 2,
       "name": "Maine",
-      "upcoming": 1
+      "upcoming": 2
     },
     {
       "code": "mi",
@@ -334,17 +334,17 @@
       "code": "sc",
       "csv": "hearings-sc.csv",
       "ics": "sc.ics",
-      "meetings": 29,
+      "meetings": 30,
       "name": "South Carolina",
-      "upcoming": 0
+      "upcoming": 1
     },
     {
       "code": "sd",
       "csv": "hearings-sd.csv",
       "ics": "sd.ics",
-      "meetings": 306,
+      "meetings": 310,
       "name": "South Dakota",
-      "upcoming": 8
+      "upcoming": 12
     },
     {
       "code": "tn",

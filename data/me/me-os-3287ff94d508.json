@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Committee on Government Oversight",
+  "details_url": "https://legislature.maine.gov/audio/#220?event=98233&startDate=2027-01-08T09:30:00-05:00",
+  "first_seen": "2026-12-21T17:01:24Z",
+  "id": "me-os-3287ff94d508",
+  "jurisdiction": "me",
+  "location": "Cross Office Building, 111 Sewall St, Augusta, ME 04330, Room 220",
+  "scheduled_display": "2027-01-08T09:30:00",
+  "scheduled_iso": "2027-01-08T09:30:00",
+  "source": "legislature.maine.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "Meeting",
+  "witness_slip_url": null
+}
