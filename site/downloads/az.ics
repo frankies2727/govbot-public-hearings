@@ -7,18 +7,6 @@ X-WR-CALNAME:Arizona hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:az-os-8d78f8bfb1d6@govbot-public-hearings
-DTSTAMP:20261218T140049Z
-DTSTART:20261221T170000Z
-SUMMARY:House Ad Hoc Committee on Fire District Funding (2R)
-DESCRIPTION:On the agenda: Presentation from Relevant Stakeholders and Expe
- rts\nhttps://www.azleg.gov/iagenda/House/12212026houseahocfiredistrictfund
- ing.1.2r.pdf
-LOCATION:1700 W. Washington St.\, Phoenix\, Arizona\, 85007
-URL:https://www.azleg.gov/iagenda/House/12212026houseahocfiredistrictfundin
- g.1.2r.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:az-os-b66dfc0412b0@govbot-public-hearings
 DTSTAMP:20261217T010632Z
 DTSTART:20261222T180000Z
@@ -73,6 +61,14 @@ DTSTART:20270107T120000Z
 SUMMARY:RESCHEDULED: The People's Opening Day
 DESCRIPTION:
 LOCATION:See Agenda
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-98c9079f5548@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270107T160000Z
+SUMMARY:Tenant Bill of Rights Campaign Launch
+DESCRIPTION:
+LOCATION:Rose Garden
 END:VEVENT
 BEGIN:VEVENT
 UID:az-os-a212167fa075@govbot-public-hearings
@@ -737,5 +733,13 @@ DTSTART:20270218T190000Z
 SUMMARY:Equality Day
 DESCRIPTION:
 LOCATION:Senate Lawn
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-df1a61644a6d@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270220T180000Z
+SUMMARY:Buffalo Soldiers Arizona Territory Monument Dedication Ceremony
+DESCRIPTION:
+LOCATION:Wesley Bolin Plaza
 END:VEVENT
 END:VCALENDAR

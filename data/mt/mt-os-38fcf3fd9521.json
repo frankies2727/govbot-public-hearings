@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "(S) Education and Cultural Resources (EDS)",
+  "details_url": "https://www.legmt.gov/event/s-education-and-cultural-resources-eds-2/",
+  "first_seen": "2026-12-22T01:30:03Z",
+  "id": "mt-os-38fcf3fd9521",
+  "jurisdiction": "mt",
+  "location": "Room 405, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+  "scheduled_display": "2027-01-11T15:00:00",
+  "scheduled_iso": "2027-01-11T15:00:00",
+  "source": "www.legmt.gov",
+  "status": "scheduled",
+  "timezone": "America/Denver",
+  "title": "",
+  "witness_slip_url": null
+}

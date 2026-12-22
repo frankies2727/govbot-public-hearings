@@ -7,16 +7,6 @@ X-WR-CALNAME:Virginia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:va-os-89b4b1bbc1fe@govbot-public-hearings
-DTSTAMP:20261217T143027Z
-DTSTART:20261221T150000Z
-SUMMARY:Joint Legislative Audit and Review Commission - Subcommittee for Di
- rector Recruitment
-DESCRIPTION:https://lis.blob.core.windows.net/files/1232400.PDF
-LOCATION:Truist Building\, 919 East Main Street\, Suite 2101\, Richmond
-URL:https://lis.blob.core.windows.net/files/1232400.PDF
-END:VEVENT
-BEGIN:VEVENT
 UID:va-os-86c2110c07b2@govbot-public-hearings
 DTSTAMP:20261217T225807Z
 DTSTART:20261222T150000Z

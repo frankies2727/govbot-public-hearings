@@ -6,15 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Puerto Rico hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:pr-senado-738@govbot-public-hearings
-DTSTAMP:20261205T015921Z
-DTSTART:20261221T140000Z
-SUMMARY:Comisión de Salud
-DESCRIPTION:Public hearing (Vista Pública)\nBills: PS1525\nhttps://senado.
- pr.gov/calendariolegislativo?id=738
-LOCATION:Salón María Martínez de Pérez Almiroty\, El Capitolio\, San Ju
- an
-URL:https://senado.pr.gov/calendariolegislativo?id=738
-END:VEVENT
 END:VCALENDAR

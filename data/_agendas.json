@@ -1,11 +1,4 @@
 {
-  "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=1B5AA8AE-94F8-F111-A2D0-001DD800CF87": [
-    [
-      "",
-      false
-    ],
-    "2026-12-20"
-  ],
   "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=3220B252-41FA-F111-A2CE-001DD800DBB0": [
     [
       "",
@@ -60,7 +53,7 @@
       "",
       false
     ],
-    "2026-12-18"
+    "2026-12-22"
   ],
   "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9647&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A": [
     [
@@ -68,13 +61,6 @@
       false
     ],
     "2026-12-21"
-  ],
-  "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2985&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-12-19"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2986&et=2": [
     [
@@ -153,13 +139,6 @@
     ],
     "2026-12-20"
   ],
-  "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2985&et=2": [
-    [
-      "",
-      false
-    ],
-    "2026-12-19"
-  ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2986&et=2": [
     [
       "",
@@ -236,20 +215,6 @@
       false
     ],
     "2026-12-20"
-  ],
-  "https://house.mo.gov/HearingsTimeOrder.aspx": [
-    [
-      "",
-      false
-    ],
-    "2026-12-18"
-  ],
-  "https://le.utah.gov/Interim/2026/html/00004353.htm": [
-    [
-      "",
-      false
-    ],
-    "2026-12-19"
   ],
   "https://leg.colorado.gov/agenda/committee/2026121015345721": [
     [
@@ -335,13 +300,6 @@
     ],
     "2026-12-21"
   ],
-  "https://legislature.maine.gov/audio/#228?event=98156&startDate=2026-12-21T09:30:00-05:00": [
-    [
-      "",
-      false
-    ],
-    "2026-12-19"
-  ],
   "https://lims.dccouncil.gov/Hearings/hearings/3495": [
     [
       "",
@@ -363,68 +321,54 @@
     ],
     "2026-12-20"
   ],
-  "https://lis.blob.core.windows.net/files/1232400.PDF": [
-    [
-      "",
-      false
-    ],
-    "2026-12-18"
-  ],
   "https://lis.blob.core.windows.net/files/1232401.PDF": [
     [
       "Consultant Presentation: Interim Research Findings",
       true
     ],
-    "2026-12-18"
+    "2026-12-22"
   ],
   "https://sdlegislature.gov/Interim/Committee/497/Detail": [
     [
       "",
       false
     ],
-    "2026-12-18"
+    "2026-12-22"
   ],
   "https://sdlegislature.gov/Interim/Committee/499/Detail": [
     [
       "",
       false
     ],
-    "2026-12-18"
+    "2026-12-22"
   ],
   "https://sdlegislature.gov/Interim/Committee/521/Detail": [
     [
       "",
       false
     ],
-    "2026-12-18"
+    "2026-12-22"
   ],
   "https://sdlegislature.gov/Interim/Committee/522/Detail": [
     [
       "",
       false
     ],
-    "2026-12-18"
-  ],
-  "https://www.azleg.gov/iagenda/House/12212026houseahocfiredistrictfunding.1.2r.pdf": [
-    [
-      "Presentation from Relevant Stakeholders and Experts",
-      false
-    ],
-    "2026-12-18"
+    "2026-12-22"
   ],
   "https://www.flsenate.gov/Committees/Show/AG/2027": [
     [
       "",
       false
     ],
-    "2026-12-18"
+    "2026-12-22"
   ],
   "https://www.flsenate.gov/Committees/Show/ED/2027": [
     [
       "",
       false
     ],
-    "2026-12-18"
+    "2026-12-22"
   ],
   "https://www.leg.mn.gov/cal?type=single&mtgid=c_2228": [
     [
@@ -440,26 +384,40 @@
     ],
     "2026-12-19"
   ],
+  "https://www.legmt.gov/event/s-education-and-cultural-resources-eds-2/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-22"
+  ],
+  "https://www.legmt.gov/event/s-education-and-cultural-resources-eds/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-22"
+  ],
   "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-2/": [
     [
       "",
       false
     ],
-    "2026-12-18"
+    "2026-12-22"
   ],
   "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-3/": [
     [
       "",
       false
     ],
-    "2026-12-18"
+    "2026-12-22"
   ],
   "https://www.legmt.gov/event/s-energy-and-telecommunications-ens/": [
     [
       "",
       false
     ],
-    "2026-12-18"
+    "2026-12-22"
   ],
   "https://www.ncleg.gov/LegislativeCalendarEvent/134384": [
     [
@@ -474,12 +432,5 @@
       false
     ],
     "2026-12-19"
-  ],
-  "https://www.ncleg.gov/LegislativeCalendarEvent/135643": [
-    [
-      "",
-      false
-    ],
-    "2026-12-20"
   ]
 }

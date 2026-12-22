@@ -7,25 +7,6 @@ X-WR-CALNAME:Guam hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:gu-os-50274d2179b9@govbot-public-hearings
-DTSTAMP:20261215T034815Z
-DTSTART:20261221T040000Z
-SUMMARY:Public Hearing Roundtable- GPT/SHPO - Office of Senator Shelly Calv
- o
-DESCRIPTION:ARCHIVE: https://youtube.com/live/rNgp21bWoZM Buenas yan Håfa 
- Adai! Please be advised that the Committee on Child Welfare\, Youth Affair
- s\, Senior Citizens\, Women’s Affairs\, Disability Services\, the Arts\,
-  Culture\, Historic Preservation\, and Hagåtña Restoration (“Committee
- ”) will host a Public Roundtable Hearing on Monday\, December 21\, 2026\
- , beginning at 2:00 PM for GPT/SHPO in the Public Hearing Room\, Guam Cong
- ress Building. GPT/SHPO Roundtable will cover: Governance and Legal Requir
- ements Administrative and Operational Barriers Public notice and Transpare
- ncy Identifying Needed Changes Potentia…\nhttps://youtube.com/live/rNgp2
- 1bWoZM
-LOCATION:Public Hearing Room\, Guam Congress Building
-URL:https://youtube.com/live/rNgp21bWoZM
-END:VEVENT
-BEGIN:VEVENT
 UID:gu-os-5737bb30ffe7@govbot-public-hearings
 DTSTAMP:20261218T225622Z
 DTSTART:20261228T000000Z

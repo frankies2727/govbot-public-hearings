@@ -6,14 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Utah hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:ut-os-3452050fe39a@govbot-public-hearings
-DTSTAMP:20261215T034815Z
-DTSTART:20261221T160000Z
-SUMMARY:General Oversight Committee
-DESCRIPTION:https://le.utah.gov/Interim/2026/html/00004353.htm
-LOCATION:110 Senate Building\, Utah State Capitol\, 350 State St\, Salt Lak
- e City\, UT 84103
-URL:https://le.utah.gov/Interim/2026/html/00004353.htm
-END:VEVENT
 END:VCALENDAR

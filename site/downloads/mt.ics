@@ -27,6 +27,16 @@ LOCATION:Room 317\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
 URL:https://www.legmt.gov/event/s-energy-and-telecommunications-ens-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:mt-os-38fcf3fd9521@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270111T220000Z
+SUMMARY:(S) Education and Cultural Resources (EDS)
+DESCRIPTION:https://www.legmt.gov/event/s-education-and-cultural-resources-
+ eds-2/
+LOCATION:Room 405\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-education-and-cultural-resources-eds-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:mt-os-074a9b22f980@govbot-public-hearings
 DTSTAMP:20261218T225622Z
 DTSTART:20270112T220000Z
@@ -35,5 +45,15 @@ DESCRIPTION:https://www.legmt.gov/event/s-energy-and-telecommunications-ens
  -3/
 LOCATION:Room 317\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
 URL:https://www.legmt.gov/event/s-energy-and-telecommunications-ens-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-c68faa6c860d@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270118T220000Z
+SUMMARY:(S) Education and Cultural Resources (EDS)
+DESCRIPTION:https://www.legmt.gov/event/s-education-and-cultural-resources-
+ eds/
+LOCATION:tbd\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-education-and-cultural-resources-eds/
 END:VEVENT
 END:VCALENDAR

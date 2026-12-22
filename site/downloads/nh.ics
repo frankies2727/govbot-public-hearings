@@ -7,28 +7,6 @@ X-WR-CALNAME:New Hampshire hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:nh-os-8e6b74c776b4@govbot-public-hearings
-DTSTAMP:20261215T034815Z
-DTSTART:20261221T150000Z
-SUMMARY:State Commission on Aging
-DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
- event=2985&et=2
-LOCATION:NH Hospital Association 125 Airport Rd Concord\, NH
-URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=29
- 85&et=2
-END:VEVENT
-BEGIN:VEVENT
-UID:nh-os-f6a7c2d133e2@govbot-public-hearings
-DTSTAMP:20261215T034815Z
-DTSTART:20261221T150000Z
-SUMMARY:State Commission on Aging
-DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
- vent=2985&et=2
-LOCATION:NH Hospital Association 125 Airport Rd Concord\, NH
-URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=298
- 5&et=2
-END:VEVENT
-BEGIN:VEVENT
 UID:nh-os-6a7725aebc3a@govbot-public-hearings
 DTSTAMP:20261215T034815Z
 DTSTART:20270105T220000Z

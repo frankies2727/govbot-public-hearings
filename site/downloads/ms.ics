@@ -6,4 +6,166 @@ METHOD:PUBLISH
 X-WR-CALNAME:Mississippi hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ms-os-4212543b63d2@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270112T150000Z
+SUMMARY:Appropriations B Department of Archives & History hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-45a428824775@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270112T160000Z
+SUMMARY:Appropriations B Soil and Water Conservation Commission hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-6514be306c76@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270112T163000Z
+SUMMARY:Appropriations B Pat Harrison Waterway District hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-fe5082aa2fec@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270112T190000Z
+SUMMARY:Appropriations B Department of Agriculture and Commerce hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-e522f9a95131@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270112T203000Z
+SUMMARY:Appropriations B Department of Wildlife\, Fisheries and Parks heari
+ ng
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-ee6d79cc3a1b@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270112T213000Z
+SUMMARY:Appropriations B State Port Authority at Gulfport hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-ec500d740724@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270113T170000Z
+SUMMARY:Transportation Hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 204
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-d755c1de01f6@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270114T163000Z
+SUMMARY:Appropriations B Board of Animal Health hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-4095fa32934e@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270114T190000Z
+SUMMARY:Appropriations B Public Utilities Staff hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-a43a29467c32@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270114T193000Z
+SUMMARY:Appropriations B Public Service Commission hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-8dd1f9589164@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270114T203000Z
+SUMMARY:Appropriations B Pearl River Valley Water Supply District hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-612a6e65a259@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270114T210000Z
+SUMMARY:Appropriations B Forestry Commission hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-2d14733410ba@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270114T213000Z
+SUMMARY:Appropriations B Board of Registration for Foresters hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-82db6c2b8834@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270119T153000Z
+SUMMARY:Appropriations B Departament of Marine Resources hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-4d9b840eebf0@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270119T163000Z
+SUMMARY:Appropriations B Board of Animal Health hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-0bf86899a0b5@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270119T190000Z
+SUMMARY:Appropriations B Tombigbee River Valley Water Management District h
+ earing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-b2651713e950@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270119T193000Z
+SUMMARY:Appropriations B Grand Gulf Military Monument Commission hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-33e131cafe0e@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270119T213000Z
+SUMMARY:Appropriations B Board of Engineers and Land Surveyors hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-1be226e9afc3@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270121T150000Z
+SUMMARY:Appropriations B Oil and Gas Board hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-os-fb8f1d050ee5@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270121T163000Z
+SUMMARY:Appropriations B Gaming Commission hearing
+DESCRIPTION:
+LOCATION:400 High St\, Jackson\, MS 39201\, 201-A
+END:VEVENT
 END:VCALENDAR

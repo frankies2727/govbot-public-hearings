@@ -7,31 +7,6 @@ X-WR-CALNAME:Chicago City Council hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:chi-1b5aa8ae-94f8-f111-a2d0-001dd800cf87@govbot-public-hearings
-DTSTAMP:20261216T180941Z
-DTSTART:20261221T170000Z
-SUMMARY:Committee on Finance
-DESCRIPTION:Bills: O2026-0030781\, O2026-0029643\, O2026-0029645\, SO2026-0
- 029650\, A2026-0030771\, A2026-0028820\nhttps://chicityclerkelms.chicago.g
- ov/Meeting/?meetingId=1B5AA8AE-94F8-F111-A2D0-001DD800CF87
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=1B5AA8AE-94F8-F
- 111-A2D0-001DD800CF87
-END:VEVENT
-BEGIN:VEVENT
-UID:chi-73d8f620-a0f9-f111-a2d0-001dd80fdad3@govbot-public-hearings
-DTSTAMP:20261217T010632Z
-DTSTART:20261221T190000Z
-SUMMARY:Committee on Budget and Government Operations
-DESCRIPTION:Votes may be taken.\nhttps://chicityclerkelms.chicago.gov/Meeti
- ng/?meetingId=73D8F620-A0F9-F111-A2D0-001DD80FDAD3
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=73D8F620-A0F9-F
- 111-A2D0-001DD80FDAD3
-END:VEVENT
-BEGIN:VEVENT
 UID:chi-99c042be-7cf9-f111-a2ce-001dd800dbb0@govbot-public-hearings
 DTSTAMP:20261217T010632Z
 DTSTART:20261222T160000Z
@@ -106,6 +81,18 @@ URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9C1F24CE-7DF9-F
  111-A2CE-001DD800DBB0
 END:VEVENT
 BEGIN:VEVENT
+UID:chi-498cfa28-71fd-f111-a2d0-001dd803894a@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270106T183000Z
+SUMMARY:Committee on Housing and Real Estate
+DESCRIPTION:Votes will be taken.\nhttps://chicityclerkelms.chicago.gov/Meet
+ ing/?meetingId=498CFA28-71FD-F111-A2D0-001DD803894A
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=498CFA28-71FD-F
+ 111-A2D0-001DD803894A
+END:VEVENT
+BEGIN:VEVENT
 UID:chi-adb72886-fafa-f111-a2d0-001dd80b58e5@govbot-public-hearings
 DTSTAMP:20261218T225622Z
 DTSTART:20270111T163000Z
@@ -140,5 +127,19 @@ LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=3220B252-41FA-F
  111-A2CE-001DD800DBB0
+END:VEVENT
+BEGIN:VEVENT
+UID:chi-ccf2bb65-81fd-f111-a2d0-001dd803894a@govbot-public-hearings
+DTSTAMP:20261222T013003Z
+DTSTART:20270127T160000Z
+SUMMARY:Committee on Contracting Oversight and Equity
+DESCRIPTION:Annual Bally's Chicago Casino Compliance Reporting Hearing requ
+ ired by SO2022-1316. Votes may be taken on separate items listed in the Co
+ mmittee Agenda.\nhttps://chicityclerkelms.chicago.gov/Meeting/?meetingId=C
+ CF2BB65-81FD-F111-A2D0-001DD803894A
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=CCF2BB65-81FD-F
+ 111-A2D0-001DD803894A
 END:VEVENT
 END:VCALENDAR

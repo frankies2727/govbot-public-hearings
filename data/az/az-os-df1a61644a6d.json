@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://www.azleg.gov/Alis-Today/",
+  "chamber": "other",
+  "committee": "Buffalo Soldiers Arizona Territory Monument Dedication Ceremony",
+  "first_seen": "2026-12-22T01:30:03Z",
+  "id": "az-os-df1a61644a6d",
+  "jurisdiction": "az",
+  "location": "Wesley Bolin Plaza",
+  "scheduled_display": "2027-02-20T11:00:00",
+  "scheduled_iso": "2027-02-20T11:00:00",
+  "source": "www.azleg.gov",
+  "status": "scheduled",
+  "timezone": "America/Phoenix",
+  "title": "",
+  "witness_slip_url": null
+}
