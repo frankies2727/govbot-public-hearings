@@ -105,6 +105,18 @@ URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=ADB72886-FAFA-F
  111-A2D0-001DD80B58E5
 END:VEVENT
 BEGIN:VEVENT
+UID:chi-01fca74e-13fe-f111-a2d0-001dd803894a@govbot-public-hearings
+DTSTAMP:20261222T150925Z
+DTSTART:20270112T160000Z
+SUMMARY:Committee on Finance
+DESCRIPTION:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=01FCA74
+ E-13FE-F111-A2D0-001DD803894A
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=01FCA74E-13FE-F
+ 111-A2D0-001DD803894A
+END:VEVENT
+BEGIN:VEVENT
 UID:chi-83fcfff3-57fd-f111-a2d0-001dd80fdad3@govbot-public-hearings
 DTSTAMP:20261221T170124Z
 DTSTART:20270113T183000Z

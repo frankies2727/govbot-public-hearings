@@ -1,0 +1,24 @@
+{
+  "bills": [
+    {
+      "id": "R24938",
+      "slips": null,
+      "title": "Relative to commending the Honorable Lourdes Aflague Leon Guerrero, I Maga'hågan Guåhan , and the Honorable Joshua Franquez Tenorio, I Segundu Na Maga'låhen Guåhan , on the completion of two historic terms of public service to the people of Guam; and extending Un Dångkolo Na Si Yu'os Ma'åse' for their steadfast leadership, fiscal stewardship, and enduring dedication to Inafa'maolek",
+      "url": null
+    }
+  ],
+  "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/",
+  "chamber": "other",
+  "committee": "* PRESENTATION for Resolution No. 249-38 (LS) -Senator Vincent A.V. Borja",
+  "first_seen": "2026-12-22T15:09:25Z",
+  "id": "gu-os-76e21b9539d4",
+  "jurisdiction": "gu",
+  "location": "Large Conference Room, Adelup, Governor's Complex",
+  "scheduled_display": "2026-12-28T10:30:00",
+  "scheduled_iso": "2026-12-28T10:30:00",
+  "source": "guamlegislature.com",
+  "status": "scheduled",
+  "timezone": "Pacific/Guam",
+  "title": "Presentation of Resolution No. 249-38",
+  "witness_slip_url": null
+}

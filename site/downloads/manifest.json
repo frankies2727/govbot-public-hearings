@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (credit Govbot Public Hearings)",
-  "meetings": 5390,
+  "meetings": 5394,
   "places": [
     {
       "code": "ak",
@@ -38,9 +38,9 @@
       "code": "chi",
       "csv": "hearings-chi.csv",
       "ics": "chi.ics",
-      "meetings": 34,
+      "meetings": 35,
       "name": "Chicago City Council",
-      "upcoming": 11
+      "upcoming": 12
     },
     {
       "code": "cle",
@@ -118,17 +118,17 @@
       "code": "ga",
       "csv": "hearings-ga.csv",
       "ics": "ga.ics",
-      "meetings": 5,
+      "meetings": 7,
       "name": "Georgia",
-      "upcoming": 0
+      "upcoming": 2
     },
     {
       "code": "gu",
       "csv": "hearings-gu.csv",
       "ics": "gu.ics",
-      "meetings": 605,
+      "meetings": 606,
       "name": "Guam",
-      "upcoming": 1
+      "upcoming": 2
     },
     {
       "code": "hi",

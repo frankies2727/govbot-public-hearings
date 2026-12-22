@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:30:03Z",
+  "generated_at": "2026-12-22T15:09:25Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -7,14 +7,14 @@
       "name": "USA (Federal)",
       "participation": "public_comment",
       "portal_url": "https://www.regulations.gov/",
-      "open_total": 216,
+      "open_total": 234,
       "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F22%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
-      "notice_total": 784,
+      "notice_total": 810,
       "notice_categories": [
         {
           "key": "rfi",
           "label": "Requests for ideas & information",
-          "total": 25
+          "total": 27
         },
         {
           "key": "environment",
@@ -24,12 +24,12 @@
         {
           "key": "permits",
           "label": "Permits, licenses & approvals",
-          "total": 93
+          "total": 98
         },
         {
           "key": "meetings",
           "label": "Meetings & listening sessions",
-          "total": 4
+          "total": 5
         },
         {
           "key": "privacy",
@@ -39,12 +39,12 @@
         {
           "key": "paperwork",
           "label": "Forms & paperwork reviews",
-          "total": 532
+          "total": 543
         },
         {
           "key": "other",
           "label": "Other notices",
-          "total": 101
+          "total": 108
         }
       ],
       "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F22%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
@@ -119,6 +119,12 @@
       "name": "Florida",
       "participation": "appearance_form",
       "portal_url": "https://www.myfloridahouse.gov/Sections/Committees/AppearanceRequestForm.aspx"
+    },
+    {
+      "code": "ga",
+      "name": "Georgia",
+      "participation": "contact_only",
+      "portal_url": "https://www.legis.ga.gov/"
     },
     {
       "code": "gu",
@@ -233,7 +239,7 @@
     "us": 21,
     "al": 2,
     "az": 92,
-    "chi": 11,
+    "chi": 12,
     "co": 12,
     "cook": 1,
     "cps": 1,
@@ -241,7 +247,8 @@
     "cta": 12,
     "dc": 5,
     "fl": 2,
-    "gu": 1,
+    "ga": 2,
+    "gu": 2,
     "hi": 1,
     "ia": 2,
     "la": 3,
@@ -735,26 +742,26 @@
       "category": "meetings"
     },
     {
-      "id": "us-2026-24958",
+      "id": "us-2026-26038",
       "jurisdiction": "us",
       "chamber": "federal",
-      "committee": "National Oceanic and Atmospheric Administration",
-      "title": "Deep Seabed Mining: Notice of Receipt of Application for Deep Seabed Mining Exploration License and Announcement of Public Comment Period and Virtual Public Hearing",
-      "scheduled_iso": "2027-02-08",
-      "scheduled_display": "Comments due Feb 8, 2027",
+      "committee": "Food and Drug Administration",
+      "title": "Advancing Consumer Choice Through Early, Efficient Sponsor Support Pilot Meeting Program; Pilot Program Announcement",
+      "scheduled_iso": "2027-02-05",
+      "scheduled_display": "Comments due Feb 5, 2027",
       "timezone": null,
-      "location": "Online · Federal Register",
+      "location": "Online · Regulations.gov",
       "status": "open",
       "bills": [
         {
-          "id": "2026-24958",
-          "title": "Deep Seabed Mining: Notice of Receipt of Application for Deep Seabed Mining Exploration License and Announcement of Public Comment Period and Virtual Public Hearing",
-          "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24958/deep-seabed-mining-notice-of-receipt-of-application-for-deep-seabed-mining-exploration-license-and",
+          "id": "FDA_FRDOC_0001-14681",
+          "title": "Advancing Consumer Choice Through Early, Efficient Sponsor Support Pilot Meeting Program; Pilot Program Announcement",
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26038/advancing-consumer-choice-through-early-efficient-sponsor-support-pilot-meeting-program-pilot",
           "slips": null
         }
       ],
-      "details_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24958/deep-seabed-mining-notice-of-receipt-of-application-for-deep-seabed-mining-exploration-license-and",
-      "witness_slip_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24958/deep-seabed-mining-notice-of-receipt-of-application-for-deep-seabed-mining-exploration-license-and",
+      "details_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26038/advancing-consumer-choice-through-early-efficient-sponsor-support-pilot-meeting-program-pilot",
+      "witness_slip_url": "https://www.regulations.gov/commenton/FDA_FRDOC_0001-14681",
       "source": "federalregister.gov",
       "category": "meetings"
     },
@@ -2392,6 +2399,23 @@
       "source": "chicityclerkelms.chicago.gov"
     },
     {
+      "id": "chi-01fca74e-13fe-f111-a2d0-001dd803894a",
+      "jurisdiction": "chi",
+      "chamber": "other",
+      "committee": "Committee on Finance",
+      "title": "",
+      "scheduled_iso": "2027-01-12T10:00:00",
+      "scheduled_display": "2027-01-12T10:00:00",
+      "timezone": "America/Chicago",
+      "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=01FCA74E-13FE-F111-A2D0-001DD803894A",
+      "witness_slip_url": null,
+      "source": "chicityclerkelms.chicago.gov",
+      "comment_deadline": "2026-01-11T10:00:00"
+    },
+    {
       "id": "chi-83fcfff3-57fd-f111-a2d0-001dd80fdad3",
       "jurisdiction": "chi",
       "chamber": "other",
@@ -3239,6 +3263,38 @@
       "details_url": "https://www.flsenate.gov/Committees/Show/ED/2027"
     },
     {
+      "id": "ga-os-00c4dad678b3",
+      "jurisdiction": "ga",
+      "chamber": "joint",
+      "committee": "Joint Election Equipment Specifications and Standards Committee",
+      "title": "",
+      "scheduled_iso": "2026-12-23T10:00:00",
+      "scheduled_display": "2026-12-23T10:00:00",
+      "timezone": "America/New_York",
+      "location": "State Capitol, 307 CLOB, 206 Washington St SW, Atlanta, GA 30334",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legis.ga.gov",
+      "calendar_url": "https://www.legis.ga.gov/schedule/all"
+    },
+    {
+      "id": "ga-os-3f1f36115326",
+      "jurisdiction": "ga",
+      "chamber": "senate",
+      "committee": "Senate Election Equipment Specifications and Standards Committee",
+      "title": "",
+      "scheduled_iso": "2026-12-23T10:00:00",
+      "scheduled_display": "2026-12-23T10:00:00",
+      "timezone": "America/New_York",
+      "location": "State Capitol, 307 CLOB, 206 Washington St SW, Atlanta, GA 30334",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legis.ga.gov",
+      "details_url": "https://www.legis.ga.gov/api/document/agendas/senate/JtElection12.22.26.pdf"
+    },
+    {
       "id": "gu-os-5737bb30ffe7",
       "jurisdiction": "gu",
       "chamber": "other",
@@ -3250,6 +3306,29 @@
       "location": "Speaker Antonio R. Unpingco Legislative Session Hall in the Guam Congress Building.",
       "status": "scheduled",
       "bills": [],
+      "witness_slip_url": null,
+      "source": "guamlegislature.com",
+      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/"
+    },
+    {
+      "id": "gu-os-76e21b9539d4",
+      "jurisdiction": "gu",
+      "chamber": "other",
+      "committee": "* PRESENTATION for Resolution No. 249-38 (LS) -Senator Vincent A.V. Borja",
+      "title": "Presentation of Resolution No. 249-38",
+      "scheduled_iso": "2026-12-28T10:30:00",
+      "scheduled_display": "2026-12-28T10:30:00",
+      "timezone": "Pacific/Guam",
+      "location": "Large Conference Room, Adelup, Governor's Complex",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "R24938",
+          "url": null,
+          "slips": null,
+          "title": "Relative to commending the Honorable Lourdes Aflague Leon Guerrero, I Maga'hågan Guåhan , and the Honorable Joshua Franquez Tenorio, I Segundu Na Maga'låhen Guåhan , on the completion of two historic terms of public service to the people of Guam; and extending Un Dångkolo Na Si Yu'os Ma'åse' for their steadfast leadership, fiscal stewardship, and enduring dedication to Inafa'maolek"
+        }
+      ],
       "witness_slip_url": null,
       "source": "guamlegislature.com",
       "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/"

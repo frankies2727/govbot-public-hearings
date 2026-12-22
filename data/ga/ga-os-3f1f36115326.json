@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Election Equipment Specifications and Standards Committee",
+  "details_url": "https://www.legis.ga.gov/api/document/agendas/senate/JtElection12.22.26.pdf",
+  "first_seen": "2026-12-22T15:09:25Z",
+  "id": "ga-os-3f1f36115326",
+  "jurisdiction": "ga",
+  "location": "State Capitol, 307 CLOB, 206 Washington St SW, Atlanta, GA 30334",
+  "scheduled_display": "2026-12-23T10:00:00",
+  "scheduled_iso": "2026-12-23T10:00:00",
+  "source": "www.legis.ga.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

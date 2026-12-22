@@ -1,4 +1,11 @@
 {
+  "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=01FCA74E-13FE-F111-A2D0-001DD803894A": [
+    [
+      "",
+      false
+    ],
+    "2026-12-22"
+  ],
   "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=3220B252-41FA-F111-A2CE-001DD800DBB0": [
     [
       "",
@@ -383,6 +390,13 @@
       false
     ],
     "2026-12-19"
+  ],
+  "https://www.legis.ga.gov/api/document/agendas/senate/JtElection12.22.26.pdf": [
+    [
+      "",
+      false
+    ],
+    "2026-12-22"
   ],
   "https://www.legmt.gov/event/s-education-and-cultural-resources-eds-2/": [
     [

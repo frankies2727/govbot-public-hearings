@@ -23,4 +23,13 @@ DESCRIPTION:Håfa Adai\, I Liheslaturan Guåhan will resume Session on Mond
 LOCATION:Speaker Antonio R. Unpingco Legislative Session Hall in the Guam C
  ongress Building.
 END:VEVENT
+BEGIN:VEVENT
+UID:gu-os-76e21b9539d4@govbot-public-hearings
+DTSTAMP:20261222T150925Z
+DTSTART:20261228T003000Z
+SUMMARY:* PRESENTATION for Resolution No. 249-38 (LS) -Senator Vincent A.V.
+  Borja
+DESCRIPTION:Presentation of Resolution No. 249-38\nBills: R24938
+LOCATION:Large Conference Room\, Adelup\, Governor's Complex
+END:VEVENT
 END:VCALENDAR
