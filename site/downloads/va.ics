@@ -37,6 +37,22 @@ DESCRIPTION:
 LOCATION:Senate Room C\, Room 311\, General Assembly Building
 END:VEVENT
 BEGIN:VEVENT
+UID:va-os-e6818bbf295a@govbot-public-hearings
+DTSTAMP:20261222T235931Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:Press Conference: Solar on Schools Legislation
+DESCRIPTION:
+LOCATION:House Briefing Room\, Room 209\, General Assembly Building
+END:VEVENT
+BEGIN:VEVENT
+UID:va-os-1e4b6a06a363@govbot-public-hearings
+DTSTAMP:20261222T235931Z
+DTSTART:20270112T153000Z
+SUMMARY:Press Conference: Virginia Poverty Law Center
+DESCRIPTION:
+LOCATION:House Briefing Room\, Room 209\, General Assembly Building
+END:VEVENT
+BEGIN:VEVENT
 UID:va-os-c1eb813235a4@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20270115T143000Z

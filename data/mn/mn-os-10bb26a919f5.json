@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Regent Candidate Advisory Council",
+  "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2353",
+  "first_seen": "2026-12-22T23:59:31Z",
+  "id": "mn-os-10bb26a919f5",
+  "jurisdiction": "mn",
+  "location": "",
+  "scheduled_display": "2027-01-06T09:30:00",
+  "scheduled_iso": "2027-01-06T09:30:00",
+  "source": "www.leg.mn.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

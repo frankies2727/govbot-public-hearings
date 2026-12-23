@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Legislative Budget Office Oversight Commission",
+  "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2351",
+  "first_seen": "2026-12-22T23:59:31Z",
+  "id": "mn-os-79f12e1b20f4",
+  "jurisdiction": "mn",
+  "location": "",
+  "scheduled_display": "2027-01-07T13:00:00",
+  "scheduled_iso": "2027-01-07T13:00:00",
+  "source": "www.leg.mn.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:09:25Z",
+  "generated_at": "2026-12-22T23:59:31Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -7,9 +7,9 @@
       "name": "USA (Federal)",
       "participation": "public_comment",
       "portal_url": "https://www.regulations.gov/",
-      "open_total": 234,
+      "open_total": 238,
       "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F22%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
-      "notice_total": 810,
+      "notice_total": 809,
       "notice_categories": [
         {
           "key": "rfi",
@@ -44,7 +44,7 @@
         {
           "key": "other",
           "label": "Other notices",
-          "total": 108
+          "total": 107
         }
       ],
       "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F22%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
@@ -193,6 +193,12 @@
       "portal_url": "https://www.gencourt.state.nh.us/"
     },
     {
+      "code": "ok",
+      "name": "Oklahoma",
+      "participation": "contact_only",
+      "portal_url": "https://www.oklegislature.gov/"
+    },
+    {
       "code": "sc",
       "name": "South Carolina",
       "participation": "contact_only",
@@ -238,8 +244,8 @@
   "counts": {
     "us": 21,
     "al": 2,
-    "az": 92,
-    "chi": 12,
+    "az": 93,
+    "chi": 15,
     "co": 12,
     "cook": 1,
     "cps": 1,
@@ -247,22 +253,23 @@
     "cta": 12,
     "dc": 5,
     "fl": 2,
-    "ga": 2,
+    "ga": 1,
     "gu": 2,
     "hi": 1,
     "ia": 2,
     "la": 3,
     "ma": 3,
     "me": 1,
-    "mn": 7,
+    "mn": 12,
     "ms": 20,
-    "mt": 5,
+    "mt": 7,
     "nc": 2,
-    "nh": 22,
-    "sc": 1,
+    "nh": 23,
+    "ok": 1,
+    "sc": 2,
     "sd": 12,
     "tn": 15,
-    "va": 44,
+    "va": 46,
     "wa": 2,
     "wi": 2,
     "wv": 15
@@ -372,18 +379,18 @@
       "scheduled_iso": "2026-12-22",
       "scheduled_display": "Comments due Dec 22, 2026",
       "timezone": null,
-      "location": "Online · Regulations.gov",
+      "location": "Online · Federal Register",
       "status": "open",
       "bills": [
         {
-          "id": "FDA-2025-D-4023-0001",
+          "id": "2026-21670",
           "title": "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Availability",
           "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21670/action-levels-for-cadmium-in-processed-food-intended-for-babies-and-young-children-draft-guidance",
           "slips": null
         }
       ],
       "details_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21670/action-levels-for-cadmium-in-processed-food-intended-for-babies-and-young-children-draft-guidance",
-      "witness_slip_url": "https://www.regulations.gov/commenton/FDA-2025-D-4023-0001",
+      "witness_slip_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21670/action-levels-for-cadmium-in-processed-food-intended-for-babies-and-young-children-draft-guidance",
       "source": "federalregister.gov"
     },
     {
@@ -754,14 +761,14 @@
       "status": "open",
       "bills": [
         {
-          "id": "FDA_FRDOC_0001-14681",
+          "id": "FDA-2026-N-15182-0001",
           "title": "Advancing Consumer Choice Through Early, Efficient Sponsor Support Pilot Meeting Program; Pilot Program Announcement",
           "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26038/advancing-consumer-choice-through-early-efficient-sponsor-support-pilot-meeting-program-pilot",
           "slips": null
         }
       ],
       "details_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26038/advancing-consumer-choice-through-early-efficient-sponsor-support-pilot-meeting-program-pilot",
-      "witness_slip_url": "https://www.regulations.gov/commenton/FDA_FRDOC_0001-14681",
+      "witness_slip_url": "https://www.regulations.gov/commenton/FDA-2026-N-15182-0001",
       "source": "federalregister.gov",
       "category": "meetings"
     },
@@ -871,6 +878,22 @@
       "scheduled_display": "2027-01-05T09:00:00",
       "timezone": "America/Phoenix",
       "location": "Capitol Museum",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.azleg.gov",
+      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+    },
+    {
+      "id": "az-os-91ea7f1a9818",
+      "jurisdiction": "az",
+      "chamber": "other",
+      "committee": "A Screening of Two Americans",
+      "title": "",
+      "scheduled_iso": "2027-01-05T16:00:00",
+      "scheduled_display": "2027-01-05T16:00:00",
+      "timezone": "America/Phoenix",
+      "location": "House Lawn",
       "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,
@@ -2334,6 +2357,23 @@
       "source": "chicityclerkelms.chicago.gov"
     },
     {
+      "id": "chi-f843177d-59fe-f111-a2d0-001dd80b58e5",
+      "jurisdiction": "chi",
+      "chamber": "other",
+      "committee": "Committee on Budget and Government Operations",
+      "title": "Votes may be taken.",
+      "scheduled_iso": "2026-12-28T09:30:00",
+      "scheduled_display": "2026-12-28T09:30:00",
+      "timezone": "America/Chicago",
+      "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=F843177D-59FE-F111-A2D0-001DD80B58E5",
+      "witness_slip_url": null,
+      "source": "chicityclerkelms.chicago.gov",
+      "comment_deadline": "2026-12-24T09:00:00"
+    },
+    {
       "id": "chi-5c85e6af-7df9-f111-a2ce-001dd800dbb0",
       "jurisdiction": "chi",
       "chamber": "other",
@@ -2414,6 +2454,39 @@
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
       "comment_deadline": "2026-01-11T10:00:00"
+    },
+    {
+      "id": "chi-6ebe7ecf-2cfe-f111-a2d0-001dd803894a",
+      "jurisdiction": "chi",
+      "chamber": "other",
+      "committee": "Committee on Public Safety",
+      "title": "",
+      "scheduled_iso": "2027-01-13T10:00:00",
+      "scheduled_display": "2027-01-13T10:00:00",
+      "timezone": "America/Chicago",
+      "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=6EBE7ECF-2CFE-F111-A2D0-001DD803894A",
+      "witness_slip_url": null,
+      "source": "chicityclerkelms.chicago.gov"
+    },
+    {
+      "id": "chi-334754f4-38fe-f111-a2d0-001dd80b58e5",
+      "jurisdiction": "chi",
+      "chamber": "other",
+      "committee": "Joint Committee: Public Safety; Police and Fire",
+      "title": "JOINT MEETING. Votes may be taken",
+      "scheduled_iso": "2027-01-13T11:30:00",
+      "scheduled_display": "2027-01-13T11:30:00",
+      "timezone": "America/Chicago",
+      "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=334754F4-38FE-F111-A2D0-001DD80B58E5",
+      "witness_slip_url": null,
+      "source": "chicityclerkelms.chicago.gov",
+      "comment_deadline": "2027-01-12T11:30:00"
     },
     {
       "id": "chi-83fcfff3-57fd-f111-a2d0-001dd80fdad3",
@@ -3276,23 +3349,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.ga.gov",
-      "calendar_url": "https://www.legis.ga.gov/schedule/all"
-    },
-    {
-      "id": "ga-os-3f1f36115326",
-      "jurisdiction": "ga",
-      "chamber": "senate",
-      "committee": "Senate Election Equipment Specifications and Standards Committee",
-      "title": "",
-      "scheduled_iso": "2026-12-23T10:00:00",
-      "scheduled_display": "2026-12-23T10:00:00",
-      "timezone": "America/New_York",
-      "location": "State Capitol, 307 CLOB, 206 Washington St SW, Atlanta, GA 30334",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "www.legis.ga.gov",
-      "details_url": "https://www.legis.ga.gov/api/document/agendas/senate/JtElection12.22.26.pdf"
+      "details_url": "https://Vimeo.com/showcase/9076408?autoplay=1"
     },
     {
       "id": "gu-os-5737bb30ffe7",
@@ -3587,6 +3644,22 @@
       "calendar_url": "https://www.senate.mn/committees/committee_bio.php?ls=94&cmte_id=1"
     },
     {
+      "id": "mn-os-630924b3e147",
+      "jurisdiction": "mn",
+      "chamber": "senate",
+      "committee": "Senate Regent Candidate Advisory Council",
+      "title": "",
+      "scheduled_iso": "2027-01-05T09:00:00",
+      "scheduled_display": "2027-01-05T09:00:00",
+      "timezone": "America/Chicago",
+      "location": "",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.leg.mn.gov",
+      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2352"
+    },
+    {
       "id": "mn-os-f3c9aa6fe261",
       "jurisdiction": "mn",
       "chamber": "senate",
@@ -3603,6 +3676,22 @@
       "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2228"
     },
     {
+      "id": "mn-os-10bb26a919f5",
+      "jurisdiction": "mn",
+      "chamber": "senate",
+      "committee": "Senate Regent Candidate Advisory Council",
+      "title": "",
+      "scheduled_iso": "2027-01-06T09:30:00",
+      "scheduled_display": "2027-01-06T09:30:00",
+      "timezone": "America/Chicago",
+      "location": "",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.leg.mn.gov",
+      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2353"
+    },
+    {
       "id": "mn-os-0fd1582e0083",
       "jurisdiction": "mn",
       "chamber": "senate",
@@ -3617,6 +3706,54 @@
       "witness_slip_url": null,
       "source": "www.leg.mn.gov",
       "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2310"
+    },
+    {
+      "id": "mn-os-c51feaabdb2b",
+      "jurisdiction": "mn",
+      "chamber": "senate",
+      "committee": "Senate Regent Candidate Advisory Council",
+      "title": "",
+      "scheduled_iso": "2027-01-07T09:30:00",
+      "scheduled_display": "2027-01-07T09:30:00",
+      "timezone": "America/Chicago",
+      "location": "",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.leg.mn.gov",
+      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2354"
+    },
+    {
+      "id": "mn-os-79f12e1b20f4",
+      "jurisdiction": "mn",
+      "chamber": "senate",
+      "committee": "Senate Legislative Budget Office Oversight Commission",
+      "title": "",
+      "scheduled_iso": "2027-01-07T13:00:00",
+      "scheduled_display": "2027-01-07T13:00:00",
+      "timezone": "America/Chicago",
+      "location": "",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.leg.mn.gov",
+      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2351"
+    },
+    {
+      "id": "mn-os-ca890e4fb971",
+      "jurisdiction": "mn",
+      "chamber": "senate",
+      "committee": "Senate Regent Candidate Advisory Council",
+      "title": "On the agenda: Review voting procedures; Voting For more agenda information, click here INTERPRETATION SERVICES, ACCESSIBILITY, AND ACCOMMODATION…",
+      "scheduled_iso": "2027-01-08T10:00:00",
+      "scheduled_display": "2027-01-08T10:00:00",
+      "timezone": "America/Chicago",
+      "location": "",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.leg.mn.gov",
+      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2355"
     },
     {
       "id": "mn-os-654df41c7a3b",
@@ -3971,6 +4108,38 @@
       "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens/"
     },
     {
+      "id": "mt-os-dcfcb28425b1",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) Legislative Administration (LES)",
+      "title": "",
+      "scheduled_iso": "2027-01-06T12:00:00",
+      "scheduled_display": "2027-01-06T12:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 335, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-legislative-administration-les-2/"
+    },
+    {
+      "id": "mt-os-31acbd1e2fc4",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) Legislative Administration (LES)",
+      "title": "",
+      "scheduled_iso": "2027-01-07T12:00:00",
+      "scheduled_display": "2027-01-07T12:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 335, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-legislative-administration-les/"
+    },
+    {
       "id": "mt-os-a6ae6150c4f7",
       "jurisdiction": "mt",
       "chamber": "other",
@@ -4097,6 +4266,22 @@
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
       "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2992&et=2"
+    },
+    {
+      "id": "nh-os-cf320474ce62",
+      "jurisdiction": "nh",
+      "chamber": "other",
+      "committee": "Finance",
+      "title": "",
+      "scheduled_iso": "2027-01-06T12:00:00",
+      "scheduled_display": "2027-01-06T12:00:00",
+      "timezone": "America/New_York",
+      "location": "Legislative Office Building, 33 North State Street, Concord, NH 03301, Room 210-211",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3005&et=2"
     },
     {
       "id": "nh-os-a9db270e101f",
@@ -4417,6 +4602,38 @@
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
       "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3001&et=2"
+    },
+    {
+      "id": "ok-os-4f2605eb64f5",
+      "jurisdiction": "ok",
+      "chamber": "other",
+      "committee": "A&B Public Safety Subcommittee",
+      "title": "",
+      "scheduled_iso": "2027-01-06T09:00:00",
+      "scheduled_display": "2027-01-06T09:00:00",
+      "timezone": "America/Chicago",
+      "location": "ROOM 4S5 2300 N Lincoln Blvd, Oklahoma City, OK 73105",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.okhouse.gov",
+      "details_url": "https://www.okhouse.gov/events/ap-psfty-20270106-08300000"
+    },
+    {
+      "id": "sc-os-8feb27eeb828",
+      "jurisdiction": "sc",
+      "chamber": "house",
+      "committee": "House of Representatives",
+      "title": "",
+      "scheduled_iso": "2027-01-12T12:00:00",
+      "scheduled_display": "2027-01-12T12:00:00",
+      "timezone": "America/New_York",
+      "location": "South Carolina State House, 1100 Gervais St, Columbia, SC 29208, House Chamber",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.scstatehouse.gov",
+      "calendar_url": "https://www.scstatehouse.gov/meetings.php?chamber=H"
     },
     {
       "id": "sc-os-d8bc992b2050",
@@ -4908,6 +5125,38 @@
       "scheduled_display": "2027-01-07T13:00:00",
       "timezone": "America/New_York",
       "location": "Senate Room C, Room 311, General Assembly Building",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "lis.virginia.gov",
+      "calendar_url": "https://lis.virginia.gov/schedule"
+    },
+    {
+      "id": "va-os-e6818bbf295a",
+      "jurisdiction": "va",
+      "chamber": "joint",
+      "committee": "Press Conference: Solar on Schools Legislation",
+      "title": "",
+      "scheduled_iso": "2027-01-11T00:00:00",
+      "scheduled_display": "Jan 11, 2027 · time not posted",
+      "timezone": "America/New_York",
+      "location": "House Briefing Room, Room 209, General Assembly Building",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "lis.virginia.gov",
+      "calendar_url": "https://lis.virginia.gov/schedule"
+    },
+    {
+      "id": "va-os-1e4b6a06a363",
+      "jurisdiction": "va",
+      "chamber": "joint",
+      "committee": "Press Conference: Virginia Poverty Law Center",
+      "title": "",
+      "scheduled_iso": "2027-01-12T10:30:00",
+      "scheduled_display": "2027-01-12T10:30:00",
+      "timezone": "America/New_York",
+      "location": "House Briefing Room, Room 209, General Assembly Building",
       "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,

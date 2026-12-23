@@ -29,6 +29,18 @@ URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=299
  2&et=2
 END:VEVENT
 BEGIN:VEVENT
+UID:nh-os-cf320474ce62@govbot-public-hearings
+DTSTAMP:20261222T235931Z
+DTSTART:20270106T170000Z
+SUMMARY:Finance
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=3005&et=2
+LOCATION:Legislative Office Building\, 33 North State Street\, Concord\, NH
+  03301\, Room 210-211
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=300
+ 5&et=2
+END:VEVENT
+BEGIN:VEVENT
 UID:nh-os-a9db270e101f@govbot-public-hearings
 DTSTAMP:20261215T034815Z
 DTSTART:20270108T150000Z

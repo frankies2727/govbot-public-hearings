@@ -39,6 +39,14 @@ DESCRIPTION:
 LOCATION:Minnesota Senate Bldg. 1150
 END:VEVENT
 BEGIN:VEVENT
+UID:mn-os-630924b3e147@govbot-public-hearings
+DTSTAMP:20261222T235931Z
+DTSTART:20270105T150000Z
+SUMMARY:Senate Regent Candidate Advisory Council
+DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2352
+URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2352
+END:VEVENT
+BEGIN:VEVENT
 UID:mn-os-f3c9aa6fe261@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20270106T150000Z
@@ -47,12 +55,46 @@ DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2228
 URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2228
 END:VEVENT
 BEGIN:VEVENT
+UID:mn-os-10bb26a919f5@govbot-public-hearings
+DTSTAMP:20261222T235931Z
+DTSTART:20270106T153000Z
+SUMMARY:Senate Regent Candidate Advisory Council
+DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2353
+URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2353
+END:VEVENT
+BEGIN:VEVENT
 UID:mn-os-0fd1582e0083@govbot-public-hearings
 DTSTAMP:20261128T050421Z
 DTSTART:20270106T190000Z
 SUMMARY:Senate Melissa and Mark Hortman Memorial State Park Working Group
 DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2310
 URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2310
+END:VEVENT
+BEGIN:VEVENT
+UID:mn-os-c51feaabdb2b@govbot-public-hearings
+DTSTAMP:20261222T235931Z
+DTSTART:20270107T153000Z
+SUMMARY:Senate Regent Candidate Advisory Council
+DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2354
+URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2354
+END:VEVENT
+BEGIN:VEVENT
+UID:mn-os-79f12e1b20f4@govbot-public-hearings
+DTSTAMP:20261222T235931Z
+DTSTART:20270107T190000Z
+SUMMARY:Senate Legislative Budget Office Oversight Commission
+DESCRIPTION:https://www.leg.mn.gov/cal?type=single&mtgid=c_2351
+URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2351
+END:VEVENT
+BEGIN:VEVENT
+UID:mn-os-ca890e4fb971@govbot-public-hearings
+DTSTAMP:20261222T235931Z
+DTSTART:20270108T160000Z
+SUMMARY:Senate Regent Candidate Advisory Council
+DESCRIPTION:On the agenda: Review voting procedures\; Voting For more agend
+ a information\, click here INTERPRETATION SERVICES\, ACCESSIBILITY\, AND A
+ CCOMMODATION…\nhttps://www.leg.mn.gov/cal?type=single&mtgid=c_2355
+URL:https://www.leg.mn.gov/cal?type=single&mtgid=c_2355
 END:VEVENT
 BEGIN:VEVENT
 UID:mn-os-654df41c7a3b@govbot-public-hearings

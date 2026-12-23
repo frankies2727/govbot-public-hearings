@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (credit Govbot Public Hearings)",
-  "meetings": 5394,
+  "meetings": 5409,
   "places": [
     {
       "code": "ak",
@@ -30,17 +30,17 @@
       "code": "az",
       "csv": "hearings-az.csv",
       "ics": "az.ics",
-      "meetings": 114,
+      "meetings": 115,
       "name": "Arizona",
-      "upcoming": 92
+      "upcoming": 93
     },
     {
       "code": "chi",
       "csv": "hearings-chi.csv",
       "ics": "chi.ics",
-      "meetings": 35,
+      "meetings": 38,
       "name": "Chicago City Council",
-      "upcoming": 12
+      "upcoming": 15
     },
     {
       "code": "cle",
@@ -118,9 +118,9 @@
       "code": "ga",
       "csv": "hearings-ga.csv",
       "ics": "ga.ics",
-      "meetings": 7,
+      "meetings": 6,
       "name": "Georgia",
-      "upcoming": 2
+      "upcoming": 1
     },
     {
       "code": "gu",
@@ -198,9 +198,9 @@
       "code": "mn",
       "csv": "hearings-mn.csv",
       "ics": "mn.ics",
-      "meetings": 26,
+      "meetings": 31,
       "name": "Minnesota",
-      "upcoming": 7
+      "upcoming": 12
     },
     {
       "code": "mo",
@@ -230,9 +230,9 @@
       "code": "mt",
       "csv": "hearings-mt.csv",
       "ics": "mt.ics",
-      "meetings": 31,
+      "meetings": 33,
       "name": "Montana",
-      "upcoming": 5
+      "upcoming": 7
     },
     {
       "code": "nc",
@@ -262,9 +262,9 @@
       "code": "nh",
       "csv": "hearings-nh.csv",
       "ics": "nh.ics",
-      "meetings": 216,
+      "meetings": 217,
       "name": "New Hampshire",
-      "upcoming": 22
+      "upcoming": 23
     },
     {
       "code": "nj",
@@ -294,9 +294,9 @@
       "code": "ok",
       "csv": "hearings-ok.csv",
       "ics": "ok.ics",
-      "meetings": 65,
+      "meetings": 66,
       "name": "Oklahoma",
-      "upcoming": 0
+      "upcoming": 1
     },
     {
       "code": "or",
@@ -334,9 +334,9 @@
       "code": "sc",
       "csv": "hearings-sc.csv",
       "ics": "sc.ics",
-      "meetings": 30,
+      "meetings": 31,
       "name": "South Carolina",
-      "upcoming": 1
+      "upcoming": 2
     },
     {
       "code": "sd",
@@ -374,9 +374,9 @@
       "code": "va",
       "csv": "hearings-va.csv",
       "ics": "va.ics",
-      "meetings": 81,
+      "meetings": 83,
       "name": "Virginia",
-      "upcoming": 44
+      "upcoming": 46
     },
     {
       "code": "wa",

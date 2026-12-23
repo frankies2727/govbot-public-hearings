@@ -17,6 +17,24 @@ LOCATION:Room 317\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
 URL:https://www.legmt.gov/event/s-energy-and-telecommunications-ens/
 END:VEVENT
 BEGIN:VEVENT
+UID:mt-os-dcfcb28425b1@govbot-public-hearings
+DTSTAMP:20261222T235931Z
+DTSTART:20270106T190000Z
+SUMMARY:(S) Legislative Administration (LES)
+DESCRIPTION:https://www.legmt.gov/event/s-legislative-administration-les-2/
+LOCATION:Room 335\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-legislative-administration-les-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-31acbd1e2fc4@govbot-public-hearings
+DTSTAMP:20261222T235931Z
+DTSTART:20270107T190000Z
+SUMMARY:(S) Legislative Administration (LES)
+DESCRIPTION:https://www.legmt.gov/event/s-legislative-administration-les/
+LOCATION:Room 335\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-legislative-administration-les/
+END:VEVENT
+BEGIN:VEVENT
 UID:mt-os-a6ae6150c4f7@govbot-public-hearings
 DTSTAMP:20261218T225622Z
 DTSTART:20270107T220000Z

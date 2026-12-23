@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "calendar_url": "https://lis.virginia.gov/schedule",
+  "chamber": "joint",
+  "committee": "Press Conference: Solar on Schools Legislation",
+  "first_seen": "2026-12-22T23:59:31Z",
+  "id": "va-os-e6818bbf295a",
+  "jurisdiction": "va",
+  "location": "House Briefing Room, Room 209, General Assembly Building",
+  "scheduled_display": "Jan 11, 2027 · time not posted",
+  "scheduled_iso": "2027-01-11T00:00:00",
+  "source": "lis.virginia.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

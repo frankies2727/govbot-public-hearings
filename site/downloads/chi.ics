@@ -57,6 +57,18 @@ URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=98ACED91-7DF9-F
  111-A2CE-001DD800DBB0
 END:VEVENT
 BEGIN:VEVENT
+UID:chi-f843177d-59fe-f111-a2d0-001dd80b58e5@govbot-public-hearings
+DTSTAMP:20261222T235931Z
+DTSTART:20261228T153000Z
+SUMMARY:Committee on Budget and Government Operations
+DESCRIPTION:Votes may be taken.\nhttps://chicityclerkelms.chicago.gov/Meeti
+ ng/?meetingId=F843177D-59FE-F111-A2D0-001DD80B58E5
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=F843177D-59FE-F
+ 111-A2D0-001DD80B58E5
+END:VEVENT
+BEGIN:VEVENT
 UID:chi-5c85e6af-7df9-f111-a2ce-001dd800dbb0@govbot-public-hearings
 DTSTAMP:20261217T010632Z
 DTSTART:20261228T160000Z
@@ -115,6 +127,30 @@ LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=01FCA74E-13FE-F
  111-A2D0-001DD803894A
+END:VEVENT
+BEGIN:VEVENT
+UID:chi-6ebe7ecf-2cfe-f111-a2d0-001dd803894a@govbot-public-hearings
+DTSTAMP:20261222T235931Z
+DTSTART:20270113T160000Z
+SUMMARY:Committee on Public Safety
+DESCRIPTION:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=6EBE7EC
+ F-2CFE-F111-A2D0-001DD803894A
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=6EBE7ECF-2CFE-F
+ 111-A2D0-001DD803894A
+END:VEVENT
+BEGIN:VEVENT
+UID:chi-334754f4-38fe-f111-a2d0-001dd80b58e5@govbot-public-hearings
+DTSTAMP:20261222T235931Z
+DTSTART:20270113T173000Z
+SUMMARY:Joint Committee: Public Safety\; Police and Fire
+DESCRIPTION:JOINT MEETING. Votes may be taken\nhttps://chicityclerkelms.chi
+ cago.gov/Meeting/?meetingId=334754F4-38FE-F111-A2D0-001DD80B58E5
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=334754F4-38FE-F
+ 111-A2D0-001DD80B58E5
 END:VEVENT
 BEGIN:VEVENT
 UID:chi-83fcfff3-57fd-f111-a2d0-001dd80fdad3@govbot-public-hearings
