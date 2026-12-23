@@ -13,6 +13,13 @@
     ],
     "2026-12-22"
   ],
+  "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=0998B4C9-E3FE-F111-A2D0-001DD803894A": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
   "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=3220B252-41FA-F111-A2CE-001DD800DBB0": [
     [
       "",
@@ -41,13 +48,6 @@
     ],
     "2026-12-21"
   ],
-  "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=98ACED91-7DF9-F111-A2CE-001DD800DBB0": [
-    [
-      "",
-      false
-    ],
-    "2026-12-21"
-  ],
   "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9B86D724-7DF9-F111-A2CE-001DD800DBB0": [
     [
       "",
@@ -68,6 +68,13 @@
       false
     ],
     "2026-12-22"
+  ],
+  "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=C3DD2EB9-FEFE-F111-A2D0-001DD80EFCF5": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
   ],
   "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9647&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A": [
     [
@@ -377,6 +384,55 @@
     ],
     "2026-12-22"
   ],
+  "https://sdlegislature.gov/api/Documents/310737.html": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://sdlegislature.gov/api/Documents/310738.html": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://sdlegislature.gov/api/Documents/310739.html": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://sdlegislature.gov/api/Documents/310740.html": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://sdlegislature.gov/api/Documents/311467.html": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://sdlegislature.gov/api/Documents/311468.html": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://sdlegislature.gov/api/Documents/311469.html": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
   "https://www.flsenate.gov/Committees/Show/AG/2027": [
     [
       "",
@@ -440,6 +496,34 @@
     ],
     "2026-12-22"
   ],
+  "https://www.leg.mn.gov/cal?type=single&mtgid=c_2356": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/legislative-consumer-committee-lcc/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/s-business-labor-and-economic-affairs-bus-2/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/s-business-labor-and-economic-affairs-bus/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
   "https://www.legmt.gov/event/s-education-and-cultural-resources-eds-2/": [
     [
       "",
@@ -475,6 +559,48 @@
     ],
     "2026-12-22"
   ],
+  "https://www.legmt.gov/event/s-fish-and-game-fis/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/s-highways-and-transportation-his/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/s-judiciary-jus-2/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/s-judiciary-jus-3/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/s-judiciary-jus-4/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/s-judiciary-jus/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
   "https://www.legmt.gov/event/s-legislative-administration-les-2/": [
     [
       "",
@@ -488,6 +614,76 @@
       false
     ],
     "2026-12-22"
+  ],
+  "https://www.legmt.gov/event/s-state-administration-sts-2/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/s-state-administration-sts/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/s-taxation-tas-2/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/s-taxation-tas-3/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/s-taxation-tas/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/senate-floor-session-12/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/senate-floor-session-24/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/senate-floor-session-25/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/senate-floor-session-27/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/senate-floor-session-28/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
   ],
   "https://www.ncleg.gov/LegislativeCalendarEvent/134384": [
     [

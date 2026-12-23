@@ -7,6 +7,44 @@ X-WR-CALNAME:Montana hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:mt-os-dba9c16dfd62@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20261230T170000Z
+SUMMARY:Legislative Consumer Committee (LCC)
+DESCRIPTION:https://www.legmt.gov/event/legislative-consumer-committee-lcc/
+LOCATION:Room 154\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/legislative-consumer-committee-lcc/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-baa55ec1573c@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270104T190000Z
+SUMMARY:Senate Floor Session
+DESCRIPTION:https://www.legmt.gov/event/senate-floor-session-28/
+LOCATION:Senate Chamber\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59
+ 601
+URL:https://www.legmt.gov/event/senate-floor-session-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-da8078b7f39c@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270105T160000Z
+SUMMARY:(S) Judiciary (JUS)
+DESCRIPTION:https://www.legmt.gov/event/s-judiciary-jus/
+LOCATION:Room 303\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-judiciary-jus/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-25386f075e7a@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270105T200000Z
+SUMMARY:Senate Floor Session
+DESCRIPTION:https://www.legmt.gov/event/senate-floor-session-27/
+LOCATION:Senate Chamber\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59
+ 601
+URL:https://www.legmt.gov/event/senate-floor-session-27/
+END:VEVENT
+BEGIN:VEVENT
 UID:mt-os-02bd29c4e8a4@govbot-public-hearings
 DTSTAMP:20261218T225622Z
 DTSTART:20270105T220000Z
@@ -15,6 +53,53 @@ DESCRIPTION:https://www.legmt.gov/event/s-energy-and-telecommunications-ens
  /
 LOCATION:Room 317\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
 URL:https://www.legmt.gov/event/s-energy-and-telecommunications-ens/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-14462bdee585@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270105T220000Z
+SUMMARY:(S) Fish and Game (FIS)
+DESCRIPTION:https://www.legmt.gov/event/s-fish-and-game-fis/
+LOCATION:Room 405\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-fish-and-game-fis/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-7585e066d810@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270105T220000Z
+SUMMARY:(S) Highways and Transportation (HIS)
+DESCRIPTION:https://www.legmt.gov/event/s-highways-and-transportation-his/
+LOCATION:Room 422\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-highways-and-transportation-his/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-22d1cd94e61e@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270106T150000Z
+SUMMARY:(S) Business\, Labor and Economic Affairs (BUS)
+DESCRIPTION:https://www.legmt.gov/event/s-business-labor-and-economic-affai
+ rs-bus-2/
+LOCATION:Room 422\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-business-labor-and-economic-affairs-bus-2
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-40ae8c9cfc43@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270106T150000Z
+SUMMARY:(S) Judiciary (JUS)
+DESCRIPTION:https://www.legmt.gov/event/s-judiciary-jus-4/
+LOCATION:Room 303\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-judiciary-jus-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-b2a9e7d784f9@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270106T160000Z
+SUMMARY:(S) Taxation (TAS)
+DESCRIPTION:https://www.legmt.gov/event/s-taxation-tas/
+LOCATION:Room 405\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-taxation-tas/
 END:VEVENT
 BEGIN:VEVENT
 UID:mt-os-dcfcb28425b1@govbot-public-hearings
@@ -26,6 +111,53 @@ LOCATION:Room 335\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
 URL:https://www.legmt.gov/event/s-legislative-administration-les-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:mt-os-95848ae749a3@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270106T200000Z
+SUMMARY:Senate Floor Session
+DESCRIPTION:https://www.legmt.gov/event/senate-floor-session-25/
+LOCATION:Senate Chamber\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59
+ 601
+URL:https://www.legmt.gov/event/senate-floor-session-25/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-c8089c90b3df@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270106T220000Z
+SUMMARY:(S) State Administration (STS)
+DESCRIPTION:https://www.legmt.gov/event/s-state-administration-sts-2/
+LOCATION:Room 335\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-state-administration-sts-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-4f8788445ef7@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270107T150000Z
+SUMMARY:(S) Business\, Labor and Economic Affairs (BUS)
+DESCRIPTION:https://www.legmt.gov/event/s-business-labor-and-economic-affai
+ rs-bus/
+LOCATION:Room 422\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-business-labor-and-economic-affairs-bus/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-c7a2a6a92f3b@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270107T150000Z
+SUMMARY:(S) Judiciary (JUS)
+DESCRIPTION:https://www.legmt.gov/event/s-judiciary-jus-3/
+LOCATION:Room 303\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-judiciary-jus-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-704d037d03b2@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270107T160000Z
+SUMMARY:(S) Taxation (TAS)
+DESCRIPTION:https://www.legmt.gov/event/s-taxation-tas-2/
+LOCATION:Room 405\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-taxation-tas-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:mt-os-31acbd1e2fc4@govbot-public-hearings
 DTSTAMP:20261222T235931Z
 DTSTART:20270107T190000Z
@@ -33,6 +165,16 @@ SUMMARY:(S) Legislative Administration (LES)
 DESCRIPTION:https://www.legmt.gov/event/s-legislative-administration-les/
 LOCATION:Room 335\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
 URL:https://www.legmt.gov/event/s-legislative-administration-les/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-87c5b2a5af21@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270107T200000Z
+SUMMARY:Senate Floor Session
+DESCRIPTION:https://www.legmt.gov/event/senate-floor-session-24/
+LOCATION:Senate Chamber\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59
+ 601
+URL:https://www.legmt.gov/event/senate-floor-session-24/
 END:VEVENT
 BEGIN:VEVENT
 UID:mt-os-a6ae6150c4f7@govbot-public-hearings
@@ -43,6 +185,43 @@ DESCRIPTION:https://www.legmt.gov/event/s-energy-and-telecommunications-ens
  -2/
 LOCATION:Room 317\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
 URL:https://www.legmt.gov/event/s-energy-and-telecommunications-ens-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-2d8013cf85b6@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270108T150000Z
+SUMMARY:(S) Judiciary (JUS)
+DESCRIPTION:https://www.legmt.gov/event/s-judiciary-jus-2/
+LOCATION:Room 303\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-judiciary-jus-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-1f42ac9e0ef5@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270108T160000Z
+SUMMARY:(S) Taxation (TAS)
+DESCRIPTION:https://www.legmt.gov/event/s-taxation-tas-3/
+LOCATION:Room 405\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-taxation-tas-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-decdbd713166@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270108T211500Z
+SUMMARY:Senate Floor Session
+DESCRIPTION:https://www.legmt.gov/event/senate-floor-session-12/
+LOCATION:Senate Chamber\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59
+ 601
+URL:https://www.legmt.gov/event/senate-floor-session-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-322bfa9c072b@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20270108T220000Z
+SUMMARY:(S) State Administration (STS)
+DESCRIPTION:https://www.legmt.gov/event/s-state-administration-sts/
+LOCATION:Room 335\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-state-administration-sts/
 END:VEVENT
 BEGIN:VEVENT
 UID:mt-os-38fcf3fd9521@govbot-public-hearings
@@ -71,7 +250,7 @@ DTSTART:20270118T220000Z
 SUMMARY:(S) Education and Cultural Resources (EDS)
 DESCRIPTION:https://www.legmt.gov/event/s-education-and-cultural-resources-
  eds/
-LOCATION:tbd\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+LOCATION:Room 405\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
 URL:https://www.legmt.gov/event/s-education-and-cultural-resources-eds/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "senate",
+  "committee": "Senate Floor Session",
+  "details_url": "https://www.legmt.gov/event/senate-floor-session-12/",
+  "first_seen": "2026-12-23T23:54:27Z",
+  "id": "mt-os-decdbd713166",
+  "jurisdiction": "mt",
+  "location": "Senate Chamber, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+  "scheduled_display": "2027-01-08T14:15:00",
+  "scheduled_iso": "2027-01-08T14:15:00",
+  "source": "www.legmt.gov",
+  "status": "scheduled",
+  "timezone": "America/Denver",
+  "title": "",
+  "witness_slip_url": null
+}

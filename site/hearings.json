@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:03:03Z",
+  "generated_at": "2026-12-23T23:54:27Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -7,9 +7,9 @@
       "name": "USA (Federal)",
       "participation": "public_comment",
       "portal_url": "https://www.regulations.gov/",
-      "open_total": 236,
+      "open_total": 245,
       "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F23%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
-      "notice_total": 797,
+      "notice_total": 818,
       "notice_categories": [
         {
           "key": "rfi",
@@ -39,12 +39,12 @@
         {
           "key": "paperwork",
           "label": "Forms & paperwork reviews",
-          "total": 532
+          "total": 547
         },
         {
           "key": "other",
           "label": "Other notices",
-          "total": 107
+          "total": 113
         }
       ],
       "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F23%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
@@ -151,6 +151,12 @@
       "portal_url": "https://legis.la.gov/"
     },
     {
+      "code": "ma",
+      "name": "Massachusetts",
+      "participation": "written_testimony",
+      "portal_url": "https://malegislature.gov/"
+    },
+    {
       "code": "me",
       "name": "Maine",
       "participation": "written_testimony",
@@ -172,8 +178,7 @@
       "code": "mt",
       "name": "Montana",
       "participation": "public_comment",
-      "portal_url": "https://participate.legmt.gov/",
-      "last_confirmed": "2026-12-22T23:59:31Z"
+      "portal_url": "https://participate.legmt.gov/"
     },
     {
       "code": "nc",
@@ -191,8 +196,7 @@
       "code": "ok",
       "name": "Oklahoma",
       "participation": "contact_only",
-      "portal_url": "https://www.oklegislature.gov/",
-      "last_confirmed": "2026-12-22T23:59:31Z"
+      "portal_url": "https://www.oklegislature.gov/"
     },
     {
       "code": "sc",
@@ -233,9 +237,9 @@
   ],
   "counts": {
     "us": 21,
-    "al": 2,
+    "al": 3,
     "az": 92,
-    "chi": 14,
+    "chi": 18,
     "co": 12,
     "cook": 1,
     "cps": 1,
@@ -248,10 +252,11 @@
     "hi": 1,
     "ia": 2,
     "la": 3,
+    "ma": 3,
     "me": 2,
-    "mn": 12,
+    "mn": 13,
     "ms": 20,
-    "mt": 7,
+    "mt": 26,
     "nc": 2,
     "nh": 23,
     "ok": 1,
@@ -759,6 +764,22 @@
       "witness_slip_url": "https://www.regulations.gov/commenton/FDA-2026-N-15182-0001",
       "source": "federalregister.gov",
       "category": "meetings"
+    },
+    {
+      "id": "al-os-9db79042e422",
+      "jurisdiction": "al",
+      "chamber": "house",
+      "committee": "Jefferson County House Standing Committee Meeting",
+      "title": "Voting on Chair and Vice Chair of House Standing Committee",
+      "scheduled_iso": "2026-12-29T11:00:00",
+      "scheduled_display": "2026-12-29T11:00:00",
+      "timezone": "America/Chicago",
+      "location": "Birmingham Business Alliance 2117 2nd Ave North, Birmingham 35203",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "alaleg.gov",
+      "calendar_url": "https://alaleg.gov/schedule/meetings"
     },
     {
       "id": "al-os-0b7ccc730393",
@@ -2301,14 +2322,76 @@
       "jurisdiction": "chi",
       "chamber": "other",
       "committee": "City Council",
-      "title": "",
+      "title": "Cancelled",
       "scheduled_iso": "2026-12-24T10:00:00",
       "scheduled_display": "2026-12-24T10:00:00",
       "timezone": "America/Chicago",
       "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
-      "status": "scheduled",
+      "status": "canceled",
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=98ACED91-7DF9-F111-A2CE-001DD800DBB0",
+      "witness_slip_url": null,
+      "source": "chicityclerkelms.chicago.gov"
+    },
+    {
+      "id": "chi-0998b4c9-e3fe-f111-a2d0-001dd803894a",
+      "jurisdiction": "chi",
+      "chamber": "other",
+      "committee": "Committee on Finance",
+      "title": "",
+      "scheduled_iso": "2026-12-27T12:00:00",
+      "scheduled_display": "2026-12-27T12:00:00",
+      "timezone": "America/Chicago",
+      "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "O2026-0029643",
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=C6CDA0AA-AECC-F111-A05C-001DD80B58E5",
+          "govbot_title": "Amendment of Municipal Code Titles 1, 2, 3, 4, 9, 10, 14X, 16 and 18 (2027 Revenue Ordinance)",
+          "govbot_tags": [
+            "budget & taxes"
+          ]
+        },
+        {
+          "id": "O2026-0030781",
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=7A7B4E67-6FF9-F111-A2D0-001DD800CF87",
+          "govbot_title": "Amendment of Municipal Code Titles 1, 2, 3, 4, 9, 10, 14X, 16, 18 (2027 Revenue Ordinance_v2)",
+          "govbot_tags": [
+            "budget & taxes"
+          ]
+        },
+        {
+          "id": "O2026-0029645",
+          "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=820D9F70-AFCC-F111-A05C-001DD80B58E5",
+          "govbot_title": "Fiscal Year 2027 Tax Levy",
+          "govbot_tags": [
+            "budget & taxes"
+          ]
+        },
+        {
+          "id": "O2026-0029650",
+          "url": null
+        }
+      ],
+      "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=0998B4C9-E3FE-F111-A2D0-001DD803894A",
+      "witness_slip_url": null,
+      "source": "chicityclerkelms.chicago.gov",
+      "comment_deadline": "2026-12-26T12:00:00"
+    },
+    {
+      "id": "chi-02846c7e-e9fe-f111-a2d0-001dd80b58e5",
+      "jurisdiction": "chi",
+      "chamber": "other",
+      "committee": "City Council",
+      "title": "Special Meeting for immediate consideration of various items from the Committee on Finance and the Committee on Budget and Government Operations",
+      "scheduled_iso": "2026-12-27T13:00:00",
+      "scheduled_display": "2026-12-27T13:00:00",
+      "timezone": "America/Chicago",
+      "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=02846C7E-E9FE-F111-A2D0-001DD80B58E5",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov"
     },
@@ -2335,8 +2418,8 @@
       "chamber": "other",
       "committee": "City Council",
       "title": "",
-      "scheduled_iso": "2026-12-28T10:00:00",
-      "scheduled_display": "2026-12-28T10:00:00",
+      "scheduled_iso": "2026-12-28T12:00:00",
+      "scheduled_display": "2026-12-28T12:00:00",
       "timezone": "America/Chicago",
       "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
       "status": "scheduled",
@@ -2358,6 +2441,22 @@
       "status": "scheduled",
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9C1F24CE-7DF9-F111-A2CE-001DD800DBB0",
+      "witness_slip_url": null,
+      "source": "chicityclerkelms.chicago.gov"
+    },
+    {
+      "id": "chi-c3dd2eb9-fefe-f111-a2d0-001dd80efcf5",
+      "jurisdiction": "chi",
+      "chamber": "other",
+      "committee": "Committee on Ethics and Government Oversight",
+      "title": "",
+      "scheduled_iso": "2027-01-06T10:00:00",
+      "scheduled_display": "2027-01-06T10:00:00",
+      "timezone": "America/Chicago",
+      "location": "201A, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=C3DD2EB9-FEFE-F111-A2D0-001DD80EFCF5",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov"
     },
@@ -2460,6 +2559,22 @@
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
       "comment_deadline": "2027-01-11T17:00:00"
+    },
+    {
+      "id": "chi-f479228d-f7fe-f111-a2d0-001dd80b58e5",
+      "jurisdiction": "chi",
+      "chamber": "other",
+      "committee": "Committee on Economic, Capital and Technology Development",
+      "title": "Written Comment due Tuesday, January 12 at 12pm",
+      "scheduled_iso": "2027-01-13T13:00:00",
+      "scheduled_display": "2027-01-13T13:00:00",
+      "timezone": "America/Chicago",
+      "location": "201A, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=F479228D-F7FE-F111-A2D0-001DD80B58E5",
+      "witness_slip_url": null,
+      "source": "chicityclerkelms.chicago.gov"
     },
     {
       "id": "chi-3220b252-41fa-f111-a2ce-001dd800dbb0",
@@ -3427,6 +3542,83 @@
       "details_url": "https://www.legis.la.gov/legis/Agenda.aspx?m=6267"
     },
     {
+      "id": "ma-joint-5832",
+      "jurisdiction": "ma",
+      "chamber": "joint",
+      "committee": "Joint Committee on Environment and Natural Resources",
+      "title": "Late Files",
+      "scheduled_iso": "2026-12-28T09:00:00",
+      "scheduled_display": "2026-12-28T09:00:00",
+      "timezone": "America/New_York",
+      "location": "Written Testimony Only · 24 Beacon Street · Boston, MA",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "H5741",
+          "slips": null,
+          "url": "https://malegislature.gov/Bills/194/H5741",
+          "title": "An Act authorizing the City of Somerville to regulate anticoagulant rodenticides"
+        }
+      ],
+      "details_url": "https://malegislature.gov/Events/Hearings/Detail/5832",
+      "witness_slip_url": "https://malegislature.gov/Events/Hearings/Detail/5832",
+      "source": "malegislature.gov"
+    },
+    {
+      "id": "ma-joint-5834",
+      "jurisdiction": "ma",
+      "chamber": "joint",
+      "committee": "Joint Committee on Transportation",
+      "title": "Regarding a lately filed piece of legislation.",
+      "scheduled_iso": "2026-12-29T09:00:00",
+      "scheduled_display": "2026-12-29T09:00:00",
+      "timezone": "America/New_York",
+      "location": "Written Testimony Only · 24 Beacon Street · Boston, MA",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "H5681",
+          "slips": null,
+          "url": "https://malegislature.gov/Bills/194/H5681",
+          "title": "An Act relative to the Massachusetts Bay Transportation Authority red line extension",
+          "govbot_title": "An Act relative to the Massachusetts Bay Transportation Authority red line extension",
+          "govbot_tags": [
+            "transportation"
+          ]
+        }
+      ],
+      "details_url": "https://malegislature.gov/Events/Hearings/Detail/5834",
+      "witness_slip_url": "https://malegislature.gov/Events/Hearings/Detail/5834",
+      "source": "malegislature.gov"
+    },
+    {
+      "id": "ma-joint-5835",
+      "jurisdiction": "ma",
+      "chamber": "joint",
+      "committee": "Joint Committee on Revenue",
+      "title": "Miscellaneous & Late Files VI",
+      "scheduled_iso": "2026-12-29T09:00:00",
+      "scheduled_display": "2026-12-29T09:00:00",
+      "timezone": "America/New_York",
+      "location": "Written Testimony Only · 24 Beacon Street · Boston, MA",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "H5718",
+          "slips": null,
+          "url": "https://malegislature.gov/Bills/194/H5718",
+          "title": "An Act authorizing the Town of Groton to establish a means-tested senior citizen property tax exemption",
+          "govbot_title": "An Act authorizing the Town of Groton to establish a means-tested senior citizen property tax exemption",
+          "govbot_tags": [
+            "budget & taxes"
+          ]
+        }
+      ],
+      "details_url": "https://malegislature.gov/Events/Hearings/Detail/5835",
+      "witness_slip_url": "https://malegislature.gov/Events/Hearings/Detail/5835",
+      "source": "malegislature.gov"
+    },
+    {
       "id": "me-os-7a9c29306483",
       "jurisdiction": "me",
       "chamber": "other",
@@ -3548,6 +3740,22 @@
       "witness_slip_url": null,
       "source": "www.leg.mn.gov",
       "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2352"
+    },
+    {
+      "id": "mn-os-963043fb3fc1",
+      "jurisdiction": "mn",
+      "chamber": "senate",
+      "committee": "Senate Lessard-Sams Outdoor Heritage Council",
+      "title": "",
+      "scheduled_iso": "2027-01-06T08:30:00",
+      "scheduled_display": "2027-01-06T08:30:00",
+      "timezone": "America/Chicago",
+      "location": "",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.leg.mn.gov",
+      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2356"
     },
     {
       "id": "mn-os-f3c9aa6fe261",
@@ -3982,116 +4190,420 @@
       "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
     },
     {
-      "bills": [],
+      "id": "mt-os-dba9c16dfd62",
+      "jurisdiction": "mt",
       "chamber": "other",
-      "committee": "(S) Energy and Telecommunications (ENS)",
-      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens/",
+      "committee": "Legislative Consumer Committee (LCC)",
+      "title": "",
+      "scheduled_iso": "2026-12-30T10:00:00",
+      "scheduled_display": "2026-12-30T10:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 154, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/legislative-consumer-committee-lcc/"
+    },
+    {
+      "id": "mt-os-baa55ec1573c",
+      "jurisdiction": "mt",
+      "chamber": "senate",
+      "committee": "Senate Floor Session",
+      "title": "",
+      "scheduled_iso": "2027-01-04T12:00:00",
+      "scheduled_display": "2027-01-04T12:00:00",
+      "timezone": "America/Denver",
+      "location": "Senate Chamber, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/senate-floor-session-28/"
+    },
+    {
+      "id": "mt-os-da8078b7f39c",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) Judiciary (JUS)",
+      "title": "",
+      "scheduled_iso": "2027-01-05T09:00:00",
+      "scheduled_display": "2027-01-05T09:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 303, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-judiciary-jus/"
+    },
+    {
+      "id": "mt-os-25386f075e7a",
+      "jurisdiction": "mt",
+      "chamber": "senate",
+      "committee": "Senate Floor Session",
+      "title": "",
+      "scheduled_iso": "2027-01-05T13:00:00",
+      "scheduled_display": "2027-01-05T13:00:00",
+      "timezone": "America/Denver",
+      "location": "Senate Chamber, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/senate-floor-session-27/"
+    },
+    {
       "id": "mt-os-02bd29c4e8a4",
       "jurisdiction": "mt",
-      "location": "Room 317, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
-      "scheduled_display": "2027-01-05T15:00:00",
-      "scheduled_iso": "2027-01-05T15:00:00",
-      "source": "www.legmt.gov",
-      "status": "scheduled",
-      "timezone": "America/Denver",
+      "chamber": "other",
+      "committee": "(S) Energy and Telecommunications (ENS)",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2027-01-05T15:00:00",
+      "scheduled_display": "2027-01-05T15:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 317, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens/"
     },
     {
-      "bills": [],
+      "id": "mt-os-14462bdee585",
+      "jurisdiction": "mt",
       "chamber": "other",
-      "committee": "(S) Legislative Administration (LES)",
-      "details_url": "https://www.legmt.gov/event/s-legislative-administration-les-2/",
+      "committee": "(S) Fish and Game (FIS)",
+      "title": "",
+      "scheduled_iso": "2027-01-05T15:00:00",
+      "scheduled_display": "2027-01-05T15:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 405, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-fish-and-game-fis/"
+    },
+    {
+      "id": "mt-os-7585e066d810",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) Highways and Transportation (HIS)",
+      "title": "",
+      "scheduled_iso": "2027-01-05T15:00:00",
+      "scheduled_display": "2027-01-05T15:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 422, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-highways-and-transportation-his/"
+    },
+    {
+      "id": "mt-os-22d1cd94e61e",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) Business, Labor and Economic Affairs (BUS)",
+      "title": "",
+      "scheduled_iso": "2027-01-06T08:00:00",
+      "scheduled_display": "2027-01-06T08:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 422, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-business-labor-and-economic-affairs-bus-2/"
+    },
+    {
+      "id": "mt-os-40ae8c9cfc43",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) Judiciary (JUS)",
+      "title": "",
+      "scheduled_iso": "2027-01-06T08:00:00",
+      "scheduled_display": "2027-01-06T08:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 303, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-judiciary-jus-4/"
+    },
+    {
+      "id": "mt-os-b2a9e7d784f9",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) Taxation (TAS)",
+      "title": "",
+      "scheduled_iso": "2027-01-06T09:00:00",
+      "scheduled_display": "2027-01-06T09:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 405, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-taxation-tas/"
+    },
+    {
       "id": "mt-os-dcfcb28425b1",
       "jurisdiction": "mt",
-      "location": "Room 335, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
-      "scheduled_display": "2027-01-06T12:00:00",
-      "scheduled_iso": "2027-01-06T12:00:00",
-      "source": "www.legmt.gov",
-      "status": "scheduled",
-      "timezone": "America/Denver",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "(S) Legislative Administration (LES)",
-      "details_url": "https://www.legmt.gov/event/s-legislative-administration-les/",
+      "title": "",
+      "scheduled_iso": "2027-01-06T12:00:00",
+      "scheduled_display": "2027-01-06T12:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 335, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-legislative-administration-les-2/"
+    },
+    {
+      "id": "mt-os-95848ae749a3",
+      "jurisdiction": "mt",
+      "chamber": "senate",
+      "committee": "Senate Floor Session",
+      "title": "",
+      "scheduled_iso": "2027-01-06T13:00:00",
+      "scheduled_display": "2027-01-06T13:00:00",
+      "timezone": "America/Denver",
+      "location": "Senate Chamber, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/senate-floor-session-25/"
+    },
+    {
+      "id": "mt-os-c8089c90b3df",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) State Administration (STS)",
+      "title": "",
+      "scheduled_iso": "2027-01-06T15:00:00",
+      "scheduled_display": "2027-01-06T15:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 335, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-state-administration-sts-2/"
+    },
+    {
+      "id": "mt-os-4f8788445ef7",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) Business, Labor and Economic Affairs (BUS)",
+      "title": "",
+      "scheduled_iso": "2027-01-07T08:00:00",
+      "scheduled_display": "2027-01-07T08:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 422, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-business-labor-and-economic-affairs-bus/"
+    },
+    {
+      "id": "mt-os-c7a2a6a92f3b",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) Judiciary (JUS)",
+      "title": "",
+      "scheduled_iso": "2027-01-07T08:00:00",
+      "scheduled_display": "2027-01-07T08:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 303, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-judiciary-jus-3/"
+    },
+    {
+      "id": "mt-os-704d037d03b2",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) Taxation (TAS)",
+      "title": "",
+      "scheduled_iso": "2027-01-07T09:00:00",
+      "scheduled_display": "2027-01-07T09:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 405, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-taxation-tas-2/"
+    },
+    {
       "id": "mt-os-31acbd1e2fc4",
       "jurisdiction": "mt",
-      "location": "Room 335, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
-      "scheduled_display": "2027-01-07T12:00:00",
-      "scheduled_iso": "2027-01-07T12:00:00",
-      "source": "www.legmt.gov",
-      "status": "scheduled",
-      "timezone": "America/Denver",
+      "chamber": "other",
+      "committee": "(S) Legislative Administration (LES)",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2027-01-07T12:00:00",
+      "scheduled_display": "2027-01-07T12:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 335, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-legislative-administration-les/"
     },
     {
+      "id": "mt-os-87c5b2a5af21",
+      "jurisdiction": "mt",
+      "chamber": "senate",
+      "committee": "Senate Floor Session",
+      "title": "",
+      "scheduled_iso": "2027-01-07T13:00:00",
+      "scheduled_display": "2027-01-07T13:00:00",
+      "timezone": "America/Denver",
+      "location": "Senate Chamber, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
       "bills": [],
-      "chamber": "other",
-      "committee": "(S) Energy and Telecommunications (ENS)",
-      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-2/",
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/senate-floor-session-24/"
+    },
+    {
       "id": "mt-os-a6ae6150c4f7",
       "jurisdiction": "mt",
-      "location": "Room 317, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
-      "scheduled_display": "2027-01-07T15:00:00",
-      "scheduled_iso": "2027-01-07T15:00:00",
-      "source": "www.legmt.gov",
-      "status": "scheduled",
-      "timezone": "America/Denver",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
-      "chamber": "other",
-      "committee": "(S) Education and Cultural Resources (EDS)",
-      "details_url": "https://www.legmt.gov/event/s-education-and-cultural-resources-eds-2/",
-      "id": "mt-os-38fcf3fd9521",
-      "jurisdiction": "mt",
-      "location": "Room 405, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
-      "scheduled_display": "2027-01-11T15:00:00",
-      "scheduled_iso": "2027-01-11T15:00:00",
-      "source": "www.legmt.gov",
-      "status": "scheduled",
-      "timezone": "America/Denver",
-      "title": "",
-      "witness_slip_url": null
-    },
-    {
-      "bills": [],
       "chamber": "other",
       "committee": "(S) Energy and Telecommunications (ENS)",
-      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-3/",
-      "id": "mt-os-074a9b22f980",
-      "jurisdiction": "mt",
-      "location": "Room 317, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
-      "scheduled_display": "2027-01-12T15:00:00",
-      "scheduled_iso": "2027-01-12T15:00:00",
-      "source": "www.legmt.gov",
-      "status": "scheduled",
-      "timezone": "America/Denver",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2027-01-07T15:00:00",
+      "scheduled_display": "2027-01-07T15:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 317, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-2/"
     },
     {
+      "id": "mt-os-2d8013cf85b6",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) Judiciary (JUS)",
+      "title": "",
+      "scheduled_iso": "2027-01-08T08:00:00",
+      "scheduled_display": "2027-01-08T08:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 303, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
       "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-judiciary-jus-2/"
+    },
+    {
+      "id": "mt-os-1f42ac9e0ef5",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) Taxation (TAS)",
+      "title": "",
+      "scheduled_iso": "2027-01-08T09:00:00",
+      "scheduled_display": "2027-01-08T09:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 405, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-taxation-tas-3/"
+    },
+    {
+      "id": "mt-os-decdbd713166",
+      "jurisdiction": "mt",
+      "chamber": "senate",
+      "committee": "Senate Floor Session",
+      "title": "",
+      "scheduled_iso": "2027-01-08T14:15:00",
+      "scheduled_display": "2027-01-08T14:15:00",
+      "timezone": "America/Denver",
+      "location": "Senate Chamber, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/senate-floor-session-12/"
+    },
+    {
+      "id": "mt-os-322bfa9c072b",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) State Administration (STS)",
+      "title": "",
+      "scheduled_iso": "2027-01-08T15:00:00",
+      "scheduled_display": "2027-01-08T15:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 335, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-state-administration-sts/"
+    },
+    {
+      "id": "mt-os-38fcf3fd9521",
+      "jurisdiction": "mt",
       "chamber": "other",
       "committee": "(S) Education and Cultural Resources (EDS)",
-      "details_url": "https://www.legmt.gov/event/s-education-and-cultural-resources-eds/",
+      "title": "",
+      "scheduled_iso": "2027-01-11T15:00:00",
+      "scheduled_display": "2027-01-11T15:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 405, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-education-and-cultural-resources-eds-2/"
+    },
+    {
+      "id": "mt-os-074a9b22f980",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) Energy and Telecommunications (ENS)",
+      "title": "",
+      "scheduled_iso": "2027-01-12T15:00:00",
+      "scheduled_display": "2027-01-12T15:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 317, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-3/"
+    },
+    {
       "id": "mt-os-c68faa6c860d",
       "jurisdiction": "mt",
-      "location": "tbd, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
-      "scheduled_display": "2027-01-18T15:00:00",
-      "scheduled_iso": "2027-01-18T15:00:00",
-      "source": "www.legmt.gov",
-      "status": "scheduled",
-      "timezone": "America/Denver",
+      "chamber": "other",
+      "committee": "(S) Education and Cultural Resources (EDS)",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2027-01-18T15:00:00",
+      "scheduled_display": "2027-01-18T15:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 405, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-education-and-cultural-resources-eds/"
     },
     {
       "id": "nc-cal-134384",
@@ -4494,20 +5006,20 @@
       "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3001&et=2"
     },
     {
-      "bills": [],
-      "chamber": "other",
-      "committee": "A&B Public Safety Subcommittee",
-      "details_url": "https://www.okhouse.gov/events/ap-psfty-20270106-08300000",
       "id": "ok-os-4f2605eb64f5",
       "jurisdiction": "ok",
-      "location": "ROOM 4S5 2300 N Lincoln Blvd, Oklahoma City, OK 73105",
-      "scheduled_display": "2027-01-06T09:00:00",
-      "scheduled_iso": "2027-01-06T09:00:00",
-      "source": "www.okhouse.gov",
-      "status": "scheduled",
-      "timezone": "America/Chicago",
+      "chamber": "other",
+      "committee": "A&B Public Safety Subcommittee",
       "title": "",
-      "witness_slip_url": null
+      "scheduled_iso": "2027-01-06T09:00:00",
+      "scheduled_display": "2027-01-06T09:00:00",
+      "timezone": "America/Chicago",
+      "location": "ROOM 4S5 2300 N Lincoln Blvd, Oklahoma City, OK 73105",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.okhouse.gov",
+      "details_url": "https://www.okhouse.gov/events/ap-psfty-20270106-08300000"
     },
     {
       "id": "sc-os-8feb27eeb828",
@@ -4542,13 +5054,13 @@
       "calendar_url": "https://www.scstatehouse.gov/meetings.php?chamber=S"
     },
     {
-      "id": "sd-os-f79fd6c2f659",
+      "id": "sd-os-139b42073328",
       "jurisdiction": "sd",
       "chamber": "other",
       "committee": "South Dakota-Ireland Trade Commission",
       "title": "",
-      "scheduled_iso": "2026-12-28T16:30:00",
-      "scheduled_display": "2026-12-28T16:30:00",
+      "scheduled_iso": "2026-12-28T14:00:00",
+      "scheduled_display": "2026-12-28T14:00:00",
       "timezone": "America/Chicago",
       "location": "Room 412, 500 E Capitol Ave, Pierre, SD 57501",
       "status": "scheduled",
@@ -4619,7 +5131,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "calendar_url": "https://sdlegislature.gov/Session/Committee/1344/Detail"
+      "details_url": "https://sdlegislature.gov/api/Documents/310737.html"
     },
     {
       "id": "sd-os-f39c05422027",
@@ -4635,7 +5147,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "calendar_url": "https://sdlegislature.gov/Session/Committee/1344/Detail"
+      "details_url": "https://sdlegislature.gov/api/Documents/310738.html"
     },
     {
       "id": "sd-os-3df627d95d91",
@@ -4651,7 +5163,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "calendar_url": "https://sdlegislature.gov/Session/Committee/1344/Detail"
+      "details_url": "https://sdlegislature.gov/api/Documents/310739.html"
     },
     {
       "id": "sd-os-aff327a2bca3",
@@ -4667,7 +5179,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "calendar_url": "https://sdlegislature.gov/Session/Committee/1344/Detail"
+      "details_url": "https://sdlegislature.gov/api/Documents/310740.html"
     },
     {
       "id": "sd-os-ea0953b26375",
@@ -4683,7 +5195,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "calendar_url": "https://sdlegislature.gov/Session/Committee/1344/Detail"
+      "details_url": "https://sdlegislature.gov/api/Documents/311467.html"
     },
     {
       "id": "sd-os-cd04f22ee710",
@@ -4699,7 +5211,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "calendar_url": "https://sdlegislature.gov/Session/Committee/1344/Detail"
+      "details_url": "https://sdlegislature.gov/api/Documents/311468.html"
     },
     {
       "id": "sd-os-9fde58378ecf",
@@ -4715,7 +5227,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "calendar_url": "https://sdlegislature.gov/Session/Committee/1344/Detail"
+      "details_url": "https://sdlegislature.gov/api/Documents/311469.html"
     },
     {
       "id": "sd-os-f14ce3d8f366",

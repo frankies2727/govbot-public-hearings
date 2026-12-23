@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "(S) Fish and Game (FIS)",
+  "details_url": "https://www.legmt.gov/event/s-fish-and-game-fis/",
+  "first_seen": "2026-12-23T23:54:27Z",
+  "id": "mt-os-14462bdee585",
+  "jurisdiction": "mt",
+  "location": "Room 405, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+  "scheduled_display": "2027-01-05T15:00:00",
+  "scheduled_iso": "2027-01-05T15:00:00",
+  "source": "www.legmt.gov",
+  "status": "scheduled",
+  "timezone": "America/Denver",
+  "title": "",
+  "witness_slip_url": null
+}

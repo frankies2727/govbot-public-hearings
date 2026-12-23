@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "(S) Judiciary (JUS)",
+  "details_url": "https://www.legmt.gov/event/s-judiciary-jus/",
+  "first_seen": "2026-12-23T23:54:27Z",
+  "id": "mt-os-da8078b7f39c",
+  "jurisdiction": "mt",
+  "location": "Room 303, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+  "scheduled_display": "2027-01-05T09:00:00",
+  "scheduled_iso": "2027-01-05T09:00:00",
+  "source": "www.legmt.gov",
+  "status": "scheduled",
+  "timezone": "America/Denver",
+  "title": "",
+  "witness_slip_url": null
+}

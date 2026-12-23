@@ -7,9 +7,9 @@ X-WR-CALNAME:South Dakota hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:sd-os-f79fd6c2f659@govbot-public-hearings
-DTSTAMP:20261218T225622Z
-DTSTART:20261228T223000Z
+UID:sd-os-139b42073328@govbot-public-hearings
+DTSTAMP:20261223T235427Z
+DTSTART:20261228T200000Z
 SUMMARY:South Dakota-Ireland Trade Commission
 DESCRIPTION:https://sdlegislature.gov/Interim/Committee/521/Detail
 LOCATION:Room 412\, 500 E Capitol Ave\, Pierre\, SD 57501
@@ -47,56 +47,63 @@ UID:sd-os-8548787df805@govbot-public-hearings
 DTSTAMP:20261215T034815Z
 DTSTART:20270112T221500Z
 SUMMARY:Joint Committee on Appropriations
-DESCRIPTION:
+DESCRIPTION:https://sdlegislature.gov/api/Documents/310737.html
 LOCATION:Room 362\, 500 E Capitol Ave\, Pierre\, SD 57501
+URL:https://sdlegislature.gov/api/Documents/310737.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sd-os-f39c05422027@govbot-public-hearings
 DTSTAMP:20261215T034815Z
 DTSTART:20270113T134500Z
 SUMMARY:Joint Committee on Appropriations
-DESCRIPTION:
+DESCRIPTION:https://sdlegislature.gov/api/Documents/310738.html
 LOCATION:Room 362\, 500 E Capitol Ave\, Pierre\, SD 57501
+URL:https://sdlegislature.gov/api/Documents/310738.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sd-os-3df627d95d91@govbot-public-hearings
 DTSTAMP:20261215T034815Z
 DTSTART:20270114T134500Z
 SUMMARY:Joint Committee on Appropriations
-DESCRIPTION:
+DESCRIPTION:https://sdlegislature.gov/api/Documents/310739.html
 LOCATION:Room 362\, 500 E Capitol Ave\, Pierre\, SD 57501
+URL:https://sdlegislature.gov/api/Documents/310739.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sd-os-aff327a2bca3@govbot-public-hearings
 DTSTAMP:20261215T034815Z
 DTSTART:20270115T134500Z
 SUMMARY:Joint Committee on Appropriations
-DESCRIPTION:
+DESCRIPTION:https://sdlegislature.gov/api/Documents/310740.html
 LOCATION:Room 362\, 500 E Capitol Ave\, Pierre\, SD 57501
+URL:https://sdlegislature.gov/api/Documents/310740.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sd-os-ea0953b26375@govbot-public-hearings
 DTSTAMP:20261221T170124Z
 DTSTART:20270119T143000Z
 SUMMARY:Joint Committee on Appropriations
-DESCRIPTION:
+DESCRIPTION:https://sdlegislature.gov/api/Documents/311467.html
 LOCATION:Room 362\, 500 E Capitol Ave\, Pierre\, SD 57501
+URL:https://sdlegislature.gov/api/Documents/311467.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sd-os-cd04f22ee710@govbot-public-hearings
 DTSTAMP:20261221T170124Z
 DTSTART:20270120T143000Z
 SUMMARY:Joint Committee on Appropriations
-DESCRIPTION:
+DESCRIPTION:https://sdlegislature.gov/api/Documents/311468.html
 LOCATION:Room 362\, 500 E Capitol Ave\, Pierre\, SD 57501
+URL:https://sdlegislature.gov/api/Documents/311468.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sd-os-9fde58378ecf@govbot-public-hearings
 DTSTAMP:20261221T170124Z
 DTSTART:20270121T143000Z
 SUMMARY:Joint Committee on Appropriations
-DESCRIPTION:
+DESCRIPTION:https://sdlegislature.gov/api/Documents/311469.html
 LOCATION:Room 362\, 500 E Capitol Ave\, Pierre\, SD 57501
+URL:https://sdlegislature.gov/api/Documents/311469.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sd-os-f14ce3d8f366@govbot-public-hearings

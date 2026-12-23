@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://sdlegislature.gov/Session/Committee/1344/Detail",
   "chamber": "joint",
   "committee": "Joint Committee on Appropriations",
+  "details_url": "https://sdlegislature.gov/api/Documents/310740.html",
   "first_seen": "2026-12-15T03:48:15Z",
   "id": "sd-os-aff327a2bca3",
   "jurisdiction": "sd",

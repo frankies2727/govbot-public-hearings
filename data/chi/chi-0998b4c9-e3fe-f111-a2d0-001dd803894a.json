@@ -1,0 +1,35 @@
+{
+  "bills": [
+    {
+      "id": "O2026-0029643",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=C6CDA0AA-AECC-F111-A05C-001DD80B58E5"
+    },
+    {
+      "id": "O2026-0030781",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=7A7B4E67-6FF9-F111-A2D0-001DD800CF87"
+    },
+    {
+      "id": "O2026-0029645",
+      "url": "https://chicityclerkelms.chicago.gov/Matter/?matterId=820D9F70-AFCC-F111-A05C-001DD80B58E5"
+    },
+    {
+      "id": "O2026-0029650",
+      "url": null
+    }
+  ],
+  "chamber": "other",
+  "comment_deadline": "2026-12-26T12:00:00",
+  "committee": "Committee on Finance",
+  "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=0998B4C9-E3FE-F111-A2D0-001DD803894A",
+  "first_seen": "2026-12-23T23:54:27Z",
+  "id": "chi-0998b4c9-e3fe-f111-a2d0-001dd803894a",
+  "jurisdiction": "chi",
+  "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+  "scheduled_display": "2026-12-27T12:00:00",
+  "scheduled_iso": "2026-12-27T12:00:00",
+  "source": "chicityclerkelms.chicago.gov",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "",
+  "witness_slip_url": null
+}
