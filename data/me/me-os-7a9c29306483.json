@@ -1,0 +1,23 @@
+{
+  "bills": [
+    {
+      "id": "LD1",
+      "slips": null,
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280105931"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Appropriations and Financial Affairs",
+  "details_url": "https://legislature.maine.gov/audio/#228?event=98262&startDate=2026-12-30T12:00:00-05:00",
+  "first_seen": "2026-12-23T15:03:03Z",
+  "id": "me-os-7a9c29306483",
+  "jurisdiction": "me",
+  "location": "Maine State House, 210 State St, Augusta, ME 04330, Room 228",
+  "scheduled_display": "2026-12-30T12:00:00",
+  "scheduled_iso": "2026-12-30T12:00:00",
+  "source": "legislature.maine.gov",
+  "status": "scheduled",
+  "timezone": "America/New_York",
+  "title": "",
+  "witness_slip_url": null
+}

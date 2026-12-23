@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:59:31Z",
+  "generated_at": "2026-12-23T15:03:03Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -7,14 +7,14 @@
       "name": "USA (Federal)",
       "participation": "public_comment",
       "portal_url": "https://www.regulations.gov/",
-      "open_total": 238,
-      "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F22%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
-      "notice_total": 809,
+      "open_total": 236,
+      "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F23%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
+      "notice_total": 797,
       "notice_categories": [
         {
           "key": "rfi",
           "label": "Requests for ideas & information",
-          "total": 27
+          "total": 26
         },
         {
           "key": "environment",
@@ -39,7 +39,7 @@
         {
           "key": "paperwork",
           "label": "Forms & paperwork reviews",
-          "total": 543
+          "total": 532
         },
         {
           "key": "other",
@@ -47,7 +47,7 @@
           "total": 107
         }
       ],
-      "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F22%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
+      "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F23%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
     },
     {
       "code": "al",
@@ -151,12 +151,6 @@
       "portal_url": "https://legis.la.gov/"
     },
     {
-      "code": "ma",
-      "name": "Massachusetts",
-      "participation": "written_testimony",
-      "portal_url": "https://malegislature.gov/"
-    },
-    {
       "code": "me",
       "name": "Maine",
       "participation": "written_testimony",
@@ -178,7 +172,8 @@
       "code": "mt",
       "name": "Montana",
       "participation": "public_comment",
-      "portal_url": "https://participate.legmt.gov/"
+      "portal_url": "https://participate.legmt.gov/",
+      "last_confirmed": "2026-12-22T23:59:31Z"
     },
     {
       "code": "nc",
@@ -196,7 +191,8 @@
       "code": "ok",
       "name": "Oklahoma",
       "participation": "contact_only",
-      "portal_url": "https://www.oklegislature.gov/"
+      "portal_url": "https://www.oklegislature.gov/",
+      "last_confirmed": "2026-12-22T23:59:31Z"
     },
     {
       "code": "sc",
@@ -229,12 +225,6 @@
       "portal_url": "https://app.leg.wa.gov/csi/"
     },
     {
-      "code": "wi",
-      "name": "Wisconsin",
-      "participation": "written_testimony",
-      "portal_url": "https://docs.legis.wisconsin.gov/"
-    },
-    {
       "code": "wv",
       "name": "West Virginia",
       "participation": "contact_only",
@@ -244,12 +234,12 @@
   "counts": {
     "us": 21,
     "al": 2,
-    "az": 93,
-    "chi": 15,
+    "az": 92,
+    "chi": 14,
     "co": 12,
     "cook": 1,
     "cps": 1,
-    "ct": 16,
+    "ct": 15,
     "cta": 12,
     "dc": 5,
     "fl": 2,
@@ -258,8 +248,7 @@
     "hi": 1,
     "ia": 2,
     "la": 3,
-    "ma": 3,
-    "me": 1,
+    "me": 2,
     "mn": 12,
     "ms": 20,
     "mt": 7,
@@ -269,130 +258,11 @@
     "sc": 2,
     "sd": 12,
     "tn": 15,
-    "va": 46,
+    "va": 45,
     "wa": 2,
-    "wi": 2,
     "wv": 15
   },
   "hearings": [
-    {
-      "id": "us-2026-21643",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Treasury Department",
-      "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Trump Accounts Qualified Class Contribution Application",
-      "scheduled_iso": "2026-12-22",
-      "scheduled_display": "Comments due Dec 22, 2026",
-      "timezone": null,
-      "location": "Online · Federal Register",
-      "status": "open",
-      "bills": [
-        {
-          "id": "2026-21643",
-          "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Trump Accounts Qualified Class Contribution Application",
-          "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21643/agency-information-collection-activities-proposed-collection-comment-request-trump-accounts",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21643/agency-information-collection-activities-proposed-collection-comment-request-trump-accounts",
-      "witness_slip_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21643/agency-information-collection-activities-proposed-collection-comment-request-trump-accounts",
-      "source": "federalregister.gov",
-      "category": "paperwork"
-    },
-    {
-      "id": "us-2026-21644",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Indian Health Service",
-      "title": "Request for Public Comment: 60-Day Notice for Reinstated Collection: Division of Urban Indian Affairs Uniform Data System and Budget Formulation",
-      "scheduled_iso": "2026-12-22",
-      "scheduled_display": "Comments due Dec 22, 2026",
-      "timezone": null,
-      "location": "Online · Regulations.gov",
-      "status": "open",
-      "bills": [
-        {
-          "id": "IHS_FRDOC_0001-0560",
-          "title": "Request for Public Comment: 60-Day Notice for Reinstated Collection: Division of Urban Indian Affairs Uniform Data System and Budget Formulation",
-          "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21644/request-for-public-comment-60-day-notice-for-reinstated-collection-division-of-urban-indian-affairs",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21644/request-for-public-comment-60-day-notice-for-reinstated-collection-division-of-urban-indian-affairs",
-      "witness_slip_url": "https://www.regulations.gov/commenton/IHS_FRDOC_0001-0560",
-      "source": "federalregister.gov",
-      "category": "rfi"
-    },
-    {
-      "id": "us-2026-21658",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Food and Nutrition Administration",
-      "title": "Supplemental Nutrition Assistance Program: Electronic Benefits Transfer Card Security Measures",
-      "scheduled_iso": "2026-12-22",
-      "scheduled_display": "Comments due Dec 22, 2026",
-      "timezone": null,
-      "location": "Online · Regulations.gov",
-      "status": "open",
-      "bills": [
-        {
-          "id": "FNA-2026-0496-0001",
-          "title": "Supplemental Nutrition Assistance Program: Electronic Benefits Transfer Card Security Measures",
-          "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21658/supplemental-nutrition-assistance-program-electronic-benefits-transfer-card-security-measures",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21658/supplemental-nutrition-assistance-program-electronic-benefits-transfer-card-security-measures",
-      "witness_slip_url": "https://www.regulations.gov/commenton/FNA-2026-0496-0001",
-      "source": "federalregister.gov"
-    },
-    {
-      "id": "us-2026-21660",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Housing and Urban Development Department",
-      "title": "60-Day Notice of Proposed Information Collection: Consolidated Plan, Annual Action Plan & Annual Performance Report",
-      "scheduled_iso": "2026-12-22",
-      "scheduled_display": "Comments due Dec 22, 2026",
-      "timezone": null,
-      "location": "Online · Regulations.gov",
-      "status": "open",
-      "bills": [
-        {
-          "id": "HUD-2025-0003-0011",
-          "title": "60-Day Notice of Proposed Information Collection: Consolidated Plan, Annual Action Plan & Annual Performance Report",
-          "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21660/60-day-notice-of-proposed-information-collection-consolidated-plan-annual-action-plan-and-annual",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21660/60-day-notice-of-proposed-information-collection-consolidated-plan-annual-action-plan-and-annual",
-      "witness_slip_url": "https://www.regulations.gov/commenton/HUD-2025-0003-0011",
-      "source": "federalregister.gov",
-      "category": "paperwork"
-    },
-    {
-      "id": "us-2026-21670",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Food and Drug Administration",
-      "title": "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Availability",
-      "scheduled_iso": "2026-12-22",
-      "scheduled_display": "Comments due Dec 22, 2026",
-      "timezone": null,
-      "location": "Online · Federal Register",
-      "status": "open",
-      "bills": [
-        {
-          "id": "2026-21670",
-          "title": "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Availability",
-          "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21670/action-levels-for-cadmium-in-processed-food-intended-for-babies-and-young-children-draft-guidance",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21670/action-levels-for-cadmium-in-processed-food-intended-for-babies-and-young-children-draft-guidance",
-      "witness_slip_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21670/action-levels-for-cadmium-in-processed-food-intended-for-babies-and-young-children-draft-guidance",
-      "source": "federalregister.gov"
-    },
     {
       "id": "us-2026-19538",
       "jurisdiction": "us",
@@ -440,6 +310,54 @@
       "witness_slip_url": "https://www.regulations.gov/commenton/FWS-R7-ES-2026-3037-0001",
       "source": "federalregister.gov",
       "category": "permits"
+    },
+    {
+      "id": "us-2026-23740",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Food and Drug Administration",
+      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Extralabel Drug Use in Animals",
+      "scheduled_iso": "2026-12-23",
+      "scheduled_display": "Comments due Dec 23, 2026",
+      "timezone": null,
+      "location": "Online · Regulations.gov",
+      "status": "open",
+      "bills": [
+        {
+          "id": "FDA-2026-N-5829-0002",
+          "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Extralabel Drug Use in Animals",
+          "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23740/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23740/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "witness_slip_url": "https://www.regulations.gov/commenton/FDA-2026-N-5829-0002",
+      "source": "federalregister.gov",
+      "category": "paperwork"
+    },
+    {
+      "id": "us-2026-23760",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Merit Systems Protection Board",
+      "title": "Agency Information Collection Activities: Reinstatement With Change of a Previously Approved Information Collection; Comment Request",
+      "scheduled_iso": "2026-12-23",
+      "scheduled_display": "Comments due Dec 23, 2026",
+      "timezone": null,
+      "location": "Online · Federal Register",
+      "status": "open",
+      "bills": [
+        {
+          "id": "2026-23760",
+          "title": "Agency Information Collection Activities: Reinstatement With Change of a Previously Approved Information Collection; Comment Request",
+          "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23760/agency-information-collection-activities-reinstatement-with-change-of-a-previously-approved",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23760/agency-information-collection-activities-reinstatement-with-change-of-a-previously-approved",
+      "witness_slip_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23760/agency-information-collection-activities-reinstatement-with-change-of-a-previously-approved",
+      "source": "federalregister.gov",
+      "category": "paperwork"
     },
     {
       "id": "us-2026-23762",
@@ -701,6 +619,52 @@
       "category": "rfi"
     },
     {
+      "id": "us-2026-21922",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Pipeline and Hazardous Materials Safety Administration",
+      "title": "Hazardous Materials: Harmonization With International Standards",
+      "scheduled_iso": "2026-12-28",
+      "scheduled_display": "Comments due Dec 28, 2026",
+      "timezone": null,
+      "location": "Online · Regulations.gov",
+      "status": "open",
+      "bills": [
+        {
+          "id": "PHMSA-2025-0048-0001",
+          "title": "Hazardous Materials: Harmonization With International Standards",
+          "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21922/hazardous-materials-harmonization-with-international-standards",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/10/27/2026-21922/hazardous-materials-harmonization-with-international-standards",
+      "witness_slip_url": "https://www.regulations.gov/commenton/PHMSA-2025-0048-0001",
+      "source": "federalregister.gov"
+    },
+    {
+      "id": "us-2026-22121",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Health and Human Services Department",
+      "title": "Mandatory Guidelines for Federal Workplace Drug Testing Programs Using Oral Fluid (OFMG)",
+      "scheduled_iso": "2026-12-28",
+      "scheduled_display": "Comments due Dec 28, 2026",
+      "timezone": null,
+      "location": "Online · Regulations.gov",
+      "status": "open",
+      "bills": [
+        {
+          "id": "SAMHSA-2026-0001-0001",
+          "title": "Mandatory Guidelines for Federal Workplace Drug Testing Programs Using Oral Fluid (OFMG)",
+          "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22121/mandatory-guidelines-for-federal-workplace-drug-testing-programs-using-oral-fluid-ofmg",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/10/29/2026-22121/mandatory-guidelines-for-federal-workplace-drug-testing-programs-using-oral-fluid-ofmg",
+      "witness_slip_url": "https://www.regulations.gov/commenton/SAMHSA-2026-0001-0001",
+      "source": "federalregister.gov"
+    },
+    {
       "id": "us-2026-24127",
       "jurisdiction": "us",
       "chamber": "federal",
@@ -723,6 +687,30 @@
       "witness_slip_url": "https://www.regulations.gov/commenton/NRC-2026-5446-0001",
       "source": "federalregister.gov",
       "category": "environment"
+    },
+    {
+      "id": "us-2026-22225",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Personnel Management Office",
+      "title": "Submission for Review: 3206-0235, Letter Reply To Request for Information, RI 20-64; Former Spouse Survivor Annuity Election, RI 20-64A; Information on Electing a Survivor Annuity for Your Former Spouse, RI 20-64B",
+      "scheduled_iso": "2026-12-29",
+      "scheduled_display": "Comments due Dec 29, 2026",
+      "timezone": null,
+      "location": "Online · Regulations.gov",
+      "status": "open",
+      "bills": [
+        {
+          "id": "OPM-2026-0694-0008",
+          "title": "Submission for Review: 3206-0235, Letter Reply To Request for Information, RI 20-64; Former Spouse Survivor Annuity Election, RI 20-64A; Information on Electing a Survivor Annuity for Your Former Spouse, RI 20-64B",
+          "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22225/submission-for-review-3206-0235-letter-reply-to-request-for-information-ri-20-64-former-spouse",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/10/30/2026-22225/submission-for-review-3206-0235-letter-reply-to-request-for-information-ri-20-64-former-spouse",
+      "witness_slip_url": "https://www.regulations.gov/commenton/OPM-2026-0694-0008",
+      "source": "federalregister.gov",
+      "category": "rfi"
     },
     {
       "id": "us-2026-22425",
@@ -803,22 +791,6 @@
       "witness_slip_url": null,
       "source": "alaleg.gov",
       "calendar_url": "https://alaleg.gov/schedule/meetings"
-    },
-    {
-      "id": "az-os-b66dfc0412b0",
-      "jurisdiction": "az",
-      "chamber": "joint",
-      "committee": "News Conference",
-      "title": "",
-      "scheduled_iso": "2026-12-22T11:00:00",
-      "scheduled_display": "2026-12-22T11:00:00",
-      "timezone": "America/Phoenix",
-      "location": "Rose Garden",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
     },
     {
       "id": "az-os-d469794f9205",
@@ -2293,22 +2265,6 @@
       "calendar_url": "https://www.azleg.gov/Alis-Today/"
     },
     {
-      "id": "chi-99c042be-7cf9-f111-a2ce-001dd800dbb0",
-      "jurisdiction": "chi",
-      "chamber": "other",
-      "committee": "City Council",
-      "title": "",
-      "scheduled_iso": "2026-12-22T10:00:00",
-      "scheduled_display": "2026-12-22T10:00:00",
-      "timezone": "America/Chicago",
-      "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
-      "status": "scheduled",
-      "bills": [],
-      "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=99C042BE-7CF9-F111-A2CE-001DD800DBB0",
-      "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
-    },
-    {
       "id": "chi-8a8d7943-52fd-f111-a2d0-001dd80efcf5",
       "jurisdiction": "chi",
       "chamber": "other",
@@ -2762,22 +2718,6 @@
       "details_url": "https://www.cpsboe.org/meetings/details/4464",
       "witness_slip_url": null,
       "source": "cpsboe.org"
-    },
-    {
-      "id": "ct-cal-83439",
-      "jurisdiction": "ct",
-      "chamber": "joint",
-      "committee": "Data Analysis Advisory Board Meeting",
-      "title": "",
-      "scheduled_iso": "2026-12-22T09:00:00",
-      "scheduled_display": "2026-12-22T09:00:00",
-      "timezone": "America/New_York",
-      "location": "Room 2D · Legislative Office Building, Hartford · Zoom and YouTube Live",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
     },
     {
       "id": "ct-cal-83350",
@@ -3407,7 +3347,7 @@
       "details_url": "https://www.capitol.hawaii.gov/sessions/session2027/hearingnotices/HEARING_FIN_2027_SUMMARY_INFO_.HTM"
     },
     {
-      "id": "ia-os-842dd371b756",
+      "id": "ia-os-ae9ac4d69b4a",
       "jurisdiction": "ia",
       "chamber": "other",
       "committee": "Administrative Rules Review Committee",
@@ -3420,10 +3360,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=12/12/2026&eDate=01/01/2027"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=12/13/2026&eDate=01/02/2027"
     },
     {
-      "id": "ia-os-abddf76d5ad8",
+      "id": "ia-os-e7e32b1aff49",
       "jurisdiction": "ia",
       "chamber": "other",
       "committee": "Administrative Rules Review Committee",
@@ -3436,7 +3376,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=12/12/2026&eDate=01/01/2027"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=12/13/2026&eDate=01/02/2027"
     },
     {
       "id": "la-os-12d5d2e36199",
@@ -3487,81 +3427,31 @@
       "details_url": "https://www.legis.la.gov/legis/Agenda.aspx?m=6267"
     },
     {
-      "id": "ma-joint-5832",
-      "jurisdiction": "ma",
-      "chamber": "joint",
-      "committee": "Joint Committee on Environment and Natural Resources",
-      "title": "Late Files",
-      "scheduled_iso": "2026-12-28T09:00:00",
-      "scheduled_display": "2026-12-28T09:00:00",
+      "id": "me-os-7a9c29306483",
+      "jurisdiction": "me",
+      "chamber": "other",
+      "committee": "Appropriations and Financial Affairs",
+      "title": "",
+      "scheduled_iso": "2026-12-30T12:00:00",
+      "scheduled_display": "2026-12-30T12:00:00",
       "timezone": "America/New_York",
-      "location": "Written Testimony Only · 24 Beacon Street · Boston, MA",
+      "location": "Maine State House, 210 State St, Augusta, ME 04330, Room 228",
       "status": "scheduled",
       "bills": [
         {
-          "id": "H5741",
+          "id": "LD1",
+          "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280105931",
           "slips": null,
-          "url": "https://malegislature.gov/Bills/194/H5741",
-          "title": "An Act authorizing the City of Somerville to regulate anticoagulant rodenticides"
-        }
-      ],
-      "details_url": "https://malegislature.gov/Events/Hearings/Detail/5832",
-      "witness_slip_url": "https://malegislature.gov/Events/Hearings/Detail/5832",
-      "source": "malegislature.gov"
-    },
-    {
-      "id": "ma-joint-5834",
-      "jurisdiction": "ma",
-      "chamber": "joint",
-      "committee": "Joint Committee on Transportation",
-      "title": "Regarding a lately filed piece of legislation.",
-      "scheduled_iso": "2026-12-29T09:00:00",
-      "scheduled_display": "2026-12-29T09:00:00",
-      "timezone": "America/New_York",
-      "location": "Written Testimony Only · 24 Beacon Street · Boston, MA",
-      "status": "scheduled",
-      "bills": [
-        {
-          "id": "H5681",
-          "slips": null,
-          "url": "https://malegislature.gov/Bills/194/H5681",
-          "title": "An Act relative to the Massachusetts Bay Transportation Authority red line extension",
-          "govbot_title": "An Act relative to the Massachusetts Bay Transportation Authority red line extension",
+          "govbot_title": "An Act To Provide Emergency Heating Relief",
           "govbot_tags": [
-            "transportation"
+            "environment & climate",
+            "housing"
           ]
         }
       ],
-      "details_url": "https://malegislature.gov/Events/Hearings/Detail/5834",
-      "witness_slip_url": "https://malegislature.gov/Events/Hearings/Detail/5834",
-      "source": "malegislature.gov"
-    },
-    {
-      "id": "ma-joint-5835",
-      "jurisdiction": "ma",
-      "chamber": "joint",
-      "committee": "Joint Committee on Revenue",
-      "title": "Miscellaneous & Late Files VI",
-      "scheduled_iso": "2026-12-29T09:00:00",
-      "scheduled_display": "2026-12-29T09:00:00",
-      "timezone": "America/New_York",
-      "location": "Written Testimony Only · 24 Beacon Street · Boston, MA",
-      "status": "scheduled",
-      "bills": [
-        {
-          "id": "H5718",
-          "slips": null,
-          "url": "https://malegislature.gov/Bills/194/H5718",
-          "title": "An Act authorizing the Town of Groton to establish a means-tested senior citizen property tax exemption",
-          "govbot_title": "An Act authorizing the Town of Groton to establish a means-tested senior citizen property tax exemption",
-          "govbot_tags": [
-            "budget & taxes"
-          ]
-        }
-      ],
-      "details_url": "https://malegislature.gov/Events/Hearings/Detail/5835",
-      "witness_slip_url": "https://malegislature.gov/Events/Hearings/Detail/5835",
-      "source": "malegislature.gov"
+      "witness_slip_url": null,
+      "source": "legislature.maine.gov",
+      "details_url": "https://legislature.maine.gov/audio/#228?event=98262&startDate=2026-12-30T12:00:00-05:00"
     },
     {
       "id": "me-os-3287ff94d508",
@@ -4092,116 +3982,116 @@
       "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
     },
     {
+      "bills": [],
+      "chamber": "other",
+      "committee": "(S) Energy and Telecommunications (ENS)",
+      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens/",
       "id": "mt-os-02bd29c4e8a4",
       "jurisdiction": "mt",
-      "chamber": "other",
-      "committee": "(S) Energy and Telecommunications (ENS)",
-      "title": "",
-      "scheduled_iso": "2027-01-05T15:00:00",
-      "scheduled_display": "2027-01-05T15:00:00",
-      "timezone": "America/Denver",
       "location": "Room 317, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2027-01-05T15:00:00",
+      "scheduled_iso": "2027-01-05T15:00:00",
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens/"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "",
+      "witness_slip_url": null
     },
     {
+      "bills": [],
+      "chamber": "other",
+      "committee": "(S) Legislative Administration (LES)",
+      "details_url": "https://www.legmt.gov/event/s-legislative-administration-les-2/",
       "id": "mt-os-dcfcb28425b1",
       "jurisdiction": "mt",
-      "chamber": "other",
-      "committee": "(S) Legislative Administration (LES)",
-      "title": "",
-      "scheduled_iso": "2027-01-06T12:00:00",
-      "scheduled_display": "2027-01-06T12:00:00",
-      "timezone": "America/Denver",
       "location": "Room 335, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2027-01-06T12:00:00",
+      "scheduled_iso": "2027-01-06T12:00:00",
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-legislative-administration-les-2/"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "",
+      "witness_slip_url": null
     },
     {
+      "bills": [],
+      "chamber": "other",
+      "committee": "(S) Legislative Administration (LES)",
+      "details_url": "https://www.legmt.gov/event/s-legislative-administration-les/",
       "id": "mt-os-31acbd1e2fc4",
       "jurisdiction": "mt",
-      "chamber": "other",
-      "committee": "(S) Legislative Administration (LES)",
-      "title": "",
-      "scheduled_iso": "2027-01-07T12:00:00",
-      "scheduled_display": "2027-01-07T12:00:00",
-      "timezone": "America/Denver",
       "location": "Room 335, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2027-01-07T12:00:00",
+      "scheduled_iso": "2027-01-07T12:00:00",
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-legislative-administration-les/"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "",
+      "witness_slip_url": null
     },
     {
+      "bills": [],
+      "chamber": "other",
+      "committee": "(S) Energy and Telecommunications (ENS)",
+      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-2/",
       "id": "mt-os-a6ae6150c4f7",
       "jurisdiction": "mt",
-      "chamber": "other",
-      "committee": "(S) Energy and Telecommunications (ENS)",
-      "title": "",
-      "scheduled_iso": "2027-01-07T15:00:00",
-      "scheduled_display": "2027-01-07T15:00:00",
-      "timezone": "America/Denver",
       "location": "Room 317, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2027-01-07T15:00:00",
+      "scheduled_iso": "2027-01-07T15:00:00",
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-2/"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "",
+      "witness_slip_url": null
     },
     {
+      "bills": [],
+      "chamber": "other",
+      "committee": "(S) Education and Cultural Resources (EDS)",
+      "details_url": "https://www.legmt.gov/event/s-education-and-cultural-resources-eds-2/",
       "id": "mt-os-38fcf3fd9521",
       "jurisdiction": "mt",
-      "chamber": "other",
-      "committee": "(S) Education and Cultural Resources (EDS)",
-      "title": "",
-      "scheduled_iso": "2027-01-11T15:00:00",
-      "scheduled_display": "2027-01-11T15:00:00",
-      "timezone": "America/Denver",
       "location": "Room 405, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2027-01-11T15:00:00",
+      "scheduled_iso": "2027-01-11T15:00:00",
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-education-and-cultural-resources-eds-2/"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "",
+      "witness_slip_url": null
     },
     {
-      "id": "mt-os-074a9b22f980",
-      "jurisdiction": "mt",
+      "bills": [],
       "chamber": "other",
       "committee": "(S) Energy and Telecommunications (ENS)",
-      "title": "",
-      "scheduled_iso": "2027-01-12T15:00:00",
-      "scheduled_display": "2027-01-12T15:00:00",
-      "timezone": "America/Denver",
+      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-3/",
+      "id": "mt-os-074a9b22f980",
+      "jurisdiction": "mt",
       "location": "Room 317, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2027-01-12T15:00:00",
+      "scheduled_iso": "2027-01-12T15:00:00",
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-3/"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "",
+      "witness_slip_url": null
     },
     {
-      "id": "mt-os-c68faa6c860d",
-      "jurisdiction": "mt",
+      "bills": [],
       "chamber": "other",
       "committee": "(S) Education and Cultural Resources (EDS)",
-      "title": "",
-      "scheduled_iso": "2027-01-18T15:00:00",
-      "scheduled_display": "2027-01-18T15:00:00",
-      "timezone": "America/Denver",
+      "details_url": "https://www.legmt.gov/event/s-education-and-cultural-resources-eds/",
+      "id": "mt-os-c68faa6c860d",
+      "jurisdiction": "mt",
       "location": "tbd, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2027-01-18T15:00:00",
+      "scheduled_iso": "2027-01-18T15:00:00",
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-education-and-cultural-resources-eds/"
+      "status": "scheduled",
+      "timezone": "America/Denver",
+      "title": "",
+      "witness_slip_url": null
     },
     {
       "id": "nc-cal-134384",
@@ -4604,20 +4494,20 @@
       "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3001&et=2"
     },
     {
-      "id": "ok-os-4f2605eb64f5",
-      "jurisdiction": "ok",
+      "bills": [],
       "chamber": "other",
       "committee": "A&B Public Safety Subcommittee",
-      "title": "",
-      "scheduled_iso": "2027-01-06T09:00:00",
-      "scheduled_display": "2027-01-06T09:00:00",
-      "timezone": "America/Chicago",
+      "details_url": "https://www.okhouse.gov/events/ap-psfty-20270106-08300000",
+      "id": "ok-os-4f2605eb64f5",
+      "jurisdiction": "ok",
       "location": "ROOM 4S5 2300 N Lincoln Blvd, Oklahoma City, OK 73105",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
+      "scheduled_display": "2027-01-06T09:00:00",
+      "scheduled_iso": "2027-01-06T09:00:00",
       "source": "www.okhouse.gov",
-      "details_url": "https://www.okhouse.gov/events/ap-psfty-20270106-08300000"
+      "status": "scheduled",
+      "timezone": "America/Chicago",
+      "title": "",
+      "witness_slip_url": null
     },
     {
       "id": "sc-os-8feb27eeb828",
@@ -4844,7 +4734,7 @@
       "calendar_url": "https://sdlegislature.gov/Session/Committee/1344/Detail"
     },
     {
-      "id": "tn-os-7ad58a73775b",
+      "id": "tn-os-1f85526ad809",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Ad hoc Committee on Rules",
@@ -4857,10 +4747,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/12/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
     },
     {
-      "id": "tn-os-5176ac98fbbd",
+      "id": "tn-os-6ae57826f852",
       "jurisdiction": "tn",
       "chamber": "house",
       "committee": "Convening of the House",
@@ -4873,10 +4763,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/12/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
     },
     {
-      "id": "tn-os-7c6af203c742",
+      "id": "tn-os-263c3ee31b3c",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Joint Committee to Review the Audits & Operations of the Comptroller",
@@ -4889,10 +4779,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/12/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
     },
     {
-      "id": "tn-os-e58a015c0a05",
+      "id": "tn-os-ff6c8a1e807f",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Joint Committee to Canvass the Returns of Election for Governor",
@@ -4905,10 +4795,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/12/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
     },
     {
-      "id": "tn-os-6df996109f1a",
+      "id": "tn-os-6c232d9099f9",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Select Committee on Rules",
@@ -4921,10 +4811,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/12/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
     },
     {
-      "id": "tn-os-7de53aa0434c",
+      "id": "tn-os-8e84438a8381",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Joint Convention - Election of Constitutional Officers",
@@ -4937,10 +4827,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/12/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
     },
     {
-      "id": "tn-os-10bec12fc2b5",
+      "id": "tn-os-821f21f06252",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Fiscal Review",
@@ -4953,10 +4843,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/12/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
     },
     {
-      "id": "tn-os-a0dddcfe85cf",
+      "id": "tn-os-b474c67789a8",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission",
@@ -4969,10 +4859,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/12/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
     },
     {
-      "id": "tn-os-488a42f8beb0",
+      "id": "tn-os-4f29a909bcac",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Inauguration of Governor Marsha Blackburn",
@@ -4985,10 +4875,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/12/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
     },
     {
-      "id": "tn-os-0d3e948893df",
+      "id": "tn-os-c2ba696d6e87",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission Executive Subcommittee",
@@ -5001,10 +4891,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/26/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/27/2027"
     },
     {
-      "id": "tn-os-726ac9ae6845",
+      "id": "tn-os-9d19ee077ad0",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "TACIR",
@@ -5017,10 +4907,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/26/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/27/2027"
     },
     {
-      "id": "tn-os-5aeed93140e3",
+      "id": "tn-os-8afb8c0cec01",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Fiscal Review",
@@ -5033,10 +4923,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/02/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/03/2027"
     },
     {
-      "id": "tn-os-450708b882c5",
+      "id": "tn-os-a5eea8ed3e6d",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission",
@@ -5049,10 +4939,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/09/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/10/2027"
     },
     {
-      "id": "tn-os-9af8147a2f0a",
+      "id": "tn-os-d95ca7d191de",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission Executive Subcommittee",
@@ -5065,10 +4955,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/23/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/24/2027"
     },
     {
-      "id": "tn-os-ec7f40b6a4ca",
+      "id": "tn-os-deb95d38df90",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission",
@@ -5081,23 +4971,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=03/09/2027"
-    },
-    {
-      "id": "va-os-86c2110c07b2",
-      "jurisdiction": "va",
-      "chamber": "other",
-      "committee": "Commission to Study the History of the Uprooting of Black Communities by",
-      "title": "On the agenda: Consultant Presentation: Interim Research Findings",
-      "scheduled_iso": "2026-12-22T10:00:00",
-      "scheduled_display": "2026-12-22T10:00:00",
-      "timezone": "America/New_York",
-      "location": "Public Institutions of Higher Education in the Commonwealth Virtual Meeting",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "lis.virginia.gov",
-      "details_url": "https://lis.blob.core.windows.net/files/1232401.PDF"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=03/10/2027"
     },
     {
       "id": "va-os-34f390f03639",
@@ -5850,38 +5724,6 @@
       "details_url": "https://app.leg.wa.gov/committeeschedules/Home/Agenda/34348",
       "witness_slip_url": null,
       "source": "leg.wa.gov"
-    },
-    {
-      "id": "wi-os-b81124f951d8",
-      "jurisdiction": "wi",
-      "chamber": "joint",
-      "committee": "Joint Legislative Audit Committee (Joint)",
-      "title": "Public Hearing",
-      "scheduled_iso": "2026-12-22T09:00:00",
-      "scheduled_display": "2026-12-22T09:00:00",
-      "timezone": "America/Chicago",
-      "location": "411 South, 2 E Main St, Madison, WI 53703",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "docs.legis.wisconsin.gov",
-      "details_url": "https://docs.legis.wisconsin.gov/raw/cid/2020177"
-    },
-    {
-      "id": "wi-os-7ca1d8d507b1",
-      "jurisdiction": "wi",
-      "chamber": "joint",
-      "committee": "Joint Legislative Audit Committee (Joint)",
-      "title": "Executive Session",
-      "scheduled_iso": "2026-12-22T09:01:00",
-      "scheduled_display": "2026-12-22T09:01:00",
-      "timezone": "America/Chicago",
-      "location": "411 South, 2 E Main St, Madison, WI 53703",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "docs.legis.wisconsin.gov",
-      "details_url": "https://docs.legis.wisconsin.gov/raw/cid/2020178"
     },
     {
       "id": "wv-os-3884a069c9cc",

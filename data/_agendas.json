@@ -48,13 +48,6 @@
     ],
     "2026-12-21"
   ],
-  "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=99C042BE-7CF9-F111-A2CE-001DD800DBB0": [
-    [
-      "",
-      false
-    ],
-    "2026-12-21"
-  ],
   "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9B86D724-7DF9-F111-A2CE-001DD800DBB0": [
     [
       "",
@@ -88,63 +81,63 @@
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2987&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2988&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2989&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2990&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2991&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2992&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2993&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2998&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3000&et=2": [
     [
@@ -172,63 +165,63 @@
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2987&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2988&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2989&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2990&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2991&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2992&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2993&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2998&et=2": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3000&et=2": [
     [
@@ -328,19 +321,26 @@
     ],
     "2026-12-21"
   ],
+  "https://legislature.maine.gov/audio/#228?event=98262&startDate=2026-12-30T12:00:00-05:00": [
+    [
+      "",
+      false
+    ],
+    "2026-12-23"
+  ],
   "https://lims.dccouncil.gov/Hearings/hearings/3495": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://lims.dccouncil.gov/Hearings/hearings/3496": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://lis.blob.core.windows.net/files/1232324.PDF": [
     [
@@ -348,13 +348,6 @@
       false
     ],
     "2026-12-20"
-  ],
-  "https://lis.blob.core.windows.net/files/1232401.PDF": [
-    [
-      "Consultant Presentation: Interim Research Findings",
-      true
-    ],
-    "2026-12-22"
   ],
   "https://sdlegislature.gov/Interim/Committee/497/Detail": [
     [
@@ -403,14 +396,14 @@
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://www.leg.mn.gov/cal?type=single&mtgid=c_2310": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://www.leg.mn.gov/cal?type=single&mtgid=c_2351": [
     [
@@ -501,14 +494,14 @@
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://www.ncleg.gov/LegislativeCalendarEvent/134385": [
     [
       "",
       false
     ],
-    "2026-12-19"
+    "2026-12-23"
   ],
   "https://www.okhouse.gov/events/ap-psfty-20270106-08300000": [
     [

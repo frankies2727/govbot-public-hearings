@@ -7,6 +7,17 @@ X-WR-CALNAME:Maine hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:me-os-7a9c29306483@govbot-public-hearings
+DTSTAMP:20261223T150303Z
+DTSTART:20261230T170000Z
+SUMMARY:Appropriations and Financial Affairs
+DESCRIPTION:Bills: LD1\nhttps://legislature.maine.gov/audio/#228?event=9826
+ 2&startDate=2026-12-30T12:00:00-05:00
+LOCATION:Maine State House\, 210 State St\, Augusta\, ME 04330\, Room 228
+URL:https://legislature.maine.gov/audio/#228?event=98262&startDate=2026-12-
+ 30T12:00:00-05:00
+END:VEVENT
+BEGIN:VEVENT
 UID:me-os-3287ff94d508@govbot-public-hearings
 DTSTAMP:20261221T170124Z
 DTSTART:20270108T143000Z

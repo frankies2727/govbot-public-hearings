@@ -7,18 +7,6 @@ X-WR-CALNAME:Virginia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:va-os-86c2110c07b2@govbot-public-hearings
-DTSTAMP:20261217T225807Z
-DTSTART:20261222T150000Z
-SUMMARY:Commission to Study the History of the Uprooting of Black Communiti
- es by
-DESCRIPTION:On the agenda: Consultant Presentation: Interim Research Findin
- gs\nhttps://lis.blob.core.windows.net/files/1232401.PDF
-LOCATION:Public Institutions of Higher Education in the Commonwealth Virtua
- l Meeting
-URL:https://lis.blob.core.windows.net/files/1232401.PDF
-END:VEVENT
-BEGIN:VEVENT
 UID:va-os-34f390f03639@govbot-public-hearings
 DTSTAMP:20261208T194310Z
 DTSTART:20270106T150000Z

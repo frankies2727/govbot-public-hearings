@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (credit Govbot Public Hearings)",
-  "meetings": 5409,
+  "meetings": 5414,
   "places": [
     {
       "code": "ak",
@@ -32,7 +32,7 @@
       "ics": "az.ics",
       "meetings": 115,
       "name": "Arizona",
-      "upcoming": 93
+      "upcoming": 92
     },
     {
       "code": "chi",
@@ -40,7 +40,7 @@
       "ics": "chi.ics",
       "meetings": 38,
       "name": "Chicago City Council",
-      "upcoming": 15
+      "upcoming": 14
     },
     {
       "code": "cle",
@@ -88,7 +88,7 @@
       "ics": "ct.ics",
       "meetings": 936,
       "name": "Connecticut",
-      "upcoming": 17
+      "upcoming": 16
     },
     {
       "code": "cta",
@@ -142,7 +142,7 @@
       "code": "ia",
       "csv": "hearings-ia.csv",
       "ics": "ia.ics",
-      "meetings": 81,
+      "meetings": 85,
       "name": "Iowa",
       "upcoming": 2
     },
@@ -182,9 +182,9 @@
       "code": "me",
       "csv": "hearings-me.csv",
       "ics": "me.ics",
-      "meetings": 2,
+      "meetings": 3,
       "name": "Maine",
-      "upcoming": 1
+      "upcoming": 2
     },
     {
       "code": "mi",
@@ -376,7 +376,7 @@
       "ics": "va.ics",
       "meetings": 83,
       "name": "Virginia",
-      "upcoming": 46
+      "upcoming": 45
     },
     {
       "code": "wa",
@@ -392,7 +392,7 @@
       "ics": "wi.ics",
       "meetings": 869,
       "name": "Wisconsin",
-      "upcoming": 2
+      "upcoming": 0
     },
     {
       "code": "wv",

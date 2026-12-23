@@ -7,18 +7,6 @@ X-WR-CALNAME:Chicago City Council hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:chi-99c042be-7cf9-f111-a2ce-001dd800dbb0@govbot-public-hearings
-DTSTAMP:20261217T010632Z
-DTSTART:20261222T160000Z
-SUMMARY:City Council
-DESCRIPTION:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=99C042B
- E-7CF9-F111-A2CE-001DD800DBB0
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=99C042BE-7CF9-F
- 111-A2CE-001DD800DBB0
-END:VEVENT
-BEGIN:VEVENT
 UID:chi-8a8d7943-52fd-f111-a2d0-001dd80efcf5@govbot-public-hearings
 DTSTAMP:20261221T170124Z
 DTSTART:20261223T153000Z
