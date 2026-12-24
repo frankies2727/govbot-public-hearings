@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "(S) Public Health, Welfare and Safety (PHS)",
+  "details_url": "https://www.legmt.gov/event/s-public-health-welfare-and-safety-phs/",
+  "first_seen": "2026-12-24T23:38:23Z",
+  "id": "mt-os-495954b1bb20",
+  "jurisdiction": "mt",
+  "location": "Room 317, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+  "scheduled_display": "2027-01-06T15:00:00",
+  "scheduled_iso": "2027-01-06T15:00:00",
+  "source": "www.legmt.gov",
+  "status": "scheduled",
+  "timezone": "America/Denver",
+  "title": "",
+  "witness_slip_url": null
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:00:57Z",
+  "generated_at": "2026-12-24T23:38:23Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -233,7 +233,7 @@
     "us": 21,
     "al": 3,
     "az": 94,
-    "chi": 16,
+    "chi": 18,
     "co": 12,
     "cook": 1,
     "cps": 1,
@@ -249,9 +249,9 @@
     "me": 2,
     "mn": 13,
     "ms": 20,
-    "mt": 27,
+    "mt": 30,
     "nc": 2,
-    "nh": 23,
+    "nh": 25,
     "ok": 1,
     "sc": 2,
     "sd": 12,
@@ -2406,6 +2406,22 @@
       "comment_deadline": "2026-12-24T09:00:00"
     },
     {
+      "id": "chi-e3f1e6e0-d6ff-f111-a2d0-001dd80b58e5",
+      "jurisdiction": "chi",
+      "chamber": "other",
+      "committee": "City Council",
+      "title": "Special Meeting",
+      "scheduled_iso": "2026-12-28T11:00:00",
+      "scheduled_display": "2026-12-28T11:00:00",
+      "timezone": "America/Chicago",
+      "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=E3F1E6E0-D6FF-F111-A2D0-001DD80B58E5",
+      "witness_slip_url": null,
+      "source": "chicityclerkelms.chicago.gov"
+    },
+    {
       "id": "chi-5c85e6af-7df9-f111-a2ce-001dd800dbb0",
       "jurisdiction": "chi",
       "chamber": "other",
@@ -2418,6 +2434,22 @@
       "status": "scheduled",
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=5C85E6AF-7DF9-F111-A2CE-001DD800DBB0",
+      "witness_slip_url": null,
+      "source": "chicityclerkelms.chicago.gov"
+    },
+    {
+      "id": "chi-9fbfbf41-d7ff-f111-a2d0-001dd80b58e5",
+      "jurisdiction": "chi",
+      "chamber": "other",
+      "committee": "City Council",
+      "title": "Special Meeting",
+      "scheduled_iso": "2026-12-29T09:45:00",
+      "scheduled_display": "2026-12-29T09:45:00",
+      "timezone": "America/Chicago",
+      "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9FBFBF41-D7FF-F111-A2D0-001DD80B58E5",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov"
     },
@@ -2604,13 +2636,13 @@
       "comment_deadline": "2027-01-26T10:00:00"
     },
     {
-      "id": "co-os-dd0cada8ed78",
+      "id": "co-os-3ddb56a6b2d6",
       "jurisdiction": "co",
       "chamber": "joint",
       "committee": "Joint Budget Committee",
       "title": "On the agenda: Hearing for the Department of Higher Education; Panel 1: History Colorado Center, and Cumbres & Toltec Rail Road; Hearing for the Parole Board; Hearing for the Department of Corrections …",
-      "scheduled_iso": "2027-01-04T09:30:00",
-      "scheduled_display": "2027-01-04T09:30:00",
+      "scheduled_iso": "2027-01-04T10:00:00",
+      "scheduled_display": "2027-01-04T10:00:00",
       "timezone": "America/Denver",
       "location": "JBC, 200 E Colfax Ave, Denver, CO 80203",
       "status": "scheduled",
@@ -4295,6 +4327,22 @@
       "details_url": "https://www.legmt.gov/event/s-highways-and-transportation-his/"
     },
     {
+      "id": "mt-os-0cc709022eb9",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(H) Taxation (TAH)",
+      "title": "",
+      "scheduled_iso": "2027-01-06T08:00:00",
+      "scheduled_display": "2027-01-06T08:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 152, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/h-taxation-tah/"
+    },
+    {
       "id": "mt-os-22d1cd94e61e",
       "jurisdiction": "mt",
       "chamber": "other",
@@ -4391,6 +4439,22 @@
       "details_url": "https://www.legmt.gov/event/senate-floor-session-25/"
     },
     {
+      "id": "mt-os-495954b1bb20",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(S) Public Health, Welfare and Safety (PHS)",
+      "title": "",
+      "scheduled_iso": "2027-01-06T15:00:00",
+      "scheduled_display": "2027-01-06T15:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 317, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/s-public-health-welfare-and-safety-phs/"
+    },
+    {
       "id": "mt-os-c8089c90b3df",
       "jurisdiction": "mt",
       "chamber": "other",
@@ -4437,6 +4501,22 @@
       "witness_slip_url": null,
       "source": "www.legmt.gov",
       "details_url": "https://www.legmt.gov/event/s-judiciary-jus-3/"
+    },
+    {
+      "id": "mt-os-f69852f549bc",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(H) Taxation (TAH)",
+      "title": "",
+      "scheduled_iso": "2027-01-07T08:00:00",
+      "scheduled_display": "2027-01-07T08:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 152, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/h-taxation-tah-2/"
     },
     {
       "id": "mt-os-704d037d03b2",
@@ -4693,6 +4773,38 @@
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
       "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3005&et=2"
+    },
+    {
+      "id": "nh-os-971a2dee5867",
+      "jurisdiction": "nh",
+      "chamber": "other",
+      "committee": "New Hampshire Drinking Water and Groundwater Advisory Commission",
+      "title": "",
+      "scheduled_iso": "2027-01-08T09:30:00",
+      "scheduled_display": "2027-01-08T09:30:00",
+      "timezone": "America/New_York",
+      "location": "NHDES 29 Hazen Dr Concord NH",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3006&et=2"
+    },
+    {
+      "id": "nh-os-fe2ee5d1d380",
+      "jurisdiction": "nh",
+      "chamber": "other",
+      "committee": "New Hampshire Drinking Water and Groundwater Advisory Commission",
+      "title": "",
+      "scheduled_iso": "2027-01-08T09:30:00",
+      "scheduled_display": "2027-01-08T09:30:00",
+      "timezone": "America/New_York",
+      "location": "NHDES 29 Hazen Dr Concord NH",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "gencourt.state.nh.us",
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3006&et=2"
     },
     {
       "id": "nh-os-a9db270e101f",

@@ -7,9 +7,9 @@ X-WR-CALNAME:Colorado hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:co-os-dd0cada8ed78@govbot-public-hearings
-DTSTAMP:20261212T004119Z
-DTSTART:20270104T163000Z
+UID:co-os-3ddb56a6b2d6@govbot-public-hearings
+DTSTAMP:20261224T233823Z
+DTSTART:20270104T170000Z
 SUMMARY:Joint Budget Committee
 DESCRIPTION:On the agenda: Hearing for the Department of Higher Education\;
   Panel 1: History Colorado Center\, and Cumbres & Toltec Rail Road\; Heari

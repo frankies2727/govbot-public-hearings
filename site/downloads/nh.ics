@@ -41,6 +41,28 @@ URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=300
  5&et=2
 END:VEVENT
 BEGIN:VEVENT
+UID:nh-os-971a2dee5867@govbot-public-hearings
+DTSTAMP:20261224T233823Z
+DTSTART:20270108T143000Z
+SUMMARY:New Hampshire Drinking Water and Groundwater Advisory Commission
+DESCRIPTION:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?e
+ vent=3006&et=2
+LOCATION:NHDES 29 Hazen Dr Concord NH
+URL:https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=300
+ 6&et=2
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-os-fe2ee5d1d380@govbot-public-hearings
+DTSTAMP:20261224T233823Z
+DTSTART:20270108T143000Z
+SUMMARY:New Hampshire Drinking Water and Groundwater Advisory Commission
+DESCRIPTION:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?
+ event=3006&et=2
+LOCATION:NHDES 29 Hazen Dr Concord NH
+URL:https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=30
+ 06&et=2
+END:VEVENT
+BEGIN:VEVENT
 UID:nh-os-a9db270e101f@govbot-public-hearings
 DTSTAMP:20261215T034815Z
 DTSTART:20270108T150000Z

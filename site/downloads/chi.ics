@@ -59,6 +59,18 @@ URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=F843177D-59FE-F
  111-A2D0-001DD80B58E5
 END:VEVENT
 BEGIN:VEVENT
+UID:chi-e3f1e6e0-d6ff-f111-a2d0-001dd80b58e5@govbot-public-hearings
+DTSTAMP:20261224T233823Z
+DTSTART:20261228T170000Z
+SUMMARY:City Council
+DESCRIPTION:Special Meeting\nhttps://chicityclerkelms.chicago.gov/Meeting/?
+ meetingId=E3F1E6E0-D6FF-F111-A2D0-001DD80B58E5
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=E3F1E6E0-D6FF-F
+ 111-A2D0-001DD80B58E5
+END:VEVENT
+BEGIN:VEVENT
 UID:chi-5c85e6af-7df9-f111-a2ce-001dd800dbb0@govbot-public-hearings
 DTSTAMP:20261217T010632Z
 DTSTART:20261228T180000Z
@@ -69,6 +81,18 @@ LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=5C85E6AF-7DF9-F
  111-A2CE-001DD800DBB0
+END:VEVENT
+BEGIN:VEVENT
+UID:chi-9fbfbf41-d7ff-f111-a2d0-001dd80b58e5@govbot-public-hearings
+DTSTAMP:20261224T233823Z
+DTSTART:20261229T154500Z
+SUMMARY:City Council
+DESCRIPTION:Special Meeting\nhttps://chicityclerkelms.chicago.gov/Meeting/?
+ meetingId=9FBFBF41-D7FF-F111-A2D0-001DD80B58E5
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9FBFBF41-D7FF-F
+ 111-A2D0-001DD80B58E5
 END:VEVENT
 BEGIN:VEVENT
 UID:chi-9c1f24ce-7df9-f111-a2ce-001dd800dbb0@govbot-public-hearings

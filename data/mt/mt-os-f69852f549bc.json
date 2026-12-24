@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "(H) Taxation (TAH)",
+  "details_url": "https://www.legmt.gov/event/h-taxation-tah-2/",
+  "first_seen": "2026-12-24T23:38:23Z",
+  "id": "mt-os-f69852f549bc",
+  "jurisdiction": "mt",
+  "location": "Room 152, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+  "scheduled_display": "2027-01-07T08:00:00",
+  "scheduled_iso": "2027-01-07T08:00:00",
+  "source": "www.legmt.gov",
+  "status": "scheduled",
+  "timezone": "America/Denver",
+  "title": "",
+  "witness_slip_url": null
+}

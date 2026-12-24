@@ -73,6 +73,15 @@ LOCATION:Room 422\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
 URL:https://www.legmt.gov/event/s-highways-and-transportation-his/
 END:VEVENT
 BEGIN:VEVENT
+UID:mt-os-0cc709022eb9@govbot-public-hearings
+DTSTAMP:20261224T233823Z
+DTSTART:20270106T150000Z
+SUMMARY:(H) Taxation (TAH)
+DESCRIPTION:https://www.legmt.gov/event/h-taxation-tah/
+LOCATION:Room 152\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/h-taxation-tah/
+END:VEVENT
+BEGIN:VEVENT
 UID:mt-os-22d1cd94e61e@govbot-public-hearings
 DTSTAMP:20261223T235427Z
 DTSTART:20270106T150000Z
@@ -130,6 +139,16 @@ LOCATION:Senate Chamber\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59
 URL:https://www.legmt.gov/event/senate-floor-session-25/
 END:VEVENT
 BEGIN:VEVENT
+UID:mt-os-495954b1bb20@govbot-public-hearings
+DTSTAMP:20261224T233823Z
+DTSTART:20270106T220000Z
+SUMMARY:(S) Public Health\, Welfare and Safety (PHS)
+DESCRIPTION:https://www.legmt.gov/event/s-public-health-welfare-and-safety-
+ phs/
+LOCATION:Room 317\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/s-public-health-welfare-and-safety-phs/
+END:VEVENT
+BEGIN:VEVENT
 UID:mt-os-c8089c90b3df@govbot-public-hearings
 DTSTAMP:20261223T235427Z
 DTSTART:20270106T220000Z
@@ -156,6 +175,15 @@ SUMMARY:(S) Judiciary (JUS)
 DESCRIPTION:https://www.legmt.gov/event/s-judiciary-jus-3/
 LOCATION:Room 303\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
 URL:https://www.legmt.gov/event/s-judiciary-jus-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-os-f69852f549bc@govbot-public-hearings
+DTSTAMP:20261224T233823Z
+DTSTART:20270107T150000Z
+SUMMARY:(H) Taxation (TAH)
+DESCRIPTION:https://www.legmt.gov/event/h-taxation-tah-2/
+LOCATION:Room 152\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/h-taxation-tah-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:mt-os-704d037d03b2@govbot-public-hearings

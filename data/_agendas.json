@@ -153,6 +153,13 @@
     ],
     "2026-12-22"
   ],
+  "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3006&et=2": [
+    [
+      "",
+      false
+    ],
+    "2026-12-24"
+  ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2986&et=2": [
     [
       "",
@@ -224,6 +231,13 @@
     "2026-12-24"
   ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3001&et=2": [
+    [
+      "",
+      false
+    ],
+    "2026-12-24"
+  ],
+  "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3006&et=2": [
     [
       "",
       false
@@ -496,6 +510,20 @@
     ],
     "2026-12-24"
   ],
+  "https://www.legmt.gov/event/h-taxation-tah-2/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-24"
+  ],
+  "https://www.legmt.gov/event/h-taxation-tah/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-24"
+  ],
   "https://www.legmt.gov/event/legislative-consumer-committee-lcc/": [
     [
       "",
@@ -607,6 +635,13 @@
       false
     ],
     "2026-12-22"
+  ],
+  "https://www.legmt.gov/event/s-public-health-welfare-and-safety-phs/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-24"
   ],
   "https://www.legmt.gov/event/s-state-administration-sts-2/": [
     [
