@@ -7,32 +7,6 @@ X-WR-CALNAME:Chicago City Council hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:chi-8a8d7943-52fd-f111-a2d0-001dd80efcf5@govbot-public-hearings
-DTSTAMP:20261221T170124Z
-DTSTART:20261223T153000Z
-SUMMARY:City Council
-DESCRIPTION:Special Meeting for immediate consideration of various items fr
- om the Committee on Finance and the Committee on Budget and Government Ope
- rations\nhttps://chicityclerkelms.chicago.gov/Meeting/?meetingId=8A8D7943-
- 52FD-F111-A2D0-001DD80EFCF5
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=8A8D7943-52FD-F
- 111-A2D0-001DD80EFCF5
-END:VEVENT
-BEGIN:VEVENT
-UID:chi-9b86d724-7df9-f111-a2ce-001dd800dbb0@govbot-public-hearings
-DTSTAMP:20261217T010632Z
-DTSTART:20261223T160000Z
-SUMMARY:City Council
-DESCRIPTION:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9B86D72
- 4-7DF9-F111-A2CE-001DD800DBB0
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9B86D724-7DF9-F
- 111-A2CE-001DD800DBB0
-END:VEVENT
-BEGIN:VEVENT
 UID:chi-98aced91-7df9-f111-a2ce-001dd800dbb0@govbot-public-hearings
 DTSTAMP:20261217T010632Z
 DTSTART:20261224T160000Z

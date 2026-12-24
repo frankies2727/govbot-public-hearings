@@ -84,6 +84,15 @@ URL:https://www.legmt.gov/event/s-business-labor-and-economic-affairs-bus-2
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:mt-os-2bd4281e6bcf@govbot-public-hearings
+DTSTAMP:20261224T150057Z
+DTSTART:20270106T150000Z
+SUMMARY:(H) Judiciary (JUH)
+DESCRIPTION:https://www.legmt.gov/event/h-judiciary-juh/
+LOCATION:Room 102\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/h-judiciary-juh/
+END:VEVENT
+BEGIN:VEVENT
 UID:mt-os-40ae8c9cfc43@govbot-public-hearings
 DTSTAMP:20261223T235427Z
 DTSTART:20270106T150000Z

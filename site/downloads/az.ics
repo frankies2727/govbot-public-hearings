@@ -742,4 +742,20 @@ SUMMARY:Buffalo Soldiers Arizona Territory Monument Dedication Ceremony
 DESCRIPTION:
 LOCATION:Wesley Bolin Plaza
 END:VEVENT
+BEGIN:VEVENT
+UID:az-os-86dab9224732@govbot-public-hearings
+DTSTAMP:20261224T150057Z
+DTSTART:20270222T160000Z
+SUMMARY:5th Annual Mental Health Day at the Capitol
+DESCRIPTION:
+LOCATION:Wesley Bolin Plaza
+END:VEVENT
+BEGIN:VEVENT
+UID:az-os-bcf36f65ae0e@govbot-public-hearings
+DTSTAMP:20261224T150057Z
+DTSTART:20270222T163000Z
+SUMMARY:HOA 101: A Legislative Conversation
+DESCRIPTION:
+LOCATION:Hsitoric Senate Chamber
+END:VEVENT
 END:VCALENDAR

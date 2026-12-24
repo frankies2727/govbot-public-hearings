@@ -1,11 +1,4 @@
 {
-  "https://Vimeo.com/showcase/9076408?autoplay=1": [
-    [
-      "",
-      false
-    ],
-    "2026-12-22"
-  ],
   "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=01FCA74E-13FE-F111-A2D0-001DD803894A": [
     [
       "",
@@ -42,13 +35,6 @@
     "2026-12-22"
   ],
   "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=83FCFFF3-57FD-F111-A2D0-001DD80FDAD3": [
-    [
-      "",
-      false
-    ],
-    "2026-12-21"
-  ],
-  "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9B86D724-7DF9-F111-A2CE-001DD800DBB0": [
     [
       "",
       false
@@ -151,14 +137,14 @@
       "",
       false
     ],
-    "2026-12-20"
+    "2026-12-24"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3001&et=2": [
     [
       "",
       false
     ],
-    "2026-12-20"
+    "2026-12-24"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3005&et=2": [
     [
@@ -235,84 +221,84 @@
       "",
       false
     ],
-    "2026-12-20"
+    "2026-12-24"
   ],
   "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3001&et=2": [
     [
       "",
       false
     ],
-    "2026-12-20"
+    "2026-12-24"
   ],
   "https://leg.colorado.gov/agenda/committee/2026121015345721": [
     [
       "Hearing for the Department of Higher Education; Panel 1: History Colorado Center, and Cumbres & Toltec Rail Road; Hearing for the Parole Board; Hearing for the Department of Corrections …",
       false
     ],
-    "2026-12-20"
+    "2026-12-24"
   ],
   "https://leg.colorado.gov/agenda/committee/2026121015353721": [
     [
       "Hearing for the Judicial Department (Supreme Court and Court of Appeals/ State Courts Administration/ Trial…; Hearing for the Office of the Governor",
       false
     ],
-    "2026-12-20"
+    "2026-12-24"
   ],
   "https://leg.colorado.gov/agenda/committee/2026121015360920": [
     [
       "Presentation by the State Architect; Hearing for the Department of Health Care Policy and Financing (Executive Director’s Office/ Medical…; Continued - Hearing for the Department of Health Care Policy and Financing",
       false
     ],
-    "2026-12-20"
+    "2026-12-24"
   ],
   "https://leg.colorado.gov/agenda/committee/2026121015362316": [
     [
       "Hearing for the Department of Public Safety (Division of Criminal Justice); Hearing for the Department of Higher Education; Panel 2: Auraria Higher Education Campus; Panel 3: Colorado Department of Higher Education and Colorado Commission on Higher Education …",
       false
     ],
-    "2026-12-20"
+    "2026-12-24"
   ],
   "https://leg.colorado.gov/agenda/committee/2026121521291513": [
     [
       "",
       false
     ],
-    "2026-12-20"
+    "2026-12-24"
   ],
   "https://leg.colorado.gov/agenda/committee/2026121521292816": [
     [
       "",
       false
     ],
-    "2026-12-20"
+    "2026-12-24"
   ],
   "https://leg.colorado.gov/agenda/committee/2026121521293919": [
     [
       "",
       false
     ],
-    "2026-12-20"
+    "2026-12-24"
   ],
   "https://leg.colorado.gov/agenda/committee/2026121521295010": [
     [
       "",
       false
     ],
-    "2026-12-20"
+    "2026-12-24"
   ],
   "https://leg.colorado.gov/agenda/committee/2026121521295912": [
     [
       "",
       false
     ],
-    "2026-12-20"
+    "2026-12-24"
   ],
   "https://leg.colorado.gov/agenda/committee/2026121521301119": [
     [
       "",
       false
     ],
-    "2026-12-20"
+    "2026-12-24"
   ],
   "https://leg.colorado.gov/agenda/committee/2026121614265320": [
     [
@@ -354,7 +340,7 @@
       "",
       false
     ],
-    "2026-12-20"
+    "2026-12-24"
   ],
   "https://sdlegislature.gov/Interim/Committee/497/Detail": [
     [
@@ -502,6 +488,13 @@
       false
     ],
     "2026-12-23"
+  ],
+  "https://www.legmt.gov/event/h-judiciary-juh/": [
+    [
+      "",
+      false
+    ],
+    "2026-12-24"
   ],
   "https://www.legmt.gov/event/legislative-consumer-committee-lcc/": [
     [

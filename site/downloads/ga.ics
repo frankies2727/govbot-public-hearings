@@ -6,14 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Georgia hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:ga-os-00c4dad678b3@govbot-public-hearings
-DTSTAMP:20261222T150925Z
-DTSTART:20261223T150000Z
-SUMMARY:Joint Election Equipment Specifications and Standards Committee
-DESCRIPTION:https://Vimeo.com/showcase/9076408?autoplay=1
-LOCATION:State Capitol\, 307 CLOB\, 206 Washington St SW\, Atlanta\, GA 303
- 34
-URL:https://Vimeo.com/showcase/9076408?autoplay=1
-END:VEVENT
 END:VCALENDAR

@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (credit Govbot Public Hearings)",
-  "meetings": 5439,
+  "meetings": 5447,
   "places": [
     {
       "code": "ak",
@@ -30,9 +30,9 @@
       "code": "az",
       "csv": "hearings-az.csv",
       "ics": "az.ics",
-      "meetings": 115,
+      "meetings": 117,
       "name": "Arizona",
-      "upcoming": 92
+      "upcoming": 94
     },
     {
       "code": "chi",
@@ -40,7 +40,7 @@
       "ics": "chi.ics",
       "meetings": 42,
       "name": "Chicago City Council",
-      "upcoming": 18
+      "upcoming": 16
     },
     {
       "code": "cle",
@@ -120,7 +120,7 @@
       "ics": "ga.ics",
       "meetings": 6,
       "name": "Georgia",
-      "upcoming": 1
+      "upcoming": 0
     },
     {
       "code": "gu",
@@ -134,15 +134,15 @@
       "code": "hi",
       "csv": "hearings-hi.csv",
       "ics": "hi.ics",
-      "meetings": 7,
+      "meetings": 8,
       "name": "Hawaii",
-      "upcoming": 1
+      "upcoming": 2
     },
     {
       "code": "ia",
       "csv": "hearings-ia.csv",
       "ics": "ia.ics",
-      "meetings": 85,
+      "meetings": 89,
       "name": "Iowa",
       "upcoming": 2
     },
@@ -230,9 +230,9 @@
       "code": "mt",
       "csv": "hearings-mt.csv",
       "ics": "mt.ics",
-      "meetings": 52,
+      "meetings": 53,
       "name": "Montana",
-      "upcoming": 26
+      "upcoming": 27
     },
     {
       "code": "nc",

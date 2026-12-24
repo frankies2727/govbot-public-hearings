@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:54:27Z",
+  "generated_at": "2026-12-24T15:00:57Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -7,9 +7,9 @@
       "name": "USA (Federal)",
       "participation": "public_comment",
       "portal_url": "https://www.regulations.gov/",
-      "open_total": 245,
-      "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F23%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
-      "notice_total": 818,
+      "open_total": 242,
+      "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F24%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
+      "notice_total": 804,
       "notice_categories": [
         {
           "key": "rfi",
@@ -19,12 +19,12 @@
         {
           "key": "environment",
           "label": "Environment & wildlife reviews",
-          "total": 18
+          "total": 17
         },
         {
           "key": "permits",
           "label": "Permits, licenses & approvals",
-          "total": 98
+          "total": 95
         },
         {
           "key": "meetings",
@@ -34,20 +34,20 @@
         {
           "key": "privacy",
           "label": "Privacy & government records",
-          "total": 11
+          "total": 9
         },
         {
           "key": "paperwork",
           "label": "Forms & paperwork reviews",
-          "total": 547
+          "total": 541
         },
         {
           "key": "other",
           "label": "Other notices",
-          "total": 113
+          "total": 111
         }
       ],
-      "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F23%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
+      "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F24%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
     },
     {
       "code": "al",
@@ -119,12 +119,6 @@
       "name": "Florida",
       "participation": "appearance_form",
       "portal_url": "https://www.myfloridahouse.gov/Sections/Committees/AppearanceRequestForm.aspx"
-    },
-    {
-      "code": "ga",
-      "name": "Georgia",
-      "participation": "contact_only",
-      "portal_url": "https://www.legis.ga.gov/"
     },
     {
       "code": "gu",
@@ -238,8 +232,8 @@
   "counts": {
     "us": 21,
     "al": 3,
-    "az": 92,
-    "chi": 18,
+    "az": 94,
+    "chi": 16,
     "co": 12,
     "cook": 1,
     "cps": 1,
@@ -247,16 +241,15 @@
     "cta": 12,
     "dc": 5,
     "fl": 2,
-    "ga": 1,
     "gu": 2,
-    "hi": 1,
+    "hi": 2,
     "ia": 2,
     "la": 3,
     "ma": 3,
     "me": 2,
     "mn": 13,
     "ms": 20,
-    "mt": 26,
+    "mt": 27,
     "nc": 2,
     "nh": 23,
     "ok": 1,
@@ -268,268 +261,6 @@
     "wv": 15
   },
   "hearings": [
-    {
-      "id": "us-2026-19538",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Drug Enforcement Administration",
-      "title": "Bulk Manufacturer of Controlled Substances Application: Cambridge Isotope Laboratories, Inc.",
-      "scheduled_iso": "2026-12-23",
-      "scheduled_display": "Comments due Dec 23, 2026",
-      "timezone": null,
-      "location": "Online · Federal Register",
-      "status": "open",
-      "bills": [
-        {
-          "id": "2026-19538",
-          "title": "Bulk Manufacturer of Controlled Substances Application: Cambridge Isotope Laboratories, Inc.",
-          "url": "https://www.federalregister.gov/documents/2026/09/24/2026-19538/bulk-manufacturer-of-controlled-substances-application-cambridge-isotope-laboratories-inc",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/09/24/2026-19538/bulk-manufacturer-of-controlled-substances-application-cambridge-isotope-laboratories-inc",
-      "witness_slip_url": "https://www.federalregister.gov/documents/2026/09/24/2026-19538/bulk-manufacturer-of-controlled-substances-application-cambridge-isotope-laboratories-inc",
-      "source": "federalregister.gov",
-      "category": "permits"
-    },
-    {
-      "id": "us-2026-23734",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Fish and Wildlife Service",
-      "title": "Marine Mammals; Incidental Take During Specified Activities; Proposed Incidental Harassment Authorization for Southcentral Alaska Stock of Northern Sea Otters at the ARRC Seward Alaska Marine Terminal Freight Dock in Seward, Alaska",
-      "scheduled_iso": "2026-12-23",
-      "scheduled_display": "Comments due Dec 23, 2026",
-      "timezone": null,
-      "location": "Online · Regulations.gov",
-      "status": "open",
-      "bills": [
-        {
-          "id": "FWS-R7-ES-2026-3037-0001",
-          "title": "Marine Mammals; Incidental Take During Specified Activities; Proposed Incidental Harassment Authorization for Southcentral Alaska Stock of Northern Sea Otters at the ARRC Seward Alaska Marine Terminal Freight Dock in Seward, Alaska",
-          "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23734/marine-mammals-incidental-take-during-specified-activities-proposed-incidental-harassment",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23734/marine-mammals-incidental-take-during-specified-activities-proposed-incidental-harassment",
-      "witness_slip_url": "https://www.regulations.gov/commenton/FWS-R7-ES-2026-3037-0001",
-      "source": "federalregister.gov",
-      "category": "permits"
-    },
-    {
-      "id": "us-2026-23740",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Food and Drug Administration",
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Extralabel Drug Use in Animals",
-      "scheduled_iso": "2026-12-23",
-      "scheduled_display": "Comments due Dec 23, 2026",
-      "timezone": null,
-      "location": "Online · Regulations.gov",
-      "status": "open",
-      "bills": [
-        {
-          "id": "FDA-2026-N-5829-0002",
-          "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Extralabel Drug Use in Animals",
-          "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23740/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23740/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "witness_slip_url": "https://www.regulations.gov/commenton/FDA-2026-N-5829-0002",
-      "source": "federalregister.gov",
-      "category": "paperwork"
-    },
-    {
-      "id": "us-2026-23760",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Merit Systems Protection Board",
-      "title": "Agency Information Collection Activities: Reinstatement With Change of a Previously Approved Information Collection; Comment Request",
-      "scheduled_iso": "2026-12-23",
-      "scheduled_display": "Comments due Dec 23, 2026",
-      "timezone": null,
-      "location": "Online · Federal Register",
-      "status": "open",
-      "bills": [
-        {
-          "id": "2026-23760",
-          "title": "Agency Information Collection Activities: Reinstatement With Change of a Previously Approved Information Collection; Comment Request",
-          "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23760/agency-information-collection-activities-reinstatement-with-change-of-a-previously-approved",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23760/agency-information-collection-activities-reinstatement-with-change-of-a-previously-approved",
-      "witness_slip_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23760/agency-information-collection-activities-reinstatement-with-change-of-a-previously-approved",
-      "source": "federalregister.gov",
-      "category": "paperwork"
-    },
-    {
-      "id": "us-2026-23762",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Occupational Safety and Health Review Commission",
-      "title": "Regulations Implementing the Privacy Act",
-      "scheduled_iso": "2026-12-23",
-      "scheduled_display": "Comments due Dec 23, 2026",
-      "timezone": null,
-      "location": "Online · Federal Register",
-      "status": "open",
-      "bills": [
-        {
-          "id": "2026-23762",
-          "title": "Regulations Implementing the Privacy Act",
-          "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23762/regulations-implementing-the-privacy-act",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23762/regulations-implementing-the-privacy-act",
-      "witness_slip_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23762/regulations-implementing-the-privacy-act",
-      "source": "federalregister.gov"
-    },
-    {
-      "id": "us-2026-23776",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Fish and Wildlife Service",
-      "title": "Endangered Species; Recovery Permit Applications",
-      "scheduled_iso": "2026-12-23",
-      "scheduled_display": "Comments due Dec 23, 2026",
-      "timezone": null,
-      "location": "Online · Regulations.gov",
-      "status": "open",
-      "bills": [
-        {
-          "id": "FWS-R4-ES-2026-3863-0001",
-          "title": "Endangered Species; Recovery Permit Applications",
-          "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23776/endangered-species-recovery-permit-applications",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23776/endangered-species-recovery-permit-applications",
-      "witness_slip_url": "https://www.regulations.gov/commenton/FWS-R4-ES-2026-3863-0001",
-      "source": "federalregister.gov",
-      "category": "environment"
-    },
-    {
-      "id": "us-2026-23779",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "National Labor Relations Board",
-      "title": "Privacy Act of 1974; System of Records",
-      "scheduled_iso": "2026-12-23",
-      "scheduled_display": "Comments due Dec 23, 2026",
-      "timezone": null,
-      "location": "Online · Regulations.gov",
-      "status": "open",
-      "bills": [
-        {
-          "id": "NLRB_FRDOC_0001-0195",
-          "title": "Privacy Act of 1974; System of Records",
-          "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23779/privacy-act-of-1974-system-of-records",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23779/privacy-act-of-1974-system-of-records",
-      "witness_slip_url": "https://www.regulations.gov/commenton/NLRB_FRDOC_0001-0195",
-      "source": "federalregister.gov",
-      "category": "privacy"
-    },
-    {
-      "id": "us-2026-23780",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "National Labor Relations Board",
-      "title": "Privacy Act of 1974; System of Records",
-      "scheduled_iso": "2026-12-23",
-      "scheduled_display": "Comments due Dec 23, 2026",
-      "timezone": null,
-      "location": "Online · Regulations.gov",
-      "status": "open",
-      "bills": [
-        {
-          "id": "NLRB_FRDOC_0001-0194",
-          "title": "Privacy Act of 1974; System of Records",
-          "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23780/privacy-act-of-1974-system-of-records",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23780/privacy-act-of-1974-system-of-records",
-      "witness_slip_url": "https://www.regulations.gov/commenton/NLRB_FRDOC_0001-0194",
-      "source": "federalregister.gov",
-      "category": "privacy"
-    },
-    {
-      "id": "us-2026-23791",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Environmental Protection Agency",
-      "title": "EPA Response to State Initial Designations for the 2024 Revised Secondary Annual Sulfur Dioxide National Ambient Air Quality Standard: Notice of Availability and Public Comment Period",
-      "scheduled_iso": "2026-12-23",
-      "scheduled_display": "Comments due Dec 23, 2026",
-      "timezone": null,
-      "location": "Online · Regulations.gov",
-      "status": "open",
-      "bills": [
-        {
-          "id": "EPA-HQ-OAR-2025-2862-0001",
-          "title": "EPA Response to State Initial Designations for the 2024 Revised Secondary Annual Sulfur Dioxide National Ambient Air Quality Standard: Notice of Availability and Public Comment Period",
-          "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23791/epa-response-to-state-initial-designations-for-the-2024-revised-secondary-annual-sulfur-dioxide",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23791/epa-response-to-state-initial-designations-for-the-2024-revised-secondary-annual-sulfur-dioxide",
-      "witness_slip_url": "https://www.regulations.gov/commenton/EPA-HQ-OAR-2025-2862-0001",
-      "source": "federalregister.gov",
-      "category": "other"
-    },
-    {
-      "id": "us-2026-23830",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Federal Communications Commission",
-      "title": "Connect America Fund; A National Broadband Plan for Our Future High-Cost Universal Support, Reforming the High-Cost Program for an All-IP Future, Safeguarding Universal Service Funding Through Effective Applicant Vetting",
-      "scheduled_iso": "2026-12-23",
-      "scheduled_display": "Comments due Dec 23, 2026",
-      "timezone": null,
-      "location": "Online · Federal Register",
-      "status": "open",
-      "bills": [
-        {
-          "id": "2026-23830",
-          "title": "Connect America Fund; A National Broadband Plan for Our Future High-Cost Universal Support, Reforming the High-Cost Program for an All-IP Future, Safeguarding Universal Service Funding Through Effective Applicant Vetting",
-          "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23830/connect-america-fund-a-national-broadband-plan-for-our-future-high-cost-universal-support-reforming",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23830/connect-america-fund-a-national-broadband-plan-for-our-future-high-cost-universal-support-reforming",
-      "witness_slip_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23830/connect-america-fund-a-national-broadband-plan-for-our-future-high-cost-universal-support-reforming",
-      "source": "federalregister.gov"
-    },
-    {
-      "id": "us-2026-25793",
-      "jurisdiction": "us",
-      "chamber": "federal",
-      "committee": "Postal Regulatory Commission",
-      "title": "New Postal Products",
-      "scheduled_iso": "2026-12-23",
-      "scheduled_display": "Comments due Dec 23, 2026",
-      "timezone": null,
-      "location": "Online · Federal Register",
-      "status": "open",
-      "bills": [
-        {
-          "id": "2026-25793",
-          "title": "New Postal Products",
-          "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25793/new-postal-products",
-          "slips": null
-        }
-      ],
-      "details_url": "https://www.federalregister.gov/documents/2026/12/18/2026-25793/new-postal-products",
-      "witness_slip_url": "https://www.federalregister.gov/documents/2026/12/18/2026-25793/new-postal-products",
-      "source": "federalregister.gov",
-      "category": "other"
-    },
     {
       "id": "us-2026-22833",
       "jurisdiction": "us",
@@ -552,6 +283,78 @@
       "details_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22833/television-broadcasting-services-odessa-texas",
       "witness_slip_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22833/television-broadcasting-services-odessa-texas",
       "source": "federalregister.gov"
+    },
+    {
+      "id": "us-2026-23827",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Nuclear Regulatory Commission",
+      "title": "Biweekly Notice; Applications and Amendments to Facility Operating Licenses and Combined Licenses Involving No Significant Hazards Considerations",
+      "scheduled_iso": "2026-12-24",
+      "scheduled_display": "Comments due Dec 24, 2026",
+      "timezone": null,
+      "location": "Online · Regulations.gov",
+      "status": "open",
+      "bills": [
+        {
+          "id": "NRC-2026-5380-0001",
+          "title": "Biweekly Notice; Applications and Amendments to Facility Operating Licenses and Combined Licenses Involving No Significant Hazards Considerations",
+          "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23827/biweekly-notice-applications-and-amendments-to-facility-operating-licenses-and-combined-licenses",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23827/biweekly-notice-applications-and-amendments-to-facility-operating-licenses-and-combined-licenses",
+      "witness_slip_url": "https://www.regulations.gov/commenton/NRC-2026-5380-0001",
+      "source": "federalregister.gov",
+      "category": "permits"
+    },
+    {
+      "id": "us-2026-23855",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Fish and Wildlife Service",
+      "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget; Alaska Native Handicrafts",
+      "scheduled_iso": "2026-12-24",
+      "scheduled_display": "Comments due Dec 24, 2026",
+      "timezone": null,
+      "location": "Online · Federal Register",
+      "status": "open",
+      "bills": [
+        {
+          "id": "2026-23855",
+          "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget; Alaska Native Handicrafts",
+          "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23855/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-alaska",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23855/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-alaska",
+      "witness_slip_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23855/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-alaska",
+      "source": "federalregister.gov",
+      "category": "paperwork"
+    },
+    {
+      "id": "us-2026-23857",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Fish and Wildlife Service",
+      "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget; Marine Mammal Marking, Tagging, and Reporting Certificates, and Registration of Certain Dead Marine Mammal Hard Parts",
+      "scheduled_iso": "2026-12-24",
+      "scheduled_display": "Comments due Dec 24, 2026",
+      "timezone": null,
+      "location": "Online · Federal Register",
+      "status": "open",
+      "bills": [
+        {
+          "id": "2026-23857",
+          "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget; Marine Mammal Marking, Tagging, and Reporting Certificates, and Registration of Certain Dead Marine Mammal Hard Parts",
+          "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23857/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-marine",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23857/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-marine",
+      "witness_slip_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23857/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-marine",
+      "source": "federalregister.gov",
+      "category": "paperwork"
     },
     {
       "id": "us-2026-23859",
@@ -577,6 +380,30 @@
       "source": "federalregister.gov"
     },
     {
+      "id": "us-2026-23865",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Nuclear Regulatory Commission",
+      "title": "International Isotopes Fluorine Products, Inc.; Consideration of Approval of Transfer of Control of License",
+      "scheduled_iso": "2026-12-24",
+      "scheduled_display": "Comments due Dec 24, 2026",
+      "timezone": null,
+      "location": "Online · Federal Register",
+      "status": "open",
+      "bills": [
+        {
+          "id": "2026-23865",
+          "title": "International Isotopes Fluorine Products, Inc.; Consideration of Approval of Transfer of Control of License",
+          "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23865/international-isotopes-fluorine-products-inc-consideration-of-approval-of-transfer-of-control-of",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23865/international-isotopes-fluorine-products-inc-consideration-of-approval-of-transfer-of-control-of",
+      "witness_slip_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23865/international-isotopes-fluorine-products-inc-consideration-of-approval-of-transfer-of-control-of",
+      "source": "federalregister.gov",
+      "category": "permits"
+    },
+    {
       "id": "us-2026-23926",
       "jurisdiction": "us",
       "chamber": "federal",
@@ -598,6 +425,54 @@
       "details_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23926/airworthiness-directives-the-boeing-company-airplanes",
       "witness_slip_url": "https://www.regulations.gov/commenton/FAA-2026-13828-0001",
       "source": "federalregister.gov"
+    },
+    {
+      "id": "us-2026-24054",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Committee for Purchase From People Who Are Blind or Severely Disabled",
+      "title": "Procurement List; Proposed Additions and Deletions",
+      "scheduled_iso": "2026-12-27",
+      "scheduled_display": "Comments due Dec 27, 2026",
+      "timezone": null,
+      "location": "Online · Regulations.gov",
+      "status": "open",
+      "bills": [
+        {
+          "id": "CPPBSD_FRDOC_0001-0515",
+          "title": "Procurement List; Proposed Additions and Deletions",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24054/procurement-list-proposed-additions-and-deletions",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24054/procurement-list-proposed-additions-and-deletions",
+      "witness_slip_url": "https://www.regulations.gov/commenton/CPPBSD_FRDOC_0001-0515",
+      "source": "federalregister.gov",
+      "category": "other"
+    },
+    {
+      "id": "us-2026-13006",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Food and Drug Administration",
+      "title": "Determination of Regulatory Review Period for Purposes of Patent Extension; VYALEV",
+      "scheduled_iso": "2026-12-28",
+      "scheduled_display": "Comments due Dec 28, 2026",
+      "timezone": null,
+      "location": "Online · Federal Register",
+      "status": "open",
+      "bills": [
+        {
+          "id": "2026-13006",
+          "title": "Determination of Regulatory Review Period for Purposes of Patent Extension; VYALEV",
+          "url": "https://www.federalregister.gov/documents/2026/06/29/2026-13006/determination-of-regulatory-review-period-for-purposes-of-patent-extension-vyalev",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/06/29/2026-13006/determination-of-regulatory-review-period-for-purposes-of-patent-extension-vyalev",
+      "witness_slip_url": "https://www.federalregister.gov/documents/2026/06/29/2026-13006/determination-of-regulatory-review-period-for-purposes-of-patent-extension-vyalev",
+      "source": "federalregister.gov",
+      "category": "other"
     },
     {
       "id": "us-2026-21742",
@@ -670,6 +545,76 @@
       "source": "federalregister.gov"
     },
     {
+      "id": "us-2026-22122",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Health and Human Services Department",
+      "title": "Mandatory Guidelines for Federal Workplace Drug Testing Programs Using Urine (UrMG)",
+      "scheduled_iso": "2026-12-28",
+      "scheduled_display": "Comments due Dec 28, 2026",
+      "timezone": null,
+      "location": "Online · Regulations.gov",
+      "status": "open",
+      "bills": [
+        {
+          "id": "SAMHSA-2026-0002-0001",
+          "title": "Mandatory Guidelines for Federal Workplace Drug Testing Programs Using Urine (UrMG)",
+          "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22122/mandatory-guidelines-for-federal-workplace-drug-testing-programs-using-urine-urmg",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/10/29/2026-22122/mandatory-guidelines-for-federal-workplace-drug-testing-programs-using-urine-urmg",
+      "witness_slip_url": "https://www.regulations.gov/commenton/SAMHSA-2026-0002-0001",
+      "source": "federalregister.gov"
+    },
+    {
+      "id": "us-2026-22899",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Federal Aviation Administration",
+      "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+      "scheduled_iso": "2026-12-28",
+      "scheduled_display": "Comments due Dec 28, 2026",
+      "timezone": null,
+      "location": "Online · Regulations.gov",
+      "status": "open",
+      "bills": [
+        {
+          "id": "FAA-2026-13808-0001",
+          "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+          "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22899/airworthiness-directives-bombardier-inc-airplanes",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22899/airworthiness-directives-bombardier-inc-airplanes",
+      "witness_slip_url": "https://www.regulations.gov/commenton/FAA-2026-13808-0001",
+      "source": "federalregister.gov"
+    },
+    {
+      "id": "us-2026-24041",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Federal Communications Commission",
+      "title": "Privacy Act of 1974; System of Records",
+      "scheduled_iso": "2026-12-28",
+      "scheduled_display": "Comments due Dec 28, 2026",
+      "timezone": null,
+      "location": "Online · Federal Register",
+      "status": "open",
+      "bills": [
+        {
+          "id": "2026-24041",
+          "title": "Privacy Act of 1974; System of Records",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24041/privacy-act-of-1974-system-of-records",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24041/privacy-act-of-1974-system-of-records",
+      "witness_slip_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24041/privacy-act-of-1974-system-of-records",
+      "source": "federalregister.gov",
+      "category": "privacy"
+    },
+    {
       "id": "us-2026-24127",
       "jurisdiction": "us",
       "chamber": "federal",
@@ -690,6 +635,30 @@
       ],
       "details_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24127/general-matter-inc-general-matter-paducah-enrichment-facility-notice-of-intent-to-conduct-scoping",
       "witness_slip_url": "https://www.regulations.gov/commenton/NRC-2026-5446-0001",
+      "source": "federalregister.gov",
+      "category": "environment"
+    },
+    {
+      "id": "us-2026-24136",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "National Oceanic and Atmospheric Administration",
+      "title": "Endangered Species; File No. 29913",
+      "scheduled_iso": "2026-12-28",
+      "scheduled_display": "Comments due Dec 28, 2026",
+      "timezone": null,
+      "location": "Online · Federal Register",
+      "status": "open",
+      "bills": [
+        {
+          "id": "2026-24136",
+          "title": "Endangered Species; File No. 29913",
+          "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24136/endangered-species-file-no-29913",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24136/endangered-species-file-no-29913",
+      "witness_slip_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24136/endangered-species-file-no-29913",
       "source": "federalregister.gov",
       "category": "environment"
     },
@@ -740,6 +709,30 @@
       "witness_slip_url": "https://www.federalregister.gov/documents/2026/11/03/2026-22425/greater-atlantic-regional-fisheries-office-public-hearings",
       "source": "federalregister.gov",
       "category": "meetings"
+    },
+    {
+      "id": "us-2026-24516",
+      "jurisdiction": "us",
+      "chamber": "federal",
+      "committee": "Housing and Urban Development Department",
+      "title": "Privacy Act of 1974; System of Records",
+      "scheduled_iso": "2027-01-04",
+      "scheduled_display": "Comments due Jan 4, 2027",
+      "timezone": null,
+      "location": "Online · Regulations.gov",
+      "status": "open",
+      "bills": [
+        {
+          "id": "HUD-2026-1982-0001",
+          "title": "Privacy Act of 1974; System of Records",
+          "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24516/privacy-act-of-1974-system-of-records",
+          "slips": null
+        }
+      ],
+      "details_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24516/privacy-act-of-1974-system-of-records",
+      "witness_slip_url": "https://www.regulations.gov/commenton/HUD-2026-1982-0001",
+      "source": "federalregister.gov",
+      "category": "privacy"
     },
     {
       "id": "us-2026-26038",
@@ -2286,36 +2279,36 @@
       "calendar_url": "https://www.azleg.gov/Alis-Today/"
     },
     {
-      "id": "chi-8a8d7943-52fd-f111-a2d0-001dd80efcf5",
-      "jurisdiction": "chi",
+      "id": "az-os-86dab9224732",
+      "jurisdiction": "az",
       "chamber": "other",
-      "committee": "City Council",
-      "title": "Special Meeting for immediate consideration of various items from the Committee on Finance and the Committee on Budget and Government Operations",
-      "scheduled_iso": "2026-12-23T09:30:00",
-      "scheduled_display": "2026-12-23T09:30:00",
-      "timezone": "America/Chicago",
-      "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+      "committee": "5th Annual Mental Health Day at the Capitol",
+      "title": "",
+      "scheduled_iso": "2027-02-22T09:00:00",
+      "scheduled_display": "2027-02-22T09:00:00",
+      "timezone": "America/Phoenix",
+      "location": "Wesley Bolin Plaza",
       "status": "scheduled",
       "bills": [],
-      "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=8A8D7943-52FD-F111-A2D0-001DD80EFCF5",
       "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
+      "source": "www.azleg.gov",
+      "calendar_url": "https://www.azleg.gov/Alis-Today/"
     },
     {
-      "id": "chi-9b86d724-7df9-f111-a2ce-001dd800dbb0",
-      "jurisdiction": "chi",
+      "id": "az-os-bcf36f65ae0e",
+      "jurisdiction": "az",
       "chamber": "other",
-      "committee": "City Council",
+      "committee": "HOA 101: A Legislative Conversation",
       "title": "",
-      "scheduled_iso": "2026-12-23T10:00:00",
-      "scheduled_display": "2026-12-23T10:00:00",
-      "timezone": "America/Chicago",
-      "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+      "scheduled_iso": "2027-02-22T09:30:00",
+      "scheduled_display": "2027-02-22T09:30:00",
+      "timezone": "America/Phoenix",
+      "location": "Hsitoric Senate Chamber",
       "status": "scheduled",
       "bills": [],
-      "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9B86D724-7DF9-F111-A2CE-001DD800DBB0",
       "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
+      "source": "www.azleg.gov",
+      "calendar_url": "https://www.azleg.gov/Alis-Today/"
     },
     {
       "id": "chi-98aced91-7df9-f111-a2ce-001dd800dbb0",
@@ -3391,22 +3384,6 @@
       "details_url": "https://www.flsenate.gov/Committees/Show/ED/2027"
     },
     {
-      "id": "ga-os-00c4dad678b3",
-      "jurisdiction": "ga",
-      "chamber": "joint",
-      "committee": "Joint Election Equipment Specifications and Standards Committee",
-      "title": "",
-      "scheduled_iso": "2026-12-23T10:00:00",
-      "scheduled_display": "2026-12-23T10:00:00",
-      "timezone": "America/New_York",
-      "location": "State Capitol, 307 CLOB, 206 Washington St SW, Atlanta, GA 30334",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "www.legis.ga.gov",
-      "details_url": "https://Vimeo.com/showcase/9076408?autoplay=1"
-    },
-    {
       "id": "gu-os-5737bb30ffe7",
       "jurisdiction": "gu",
       "chamber": "other",
@@ -3462,23 +3439,23 @@
       "details_url": "https://www.capitol.hawaii.gov/sessions/session2027/hearingnotices/HEARING_FIN_2027_SUMMARY_INFO_.HTM"
     },
     {
-      "id": "ia-os-ae9ac4d69b4a",
-      "jurisdiction": "ia",
-      "chamber": "other",
-      "committee": "Administrative Rules Review Committee",
+      "id": "hi-os-8137022bd3e4",
+      "jurisdiction": "hi",
+      "chamber": "house",
+      "committee": "House Human Services & Homelessness",
       "title": "",
-      "scheduled_iso": "2027-01-12T15:00:00",
-      "scheduled_display": "2027-01-12T15:00:00",
-      "timezone": "America/Chicago",
-      "location": "Room 116",
+      "scheduled_iso": "2027-01-19T10:00:00",
+      "scheduled_display": "2027-01-19T10:00:00",
+      "timezone": "Pacific/Honolulu",
+      "location": "Room 329, Hawaii State Capitol, Honolulu · also by videoconference",
       "status": "scheduled",
       "bills": [],
       "witness_slip_url": null,
-      "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=12/13/2026&eDate=01/02/2027"
+      "source": "www.capitol.hawaii.gov",
+      "details_url": "https://www.capitol.hawaii.gov/sessions/session2027/hearingnotices/HEARING_HSH_01-19-27_INFO_.HTM"
     },
     {
-      "id": "ia-os-e7e32b1aff49",
+      "id": "ia-os-6f889594cc91",
       "jurisdiction": "ia",
       "chamber": "other",
       "committee": "Administrative Rules Review Committee",
@@ -3491,7 +3468,23 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=12/13/2026&eDate=01/02/2027"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=12/14/2026&eDate=01/03/2027"
+    },
+    {
+      "id": "ia-os-ae0dc5c564de",
+      "jurisdiction": "ia",
+      "chamber": "other",
+      "committee": "Administrative Rules Review Committee",
+      "title": "",
+      "scheduled_iso": "2027-01-12T15:00:00",
+      "scheduled_display": "2027-01-12T15:00:00",
+      "timezone": "America/Chicago",
+      "location": "Room 116",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legis.iowa.gov",
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=12/14/2026&eDate=01/03/2027"
     },
     {
       "id": "la-os-12d5d2e36199",
@@ -4316,6 +4309,22 @@
       "witness_slip_url": null,
       "source": "www.legmt.gov",
       "details_url": "https://www.legmt.gov/event/s-business-labor-and-economic-affairs-bus-2/"
+    },
+    {
+      "id": "mt-os-2bd4281e6bcf",
+      "jurisdiction": "mt",
+      "chamber": "other",
+      "committee": "(H) Judiciary (JUH)",
+      "title": "",
+      "scheduled_iso": "2027-01-06T08:00:00",
+      "scheduled_display": "2027-01-06T08:00:00",
+      "timezone": "America/Denver",
+      "location": "Room 102, State Capitol, 1301 E 6th Ave, Helena, MT, 59601",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.legmt.gov",
+      "details_url": "https://www.legmt.gov/event/h-judiciary-juh/"
     },
     {
       "id": "mt-os-40ae8c9cfc43",
@@ -5246,7 +5255,7 @@
       "calendar_url": "https://sdlegislature.gov/Session/Committee/1344/Detail"
     },
     {
-      "id": "tn-os-1f85526ad809",
+      "id": "tn-os-90b74098236c",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Ad hoc Committee on Rules",
@@ -5259,10 +5268,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/14/2027"
     },
     {
-      "id": "tn-os-6ae57826f852",
+      "id": "tn-os-a212e686cf49",
       "jurisdiction": "tn",
       "chamber": "house",
       "committee": "Convening of the House",
@@ -5275,10 +5284,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/14/2027"
     },
     {
-      "id": "tn-os-263c3ee31b3c",
+      "id": "tn-os-4d4f31bb57ae",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Joint Committee to Review the Audits & Operations of the Comptroller",
@@ -5291,10 +5300,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/14/2027"
     },
     {
-      "id": "tn-os-ff6c8a1e807f",
+      "id": "tn-os-281d25233040",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Joint Committee to Canvass the Returns of Election for Governor",
@@ -5307,10 +5316,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/14/2027"
     },
     {
-      "id": "tn-os-6c232d9099f9",
+      "id": "tn-os-43c1c9963551",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Select Committee on Rules",
@@ -5323,10 +5332,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/14/2027"
     },
     {
-      "id": "tn-os-8e84438a8381",
+      "id": "tn-os-f5d9c1efca97",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Joint Convention - Election of Constitutional Officers",
@@ -5339,10 +5348,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/14/2027"
     },
     {
-      "id": "tn-os-821f21f06252",
+      "id": "tn-os-8f2193d3d180",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Fiscal Review",
@@ -5355,10 +5364,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/14/2027"
     },
     {
-      "id": "tn-os-b474c67789a8",
+      "id": "tn-os-fba691fe8aa7",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission",
@@ -5371,10 +5380,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/14/2027"
     },
     {
-      "id": "tn-os-4f29a909bcac",
+      "id": "tn-os-be150c09ef3c",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Inauguration of Governor Marsha Blackburn",
@@ -5387,10 +5396,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/13/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/14/2027"
     },
     {
-      "id": "tn-os-c2ba696d6e87",
+      "id": "tn-os-0bc895281d59",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission Executive Subcommittee",
@@ -5403,10 +5412,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/27/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/28/2027"
     },
     {
-      "id": "tn-os-9d19ee077ad0",
+      "id": "tn-os-ce3a2d5873c3",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "TACIR",
@@ -5419,10 +5428,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/27/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/28/2027"
     },
     {
-      "id": "tn-os-8afb8c0cec01",
+      "id": "tn-os-cda7a194751e",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Fiscal Review",
@@ -5435,10 +5444,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/03/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/04/2027"
     },
     {
-      "id": "tn-os-a5eea8ed3e6d",
+      "id": "tn-os-3f4c2840655a",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission",
@@ -5451,10 +5460,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/10/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/11/2027"
     },
     {
-      "id": "tn-os-d95ca7d191de",
+      "id": "tn-os-e89c397ec00f",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission Executive Subcommittee",
@@ -5467,10 +5476,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/24/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/25/2027"
     },
     {
-      "id": "tn-os-deb95d38df90",
+      "id": "tn-os-be37a630c427",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission",
@@ -5483,7 +5492,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=03/10/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=03/11/2027"
     },
     {
       "id": "va-os-34f390f03639",
