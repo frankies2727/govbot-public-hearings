@@ -214,6 +214,15 @@ LOCATION:Senate Chamber\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59
 URL:https://www.legmt.gov/event/senate-floor-session-24/
 END:VEVENT
 BEGIN:VEVENT
+UID:mt-os-1ce49ef4b654@govbot-public-hearings
+DTSTAMP:20261225T233647Z
+DTSTART:20270107T220000Z
+SUMMARY:(H) Agriculture (AGH)
+DESCRIPTION:https://www.legmt.gov/event/h-agriculture-agh/
+LOCATION:Room 472\, State Capitol\, 1301 E 6th Ave\, Helena\, MT\, 59601
+URL:https://www.legmt.gov/event/h-agriculture-agh/
+END:VEVENT
+BEGIN:VEVENT
 UID:mt-os-a6ae6150c4f7@govbot-public-hearings
 DTSTAMP:20261218T225622Z
 DTSTART:20270107T220000Z

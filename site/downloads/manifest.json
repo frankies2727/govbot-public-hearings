@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (credit Govbot Public Hearings)",
-  "meetings": 5456,
+  "meetings": 5457,
   "places": [
     {
       "code": "ak",
@@ -230,9 +230,9 @@
       "code": "mt",
       "csv": "hearings-mt.csv",
       "ics": "mt.ics",
-      "meetings": 56,
+      "meetings": 57,
       "name": "Montana",
-      "upcoming": 30
+      "upcoming": 31
     },
     {
       "code": "nc",
