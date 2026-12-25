@@ -7,19 +7,6 @@ X-WR-CALNAME:Chicago City Council hearings · Govbot
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:chi-98aced91-7df9-f111-a2ce-001dd800dbb0@govbot-public-hearings
-DTSTAMP:20261217T010632Z
-DTSTART:20261224T160000Z
-SUMMARY:City Council
-DESCRIPTION:Cancelled\nhttps://chicityclerkelms.chicago.gov/Meeting/?meetin
- gId=98ACED91-7DF9-F111-A2CE-001DD800DBB0
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=98ACED91-7DF9-F
- 111-A2CE-001DD800DBB0
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
 UID:chi-0998b4c9-e3fe-f111-a2d0-001dd803894a@govbot-public-hearings
 DTSTAMP:20261223T235427Z
 DTSTART:20261227T180000Z
