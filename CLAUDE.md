@@ -97,22 +97,22 @@ paper grain + faint smudges on the body; the doubled sketch outlines get uneven 
 (Nov 2026) made the page ~3× slower to load and scroll on a phone-speed CPU, so they were removed;
 coloured-pencil hatching on the coloured pills kept to their padding — the text sits on a solid patch of the
 same colour (content box, `--pf`), since hatching behind small type was unreadable (Nov 2026) and faint hatching inside cards; scribbled underlines under section titles, a scribbled circle round
-"say." (`.hh-circle`); pencil rules instead of dashed lines; and margin doodles (a star by each section, a squiggle under the stats). All static masks/gradients, nothing animated. Colour only
+"say." (`.hh-circle`); pencil rules instead of dashed lines; and margin doodles by the section titles (a hearing microphone by "Pick a place", a question bubble by "FAQs", a pencil by "Witness slips"; `--doodle` masks). All static masks/gradients, nothing animated. Colour only
 marks where you are: the deck's four section colours `--z-c1..c4` (#8EC5F0 blue, #8FD9A0 green,
 #FFD166 yellow, #F4A3C0 pink; text on them is always dark ink). Top to bottom: a hero card (caps eyebrow
-"Hearings & public comment", "Have your say.", the tagline, the **America-250 fireworks in pencil** —
-`drawFireworks()` builds ink-ray bursts in `#hh-fw` (`.fw-stage`), each ray doubled by a lighter sketch
-line and given fixed seeded jitter, shooting up on dotted trails over a hand-lettered outline "250th" on a
-yellow marker swipe; **every moving piece is its own small HTML box holding a still SVG**, and only the box
-moves (transform/opacity, so the compositor animates it with zero repaint — animating `<g>`s inside one
-SVG repainted the whole hero card every frame); the lettering "writes" by sliding a clip window over it
-(`.fw-reveal`, two opposite transforms); paused
-off screen (IntersectionObserver), a still composed frame under reduced motion, and a **"Pause animation" / "Play
-animation" button** under it (`#fw-pause` in `.fw-box`, hidden under reduced motion; `.hh-art.is-paused` pauses the
-fireworks and the hearing-room drawing; remembered in `localStorage` `ph-motion-paused`, and a visit that starts
-paused shows the finished drawing, WCAG 2.2.2) — and a green pencil-shaded **"See our data on GitHub ↗"** pill (`.hh-gh`, the octocat inline, → this repo) under the tagline, and the live stats as **big
-light numerals with caps labels**: "N upcoming hearings and open to public comment" — upcoming and
-comment-open — and "N jurisdictions"); then **01 Pick a place**, the map (see "Map-first layout" below). The federal kinds' sections take the colours in turn too (`fedN`). Status chips are small
+"Hearings & public comment", "Have your say.", the tagline, a green pencil-shaded **"See our data on GitHub ↗"** pill (`.hh-gh`, the octocat inline, → this repo),
+the search box, and the **hearing-room drawing with coloured-pencil fireworks over it** (Dec 2026, per request: the
+"250th" lettering and its marker swipe, and the two big number cards "N upcoming hearings…" / "N jurisdictions", were
+removed as too much going on) — `drawFireworks()` builds five bursts in `#hh-fw` (`.fw-stage`, absolutely over the
+drawing, in its upper part: ceiling, banner, flags, never the people), each ray doubled by a lighter sketch line with
+fixed seeded jitter, on short dotted trails, in fixed colours (`--fc`, the six of the "say." circle: the drawing is light
+paper in both themes); **every moving piece is its own small HTML box holding a still SVG**, and only the box moves
+(transform/opacity, so the compositor animates it with zero repaint). They wait until the room's colour has filled in
+(`.hr-anim:not(.is-done)` hides them; `is-done` on the colour layer's `animationend`), pause off screen
+(IntersectionObserver), are left out under reduced motion (all five at once would cover the drawing), and a **"Pause animation" / "Play animation" button**
+under the drawing (`#fw-pause`, hidden under reduced motion; `.hh-art.is-paused` pauses the fireworks and the drawing;
+remembered in `localStorage` `ph-motion-paused`, and a visit that starts paused shows the finished drawing, WCAG 2.2.2);
+then **01 Pick a place**, the map (see "Map-first layout" below). The federal kinds' sections take the colours in turn too (`fedN`). Status chips are small
 all-caps ink-outlined pills; colour only where it means something: "Comment due" yellow, "Public
 comment open" / "Live hearings" green, "Canceled" pink. The White House hero art and the old colour
 fireworks canvas were retired with this redesign (`whitehouse-hero.png` deleted). **Following by RSS** (`#rss-pop`, one popover for the "Follow all", per-state, per-bill and per-hearing
@@ -141,7 +141,7 @@ malegislature.gov, and akleg.gov directly (not OpenStates), plus **USA (Federal)
 rule whose public comment period is open, from the keyless **Federal Register API** (`parse_fr_documents`,
 one request, ~200 rules, each linked to its own Regulations.gov comment form; **only the 7 closing
 soonest** (`SHOW_MAX`, applied in `assemble` via `federal_preview`) ship in `hearings.json`, and the rules
-section ends with "Showing the 7 closing soonest." + a **"See all N ↗"** button (`.hgroup-more`) to the
+section ends with a **"See all N ↗"** button (`.hgroup-more`) to the
 Federal Register's own search for the same set (`open_total` / `full_list_url` on the `us` jurisdiction
 entry). The ~800 open **notices** (announcements that ask for comments without being a rule) are fetched too
 (a second query, `fetch_fr` follows the API's 1,000-per-page `next_page_url`), sorted into plain kinds by
@@ -154,15 +154,15 @@ has no list of Govbot's kinds). The page draws the federal group with `federalSe
 federal card is one shorter scroll box** (`.hgroup--fed`, 640px; 540px on phones, an ink scrollbar): its header ("USA (Federal) · x of y showing · Follow this state (RSS)") is **sticky**
 at the top, and each kind's title (`.fsec-h`) sticks just under it (`--fed-head-h`, the header's height
 measured by a ResizeObserver, since it wraps on phones). The rules sit in their own colour-bordered box
-(`.fsec-rows`, its kind's colour on a dot before the title, no inner scroll) reading "7 of N showing" with "Showing the 7 closing soonest. **See all N ↗**" (the
+(`.fsec-rows`, its kind's colour on a dot before the title, no inner scroll) reading "7 of N showing" with **"See all N ↗"** (the
 Federal Register's list), then **"Other federal notices open for comment"**: one short block per kind,
 each clearly labelled with its kind and "2 of N showing" (`fedSection`; `noticePreview` keeps 2 per kind
-even from an older file), and **one** line at the bottom — "Showing the X closing soonest. **See all Y ↗**"
+even from an older file), and **one** button at the bottom — **"See all Y ↗"**
 → `notice_list_url`. (The per-kind "See all" buttons, the `notices-<kind>.json` lists and the scraper's
 `--notices-dir`/`notice_lists` were removed with this.) **Every state list shows at most 7**
 (`SHOW_MAX`), reads **"x of y showing"** (`showing()`; the federal header totals rules + notices), and a
-longer list gets "Showing the 7 coming up soonest. **See all N ↗**" to its `portal_url` (`seeAllRow`, `.hgroup-more`,
-the button right next to the text) — search's `#hg-<code>` links land on the state's section, which may
+longer list ends with just a **"See all N ↗"** button to its `portal_url` (`seeAllRow`, `.hgroup-more`; no line of text
+before it, per request) — search's `#hg-<code>` links land on the state's section, which may
 not show a hearing past the 7th (the states' `.hgroup-rows` scrollbars are ink);
 the old Regulations.gov `DEMO_KEY` path was rate-limited and its placeholder seed had expired, so both
 were removed) — federal leads the list, above the states. It writes `site/hearings.json` + a whole-calendar

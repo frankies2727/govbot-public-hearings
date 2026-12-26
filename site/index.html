@@ -224,56 +224,34 @@
   /* "See our data on GitHub": the site's repo, a green pencil-shaded pill (dark ink text in both themes). */
   .file-link.hh-gh { margin-top: 20px; padding: 9px 18px; font-size: 16px; font-weight: 500; background-color: var(--z-c2); color: var(--z-on-color) !important; }
   .hh-gh svg { width: 20px; height: 20px; flex: none; fill: currentColor; }
-  /* The America-250 fireworks, in pencil: bursts of ink rays (each ray drawn twice, the second a
-     lighter, nudged sketch line) that shoot up and open over a hand-lettered "250th" with a yellow
-     marker swipe. Built by drawFireworks() below. Every moving piece is its own small HTML box
-     holding a still drawing, and only the box moves (transform/opacity), so the browser's
-     compositor animates it without repainting anything; the lettering "writes" by sliding a clip
-     window over it (two opposite transforms). Paused off screen; still under reduced motion. */
-  .fw-stage { position: relative; aspect-ratio: 380 / 260; }
+  /* Coloured-pencil fireworks over the hearing-room drawing: bursts of rays (each drawn twice, the second
+     a lighter, nudged sketch line) that shoot up on short trails and open over the ceiling and banner.
+     Built by drawFireworks() below. Every moving piece is its own small HTML box holding a still drawing,
+     and only the box moves (transform/opacity), so the compositor animates it without repainting.
+     Paused off screen; left out under reduced motion. */
+  .fw-stage { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
   .fw-stage > div { position: absolute; }
   .fw-stage svg { display: block; width: 100%; height: 100%; overflow: visible; }
-  .fw-ray { stroke: var(--z-ink); stroke-width: 2; stroke-linecap: round; fill: none; }
-  .fw-ray.is-sketch { stroke: var(--z-sketch-2); stroke-width: 1; }
-  .fw-tip { fill: var(--z-ink); }
-  .fw-trail { stroke: var(--z-ink); stroke-width: 1.6; stroke-linecap: round; stroke-dasharray: 3 5; fill: none; }
-  .fw-word { fill: none; stroke: var(--z-ink); stroke-width: 2; stroke-linejoin: round; font-family: var(--z-font); font-weight: 400; }
-  .fw-word.is-sketch { stroke: var(--z-sketch-2); stroke-width: 1; }
-  /* Fainter on night paper, so the light lettering reads over it. */
-  .fw-swipe { --swipe: color-mix(in srgb, var(--z-c3) 40%, transparent); border-radius: 8px; transform-origin: left center; transform: rotate(-2deg);
-    background: repeating-linear-gradient(-58deg, transparent 0 3px, var(--z-hatch) 3px 4.4px), var(--swipe); }
-  :root[data-theme="light"] .fw-swipe { --swipe: color-mix(in srgb, var(--z-c3) 90%, transparent); }
-  @media (prefers-color-scheme: light) { :root:not([data-theme]) .fw-swipe { --swipe: color-mix(in srgb, var(--z-c3) 90%, transparent); } }
-  .fw-reveal { overflow: hidden; }
+  .fw-ray { stroke: var(--fc); stroke-width: 2.2; stroke-linecap: round; fill: none; }
+  .fw-ray.is-sketch { stroke: var(--fc); stroke-width: 1; opacity: .55; }
+  .fw-tip { fill: var(--fc); }
+  .fw-trail { stroke: var(--fc); stroke-width: 1.6; stroke-linecap: round; stroke-dasharray: 3 5; fill: none; }
   .fw-burst { animation: fw-burst 7.5s var(--d) infinite both; }
   .fw-trailbox { transform-origin: bottom center; animation: fw-trail 7.5s var(--d) infinite both; }
   @keyframes fw-trail { 0% { transform: scaleY(0); opacity: 1; } 10% { transform: scaleY(1); opacity: 1; } 16%, 100% { transform: scaleY(1); opacity: 0; } }
   @keyframes fw-burst { 0%, 10% { transform: scale(.08) rotate(-8deg); opacity: 0; } 12% { opacity: 1; }
     30% { transform: scale(1) rotate(0); opacity: 1; } 46% { transform: scale(1.08) rotate(2deg); opacity: 0; } 100% { transform: scale(1.08); opacity: 0; } }
-  .fw-reveal { animation: fw-reveal 11s .4s infinite both; }
-  .fw-reveal > div { height: 100%; animation: fw-revin 11s .4s infinite both; }
-  @keyframes fw-reveal { 0% { transform: translateX(-100%); opacity: 1; } 28% { transform: none; } 86% { transform: none; opacity: 1; } 96%, 100% { transform: none; opacity: 0; } }
-  @keyframes fw-revin { 0% { transform: translateX(100%); } 28%, 100% { transform: none; } }
-  .fw-swipe { animation: fw-swipe 11s .4s infinite both; }
-  @keyframes fw-swipe { 0%, 20% { transform: rotate(-2deg) scaleX(0); opacity: 1; } 30%, 86% { transform: rotate(-2deg) scaleX(1); opacity: 1; }
-    96%, 100% { transform: rotate(-2deg) scaleX(1); opacity: 0; } }
   .hh-art.is-off .fw-stage * { animation-play-state: paused; }
-  @media (prefers-reduced-motion: reduce) {
-    .fw-stage * { animation: none !important; }
-    .fw-trailbox { opacity: 0; }
-  }
-  /* Stats: big numbers, tiny caps labels underneath. */
-  .hh-stats { display: flex; flex-wrap: wrap; gap: 18px 48px; margin-top: 28px; padding-top: 22px; border-top: 2px dashed var(--z-sketch-2); }
-  .hh-stats:empty { display: none; }
-  .hh-stat { display: flex; flex-direction: column; gap: 6px; }
-  .hh-stat-num { font-size: 75px; font-weight: 300; line-height: .9; font-variant-numeric: tabular-nums; }
-  .hh-stat-lbl { font-size: 13px; letter-spacing: .1em; text-transform: uppercase; max-width: 26ch; line-height: 1.35; }
+  /* While the room is still being sketched, no fireworks: they start once its colour is in. */
+  .hr-anim:not(.is-done) .fw-stage { visibility: hidden; }
+  .hr-anim:not(.is-done) .fw-stage * { animation-play-state: paused; }
+  /* Under reduced motion the fireworks are left out (all five at once, still, would cover the drawing). */
+  @media (prefers-reduced-motion: reduce) { .fw-stage { display: none; } }
   @media (max-width: 620px) {
     .hh-hero { padding: 26px 22px 24px; }
     .hh-title { font-size: 44px; }
     .hh-tagline { font-size: 19px; }
     .hh-hero-top { flex-direction: column; }
-    .hh-stat-num { font-size: 56px; }
   }
 
 
@@ -486,22 +464,20 @@
     background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 130' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M38.5 77.6 C 14.5 27.6, 180.5 3.6, 216.5 47.6 C 240.5 89.6, 88.5 125.6, 28.5 91.6 C 0.5 73.6, 54.5 19.6, 144.5 19.6 C 186.5 21.6, 208.5 31.6, 218.5 39.6' stroke='%235EBD3E' stroke-width='4.2' opacity='.92'/%3E%3Cpath d='M38.5 77.6 C 14.5 27.6, 180.5 3.6, 216.5 47.6 C 240.5 89.6, 88.5 125.6, 28.5 91.6 C 0.5 73.6, 54.5 19.6, 144.5 19.6 C 186.5 21.6, 208.5 31.6, 218.5 39.6' stroke='%235EBD3E' stroke-width='1.4' stroke-dasharray='9 3 4 2' transform='translate%281.5 2%29' opacity='.8'/%3E%3Cpath d='M40.7 80.0 C 16.7 30.0, 182.7 6.0, 218.7 50.0 C 242.7 92.0, 90.7 128.0, 30.7 94.0 C 2.7 76.0, 56.7 22.0, 146.7 22.0 C 188.7 24.0, 210.7 34.0, 220.7 42.0' stroke='%23FFB900' stroke-width='3.4' opacity='.92'/%3E%3Cpath d='M40.7 80.0 C 16.7 30.0, 182.7 6.0, 218.7 50.0 C 242.7 92.0, 90.7 128.0, 30.7 94.0 C 2.7 76.0, 56.7 22.0, 146.7 22.0 C 188.7 24.0, 210.7 34.0, 220.7 42.0' stroke='%23FFB900' stroke-width='1.4' stroke-dasharray='9 3 4 2' transform='translate%281.5 2%29' opacity='.8'/%3E%3Cpath d='M42.9 82.4 C 18.9 32.4, 184.9 8.4, 220.9 52.4 C 244.9 94.4, 92.9 130.4, 32.9 96.4 C 4.9 78.4, 58.9 24.4, 148.9 24.4 C 190.9 26.4, 212.9 36.4, 222.9 44.4' stroke='%23F78200' stroke-width='4.2' opacity='.92'/%3E%3Cpath d='M42.9 82.4 C 18.9 32.4, 184.9 8.4, 220.9 52.4 C 244.9 94.4, 92.9 130.4, 32.9 96.4 C 4.9 78.4, 58.9 24.4, 148.9 24.4 C 190.9 26.4, 212.9 36.4, 222.9 44.4' stroke='%23F78200' stroke-width='1.4' stroke-dasharray='9 3 4 2' transform='translate%281.5 2%29' opacity='.8'/%3E%3Cpath d='M45.1 77.6 C 21.1 27.6, 187.1 3.6, 223.1 47.6 C 247.1 89.6, 95.1 125.6, 35.1 91.6 C 7.1 73.6, 61.1 19.6, 151.1 19.6 C 193.1 21.6, 215.1 31.6, 225.1 39.6' stroke='%23E23838' stroke-width='3.4' opacity='.92'/%3E%3Cpath d='M45.1 77.6 C 21.1 27.6, 187.1 3.6, 223.1 47.6 C 247.1 89.6, 95.1 125.6, 35.1 91.6 C 7.1 73.6, 61.1 19.6, 151.1 19.6 C 193.1 21.6, 215.1 31.6, 225.1 39.6' stroke='%23E23838' stroke-width='1.4' stroke-dasharray='9 3 4 2' transform='translate%281.5 2%29' opacity='.8'/%3E%3Cpath d='M47.3 80.0 C 23.3 30.0, 189.3 6.0, 225.3 50.0 C 249.3 92.0, 97.3 128.0, 37.3 94.0 C 9.3 76.0, 63.3 22.0, 153.3 22.0 C 195.3 24.0, 217.3 34.0, 227.3 42.0' stroke='%23973999' stroke-width='4.2' opacity='.92'/%3E%3Cpath d='M47.3 80.0 C 23.3 30.0, 189.3 6.0, 225.3 50.0 C 249.3 92.0, 97.3 128.0, 37.3 94.0 C 9.3 76.0, 63.3 22.0, 153.3 22.0 C 195.3 24.0, 217.3 34.0, 227.3 42.0' stroke='%23973999' stroke-width='1.4' stroke-dasharray='9 3 4 2' transform='translate%281.5 2%29' opacity='.8'/%3E%3Cpath d='M49.5 82.4 C 25.5 32.4, 191.5 8.4, 227.5 52.4 C 251.5 94.4, 99.5 130.4, 39.5 96.4 C 11.5 78.4, 65.5 24.4, 155.5 24.4 C 197.5 26.4, 219.5 36.4, 229.5 44.4' stroke='%23009CDF' stroke-width='3.4' opacity='.92'/%3E%3Cpath d='M49.5 82.4 C 25.5 32.4, 191.5 8.4, 227.5 52.4 C 251.5 94.4, 99.5 130.4, 39.5 96.4 C 11.5 78.4, 65.5 24.4, 155.5 24.4 C 197.5 26.4, 219.5 36.4, 229.5 44.4' stroke='%23009CDF' stroke-width='1.4' stroke-dasharray='9 3 4 2' transform='translate%281.5 2%29' opacity='.8'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
 
   /* Pencil rules instead of dashed lines. */
-  .hh-stats { border-top: 0; position: relative; }
-  .hh-stats::before, .hearing-row::after, .rss-foot::before { content: ""; position: absolute; left: 0; right: 0; height: 8px;
+  .hearing-row::after, .rss-foot::before { content: ""; position: absolute; left: 0; right: 0; height: 8px;
     background: var(--z-sketch-1); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 8' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 4 Q 50 2 100 4.4 T 200 3.8 T 300 4.6 T 400 3.6' stroke-width='1.5'/%3E%3Cpath d='M0 5.5 Q 60 4 130 5.8 T 260 5 T 400 5.6' stroke-width='.7' opacity='.6'/%3E%3C/svg%3E") left center / 400px 8px repeat-x; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 8' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 4 Q 50 2 100 4.4 T 200 3.8 T 300 4.6 T 400 3.6' stroke-width='1.5'/%3E%3Cpath d='M0 5.5 Q 60 4 130 5.8 T 260 5 T 400 5.6' stroke-width='.7' opacity='.6'/%3E%3C/svg%3E") left center / 400px 8px repeat-x; }
-  .hh-stats::before { top: -4px; }
   .hearing-row { position: relative; border-bottom: 0; }
   .hearing-row::after { bottom: -4px; }
   .hearing-row:last-child::after { display: none; }
   .rss-foot { position: relative; border-top: 0; }
   .rss-foot::before { top: -4px; }
 
-  /* Margin doodles: an arrow into the jump pills, a star by each section title, a squiggle under the stats. */
+  /* Margin doodles by the section titles: a hearing microphone (Pick a place), a question bubble (FAQs); Witness slips has its pencil. */
   .z-divider { position: relative; }
-  .z-divider::after { content: ""; position: absolute; top: -6px; right: 4%; width: 38px; height: 38px; background: var(--z-sketch-1); transform: rotate(12deg);
+  .z-divider::after { content: ""; position: absolute; top: -6px; right: 4%; width: 40px; height: 40px; background: var(--z-sketch-1); transform: rotate(8deg);
+    -webkit-mask: var(--doodle) center / contain no-repeat; mask: var(--doodle) center / contain no-repeat; --doodle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='15' y='3' width='11' height='17' rx='5.5' stroke-width='2.2'/%3E%3Cpath d='M17 9 H24 M17 13 H24' stroke-width='1.2' opacity='.7'/%3E%3Cpath d='M11 15 C11 24 30 24 30 15' stroke-width='2.2'/%3E%3Cpath d='M20.5 23 C20.5 30 24 33 24 37' stroke-width='2.2'/%3E%3Cpath d='M14 40 H34' stroke-width='2.4'/%3E%3Cpath d='M16 42 H33' stroke-width='1' opacity='.6'/%3E%3C/svg%3E"); }
+  #faq .z-divider::after { --doodle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 8 C6 5 8 4 11 4 H34 C37 4 39 6 39 9 V25 C39 28 37 30 34 30 H19 L10 38 L12 30 H11 C8 30 6 28 6 25 Z' stroke-width='2.2'/%3E%3Cpath d='M8 10 C8 7 10 6 13 6' stroke-width='1' opacity='.6'/%3E%3Cpath d='M18 13 C18 9 27 9 27 13 C27 16 22.5 16.5 22.5 20' stroke-width='2.2'/%3E%3Ccircle cx='22.5' cy='24.5' r='1.2' fill='black' stroke='none'/%3E%3C/svg%3E"); transform: rotate(-6deg); }
     -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 3 L26 17 L41 17 L29 26 L33 41 L22 32 L11 41 L15 26 L3 17 L18 17 Z' stroke-width='2.2'/%3E%3Cpath d='M23 6 L27 18 L39 19' stroke-width='1' opacity='.6'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 3 L26 17 L41 17 L29 26 L33 41 L22 32 L11 41 L15 26 L3 17 L18 17 Z' stroke-width='2.2'/%3E%3Cpath d='M23 6 L27 18 L39 19' stroke-width='1' opacity='.6'/%3E%3C/svg%3E") center / contain no-repeat; }
-  .hh-stat:last-child::after { content: ""; display: block; width: 64px; height: 18px; margin-top: 8px; background: var(--z-sketch-1);
-    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 14 C 10 2, 18 22, 26 12 S 42 2, 50 12 S 66 22, 77 8' stroke-width='2.4'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 14 C 10 2, 18 22, 26 12 S 42 2, 50 12 S 66 22, 77 8' stroke-width='2.4'/%3E%3C/svg%3E") center / contain no-repeat; }
   @media (max-width: 620px) { .z-divider::after { width: 28px; height: 28px; top: -16px; } }
 
   /* Buttons look pressed in by a pencil: a graphite second outline that wobbles. */
@@ -562,11 +538,9 @@
      so the picture stands still). Transform and opacity only, played once when on screen; the bands and
      their picture exist only while it plays (drawHearingRoom builds them), so without JS, or under
      reduced motion, the page loads just the finished colour drawing. */
-  .hh-art { flex: 0 1 620px; min-width: 0; display: flex; align-items: center; gap: 12px; margin: -6px -6px -6px 0; }
-  .hr-art { position: relative; flex: 1 1 340px; min-width: 0; aspect-ratio: 3 / 2; margin: 0; overflow: hidden;
+  .hh-art { flex: 0 1 520px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; margin: -6px -6px -6px 0; }
+  .hr-art { position: relative; width: 100%; min-width: 0; aspect-ratio: 3 / 2; margin: 0; overflow: hidden;
     border: var(--z-line); border-radius: var(--z-radius); background: #FBFAF5; box-shadow: 3px 4px 0 var(--z-press); }
-  .hh-art .fw-box { flex: 0 1 250px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; }
-  .hh-art .fw-stage { width: 100%; }
   /* Pause / play for the hero's moving pictures: the fireworks loop, so they need a stop (WCAG 2.2.2). */
   .fw-pause { min-height: 32px; padding: 4px 14px; border: 2px solid var(--z-ink); border-radius: 999px; background: var(--z-card);
     color: var(--z-ink); font: 500 14px/1.2 Roboto, system-ui, sans-serif; cursor: pointer; }
@@ -574,7 +548,6 @@
   .fw-pause:focus-visible { outline: 3px solid var(--z-ink); outline-offset: 2px; }
   .hh-art.is-paused * { animation-play-state: paused !important; }
   @media (max-width: 1000px) { .hh-hero-top { flex-direction: column; } .hh-art { flex: none; width: 100%; margin: 8px 0 0; } }
-  @media (max-width: 620px) { .hh-art { flex-direction: column; } .hr-art { flex: none; width: 100%; } .hh-art .fw-box { flex: none; width: 100%; max-width: 220px; margin: -6px auto 0; } }
   .hr-art img { display: block; width: 100%; height: auto; }
   .hr-color { position: absolute; inset: 0; height: 100%; object-fit: cover; }
   .hr-band { position: absolute; left: 0; right: 0; top: calc(var(--i) * 12.5%); height: 12.5%; overflow: hidden; }
@@ -812,7 +785,7 @@
   .hgroup-rows.fsec-rows { border-color: var(--z-graphite); }
   .wrap::before { border-color: var(--z-graphite-2); }
 
-  /* Doodle by the 02 Witness slips title: a pencil. (01 keeps its star.) */
+  /* Doodle by the Witness slips title: a pencil. */
   #witness-slips .z-divider::after { background: var(--z-graphite);
     -webkit-mask: var(--doodle) center / contain no-repeat; mask: var(--doodle) center / contain no-repeat; }
   #witness-slips .z-divider::after { --doodle: url("assets/sketch-pencil.svg"); width: 230px; height: 62px; top: 6px; right: 1%; transform: rotate(-8deg); }
@@ -976,15 +949,13 @@
         <!-- Sketched while you watch: a pencil draws the lines, then the colour fills in (drawHearingRoom). -->
         <figure class="hr-art" id="hr-art" aria-label="A coloured-pencil drawing of people at a public hearing; a banner reads Open government: in the room, for the people">
           <img class="hr-color" src="assets/hearing-room.webp" alt="" width="600" height="400" decoding="async" fetchpriority="low">
-        </figure>
-        <div class="fw-box">
+          <!-- Coloured-pencil fireworks over the room (drawFireworks). -->
           <div class="fw-stage" id="hh-fw" aria-hidden="true"></div>
-          <!-- Shown by drawFireworks when motion is allowed; pauses the fireworks and the drawing. -->
-          <button class="fw-pause" id="fw-pause" type="button" hidden>Pause animation</button>
-        </div>
+        </figure>
+        <!-- Shown by drawFireworks when motion is allowed; pauses the fireworks and the drawing. -->
+        <button class="fw-pause" id="fw-pause" type="button" hidden>Pause animation</button>
       </div>
     </div>
-    <div class="hh-stats" id="hh-stats" role="group" aria-label="Live hearing activity"></div>
   </header>
 
   <section class="z-section" id="places" aria-labelledby="places-h">
@@ -1237,7 +1208,6 @@
     if (!idx) return;
     portals = {};
     (idx.jurisdictions || []).forEach((j) => { portals[j.code] = j; });
-    let openComment = 0;
     Object.keys(idx.summary || {}).forEach((code, gi) => {
       const s = idx.summary[code], day = today(s.tz);
       const rows = (s.h || []).filter(([d]) => !d || d >= day);
@@ -1245,25 +1215,9 @@
       const listed = rows.filter(([, f]) => !(f & 4)).length, notices = rows.length - listed;
       counts[code] = code === "us" ? (juris.open_total || listed) + (juris.notice_total || notices) : listed;
       upcomingN[code] = rows.filter(([d, f]) => d && !(f & 1)).length;
-      openComment += rows.filter(([, f]) => f & 2).length;
       gis[code] = gi;
     });
     totalUpcoming = Object.values(upcomingN).reduce((a, n) => a + n, 0);
-    const jurCount = Object.keys(idx.summary || {}).length;
-    const stEl = $("hh-stats");
-    if (stEl) {
-      const stat = (num, label) => {
-        const d = document.createElement("div"); d.className = "hh-stat";
-        const n = document.createElement("span"); n.className = "hh-stat-num"; n.textContent = String(num);
-        const l = document.createElement("span"); l.className = "hh-stat-lbl"; l.textContent = label;
-        d.append(n, l); return d;
-      };
-      stEl.textContent = "";
-      stEl.append(
-        stat(openComment, "upcoming hearings and open to public comment"),
-        stat(jurCount, "jurisdiction" + (jurCount === 1 ? "" : "s")),
-      );
-    }
     const asof = formatAsOf(idx.generated_at);
     if (asof) $("hearings-asof").textContent = "Data as of " + asof;
   }
@@ -1310,8 +1264,7 @@
       listed.slice().sort((a, b) => actBy(a).localeCompare(actBy(b))).slice(0, SHOW_MAX).forEach((h) => rows.append(hearingRow(h)));
       group.append(rows);
       if (listed.length > SHOW_MAX && (juris.full_list_url || juris.portal_url)) {
-        group.append(seeAllRow("Showing the " + SHOW_MAX + " coming up soonest.",
-          "See all " + fmt(listed.length) + " \u2197", juris.full_list_url || juris.portal_url));
+        group.append(seeAllRow("See all " + fmt(listed.length) + " \u2197", juris.full_list_url || juris.portal_url));
       }
     }
     // The frame carries the card's pencil-sketch lines (the federal card scrolls, which would clip them).
@@ -1326,9 +1279,8 @@
   const SHOW_MAX = 7;
   const NOTICE_SHOW = 2;
   function showing(shown, total) { return fmt(shown) + " of " + fmt(total) + " showing"; }
-  function seeAllRow(text, label, url) {
+  function seeAllRow(label, url) {
     const more = eln("div", "hgroup-more");
-    more.append(eln("span", null, text));
     const all = eln("a", "hgroup-portal", label);
     all.href = url; all.target = "_blank"; all.rel = "noopener";
     more.append(all);
@@ -1362,8 +1314,7 @@
       const box = fedSection("rules", "Proposed & final rules", shown, total);
       // The rules link is the Federal Register's list of exactly these, so it can say the count.
       if (total > shown.length && juris.full_list_url) {
-        box.append(seeAllRow("Showing the " + shown.length + " closing soonest.",
-          "See all " + fmt(total) + " ↗", juris.full_list_url));
+        box.append(seeAllRow("See all " + fmt(total) + " ↗", juris.full_list_url));
       }
       group.append(box);
     }
@@ -1381,8 +1332,7 @@
     });
     const total = juris.notice_total || shown;
     if (juris.notice_list_url) {
-      group.append(seeAllRow("Showing the " + shown + " closing soonest.",
-        "See all " + fmt(total) + " ↗", juris.notice_list_url));
+      group.append(seeAllRow("See all " + fmt(total) + " ↗", juris.notice_list_url));
     }
   }
 
@@ -2281,7 +2231,7 @@
   })();
 
 
-  // The hero's pencil fireworks + "250th" (styles in .hh-art). Rays get a little fixed jitter
+  // The coloured-pencil fireworks over the hero's drawing (styles under .fw-stage). Rays get a little fixed jitter
   // (a seeded random) so every burst looks hand-drawn but the drawing is the same each visit.
   (function drawFireworks() {
     const stage = $("hh-fw");
@@ -2306,12 +2256,15 @@
     const svgIn = (box, x, y, w, h) => mk("svg", { viewBox: x + " " + y + " " + w + " " + h, focusable: "false" }, box);
     let seed = 250;
     const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-    // [x, y, radius, rays, delay (s)]: five bursts on a 7.5s cycle.
-    [[92, 70, 52, 14, 0], [282, 58, 44, 12, 1.9], [196, 104, 34, 10, 3.6], [330, 140, 28, 9, 5.2], [52, 150, 26, 9, 2.8]].forEach(([x, y, r, n, d]) => {
-      const trail = svgIn(piece("fw-trailbox", x - 12, y + 6, 24, 254 - y, "--d:" + d + "s"), x - 12, y + 6, 24, 254 - y);
-      mk("path", { class: "fw-trail", d: "M" + (x - 6) + " 258 Q" + (x + 4) + " " + (y + 90) + " " + x + " " + (y + 6) }, trail);
+    // [x, y, radius, rays, delay (s), colour]: five bursts on a 7.5s cycle, in the room's upper part so they
+    // open over the ceiling and the banner rather than the people. Fixed colours (the six of the "say." circle):
+    // the drawing is light paper in both themes.
+    [[66, 46, 36, 13, 0, "#E23838"], [314, 40, 32, 12, 1.9, "#009CDF"], [192, 66, 24, 10, 3.6, "#F78200"], [352, 96, 18, 9, 5.2, "#973999"], [240, 24, 16, 8, 2.8, "#5EBD3E"]].forEach(([x, y, r, n, d, c]) => {
+      const t0 = y + 70;   // a short trail, from below the burst
+      const trail = svgIn(piece("fw-trailbox", x - 12, y + 6, 24, t0 - y, "--d:" + d + "s;--fc:" + c), x - 12, y + 6, 24, t0 - y);
+      mk("path", { class: "fw-trail", d: "M" + (x - 5) + " " + (t0 + 4) + " Q" + (x + 4) + " " + (y + 40) + " " + x + " " + (y + 6) }, trail);
       const R = r * 1.2 + 12;   // the burst's box, tips included; it scales about its centre
-      const burst = svgIn(piece("fw-burst", x - R, y - R, 2 * R, 2 * R, "--d:" + d + "s"), x - R, y - R, 2 * R, 2 * R);
+      const burst = svgIn(piece("fw-burst", x - R, y - R, 2 * R, 2 * R, "--d:" + d + "s;--fc:" + c), x - R, y - R, 2 * R, 2 * R);
       for (let i = 0; i < n; i++) {
         const a = (i / n) * Math.PI * 2 + rnd() * 0.25;
         const r0 = r * (0.22 + rnd() * 0.12), r1 = r * (0.82 + rnd() * 0.3);
@@ -2323,14 +2276,6 @@
         const tip = p(r1 + 7, 0).split(" ");
         mk("circle", { class: "fw-tip", cx: tip[0], cy: tip[1], r: (1.2 + rnd() * 1.2).toFixed(1) }, burst);
       }
-    });
-    // A yellow marker swipe, then "250th" in outline, twice: a nudged pencil line, then ink.
-    piece("fw-swipe", 96, 206, 196, 30);
-    const word = svgIn(piece("fw-reveal", 98, 170, 216, 84).appendChild(document.createElement("div")), 98, 170, 216, 84);
-    [["fw-word is-sketch", "translate(3 2) skewX(-2)"], ["fw-word", ""]].forEach(([cls, tf]) => {
-      const t = mk("text", { class: cls, x: 108, y: 240, "font-size": 74, transform: tf }, word);
-      t.append("250");
-      mk("tspan", { "font-size": 36, dy: -30 }, t).append("th");
     });
     // Stop the animation while the hero is off screen.
     const art = stage.closest(".hh-art");
@@ -2383,6 +2328,8 @@
         pencil.append(eln("i")); pencil.firstChild.append(eln("span"));
         art.append(pencil);
         requestAnimationFrame(() => art.classList.add("is-on"));
+        // The fireworks wait for the colour to finish filling in.
+        colour.addEventListener("animationend", () => art.classList.add("is-done"), { once: true });
       });
     }, { threshold: 0.3 });
     io.observe(art);
