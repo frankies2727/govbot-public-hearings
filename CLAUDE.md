@@ -207,13 +207,17 @@ list stays on the page). No separate page is opened; the links stay real links (
 tabs, crawlers and no-JS. **Every place we read is in the index** (`place_data` adds each `JURISDICTIONS` entry with no
 hearings), so the map's "More public hearings:" chips match the guide list (Cleveland, the Park District, Congress and new
 cities used to vanish while they had none). Chip names have no acronyms (Chicago Board of Education, Chicago Transit Board,
-United States Virgin Islands). Chicago a
-dot on Illinois' north-east corner. USA (Federal), Chicago, DC and the territories are chips under the map (`OFF_MAP`), and
+United States Virgin Islands). **Cities are dots where they are** (Dec 2026, per request): `CITY_PTS` holds each city's point in the map's own
+coordinates (Albers USA of its longitude/latitude, as us-states.json was drawn, fitted to the map's box with d3-geo once;
+within a few pixels), drawn for every city we read (`.mp-city`, focusable buttons, a pulsing ring when a topic matches);
+`CITY_LBL` moves a name that would hit a neighbour or the edge. **State letters sit at each state's visual middle**:
+`l` in us-states.json, the point deepest inside its largest piece (computed once in Python), and step aside when a city
+dot is right there (Denver, Austin). USA (Federal), Chicago, DC and the territories are chips under the map (`OFF_MAP`), and
 each state shape is a focusable `role=button` (the "All upcoming hearings" pill and the "pick from the list" `<select>` were
 removed Dec 2026, per request, since they didn't follow the topic filter; "All upcoming" stays reachable from the intro
 panel and `#hg-all`). Picking (`pick`) fills **one panel** (`#mp-panel`, sticky beside
 the map on wide screens, under it on phones, scrolled into view): flag, name, "N upcoming" and how-to-take-part pills,
-the place's how-to text, its "Official: …" portal button and "Follow this state (RSS)", then its hearings card (built
+the place's how-to text and tips **folded in a "How to take part" `<details>`, closed by default** (`.mp-how`, per request; the step-by-step guide link inside it), its "Official: …" portal button and "Follow this state (RSS)", then its hearings card (built
 once per place by `renderHearings` into `groups[code]`; federal keeps its scrolling kinds). Before a pick the panel lists
 the places with hearings as quick buttons (`showIntro`). Places merge the participation directory with the feed's
 jurisdictions (`buildPlaces`, so Chicago has one). `#hg-<code>` links (search, shared feeds, Govbot's old addresses)
