@@ -200,8 +200,9 @@ shapes keep their keyboard order); labels are just the state's letters and the c
 per request), under a "More locations:" label; `paintMap` writes counts,
 names and outlines and runs again when the topics change. The chips under the map get green borders, not fills. Chicago a
 dot on Illinois' north-east corner. USA (Federal), Chicago, DC and the territories are chips under the map (`OFF_MAP`), and a
-"pick from the list" `<select>` (`buildPicker`, places with hearings first) reaches every place by keyboard and screen
-reader; each state shape is a focusable `role=button` too. Picking (`pick`) fills **one panel** (`#mp-panel`, sticky beside
+each state shape is a focusable `role=button` (the "All upcoming hearings" pill and the "pick from the list" `<select>` were
+removed Dec 2026, per request, since they didn't follow the topic filter; "All upcoming" stays reachable from the intro
+panel and `#hg-all`). Picking (`pick`) fills **one panel** (`#mp-panel`, sticky beside
 the map on wide screens, under it on phones, scrolled into view): flag, name, "N upcoming" and how-to-take-part pills,
 the place's how-to text, its "Official: …" portal button and "Follow this state (RSS)", then its hearings card (built
 once per place by `renderHearings` into `groups[code]`; federal keeps its scrolling kinds). Before a pick the panel lists
@@ -209,7 +210,7 @@ the places with hearings as quick buttons (`showIntro`). Places merge the partic
 jurisdictions (`buildPlaces`, so Chicago has one). `#hg-<code>` links (search, shared feeds, Govbot's old addresses)
 open that place (`openFromHash`, also on `hashchange`), and picking writes `#hg-<code>` to the address bar.
 hearings.json, participation.json and the map load together (`start`, `Promise.allSettled`): any one can fail alone.
-**"All upcoming hearings"** (`#mp-all`, beside the list picker, and offered in the intro panel; `#hg-all`): every place's
+**"All upcoming hearings"** (offered in the intro panel; `#hg-all`): every place's
 hearings and comment deadlines (`allUpcoming`, not canceled), **grouped by place** (USA (Federal) first, then A–Z; soonest
 first within each; `pickAll`), under **sticky "Jump to" pills**, one per place in its colour with its count (`.mp-jump`;
 one swipeable row on phones). A pill lands its group's heading just under the pills (measured, done twice because the
@@ -238,10 +239,9 @@ without IntersectionObserver or under reduced motion the page loads just the fin
 **The circle round "say."** is six coloured-pencil loops (`.hh-circle::after`, an SVG background): #5EBD3E, #FFB900,
 #F78200, #E23838, #973999, #009CDF, each a little off the last with a grainy broken line beside it; fixed colours, so
 it reads the same in both themes; it sits behind the word (`z-index: -1` inside the isolated `.hh-circle`) with room
-around it, so the letters are never covered. **The place list** (`#mp-pick` in `.mp-rainbow`) wears Govbot's moving six-colour
-border (its "Download the data" pill): a conic gradient spinning behind the paper-coloured select, transform only,
-paused off screen (IntersectionObserver in `buildPicker`), still under reduced motion. The browser's own select arrow is hidden
-(`appearance: none`; it was faint on dark paper) and a clear ink chevron (`.mp-rainbow::after`, a mask) marks it as a dropdown.
+around it, so the letters are never covered. **Topics and More locations** (`.rb-box` around `#tp-row` and the chips under the map) wear Govbot's moving six-colour
+border as a squared outline (Dec 2026, per request): a conic gradient spinning behind a paper-coloured inner box
+(`.rb-in`, `--rb-fill`), transform only, paused off screen (`watchRainbows`), still under reduced motion.
 
 **02 Witness slips, Illinois (Nov 2026).** A section (`#witness-slips`, yellow `--z-c3`) under the map, shown only while
 Illinois is picked (`#witness-slips` links open Illinois at it; the Illinois panel links down to it):
@@ -420,7 +420,6 @@ public-hearing list apart from their committee calendar; candidates for later ar
 (`CommitteeAgendaItems` with MeetingType "Public Hearing"), Connecticut's per-hearing notices (unreachable from the
 sandbox), Vermont's announcements (free text), Nebraska's hearing schedule. Hawaii and the NY Senate site answer 403,
 Maryland's witness sign-up needs a login, and Texas's comment API needs a token + reCAPTCHA — all left out.
-The place dropdown's arrow (`.mp-rainbow::after`) is 20px and bold with a thin divider before it, so it reads as a dropdown.
 
 **Oregon from its own open data (Nov 2026).** `parse_or_meetings` / `fetch_or` read api.oregonlegislature.gov (keyless
 OData, the records OLIS shows): `CommitteeMeetings` (from today; each has its own `AgendaUrl` → `details_url`, "Hearing
@@ -577,7 +576,7 @@ topics plus Govbot's keyword topics found, as whole words, in its committee, sub
 `scraper/topics.json`, a copy of Govbot's `scripts/dashboard_tags.json` (refresh it when Govbot's changes). `topics` is
 not archived (worked out every run). The index gives each hearing's topics as a third item (indexes into the index's
 `topics`), and each hearing row shows its topics as tags under the committee (`.h-topics`, once per hearing; the bill
-lines no longer repeat their own Govbot tags), so the page recounts the map, chips, list picker, "All upcoming" and the intro without fetching anything
+lines no longer repeat their own Govbot tags), so the page recounts the map, chips, "All upcoming" and the intro without fetching anything
 (`tally`, `applyTopics`); a place's list and "All upcoming" show only matching hearings (`hasTopic`; cards cached per
 place + topics) under "Only hearings on … · Show every topic" (`topicNote`). On Dec 25, 2026, 131 of 381 hearings had a
 topic. Test `MorePlaces.test_topics`.
