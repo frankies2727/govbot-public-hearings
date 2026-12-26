@@ -472,12 +472,14 @@
   .rss-foot { position: relative; border-top: 0; }
   .rss-foot::before { top: -4px; }
 
-  /* Margin doodles by the section titles: a hearing microphone (Pick a place), a question bubble (FAQs); Witness slips has its pencil. */
+  /* Margin doodles by the section titles: a desk microphone (Pick a place), a question bubble (FAQs); Witness slips has its pencil. */
   .z-divider { position: relative; }
   .z-divider::after { content: ""; position: absolute; top: -6px; right: 4%; width: 40px; height: 40px; background: var(--z-sketch-1); transform: rotate(8deg);
-    -webkit-mask: var(--doodle) center / contain no-repeat; mask: var(--doodle) center / contain no-repeat; --doodle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='15' y='3' width='11' height='17' rx='5.5' stroke-width='2.2'/%3E%3Cpath d='M17 9 H24 M17 13 H24' stroke-width='1.2' opacity='.7'/%3E%3Cpath d='M11 15 C11 24 30 24 30 15' stroke-width='2.2'/%3E%3Cpath d='M20.5 23 C20.5 30 24 33 24 37' stroke-width='2.2'/%3E%3Cpath d='M14 40 H34' stroke-width='2.4'/%3E%3Cpath d='M16 42 H33' stroke-width='1' opacity='.6'/%3E%3C/svg%3E"); }
+    -webkit-mask: var(--doodle) center / contain no-repeat; mask: var(--doodle) center / contain no-repeat; }
+  /* Pick a place: a hearing-room desk microphone (assets/sketch-mic.svg), in graphite like the witness-slip pencil. */
+  #places .z-divider::after { --doodle: url("assets/sketch-mic.svg"); width: 86px; height: 86px; top: -18px; right: 3%; transform: rotate(4deg); background: var(--z-graphite); }
+  @media (max-width: 620px) { #places .z-divider::after { width: 54px; height: 54px; top: -34px; } }
   #faq .z-divider::after { --doodle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 8 C6 5 8 4 11 4 H34 C37 4 39 6 39 9 V25 C39 28 37 30 34 30 H19 L10 38 L12 30 H11 C8 30 6 28 6 25 Z' stroke-width='2.2'/%3E%3Cpath d='M8 10 C8 7 10 6 13 6' stroke-width='1' opacity='.6'/%3E%3Cpath d='M18 13 C18 9 27 9 27 13 C27 16 22.5 16.5 22.5 20' stroke-width='2.2'/%3E%3Ccircle cx='22.5' cy='24.5' r='1.2' fill='black' stroke='none'/%3E%3C/svg%3E"); transform: rotate(-6deg); }
-    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 3 L26 17 L41 17 L29 26 L33 41 L22 32 L11 41 L15 26 L3 17 L18 17 Z' stroke-width='2.2'/%3E%3Cpath d='M23 6 L27 18 L39 19' stroke-width='1' opacity='.6'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 3 L26 17 L41 17 L29 26 L33 41 L22 32 L11 41 L15 26 L3 17 L18 17 Z' stroke-width='2.2'/%3E%3Cpath d='M23 6 L27 18 L39 19' stroke-width='1' opacity='.6'/%3E%3C/svg%3E") center / contain no-repeat; }
   @media (max-width: 620px) { .z-divider::after { width: 28px; height: 28px; top: -16px; } }
 
   /* Buttons look pressed in by a pencil: a graphite second outline that wobbles. */
@@ -588,7 +590,7 @@
   @keyframes hr-color { from { opacity: 0; } to { opacity: 1; } }
 
   /* ---------- 01 Pick a place: a pencil map beside one place's panel ---------- */
-  :root { --mp-paper: var(--z-card); --mp-live: #8FD9A0; --mp-sel: #FFD166; }
+  :root { --mp-paper: var(--z-card); }
   .mp-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 0 0 16px; }
   .mp-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 28px; align-items: start; }
   .mp-grid > * { min-width: 0; }   /* a wide child (the swipeable pill row) must not widen its column */
@@ -601,25 +603,27 @@
   /* Its own layer and containment: a new panel never redraws the map, and a pick redraws only the states it changes. */
   .mp-map { aspect-ratio: 1028 / 746; contain: layout paint; will-change: transform; }
   .mp-svg { display: block; width: 100%; height: 100%; overflow: visible; }
-  /* States: paper inside a graphite line, traced again by a lighter, slightly shifted pencil pass. */
-  .mp-st { fill: var(--mp-paper); stroke: var(--z-graphite); stroke-width: 1.3; stroke-linejoin: round; cursor: pointer; }
-  .mp-st.is-live { fill: url(#mp-hatch-live); }
-  /* Hover and the pick are flat tints (cheap to repaint on every tap); only the states with hearings carry hatching, drawn once. */
-  .mp-st:hover { fill: color-mix(in srgb, var(--z-graphite) 14%, var(--mp-paper)); }
-  .mp-st.is-live:hover, .mp-st.is-sel { fill: color-mix(in srgb, var(--mp-sel) 70%, var(--mp-paper)); }
-  .mp-st.is-sel { stroke: var(--z-ink); stroke-width: 2.4; }
-  .mp-st:focus-visible { outline: none; stroke: var(--z-ink); stroke-width: 3; }
-  .mp-pass { fill: none; stroke: var(--z-graphite-2); stroke-width: .8; transform: translate(1.8px, 1.2px); pointer-events: none; }
-  .mp-hatch-live-bg { fill: color-mix(in srgb, var(--mp-live) 35%, var(--mp-paper)); }
-  .mp-hatch-live-ln { stroke: var(--mp-live); stroke-width: 3.2; }
+  /* States are outlines only, no fills (per request): a light graphite line traced again by a lighter, shifted pencil pass;
+     a place with hearings coming up gets a green outline (the .mp-lines layer on top, so neighbours never cover it), and the
+     picked one a thicker green line. The shapes stay transparent so the whole state is still the thing you tap. */
+  :root { --mp-line: #8FD9A0; } :root[data-theme="light"] { --mp-line: #1E7B3C; }
+  .mp-st { fill: transparent; stroke: var(--z-graphite-2); stroke-width: 1.1; stroke-linejoin: round; cursor: pointer; }
+  .mp-st:hover { stroke: var(--z-ink); stroke-width: 2.2; }
+  .mp-st:focus-visible { outline: none; stroke: var(--z-ink); stroke-width: 3.4; }
+  .mp-pass { fill: none; stroke: var(--z-graphite-2); stroke-width: .7; opacity: .7; transform: translate(1.8px, 1.2px); pointer-events: none; }
+  .mp-lines path { fill: none; stroke: var(--mp-line); stroke-linejoin: round; pointer-events: none; }
+  .mp-lines .is-live { stroke-width: 2.6; }
+  .mp-lines .is-live2 { stroke-width: .9; opacity: .6; transform: translate(-1.6px, 1.4px); }
+  .mp-lines .is-sel { stroke-width: 6.5; }
+  .mp-lines .is-sel.is-dead { stroke: var(--z-ink); stroke-width: 3.6; }
   .mp-lbl { font: 500 17px var(--z-font); fill: var(--z-ink); text-anchor: middle; pointer-events: none; paint-order: stroke; stroke: var(--mp-paper); stroke-width: 3px; }
   .mp-lbl.is-live { font-weight: 700; font-size: 19px; }
   /* On a phone the map is small: only the places with hearings keep a label, drawn bigger. */
   @media (max-width: 620px) { .mp-lbl { display: none; } .mp-lbl.is-live { display: inline; font-size: 30px; stroke-width: 5px; } .mp-city-lbl { font-size: 26px; } }
   .mp-city { cursor: pointer; }
-  .mp-city-ring { fill: var(--mp-paper); stroke: var(--z-ink); stroke-width: 2; }
-  .mp-city.is-live .mp-city-ring { fill: var(--mp-live); }
-  .mp-city.is-sel .mp-city-ring { fill: var(--mp-sel); stroke-width: 3; }
+  .mp-city-ring { fill: var(--mp-paper); stroke: var(--z-graphite-2); stroke-width: 2; }
+  .mp-city.is-live .mp-city-ring { stroke: var(--mp-line); stroke-width: 3; }
+  .mp-city.is-sel .mp-city-ring { stroke-width: 5; }
   .mp-city-dot { fill: var(--z-ink); }
   .mp-city-lbl { font: 700 15px var(--z-font); fill: var(--z-ink); paint-order: stroke; stroke: var(--mp-paper); stroke-width: 4px; }
   .mp-city:focus-visible { outline: none; } .mp-city:focus-visible .mp-city-ring { stroke-width: 4; }
@@ -644,7 +648,7 @@
     background-size: 1.5px 60%, auto; background-position: right 48px center, 0 0; background-repeat: no-repeat, repeat; }
   .mp-all { font-weight: 500; }
   .mp-all[hidden] { display: none; }
-  .mp-all[aria-pressed="true"] { background-color: var(--mp-sel); color: var(--z-on-color); box-shadow: 3px 4px 0 var(--z-press); }
+  .mp-all[aria-pressed="true"] { border-width: 3.5px; font-weight: 700; box-shadow: 3px 4px 0 var(--z-press); }
   .mp-more { margin-top: 14px; }
   /* "All upcoming hearings": sticky Jump-to pills (each place's colour and count), then one group per place. */
   .mp-jumpwrap { position: sticky; top: 0; z-index: 2; margin: 0 -22px 6px; }
@@ -698,8 +702,16 @@
   .mp-extra, .mp-quick { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
   .mp-chip { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 4px 14px; border: var(--z-line); border-radius: 999px;
     background-color: var(--z-card); background-image: var(--z-pencil); color: var(--z-ink); font: inherit; font-size: 15px; cursor: pointer; }
-  .mp-chip.is-live { background-color: color-mix(in srgb, var(--mp-live) 45%, var(--z-card)); }
-  .mp-chip[aria-pressed="true"] { background-color: var(--mp-sel); color: var(--z-on-color); box-shadow: 3px 4px 0 var(--z-press); }
+  .mp-chip.is-live { border: 2.5px solid var(--mp-line); }
+  .mp-chip[aria-pressed="true"] { border-width: 3.5px; font-weight: 700; box-shadow: 3px 4px 0 var(--z-press); }
+  /* Topic filter: toggle chips above the map (several at once; "All topics" clears them). */
+  .tp-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 16px; }
+  .tp-lbl { font-size: 14px; letter-spacing: .12em; text-transform: uppercase; margin-right: 4px; }
+  .tp-row .mp-chip { min-height: 36px; font-size: 14px; padding: 3px 12px; }
+  .tp-row .mp-chip[aria-pressed="true"] { border: 3px solid var(--mp-line); }
+  .tp-row .mp-chip[aria-pressed="true"]::before { content: "\2713"; font-weight: 700; }
+  .mp-topics { margin: 4px 0 10px; font-size: 15px; }
+  @media (max-width: 620px) { .tp-row { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; scrollbar-width: thin; } .tp-row > * { flex: none; } }
   .mp-chip-n { padding: 0 8px; border: 1px solid currentColor; border-radius: 999px; font-size: 13px; background: var(--z-card); color: var(--z-ink); }
   /* The panel: sticky beside the map on wide screens, under it on phones. */
   .mp-panel { padding: 20px 22px 22px; min-height: 260px; outline: none; scroll-margin-top: 90px; }
@@ -980,6 +992,7 @@
         <p>Tap a state, Chicago or the federal agencies to see the hearings coming up there and how to weigh in.</p>
       </div>
     </div>
+    <div class="tp-row" id="tp-row" role="group" aria-label="Filter hearings by topic" hidden><span class="tp-lbl" aria-hidden="true">Topics</span></div>
     <div class="mp-tools">
       <button type="button" class="mp-chip mp-all" id="mp-all" data-code="all">All upcoming hearings <span class="mp-chip-n" id="mp-all-n"></span></button>
       <label class="gb-sr" for="mp-pick">Pick a state or place</label>
@@ -1183,6 +1196,7 @@
       buildPlaces(data);
       buildMap(m.status === "fulfilled" ? m.value : null);
       buildPicker();
+      buildTopics();
       openFromHash() || showIntro(data ? "" : "The hearings data didn\u2019t load right now, so the map shows how to take part in each place. Please try again shortly.");
     });
   }
@@ -1200,7 +1214,7 @@
   const zc = (i) => "var(" + ZINE_COLORS[i % ZINE_COLORS.length] + ")";
 
   // Each place's hearings card (built once), keyed by code; the panel shows one at a time.
-  const groups = {};    // code -> its built card
+  const groups = {};    // "code|topics" -> its built card
   const pending = {};   // code -> what it takes to build it
   const counts = {};
   let totalUpcoming = 0;   // hearings and comment deadlines still ahead, every place
@@ -1218,22 +1232,100 @@
 
   // Counts, the stats and the map come from the index alone: each place's [date, flags] list
   // (1 canceled, 2 open for comment, 4 a federal notice).
+  let idxData = null;
   function renderHearings(idx) {
     if (!idx) return;
+    idxData = idx;
+    topicNames = idx.topics || [];
     portals = {};
     (idx.jurisdictions || []).forEach((j) => { portals[j.code] = j; });
-    Object.keys(idx.summary || {}).forEach((code, gi) => {
-      const s = idx.summary[code], day = today(s.tz);
-      const rows = (s.h || []).filter(([d]) => !d || d >= day);
-      const juris = portals[code] || {};
-      const listed = rows.filter(([, f]) => !(f & 4)).length, notices = rows.length - listed;
-      counts[code] = code === "us" ? (juris.open_total || listed) + (juris.notice_total || notices) : listed;
-      upcomingN[code] = rows.filter(([d, f]) => d && !(f & 1)).length;
-      gis[code] = gi;
-    });
-    totalUpcoming = Object.values(upcomingN).reduce((a, n) => a + n, 0);
+    Object.keys(idx.summary || {}).forEach((code, gi) => { gis[code] = gi; });
+    tally();
     const asof = formatAsOf(idx.generated_at);
     if (asof) $("hearings-asof").textContent = "Data as of " + asof;
+  }
+
+  // Counts per place, from the index, for the topics picked (all of them when none is).
+  function tally() {
+    const sum = (idxData && idxData.summary) || {};
+    Object.keys(sum).forEach((code) => {
+      const s = sum[code], day = today(s.tz);
+      const rows = (s.h || []).filter(([d]) => !d || d >= day).filter((r) => rowHasTopic(r));
+      const juris = portals[code] || {};
+      const listed = rows.filter(([, f]) => !(f & 4)).length, notices = rows.length - listed;
+      // Federal lists only the soonest few; with no topic picked its count is every open comment period.
+      counts[code] = code === "us" ? (topicSel.size ? listed + notices : (juris.open_total || listed) + (juris.notice_total || notices)) : listed;
+      upcomingN[code] = rows.filter(([d, f]) => d && !(f & 1)).length;
+    });
+    totalUpcoming = Object.values(upcomingN).reduce((a, n) => a + n, 0);
+    Object.keys(places).forEach((c) => { places[c].count = counts[c] || 0; });
+  }
+
+  // The topic filter: Govbot's topics (the index's `topics`; each hearing's in its `topics`). Picking several
+  // shows hearings on any of them. Kept for this visit only.
+  let topicNames = [];
+  const topicSel = new Set();
+  const rowHasTopic = (r) => !topicSel.size || (r[2] || []).some((i) => topicSel.has(topicNames[i]));
+  const hasTopic = (h) => !topicSel.size || (h.topics || []).some((t) => topicSel.has(t));
+  const topicKey = () => [...topicSel].sort().join(",");
+  const topicLabel = (t) => t === "lgbtq" ? "LGBTQ" : t.charAt(0).toUpperCase() + t.slice(1);
+  function buildTopics() {
+    const row = $("tp-row");
+    const n = {};   // upcoming, not canceled hearings per topic, every place
+    const sum = (idxData && idxData.summary) || {};
+    Object.keys(sum).forEach((code) => {
+      const day = today(sum[code].tz);
+      (sum[code].h || []).forEach((r) => {
+        if (!r[0] || r[0] < day || (r[1] & 1)) return;
+        (r[2] || []).forEach((i) => { const t = topicNames[i]; if (t) n[t] = (n[t] || 0) + 1; });
+      });
+    });
+    const list = Object.keys(n).sort((a, b) => n[b] - n[a] || a.localeCompare(b));
+    if (!list.length) return;
+    const chip = (label, count, t) => {
+      const b = eln("button", "mp-chip");
+      b.type = "button";
+      b.append(eln("span", null, label));
+      if (count) b.append(eln("span", "mp-chip-n", fmt(count)));
+      b.setAttribute("aria-pressed", "false");
+      b.dataset.topic = t || "";
+      row.append(b);
+      return b;
+    };
+    const all = chip("All topics", 0, "");
+    all.setAttribute("aria-pressed", "true");
+    list.forEach((t) => chip(topicLabel(t), n[t], t));
+    row.addEventListener("click", (e) => {
+      const b = e.target.closest("button[data-topic]");
+      if (!b) return;
+      const t = b.dataset.topic;
+      if (!t) topicSel.clear();
+      else if (topicSel.has(t)) topicSel.delete(t);
+      else topicSel.add(t);
+      row.querySelectorAll("button[data-topic]").forEach((x) => x.setAttribute("aria-pressed",
+        String(x.dataset.topic ? topicSel.has(x.dataset.topic) : !topicSel.size)));
+      applyTopics();
+    });
+    row.hidden = false;
+  }
+  // After the topics change: recount, redraw the map's outlines and labels, and redraw what the panel shows.
+  function applyTopics() {
+    tally();
+    paintMap();
+    fillPicker();
+    if (current === "all") pickAll(false);
+    else if (current) pick(current, false);
+    else showIntro("");
+  }
+  // "Only hearings on: …", with a way back to every topic.
+  function topicNote(panel) {
+    if (!topicSel.size) return;
+    const p = eln("p", "mp-topics", "Only hearings on " + [...topicSel].map(topicLabel).join(", ") + ". ");
+    const clr = eln("button", "ws-plain mp-open", "Show every topic");
+    clr.type = "button";
+    clr.addEventListener("click", () => { const b = $("tp-row").querySelector('button[data-topic=""]'); if (b) b.click(); });
+    p.append(clr);
+    panel.append(p);
   }
 
   // One place's hearings (hearings-data/<code>.json), fetched the first time it's opened and kept.
@@ -1257,8 +1349,11 @@
 
   // A place's hearings card, built the first time it's picked (and kept).
   function groupFor(code) {
-    if (groups[code] || !pending[code]) return groups[code];
-    const { gi, juris, listed, notices } = pending[code];
+    const key = code + "|" + topicKey();
+    if (groups[key] || !pending[code]) return groups[key];
+    const { gi, juris } = pending[code];
+    const listed = pending[code].listed.filter(hasTopic), notices = pending[code].notices.filter(hasTopic);
+    if (!listed.length && !notices.length) return null;
     const group = eln("div", "hgroup");
     group.style.setProperty("--hg-accent", zc(gi));
     const head = eln("div", "hgroup-head");
@@ -1284,7 +1379,7 @@
     // The frame carries the card's pencil-sketch lines (the federal card scrolls, which would clip them).
     const frame = eln("div", "hg-frame");
     frame.append(group);
-    groups[code] = frame;
+    groups[key] = frame;
     return frame;
   }
 
@@ -1711,22 +1806,16 @@
     const box = $("mp-map");
     if (geo && geo.states) {
       const svg = svgEl("svg", { viewBox: geo.viewBox, class: "mp-svg", role: "group", "aria-label": "Map of the states: pick one" });
-      const defs = svgEl("defs", {}, svg);
-      [["mp-hatch-live", "mp-hatch-live"]].forEach(([id, cls]) => {
-        const pat = svgEl("pattern", { id: id, width: 7, height: 7, patternUnits: "userSpaceOnUse", patternTransform: "rotate(-55)" }, defs);
-        svgEl("rect", { width: 7, height: 7, class: cls + "-bg" }, pat);
-        svgEl("line", { x1: 0, y1: 0, x2: 0, y2: 7, class: cls + "-ln" }, pat);
-      });
       const shapes = svgEl("g", { class: "mp-states" }, svg);
       const sketch = svgEl("g", { class: "mp-sketch", "aria-hidden": "true" }, svg);
+      mapLines = svgEl("g", { class: "mp-lines", "aria-hidden": "true" }, svg);
       const labels = svgEl("g", { class: "mp-labels", "aria-hidden": "true" }, svg);
       geo.states.forEach((st) => {
         const code = st.id.toLowerCase();
-        const n = (places[code] && places[code].count) || 0;
-        const path = svgEl("path", { d: st.d, class: "mp-st" + (n ? " is-live" : ""), tabindex: 0, role: "button",
-          "aria-label": st.name + ": " + countLabel(n) }, shapes);
+        const path = svgEl("path", { d: st.d, class: "mp-st", tabindex: 0, role: "button" }, shapes);
         path.dataset.code = code;
-        svgEl("title", {}, path).textContent = st.name + " · " + countLabel(n);
+        path.dataset.name = st.name;
+        svgEl("title", {}, path);
         svgEl("path", { d: st.d, class: "mp-pass" }, sketch);
         (mapEls[code] = mapEls[code] || []).push(path);
       });
@@ -1737,24 +1826,25 @@
           const code = st.id.toLowerCase();
           const b = mapEls[code][0].getBBox();
           if (b.width < 28 || b.height < 22) return;
-          const n = (places[code] && places[code].count) || 0;
-          const t = svgEl("text", { x: b.x + b.width / 2, y: b.y + b.height / 2 + 5, class: "mp-lbl" + (n ? " is-live" : "") }, labels);
-          t.textContent = st.id + (n ? " · " + fmt(n) : "");
+          const t = svgEl("text", { x: b.x + b.width / 2, y: b.y + b.height / 2 + 5, class: "mp-lbl" }, labels);
+          t.dataset.abbr = st.id;
+          mapLbls[code] = t;
         });
         // Chicago: a dot near Illinois' north-east corner, where the city sits on the lake.
         const il = mapEls.il && mapEls.il[0].getBBox();
         if (il && places.chi) {
           const cx = il.x + il.width * 0.86, cy = il.y + il.height * 0.16;
-          const g = svgEl("g", { class: "mp-city" + (places.chi.count ? " is-live" : ""), tabindex: 0, role: "button",
-            "aria-label": "Chicago City Council: " + countLabel(places.chi.count) }, svg);
+          const g = svgEl("g", { class: "mp-city", tabindex: 0, role: "button" }, svg);
           g.dataset.code = "chi";
-          svgEl("title", {}, g).textContent = "Chicago City Council · " + countLabel(places.chi.count);
+          g.dataset.name = "Chicago City Council";
+          svgEl("title", {}, g);
           svgEl("circle", { cx: cx, cy: cy, r: 11, class: "mp-city-ring" }, g);
           svgEl("circle", { cx: cx, cy: cy, r: 5, class: "mp-city-dot" }, g);
           const t = svgEl("text", { x: cx + 15, y: cy - 10, class: "mp-city-lbl" }, g);
           t.textContent = "Chicago";
           (mapEls.chi = mapEls.chi || []).push(g);
         }
+        paintMap();
       });
       svg.addEventListener("click", (e) => { const el = e.target.closest("[data-code]"); if (el) pick(el.dataset.code, true); });
       svg.addEventListener("keydown", (e) => {
@@ -1768,15 +1858,52 @@
     // Places the map can't hold (or that are too small to tap), as chips.
     const extra = $("mp-extra");
     OFF_MAP.filter((c) => places[c]).forEach((c) => {
-      const b = eln("button", "mp-chip" + (places[c].count ? " is-live" : ""));
+      const b = eln("button", "mp-chip");
       b.type = "button"; b.dataset.code = c;
-      b.append(eln("span", null, shortName(c)));
-      if (places[c].count) b.append(eln("span", "mp-chip-n", fmt(places[c].count)));
-      b.setAttribute("aria-label", placeName(c) + ": " + countLabel(places[c].count));
+      b.append(eln("span", null, shortName(c)), eln("span", "mp-chip-n"));
       b.addEventListener("click", () => pick(c, true));
       extra.append(b);
       (mapEls[c] = mapEls[c] || []).push(b);
     });
+    paintMap();
+  }
+
+  // Counts onto the map: names and labels say each place's count; places with hearings (for the topics picked)
+  // get green outlines, drawn in their own layer above every state so no neighbour's line covers them.
+  let mapLines = null;
+  const mapLbls = {};   // code -> its label on the map
+  function paintMap() {
+    Object.keys(mapEls).forEach((c) => {
+      const n = (places[c] && places[c].count) || 0;
+      mapEls[c].forEach((el) => {
+        el.classList.toggle("is-live", !!n);
+        if (el.tagName === "BUTTON") {
+          el.querySelector(".mp-chip-n").textContent = n ? fmt(n) : "";
+          el.querySelector(".mp-chip-n").hidden = !n;
+          el.setAttribute("aria-label", placeName(c) + ": " + countLabel(n));
+        } else {
+          el.setAttribute("aria-label", el.dataset.name + ": " + countLabel(n));
+          el.querySelector("title").textContent = el.dataset.name + " · " + countLabel(n);
+        }
+      });
+      const t = mapLbls[c];
+      if (t) { t.textContent = t.dataset.abbr + (n ? " · " + fmt(n) : ""); t.classList.toggle("is-live", !!n); }
+    });
+    drawLines();
+  }
+  let pickedCode = null;
+  function drawLines() {
+    if (!mapLines) return;
+    mapLines.textContent = "";
+    Object.keys(mapEls).forEach((c) => {
+      const el = mapEls[c][0];
+      if (!el || el.tagName !== "path" || !(places[c] && places[c].count)) return;
+      const d = el.getAttribute("d");
+      svgEl("path", { d: d, class: "is-live" }, mapLines);
+      svgEl("path", { d: d, class: "is-live2" }, mapLines);
+    });
+    const sel = pickedCode && mapEls[pickedCode] && mapEls[pickedCode][0];
+    if (sel && sel.tagName === "path") svgEl("path", { d: sel.getAttribute("d"), class: "is-sel" + (places[pickedCode].count ? "" : " is-dead") }, mapLines);
   }
 
   // Every place in one list too (keyboard and screen-reader friendly), with hearings first.
@@ -1784,21 +1911,29 @@
     const rb = $("mp-rainbow");
     if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => rb.classList.toggle("is-off", !e.isIntersecting)).observe(rb);
     const all = $("mp-all");
-    $("mp-all-n").textContent = fmt(totalUpcoming);
-    all.hidden = !totalUpcoming;
     all.addEventListener("click", () => pick("all", true));
     const sel = $("mp-pick");
+    fillPicker();
+    sel.addEventListener("change", () => { if (sel.value) pick(sel.value, true); });
+  }
+  function fillPicker() {
+    const sel = $("mp-pick"), keep = sel.value;
+    while (sel.options.length > 1) sel.remove(1);
     const codes = Object.keys(places).sort((a, b) => (places[b].count > 0) - (places[a].count > 0) || placeName(a).localeCompare(placeName(b)));
     codes.forEach((c) => sel.append(new Option(placeName(c) + (places[c].count ? " · " + fmt(places[c].count) + " upcoming" : ""), c)));
-    sel.addEventListener("change", () => { if (sel.value) pick(sel.value, true); });
+    sel.value = keep;
+    $("mp-all-n").textContent = fmt(totalUpcoming);
+    $("mp-all").hidden = !totalUpcoming && !topicSel.size;
   }
 
   // Before a place is picked: where the hearings are, as quick buttons.
   function showIntro(note) {
+    current = null;
     const panel = $("mp-panel");
     panel.textContent = "";
     panel.append(eln("h3", "mp-h", "Where you can weigh in now"));
     if (note) panel.append(eln("p", "mp-p", note));
+    topicNote(panel);
     const live = Object.keys(places).filter((c) => places[c].count).sort((a, b) => fedRank(a) - fedRank(b) || placeName(a).localeCompare(placeName(b)));
     if (live.length) {
       panel.append(eln("p", "mp-p", "These places have hearings or comment periods coming up. Tap one, or any state on the map to see how to take part there."));
@@ -1859,10 +1994,12 @@
     return { wrap, jump, pills };
   }
 
+  let current = null;   // the place picked, "all", or null (the intro)
   function pick(code, byUser) {
     if (code === "all") return pickAll(byUser);
     const p = places[code];
     if (!p) return;
+    current = code;
     markPicked(code);
     $("mp-pick").value = code;
     const panel = $("mp-panel");
@@ -1937,6 +2074,7 @@
     }
 
     panel.append(eln("h4", "mp-sub", "Hearings coming up"));
+    topicNote(panel);
     // Saved copies say so: this place's own site couldn't be read on the latest refreshes.
     if (p.last_confirmed) {
       const d = new Date(p.last_confirmed);
@@ -1946,12 +2084,15 @@
     }
     // The place's hearings: fetched the first time it's opened (a moment), then kept.
     const slot = eln("div", "mp-hslot");
+    const hasAny = !!(idxData && idxData.summary && idxData.summary[code] && idxData.summary[code].h.length);
     panel.append(slot);
     const show = () => {
       const g = groupFor(code);
-      slot.replaceChildren(g || eln("p", "mp-p", "None posted for the next few weeks. Follow " + p.name + " to hear when one is."));
+      slot.replaceChildren(g || eln("p", "mp-p", topicSel.size && hasAny
+        ? "None on these topics here right now. Pick another topic, or show every topic."
+        : "None posted for the next few weeks. Follow " + p.name + " to hear when one is."));
     };
-    if (!counts[code] || placeData[code]) show();
+    if (!hasAny || placeData[code]) show();
     else {
       slot.append(eln("p", "mp-p mp-loading", "Loading " + p.name + "\u2019s hearings\u2026"));
       loadPlace(code).then((rows) => {
@@ -1968,6 +2109,7 @@
   // Every place's hearings in one list, grouped by place (USA (Federal) first, then A-Z), soonest first within
   // each, under sticky "Jump to" pills that carry each place's count.
   function pickAll(byUser) {
+    current = "all";
     const token = ++pickToken;
     markPicked("all");
     $("mp-pick").value = "";
@@ -1975,6 +2117,7 @@
     panel.textContent = "";
     panel.append(eln("h3", "mp-h", "All upcoming hearings"));
     panel.append(eln("p", "mp-p", fmt(totalUpcoming) + " hearings and comment deadlines from every place Govbot follows. Pick a place on the map for how to take part there."));
+    topicNote(panel);
     const codes = upcomingCodes();
     $("witness-slips").hidden = true;
     if (byUser) settle(panel, "all");
@@ -1989,8 +2132,9 @@
   }
   function drawAll(panel, codes) {
     const byPlace = {};
-    codes.forEach((c) => { byPlace[c] = placeData[c].filter((h) => h.status !== "canceled" && h.scheduled_iso)
+    codes.forEach((c) => { byPlace[c] = placeData[c].filter((h) => h.status !== "canceled" && h.scheduled_iso && hasTopic(h))
       .sort((a, b) => actBy(a).localeCompare(actBy(b))); });
+    codes = codes.filter((c) => byPlace[c].length);
     const list = eln("div", "mp-allgroups");
     const nav = placePills("Jump to", codes.map((code, gi) => ({ code, gi, href: "#all-" + code })), (code) => {
       // Land the group's heading just below the pinned pills, whatever height they wrap to: inside the panel
@@ -2045,6 +2189,8 @@
   }
   // Mark the picked place on the map, its chip and the "All" button.
   function markPicked(code) {
+    pickedCode = code;
+    drawLines();
     Object.keys(mapEls).forEach((c) => mapEls[c].forEach((el) => {
       el.classList.toggle("is-sel", c === code);
       if (el.tagName === "BUTTON") el.setAttribute("aria-pressed", String(c === code));

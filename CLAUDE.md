@@ -97,7 +97,7 @@ paper grain + faint smudges on the body; the doubled sketch outlines get uneven 
 (Nov 2026) made the page ~3× slower to load and scroll on a phone-speed CPU, so they were removed;
 coloured-pencil hatching on the coloured pills kept to their padding — the text sits on a solid patch of the
 same colour (content box, `--pf`), since hatching behind small type was unreadable (Nov 2026) and faint hatching inside cards; scribbled underlines under section titles, a scribbled circle round
-"say." (`.hh-circle`); pencil rules instead of dashed lines; and margin doodles by the section titles (a hearing microphone by "Pick a place", a question bubble by "FAQs", a pencil by "Witness slips"; `--doodle` masks). All static masks/gradients, nothing animated. Colour only
+"say." (`.hh-circle`); pencil rules instead of dashed lines; and margin doodles by the section titles (a desk microphone by "Pick a place" (`assets/sketch-mic.svg`, hand-written SVG: grille head, gooseneck, weighted base, nameplate), a question bubble by "FAQs", a pencil by "Witness slips"; `--doodle` masks). All static masks/gradients, nothing animated. Colour only
 marks where you are: the deck's four section colours `--z-c1..c4` (#8EC5F0 blue, #8FD9A0 green,
 #FFD166 yellow, #F4A3C0 pink; text on them is always dark ink). Top to bottom: a hero card (caps eyebrow
 "Hearings & public comment", "Have your say.", the tagline, a green pencil-shaded **"See our data on GitHub ↗"** pill (`.hh-gh`, the octocat inline, → this repo),
@@ -192,10 +192,13 @@ with room around the word, so it reads as a circle in both themes rather than st
 **Map-first layout (Nov 2026, per request: "more of a map, users simply click the state/locality, less scrolling").**
 The stacked per-state hearing lists, the 56-card "Weigh in — by state" grid, its A–Z letters and the "Jump to" pills were
 replaced by **01 Pick a place** (`#places`): a **pencil map** of the states (`buildMap`, `assets/us-states.json`, a
-copy of Govbot's legislation-map outlines rounded to one decimal, ~36 KB gzipped), each state a paper fill inside a
-graphite line traced again by a lighter, shifted pass (`.mp-pass`); states with hearings coming up hatched green with
-"WA · 41" labels (an SVG `<pattern>`, `#mp-hatch-live`), the picked one hatched yellow; Chicago a dot on Illinois'
-north-east corner. USA (Federal), Chicago, DC and the territories are chips under the map (`OFF_MAP`), and a
+copy of Govbot's legislation-map outlines rounded to one decimal, ~36 KB gzipped), **outlines only, no fills** (Dec 2026,
+per request): each state a light graphite line traced again by a lighter, shifted pass (`.mp-pass`); states with hearings
+coming up get a **green outline** (`--mp-line`, #8FD9A0 dark / #1E7B3C light) with "WA · 41" labels, the picked one a
+thicker line (green, or ink for a place with none), all drawn in the non-interactive `.mp-lines` layer above the shapes
+(`drawLines`, so no neighbour's line covers them and the shapes keep their keyboard order); `paintMap` writes counts,
+names and outlines and runs again when the topics change. The chips under the map get green borders, not fills. Chicago a
+dot on Illinois' north-east corner. USA (Federal), Chicago, DC and the territories are chips under the map (`OFF_MAP`), and a
 "pick from the list" `<select>` (`buildPicker`, places with hearings first) reaches every place by keyboard and screen
 reader; each state shape is a focusable `role=button` too. Picking (`pick`) fills **one panel** (`#mp-panel`, sticky beside
 the map on wide screens, under it on phones, scrolled into view): flag, name, "N upcoming" and how-to-take-part pills,
@@ -298,7 +301,7 @@ full and unchanged: Govbot's homepage, search and elections pages, and anyone re
 and fetches all three font families in one stylesheet, loaded without blocking the first paint (`media="print"` swapped
 to `all` on load, with a `<noscript>` copy). Each place's hearings card is built the first time it's picked
 (`groupFor`, from `pending`), not all at load; the map is its own layer with `contain: layout paint`, and hover and the
-pick are flat tints (only states with hearings carry the hatch pattern, drawn once); `us-states.json` holds whole-pixel
+pick are outline changes; `us-states.json` holds whole-pixel
 absolute points (~28 KB gzipped). Measured on a 4×-slower CPU: main thread blocked during load 162 ms → 59 ms, page
 nodes ~3,950 → ~2,090, first paint 804 → 676 ms. `govbot-utils.js` is `defer`red in the head (a synchronous
 cross-site script mid-page used to stop the page from being read until it arrived), so the page starts its data
@@ -562,6 +565,17 @@ matching A/S bills, Congress's "bills to improve … giant sequoias") and says a
 heading over them (`.bill-group`: Michigan's "Financial institutions: credit unions", each bill keeping its own
 remainder); the data keeps every description whole. On Nov 29, 2026: 10 hearings with identical descriptions, 3 with a
 shared opening.
+
+**Topic filter (Dec 2026, per request).** A row of toggle chips above the map ("Topics": All topics, then every Govbot
+topic with an upcoming hearing, by count; several at once = any of them; one swipeable row on phones; `buildTopics`).
+Each hearing's `topics` come from the scraper (`add_topics`, after enrichment, before `assemble`): its bills' Govbot
+topics plus Govbot's keyword topics found, as whole words, in its committee, subject and bill titles. The keywords are
+`scraper/topics.json`, a copy of Govbot's `scripts/dashboard_tags.json` (refresh it when Govbot's changes). `topics` is
+not archived (worked out every run). The index gives each hearing's topics as a third item (indexes into the index's
+`topics`), so the page recounts the map, chips, list picker, "All upcoming" and the intro without fetching anything
+(`tally`, `applyTopics`); a place's list and "All upcoming" show only matching hearings (`hasTopic`; cards cached per
+place + topics) under "Only hearings on … · Show every topic" (`topicNote`). On Dec 25, 2026, 131 of 381 hearings had a
+topic. Test `MorePlaces.test_topics`.
 
 **Search every hearing (Dec 2026).** A box in the hero (it pins under the header once scrolled past, compact, `pinSearch` / `.hh-search.is-pinned`; its slot keeps its height and `--pin-h` moves the sticky place pills and panel down; per request, so search is always in reach) ("Search every hearing") and a results page, `search.html?q=…`
 (`&f=open,week,state,congress,federal,local` for the filter chips), both run by `site/assets/search.js` + `search.css`

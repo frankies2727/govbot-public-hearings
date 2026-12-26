@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+  <!-- A hearing-room desk microphone, drawn in pencil: grille head, gooseneck, weighted base and nameplate. -->
+  <g transform="rotate(-18 60 60)">
+    <!-- head -->
+    <rect x="46" y="6" width="22" height="34" rx="11" stroke-width="3.2"/>
+    <rect x="47.5" y="7.5" width="19" height="31" rx="9.5" stroke-width="1.1" opacity=".55" transform="translate(1 1)"/>
+    <path d="M50 14 H64 M49 19 H65 M49 24 H65 M49 29 H65 M50 34 H64" stroke-width="1.4" opacity=".8"/>
+    <path d="M53 9 V38 M57 7 V40 M61 9 V38" stroke-width="1" opacity=".55"/>
+    <!-- collar -->
+    <path d="M48 42 H66 M50 46 H64" stroke-width="3"/>
+    <!-- gooseneck -->
+    <path d="M57 47 C57 58 50 64 52 74 C54 84 64 86 64 96" stroke-width="3.4"/>
+    <path d="M54 52 l6 2 M52 58 l6 2 M50 64 l6 1 M50 70 l6 0 M52 76 l6 -1 M56 82 l6 -2 M60 88 l5 -2" stroke-width="1.2" opacity=".7"/>
+  </g>
+  <!-- base -->
+  <path d="M38 104 C38 97 48 94 62 94 C76 94 86 97 86 104 Z" stroke-width="3.2"/>
+  <path d="M42 102 C44 98 52 96.5 62 96.5" stroke-width="1" opacity=".55"/>
+  <circle cx="74" cy="99.5" r="2.4" fill="#000" stroke="none"/>
+  <!-- nameplate -->
+  <path d="M22 116 L30 106 H96 L104 116 Z" stroke-width="2.6"/>
+  <path d="M36 111.5 H90" stroke-width="1.6" stroke-dasharray="5 3" opacity=".8"/>
+  <path d="M20 118.5 H106" stroke-width="1.2" opacity=".55"/>
+</svg>

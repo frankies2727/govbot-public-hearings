@@ -70,7 +70,7 @@ spreadsheets and calendars at [`/downloads/`](https://publichearings.getgovbot.o
 <td colspan="2"><b>Upcoming hearings</b> for the place you pick, with the official "how to take part" link above them. Works on phones, in light and dark mode.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/readme/map-light.jpg" alt="The pencil map of the states: states with hearings coming up hatched green with their count, and Washington picked, its panel showing how to take part and its hearings"></td>
+<td width="50%"><img src="docs/readme/map-light.jpg" alt="The pencil map of the states: states with hearings coming up with their count, and Washington picked, its panel showing how to take part and its hearings"></td>
 <td width="50%"><img src="docs/readme/rss-light.jpg" alt="The Follow popover: the feed address with a Copy button and one-tap Add to Feedly, Inoreader and NewsBlur buttons"></td>
 </tr>
 <tr>

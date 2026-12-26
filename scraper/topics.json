@@ -1,0 +1,204 @@
+{
+ "source": "Mirrors chihacknight/govbot scripts/dashboard_tags.json (the keyword topics Govbot tags bills with); refresh it when Govbot's changes.",
+ "topics": {
+  "health care": {
+   "include_keywords": [
+    "health",
+    "medicaid",
+    "medicare",
+    "insurance",
+    "hospital",
+    "medical",
+    "prescription",
+    "clinic",
+    "provider",
+    "mental health",
+    "birthing"
+   ]
+  },
+  "housing": {
+   "include_keywords": [
+    "housing",
+    "rent",
+    "rental",
+    "tenant",
+    "landlord",
+    "eviction",
+    "homeless",
+    "zoning",
+    "mortgage",
+    "affordable housing"
+   ]
+  },
+  "education": {
+   "include_keywords": [
+    "education",
+    "school",
+    "schools",
+    "university",
+    "college",
+    "student",
+    "teacher",
+    "curriculum",
+    "tuition",
+    "classroom"
+   ]
+  },
+  "environment & climate": {
+   "include_keywords": [
+    "environment",
+    "climate",
+    "emissions",
+    "energy",
+    "pollution",
+    "wildlife",
+    "water",
+    "conservation",
+    "renewable",
+    "oil and gas",
+    "hunting",
+    "fishing"
+   ]
+  },
+  "labor & workers": {
+   "include_keywords": [
+    "labor",
+    "worker",
+    "employee",
+    "wage",
+    "minimum wage",
+    "union",
+    "overtime",
+    "paid leave",
+    "unemployment",
+    "workplace"
+   ]
+  },
+  "immigration": {
+   "include_keywords": [
+    "immigration",
+    "immigrant",
+    "refugee",
+    "asylum",
+    "citizenship",
+    "deportation",
+    "undocumented",
+    "migrant",
+    "visa"
+   ]
+  },
+  "criminal justice": {
+   "include_keywords": [
+    "criminal",
+    "police",
+    "policing",
+    "prison",
+    "incarceration",
+    "sentencing",
+    "bail",
+    "parole",
+    "probation",
+    "felony"
+   ]
+  },
+  "elections & voting": {
+   "include_keywords": [
+    "election",
+    "elections",
+    "voting",
+    "voter",
+    "voter registration",
+    "ballot",
+    "redistricting",
+    "campaign finance",
+    "polling place",
+    "vote by mail",
+    "early voting"
+   ]
+  },
+  "budget & taxes": {
+   "include_keywords": [
+    "appropriation",
+    "appropriations",
+    "tax",
+    "taxes",
+    "tax credit",
+    "fees",
+    "revenue",
+    "bonding",
+    "budget",
+    "funds"
+   ]
+  },
+  "transportation": {
+   "include_keywords": [
+    "transportation",
+    "highway",
+    "road",
+    "transit",
+    "rail",
+    "vehicle",
+    "traffic",
+    "bridge",
+    "driver license",
+    "infrastructure",
+    "snowmobile"
+   ]
+  },
+  "reproductive rights": {
+   "include_keywords": [
+    "abortion",
+    "reproductive",
+    "contraception",
+    "family planning",
+    "pregnancy",
+    "reproductive health",
+    "fetal"
+   ]
+  },
+  "lgbtq": {
+   "include_keywords": [
+    "lgbtq",
+    "transgender",
+    "gender identity",
+    "sexual orientation",
+    "gender-affirming",
+    "same-sex",
+    "nonbinary"
+   ]
+  },
+  "government operations": {
+   "include_keywords": [
+    "permit",
+    "permits",
+    "license",
+    "licenses",
+    "agency",
+    "department",
+    "public records",
+    "procurement",
+    "ethics",
+    "administration"
+   ]
+  },
+  "technology & AI": {
+   "include_keywords": [
+    "artificial intelligence",
+    "machine learning",
+    "automated decision",
+    "deepfake",
+    "data center",
+    "data centers",
+    "cryptocurrency",
+    "crypto",
+    "blockchain",
+    "digital asset",
+    "digital assets",
+    "bitcoin",
+    "data privacy",
+    "cybersecurity",
+    "broadband"
+   ]
+  }
+ }
+}

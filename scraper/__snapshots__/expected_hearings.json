@@ -112,7 +112,10 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20784/notice-of-submission-deadline-for-schedule-information-for-chicago-ohare-international-airport-john",
       "witness_slip_url": "https://www.regulations.gov/commenton/FAA-2013-0259-5405",
       "source": "federalregister.gov",
-      "category": "other"
+      "category": "other",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-17163",
@@ -159,7 +162,11 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20705/prospective-grant-of-exclusive-license-inter-institutional-agreement-institution-lead-antibody",
       "witness_slip_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20705/prospective-grant-of-exclusive-license-inter-institutional-agreement-institution-lead-antibody",
       "source": "federalregister.gov",
-      "category": "permits"
+      "category": "permits",
+      "topics": [
+        "health care",
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-20209",
@@ -183,7 +190,11 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/02/2026-20209/proposed-memorandum-of-understanding-mou-assigning-certain-federal-environmental-responsibilities-to",
       "witness_slip_url": "https://www.regulations.gov/commenton/FHWA-2026-0958-0001",
       "source": "federalregister.gov",
-      "category": "environment"
+      "category": "environment",
+      "topics": [
+        "transportation",
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-20328",
@@ -229,7 +240,10 @@
       ],
       "details_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20735/extensions-of-credit-to-insiders",
       "witness_slip_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20735/extensions-of-credit-to-insiders",
-      "source": "federalregister.gov"
+      "source": "federalregister.gov",
+      "topics": [
+        "health care"
+      ]
     },
     {
       "id": "us-2026-20438",
@@ -277,7 +291,10 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/07/2026-20494/privacy-act-of-1974-system-of-records",
       "witness_slip_url": "https://www.federalregister.gov/documents/2026/10/07/2026-20494/privacy-act-of-1974-system-of-records",
       "source": "federalregister.gov",
-      "category": "privacy"
+      "category": "privacy",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-20333",
@@ -324,7 +341,10 @@
       ],
       "details_url": "https://www.federalregister.gov/documents/2026/10/08/2026-20612/air-quality-plan-arizona-maricopa-county-air-quality-department-new-source-review-emission-reduction",
       "witness_slip_url": "https://www.regulations.gov/commenton/EPA-R09-OAR-2026-4654-0001",
-      "source": "federalregister.gov"
+      "source": "federalregister.gov",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-20615",
@@ -348,7 +368,10 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/08/2026-20615/request-for-comments-on-the-effect-of-the-european-unions-carbon-border-adjustment-mechanism-and-the",
       "witness_slip_url": "https://www.regulations.gov/commenton/USTR-2026-0661-0001",
       "source": "federalregister.gov",
-      "category": "rfi"
+      "category": "rfi",
+      "topics": [
+        "labor & workers"
+      ]
     },
     {
       "id": "us-2026-20623",
@@ -372,7 +395,11 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/08/2026-20623/notice-of-permit-applications-received-under-the-antarctic-conservation-act-of-1978",
       "witness_slip_url": "https://www.regulations.gov/commenton/NSF_FRDOC_0001-3640",
       "source": "federalregister.gov",
-      "category": "permits"
+      "category": "permits",
+      "topics": [
+        "environment & climate",
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-20648",
@@ -396,7 +423,11 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/08/2026-20648/notice-of-intent-to-establish-a-negotiated-rulemaking-advisory-committee-for-vehicle-lighting",
       "witness_slip_url": "https://www.regulations.gov/commenton/NHTSA-2026-1981-0001",
       "source": "federalregister.gov",
-      "category": "rfi"
+      "category": "rfi",
+      "topics": [
+        "transportation",
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-20765",
@@ -420,7 +451,11 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20765/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
       "witness_slip_url": "https://www.regulations.gov/commenton/FDA-2026-N-7426-0003",
       "source": "federalregister.gov",
-      "category": "paperwork"
+      "category": "paperwork",
+      "topics": [
+        "budget & taxes",
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-20768",
@@ -444,7 +479,11 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20768/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
       "witness_slip_url": "https://www.regulations.gov/commenton/FDA-2026-N-6667-0002",
       "source": "federalregister.gov",
-      "category": "paperwork"
+      "category": "paperwork",
+      "topics": [
+        "budget & taxes",
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-20721",
@@ -467,7 +506,10 @@
       ],
       "details_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20721/requirements-for-additional-traceability-records-for-certain-foods-enforcement-policy-for-certain",
       "witness_slip_url": "https://www.regulations.gov/commenton/FDA-2025-D-6952-0001",
-      "source": "federalregister.gov"
+      "source": "federalregister.gov",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-20722",
@@ -490,7 +532,10 @@
       ],
       "details_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20722/airworthiness-directives-airbus-helicopters-deutschland-gmbh-ahd-helicopters",
       "witness_slip_url": "https://www.regulations.gov/commenton/FAA-2026-11805-0001",
-      "source": "federalregister.gov"
+      "source": "federalregister.gov",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-20742",
@@ -514,7 +559,10 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20742/fermi-america-llc-dba-fermi-america-project-matador-advanced-energy-and-intelligence-campus-ap1000",
       "witness_slip_url": "https://www.regulations.gov/commenton/NRC-2026-0100-0014",
       "source": "federalregister.gov",
-      "category": "environment"
+      "category": "environment",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "us-2026-20783",
@@ -538,7 +586,11 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20783/first-student-inc-acquisition-of-control-autumn-transportation-inc-and-ambassador-wheelchair",
       "witness_slip_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20783/first-student-inc-acquisition-of-control-autumn-transportation-inc-and-ambassador-wheelchair",
       "source": "federalregister.gov",
-      "category": "other"
+      "category": "other",
+      "topics": [
+        "education",
+        "transportation"
+      ]
     },
     {
       "id": "us-2026-20720",
@@ -562,7 +614,10 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20720/challenges-and-solutions-in-lot-level-food-traceability-public-meeting",
       "witness_slip_url": "https://www.regulations.gov/commenton/FDA-2014-N-0053-1398",
       "source": "federalregister.gov",
-      "category": "meetings"
+      "category": "meetings",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "ak-house-RES-2026-09-10-130000",
@@ -611,7 +666,11 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=482A33D0-AADE-F111-84EA-001DD80B58E5",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2026-11-27T10:30:00"
+      "comment_deadline": "2026-11-27T10:30:00",
+      "topics": [
+        "housing",
+        "budget & taxes"
+      ]
     },
     {
       "id": "chi-5c971227-8cd4-f111-a05c-001dd80fda55",
@@ -645,7 +704,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9D3B8797-CFE2-F111-84EA-001DD80AA3CC",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2026-11-30T17:00:00"
+      "comment_deadline": "2026-11-30T17:00:00",
+      "topics": [
+        "criminal justice"
+      ]
     },
     {
       "id": "chi-08a631b6-4fe7-f111-84e9-001dd80aa3cc",
@@ -678,7 +740,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=CADC36CE-69E7-F111-84E9-001DD80AA3CC",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2026-12-02T17:00:00"
+      "comment_deadline": "2026-12-02T17:00:00",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "chi-3a60cfe5-9bdf-f111-84ea-001dd80b58e5",
@@ -695,7 +760,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=3A60CFE5-9BDF-F111-84EA-001DD80B58E5",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2026-12-02T12:30:00"
+      "comment_deadline": "2026-12-02T12:30:00",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "chi-f8691f79-75df-f111-84ea-001dd80efcf5",
@@ -795,7 +863,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=E47D115D-3DE4-F111-84EA-001DD80AA3CC",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2026-12-14T08:00:00"
+      "comment_deadline": "2026-12-14T08:00:00",
+      "topics": [
+        "housing"
+      ]
     },
     {
       "id": "il-house-3114-23224",
@@ -849,7 +920,10 @@
       ],
       "details_url": "https://ilga.gov/House/hearings/details/3201/24010",
       "witness_slip_url": "https://ilga.gov/legislation/BillStatus?DocTypeID=HB&DocNum=25&GAID=18&SessionID=114",
-      "source": "ilga.gov"
+      "source": "ilga.gov",
+      "topics": [
+        "housing"
+      ]
     },
     {
       "id": "ma-other-5774",
@@ -865,7 +939,11 @@
       "bills": [],
       "details_url": "https://malegislature.gov/Events/Hearings/Detail/5774",
       "witness_slip_url": "https://malegislature.gov/Events/Hearings/Detail/5774",
-      "source": "malegislature.gov"
+      "source": "malegislature.gov",
+      "topics": [
+        "health care",
+        "labor & workers"
+      ]
     },
     {
       "id": "ma-joint-5769",
@@ -924,7 +1002,10 @@
       ],
       "details_url": "https://malegislature.gov/Events/Hearings/Detail/5769",
       "witness_slip_url": "https://malegislature.gov/Events/Hearings/Detail/5769",
-      "source": "malegislature.gov"
+      "source": "malegislature.gov",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "ma-house-5697",
@@ -940,7 +1021,10 @@
       "bills": [],
       "details_url": "https://malegislature.gov/Events/Hearings/Detail/5697",
       "witness_slip_url": "https://malegislature.gov/Events/Hearings/Detail/5697",
-      "source": "malegislature.gov"
+      "source": "malegislature.gov",
+      "topics": [
+        "health care"
+      ]
     },
     {
       "id": "wa-other-33551",
@@ -956,7 +1040,10 @@
       "bills": [],
       "details_url": "https://app.leg.wa.gov/committeeschedules/Home/Agenda/33551",
       "witness_slip_url": null,
-      "source": "leg.wa.gov"
+      "source": "leg.wa.gov",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "wa-other-34139",
@@ -1052,7 +1139,10 @@
       "bills": [],
       "details_url": "https://app.leg.wa.gov/committeeschedules/Home/Agenda/33820",
       "witness_slip_url": null,
-      "source": "leg.wa.gov"
+      "source": "leg.wa.gov",
+      "topics": [
+        "transportation"
+      ]
     }
   ]
 }

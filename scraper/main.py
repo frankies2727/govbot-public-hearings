@@ -2954,6 +2954,7 @@ OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "mp", "nc", "oh", "pr
 
 def _archive_record(h):
     rec = dict(h)
+    rec.pop("topics", None)                  # worked out again every run (add_topics)
     rec["bills"] = [{k: v for k, v in b.items() if not k.startswith("govbot_")}
                     for b in h.get("bills", [])]
     return rec
@@ -3148,19 +3149,25 @@ PD_CANCELED, PD_OPEN, PD_NOTICE = 1, 2, 4
 
 def place_data(doc):
     """hearings.json -> (index, {code: place file}). Pure. The index's `summary` gives each place's
-    time zone and its hearings as [date, flags] (1 canceled, 2 open for comment, 4 a federal notice)."""
+    time zone and its hearings as [date, flags] (1 canceled, 2 open for comment, 4 a federal notice),
+    plus a third item, its topics as indexes into the index's `topics`, when it has any."""
     by = {}
     for h in doc.get("hearings") or []:
         by.setdefault(h["jurisdiction"], []).append(h)
     summary = {}
+    topics = [name for name, _ in compile_topics()]
+    for h in doc.get("hearings") or []:       # a topic only Govbot's bill data names goes last
+        topics += [t for t in h.get("topics") or [] if t not in topics]
+    tix = {t: i for i, t in enumerate(topics)}
     for code, rows in by.items():
         summary[code] = {"tz": next((h["timezone"] for h in rows if h.get("timezone")), None),
                          "h": [[(h.get("scheduled_iso") or "")[:10],
                                 (PD_CANCELED if h.get("status") == "canceled" else 0)
                                 | (PD_OPEN if h.get("status") != "canceled" and h.get("witness_slip_url") else 0)
-                                | (PD_NOTICE if h.get("category") else 0)] for h in rows]}
+                                | (PD_NOTICE if h.get("category") else 0),
+                                *([[tix[t] for t in h["topics"]]] if h.get("topics") else [])] for h in rows]}
     index = {"generated_at": doc.get("generated_at"), "source": doc.get("source"),
-             "jurisdictions": doc.get("jurisdictions") or [], "summary": summary}
+             "jurisdictions": doc.get("jurisdictions") or [], "topics": topics, "summary": summary}
     files = {code: {"generated_at": doc.get("generated_at"), "jurisdiction": code, "hearings": rows}
              for code, rows in by.items()}
     return index, files
@@ -3727,6 +3734,50 @@ def _norm_bill_id(s):
     return re.sub(r"[^A-Z0-9]", "", (s or "").upper())
 
 
+# --------------------------------------------------------------------------- #
+# Topics (for the page's topic filter)
+# --------------------------------------------------------------------------- #
+# Each hearing gets Govbot's topics: its bills' own Govbot topics, plus Govbot's keyword topics
+# (scraper/topics.json, a copy of Govbot's scripts/dashboard_tags.json) found in its committee
+# name, subject and bill titles. Whole words, the same rule as Govbot's keyword tagger.
+TOPICS_FILE = Path(__file__).with_name("topics.json")
+
+
+def compile_topics(path=TOPICS_FILE):
+    try:
+        spec = json.loads(Path(path).read_text()).get("topics") or {}
+    except (OSError, json.JSONDecodeError):
+        return []
+    return [(name, [re.compile(r"\b" + re.escape(k.lower()).replace(r"\ ", r"\s+") + r"\b") for k in t.get("include_keywords") or []])
+            for name, t in spec.items()]
+
+
+def hearing_topics(h, compiled):
+    """A hearing's topics, in topics.json's order. Pure."""
+    bills = h.get("bills") or []
+    found = {t for b in bills for t in b.get("govbot_tags") or []}
+    text = " ".join([h.get("committee") or "", h.get("title") or "",
+                     *(b.get("govbot_title") or b.get("title") or "" for b in bills)]).lower()
+    order = [name for name, _ in compiled]
+    for name, pats in compiled:
+        if name not in found and any(p.search(text) for p in pats):
+            found.add(name)
+    return sorted(found, key=lambda t: (order.index(t) if t in order else len(order), t))
+
+
+def add_topics(hearings, compiled=None):
+    compiled = compile_topics() if compiled is None else compiled
+    n = 0
+    for h in hearings:
+        t = hearing_topics(h, compiled)
+        if t:
+            h["topics"] = t
+            n += 1
+        else:
+            h.pop("topics", None)
+    return n
+
+
 def enrich_from_govbot(hearings, data_path):
     """Cross-reference each hearing's bills against govbot's own bill dataset
     (its per-state bills/<code>.json files, merged into one data.json) and attach the govbot title + topic tags where
@@ -4236,6 +4287,9 @@ def main():
             m = write_downloads(args.data_dir, args.downloads_dir, names, now)
             print(f"downloads: {m['meetings']} meetings, {len(m['places'])} places",
                   file=sys.stderr)
+
+    n = add_topics(hearings)
+    print(f"topics: {n} hearings matched one of Govbot's topics", file=sys.stderr)
 
     doc = assemble(hearings, codes, source, now)
     # Search covers every open federal comment period, not only the few the page lists.

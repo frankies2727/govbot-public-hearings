@@ -771,6 +771,24 @@ class MorePlaces(unittest.TestCase):
             self.assertEqual([(r["i"], r.get("f")) for r in fed], [("us-1", None), ("us-2", 1)])
             self.assertEqual([r["p"] for r in json.loads((Path(d) / "search.json").read_text())["rows"]].count("us"), 1)
 
+    def test_topics(self):
+        c = main.compile_topics()
+        self.assertEqual(main.hearing_topics({"committee": "Joint Committee on Housing", "title": "", "bills": []}, c), ["housing"])
+        h = {"committee": "Appropriations", "title": "School funding",
+             "bills": [{"id": "HB1", "govbot_tags": ["transportation"], "title": "x"}]}
+        self.assertEqual(main.hearing_topics(h, c), ["education", "budget & taxes", "transportation"])
+        self.assertEqual(main.hearing_topics({"committee": "Rules", "title": "Rent-a-car rules? No: rental", "bills": []}, c), ["housing"])
+        self.assertEqual(main.hearing_topics({"committee": "Parenting Caucus", "title": "", "bills": []}, c), [])   # whole words only
+        rows = [{"id": "a", "jurisdiction": "oh", "scheduled_iso": "2026-12-01T10:00:00", "timezone": None, "status": "scheduled",
+                 "witness_slip_url": None, "committee": "Housing", "bills": []},
+                {"id": "b", "jurisdiction": "oh", "scheduled_iso": "2026-12-02T10:00:00", "timezone": None, "status": "scheduled",
+                 "witness_slip_url": None, "committee": "Rules", "bills": []}]
+        self.assertEqual(main.add_topics(rows, c), 1)
+        index, _ = main.place_data({"hearings": rows})
+        i = index["topics"].index("housing")
+        self.assertEqual(index["summary"]["oh"]["h"], [["2026-12-01", 0, [i]], ["2026-12-02", 0]])
+        self.assertNotIn("topics", main._archive_record(rows[0]))                  # worked out again every run
+
     def test_search_index(self):
         self.assertEqual(main.fold("U.S. Senate: Café—H.B. 1234"), "us senate cafe hb 1234")
         self.assertEqual(main.fold_words("HB1234 housing", "Housing B26-0259"), "hb1234 1234 housing b26 26 0259")
