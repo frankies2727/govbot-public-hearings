@@ -1,5 +1,5 @@
 {
- "source": "Mirrors chihacknight/govbot scripts/dashboard_tags.json (the keyword topics Govbot tags bills with); refresh include_keywords when Govbot's change. committee_keywords are this site's own: words in committee names that say the topic.",
+ "source": "Mirrors chihacknight/govbot scripts/dashboard_tags.json (the keyword topics Govbot tags bills with); refresh include_keywords when Govbot's change. committee_keywords and hearing_topics are this site's own: committee-name words that say a topic, and what kind of meeting it is when it isn't about a policy topic.",
  "topics": {
   "health care": {
    "include_keywords": [
@@ -269,5 +269,135 @@
     "technology"
    ]
   }
+ },
+ "hearing_topics": {
+  "floor sessions": [
+   "floor session",
+   "senate floor",
+   "house floor",
+   "joint session",
+   "joint assembly",
+   "convenes"
+  ],
+  "caucuses": [
+   "caucus"
+  ],
+  "capitol events": [
+   "day at the capitol",
+   "day at the legislature",
+   "at the capitol",
+   "at the dome",
+   "advocacy day",
+   "lobby day",
+   "on the plaza",
+   "reception",
+   "luncheon",
+   "lunch with",
+   "coffee at the capitol",
+   "blood drive",
+   "5k",
+   "bike race",
+   "race series",
+   "screening",
+   "prayer",
+   "red mass",
+   "march for",
+   "rally",
+   "legislative day"
+  ],
+  "press conferences": [
+   "press conference",
+   "news conference"
+  ],
+  "ceremonies": [
+   "inauguration",
+   "inaugural",
+   "memorial",
+   "ceremony",
+   "dedication",
+   "proclamation",
+   "statehood day",
+   "swearing",
+   "oath of office",
+   "opening day"
+  ],
+  "veterans & military": [
+   "veteran",
+   "veterans",
+   "military",
+   "national guard"
+  ],
+  "agriculture & food": [
+   "agriculture",
+   "food",
+   "farm",
+   "forestry"
+  ],
+  "economy & business": [
+   "commerce",
+   "economic",
+   "business",
+   "consumer",
+   "insurance",
+   "banking",
+   "financial institutions",
+   "realtors",
+   "small business"
+  ],
+  "energy & utilities": [
+   "energy",
+   "utilities",
+   "utility",
+   "broadband",
+   "telecommunications"
+  ],
+  "tribal affairs": [
+   "tribal",
+   "tribes",
+   "indian nations",
+   "native american"
+  ],
+  "rules & ethics": [
+   "rules",
+   "ethics",
+   "legislative council",
+   "legislative management"
+  ],
+  "appointments": [
+   "appointment",
+   "appointments",
+   "nomination",
+   "nominations",
+   "confirmation",
+   "regent"
+  ],
+  "parks & recreation": [
+   "parks",
+   "recreation",
+   "outdoor",
+   "sportsman",
+   "sportsmen",
+   "hunting",
+   "fishing",
+   "ohrv",
+   "golf"
+  ],
+  "civil rights": [
+   "equality",
+   "racial equity",
+   "discrimination",
+   "civil rights",
+   "women and children",
+   "disabilities"
+  ],
+  "council & board meetings": [
+   "city council",
+   "common council",
+   "legislative meeting",
+   "organizational meeting",
+   "special meeting",
+   "board of directors",
+   "executive board"
+  ]
  }
 }

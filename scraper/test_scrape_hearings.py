@@ -760,7 +760,9 @@ class MorePlaces(unittest.TestCase):
         self.assertEqual(index["summary"]["oh"], {"tz": "America/New_York", "h": [["2026-12-01", 0], ["2026-12-02", 1]]})
         self.assertEqual(index["summary"]["us"]["h"], [["2026-12-05", 2 | 4]])      # open for comment, a notice
         self.assertEqual([h["id"] for h in files["oh"]["hearings"]], ["oh-1", "oh-2"])
-        self.assertEqual(index["jurisdictions"], [{"code": "oh"}])
+        self.assertEqual(index["jurisdictions"][0], {"code": "oh"})
+        codes = [j["code"] for j in index["jurisdictions"]]                       # every place we read, hearings or not
+        self.assertTrue({"usa", "cle", "sea"} <= set(codes) and codes.count("oh") == 1)
         with tempfile.TemporaryDirectory() as d:
             (Path(d) / "tx.json").write_text("{}")                                   # a place with nothing left
             self.assertEqual(main.write_place_data(doc, d), 2)
@@ -803,16 +805,23 @@ class MorePlaces(unittest.TestCase):
         h = {"committee": "Appropriations", "title": "School funding",
              "bills": [{"id": "HB1", "govbot_tags": ["transportation"], "title": "x"}]}
         self.assertEqual(main.hearing_topics(h, c), ["education", "budget & taxes", "transportation"])
-        self.assertEqual(main.hearing_topics({"committee": "Rules", "title": "Rent-a-car rules? No: rental", "bills": []}, c), ["housing"])
-        self.assertEqual(main.hearing_topics({"committee": "Parenting Caucus", "title": "", "bills": []}, c), [])   # whole words only
+        self.assertEqual(main.hearing_topics({"committee": "Rules", "title": "Rent-a-car rules? No: rental", "bills": []}, c),
+                         ["housing", "rules & ethics"])
+        # What kind of meeting it is, when it isn't a policy topic.
+        self.assertEqual(main.hearing_topics({"committee": "Senate", "title": "", "bills": []}, c), ["floor sessions"])
+        self.assertEqual(main.hearing_topics({"committee": "Legislative Day", "title": "", "bills": []}, c), ["floor sessions"])
+        self.assertEqual(main.hearing_topics({"committee": "JAG's Legislative Day", "title": "", "bills": []}, c), ["capitol events"])
+        self.assertEqual(main.hearing_topics({"committee": "LGBTQIA+ Caucus", "title": "", "bills": []}, c), ["lgbtq", "caucuses"])
+        self.assertEqual(main.hearing_topics({"committee": "House Finance", "title": "", "bills": []}, c), ["budget & taxes"])
+        self.assertEqual(main.hearing_topics({"committee": "Parenting Caucus", "title": "", "bills": []}, c), ["caucuses"])   # whole words: not "rent"
         self.assertEqual(main.hearing_topics({"committee": "House Human Services & Homelessness", "title": "", "bills": []}, c),
                          ["health care", "housing"])                                 # -ness ending; a committee-name word
         self.assertEqual(main.hearing_topics({"committee": "House Finance", "title": "", "bills": []}, c), ["budget & taxes"])
-        self.assertEqual(main.hearing_topics({"committee": "Rules", "title": "Finance update", "bills": []}, c), [])   # committee words: the name only
+        self.assertEqual(main.hearing_topics({"committee": "Rules", "title": "Finance update", "bills": []}, c), ["rules & ethics"])   # committee words (Finance): the name only
         rows = [{"id": "a", "jurisdiction": "oh", "scheduled_iso": "2026-12-01T10:00:00", "timezone": None, "status": "scheduled",
                  "witness_slip_url": None, "committee": "Housing", "bills": []},
                 {"id": "b", "jurisdiction": "oh", "scheduled_iso": "2026-12-02T10:00:00", "timezone": None, "status": "scheduled",
-                 "witness_slip_url": None, "committee": "Rules", "bills": []}]
+                 "witness_slip_url": None, "committee": "Interim Study", "bills": []}]
         self.assertEqual(main.add_topics(rows, c), 1)
         index, _ = main.place_data({"hearings": rows})
         i = index["topics"].index("housing")

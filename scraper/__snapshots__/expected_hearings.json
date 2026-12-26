@@ -242,7 +242,8 @@
       "witness_slip_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20735/extensions-of-credit-to-insiders",
       "source": "federalregister.gov",
       "topics": [
-        "health care"
+        "health care",
+        "economy & business"
       ]
     },
     {
@@ -427,7 +428,8 @@
       "category": "rfi",
       "topics": [
         "transportation",
-        "government operations"
+        "government operations",
+        "appointments"
       ]
     },
     {
@@ -455,7 +457,8 @@
       "category": "paperwork",
       "topics": [
         "budget & taxes",
-        "government operations"
+        "government operations",
+        "agriculture & food"
       ]
     },
     {
@@ -483,7 +486,8 @@
       "category": "paperwork",
       "topics": [
         "budget & taxes",
-        "government operations"
+        "government operations",
+        "agriculture & food"
       ]
     },
     {
@@ -509,7 +513,8 @@
       "witness_slip_url": "https://www.regulations.gov/commenton/FDA-2025-D-6952-0001",
       "source": "federalregister.gov",
       "topics": [
-        "government operations"
+        "government operations",
+        "agriculture & food"
       ]
     },
     {
@@ -562,7 +567,8 @@
       "source": "federalregister.gov",
       "category": "environment",
       "topics": [
-        "environment & climate"
+        "environment & climate",
+        "energy & utilities"
       ]
     },
     {
@@ -617,7 +623,8 @@
       "source": "federalregister.gov",
       "category": "meetings",
       "topics": [
-        "government operations"
+        "government operations",
+        "agriculture & food"
       ]
     },
     {
@@ -727,7 +734,10 @@
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=08A631B6-4FE7-F111-84E9-001DD80AA3CC",
       "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
+      "source": "chicityclerkelms.chicago.gov",
+      "topics": [
+        "parks & recreation"
+      ]
     },
     {
       "id": "chi-cadc36ce-69e7-f111-84e9-001dd80aa3cc",
@@ -803,7 +813,10 @@
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=898BAF5A-97C8-F111-AAAE-001DD803847B",
       "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
+      "source": "chicityclerkelms.chicago.gov",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "chi-93d04c47-98c8-f111-aaae-001dd803847b",
@@ -819,7 +832,10 @@
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=93D04C47-98C8-F111-AAAE-001DD803847B",
       "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
+      "source": "chicityclerkelms.chicago.gov",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "chi-0220def4-dde1-f111-84ea-001dd80aa3cc",
@@ -1020,7 +1036,8 @@
       "witness_slip_url": "https://malegislature.gov/Events/Hearings/Detail/5769",
       "source": "malegislature.gov",
       "topics": [
-        "government operations"
+        "government operations",
+        "economy & business"
       ]
     },
     {

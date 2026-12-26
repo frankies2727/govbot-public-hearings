@@ -197,11 +197,17 @@ per request): **every state a green outline whatever its hearings** (`--mp-line`
 again by a lighter, shifted pass (`.mp-pass`); places with hearings carry "WA · 41" labels; the picked one a thicker green
 line drawn in the non-interactive `.mp-lines` layer above the shapes (`drawLines`, so no neighbour's line covers it and the
 shapes keep their keyboard order); labels are just the state's letters and the chips under the map just names (no counts,
-per request), under a "More locations:" label; `paintMap` writes counts,
-names and outlines and runs again when the topics change. The chips under the map all get green borders, whatever their hearings, not fills. In the "How to take part" list each link is only as wide as its words (`display: table`), and the federal places' example lines sit outside their links (`.faq-place`). A click on one of those links opens the place's **guide in a pop-up** over the dimmed page (`guidePopup`, a `<dialog>`
-`#guide-dlg`; Esc, ✕ or the backdrop close it): flag, name, pills, how-to, tips, its participation button (`partLink`,
-shared with the panel), "See its N upcoming hearings" (closes and picks the place) and "Full step-by-step guide →" (the
-plain page). The links stay real links (`data-code` from `sync_seo.py`), so new tabs, crawlers and no-JS still get the page. Chicago a
+per request), under a "More public hearings:" label; `paintMap` writes counts,
+names and outlines and runs again when the topics change. The chips under the map all get green borders, whatever their hearings, not fills. In the "How to take part" list each link is only as wide as its words (`display: table`), and the federal places' example lines sit outside their links (`.faq-place`). A click on one of those links, or on a panel's "Step-by-step guide for … →", opens the place's **whole guide in a pop-up**
+over the dimmed page (`openGuide` / `guidePopup`, a `<dialog>` `#guide-dlg`; Esc, ✕ or the backdrop close it; any
+`a[data-guide]`): flag, name, pills, the answer sentence, how-to, its participation button (`partLink`, shared with the
+panel), "See its N upcoming hearings" (closes and picks the place), then the guide page's Steps, Tips and FAQs
+(`guideSections`: `places/<slug>.html` fetched once, read with `DOMParser` as text only, no markup inserted; its hearing
+list stays on the page). No separate page is opened; the links stay real links (`data-guide` from `sync_seo.py`) for new
+tabs, crawlers and no-JS. **Every place we read is in the index** (`place_data` adds each `JURISDICTIONS` entry with no
+hearings), so the map's "More public hearings:" chips match the guide list (Cleveland, the Park District, Congress and new
+cities used to vanish while they had none). Chip names have no acronyms (Chicago Board of Education, Chicago Transit Board,
+United States Virgin Islands). Chicago a
 dot on Illinois' north-east corner. USA (Federal), Chicago, DC and the territories are chips under the map (`OFF_MAP`), and
 each state shape is a focusable `role=button` (the "All upcoming hearings" pill and the "pick from the list" `<select>` were
 removed Dec 2026, per request, since they didn't follow the topic filter; "All upcoming" stays reachable from the intro
@@ -599,7 +605,12 @@ shared opening.
 topic with an upcoming hearing, by count; several at once = any of them; one swipeable row on phones; `buildTopics`).
 Each hearing's `topics` come from the scraper (`add_topics`, after enrichment, before `assemble`): its bills' Govbot
 topics plus Govbot's keyword topics found, as whole words, in its committee, subject and bill titles. The keywords are
-`scraper/topics.json`, a copy of Govbot's `scripts/dashboard_tags.json` (refresh it when Govbot's changes), plus this site's own `committee_keywords` (words in a committee's name that say its topic: Finance, Ways and Means, Human Services, Public Safety…; matched against the committee name only). Every keyword also matches with an -s, -es or -ness ending (Homelessness). `topics` is
+`scraper/topics.json`, a copy of Govbot's `scripts/dashboard_tags.json` (refresh it when Govbot's changes), plus this site's own `committee_keywords` (words in a committee's name that say its topic: Finance, Ways and Means, Human Services, Public Safety…; matched against the committee name only). Every keyword also matches with an -s, -es or -ness ending (Homelessness). **Not only policy topics (Dec 2026, per request):** `hearing_topics` in `topics.json` (this site's own) says what
+kind of meeting it is when it isn't about a policy: floor sessions, caucuses, Capitol events (advocacy days, receptions,
+runs), press conferences, ceremonies, council & board meetings, plus veterans & military, agriculture & food, economy &
+business, energy & utilities, tribal affairs, rules & ethics, appointments, parks & recreation, civil rights. A committee
+named just "Senate", "House", "Assembly" or "Legislative Day" is a floor session ("<group>'s Legislative Day" is a
+visitors' event). On Dec 26, 2026, 355 of 381 hearings had a topic. `topics` is
 not archived (worked out every run). The index gives each hearing's topics as a third item (indexes into the index's
 `topics`), and each hearing row shows its topics as tags under the committee (`.h-topics`, once per hearing; the bill
 lines no longer repeat their own Govbot tags), so the page recounts the map, chips, "All upcoming" and the intro without fetching anything

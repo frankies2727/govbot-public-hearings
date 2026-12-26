@@ -312,7 +312,8 @@
       "source": "federalregister.gov",
       "category": "other",
       "topics": [
-        "government operations"
+        "government operations",
+        "agriculture & food"
       ]
     },
     {
@@ -337,7 +338,10 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21724/notice-of-intent-to-renew-a-previously-approved-information-collection",
       "witness_slip_url": "https://www.regulations.gov/commenton/NIFA_FRDOC_0001-0178",
       "source": "federalregister.gov",
-      "category": "paperwork"
+      "category": "paperwork",
+      "topics": [
+        "agriculture & food"
+      ]
     },
     {
       "id": "us-2026-21741",
@@ -364,7 +368,8 @@
       "category": "paperwork",
       "topics": [
         "health care",
-        "government operations"
+        "government operations",
+        "economy & business"
       ]
     },
     {
@@ -471,7 +476,8 @@
       "source": "federalregister.gov",
       "category": "permits",
       "topics": [
-        "government operations"
+        "government operations",
+        "agriculture & food"
       ]
     },
     {
@@ -815,7 +821,9 @@
       "source": "federalregister.gov",
       "category": "meetings",
       "topics": [
-        "government operations"
+        "government operations",
+        "agriculture & food",
+        "economy & business"
       ]
     },
     {
@@ -889,7 +897,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "az-os-b166ba10c706",
@@ -905,7 +916,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "az-os-ba80964d7294",
@@ -921,7 +935,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "az-os-fabfb51cdc08",
@@ -939,7 +956,8 @@
       "source": "www.azleg.gov",
       "calendar_url": "https://www.azleg.gov/Alis-Today/",
       "topics": [
-        "environment & climate"
+        "environment & climate",
+        "press conferences"
       ]
     },
     {
@@ -956,7 +974,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-7cced0622700",
@@ -972,7 +993,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "az-os-d0cf010f4544",
@@ -988,7 +1012,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "az-os-98c9079f5548",
@@ -1023,7 +1050,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "az-os-1abdba175096",
@@ -1039,7 +1069,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "az-os-37e78715b8dc",
@@ -1055,7 +1088,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "az-os-cb2ecef0a04b",
@@ -1071,7 +1107,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "az-os-3e7bd7bca845",
@@ -1103,7 +1142,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "press conferences"
+      ]
     },
     {
       "id": "az-os-abe11b0e65dd",
@@ -1119,7 +1161,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-35b568c558bb",
@@ -1135,7 +1180,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events",
+        "economy & business"
+      ]
     },
     {
       "id": "az-os-5aa4d377ab38",
@@ -1151,7 +1200,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "press conferences"
+      ]
     },
     {
       "id": "az-os-c3a563a40fbc",
@@ -1183,7 +1235,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-041accfb4e6d",
@@ -1199,7 +1254,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events",
+        "tribal affairs"
+      ]
     },
     {
       "id": "az-os-25c8875c6be5",
@@ -1215,7 +1274,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-d7b50f47a06c",
@@ -1231,7 +1293,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-e0ae29384426",
@@ -1247,7 +1312,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-77c2b167b183",
@@ -1263,7 +1331,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-d309cd939d1b",
@@ -1311,7 +1382,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "az-os-e3b70959a93c",
@@ -1343,7 +1417,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-ff6cba070488",
@@ -1359,7 +1436,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-529dfe4f253c",
@@ -1375,7 +1455,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-7378862f5507",
@@ -1391,7 +1474,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-a59489c63d68",
@@ -1407,7 +1493,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-058afe670228",
@@ -1423,7 +1512,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-3066853ef6ba",
@@ -1455,7 +1547,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-fe9f397247bd",
@@ -1471,7 +1566,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-cf4a12af90ba",
@@ -1487,7 +1585,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-c5948e1770ab",
@@ -1503,7 +1604,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-a6024a183d47",
@@ -1519,7 +1623,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-1624779c9c8b",
@@ -1551,7 +1658,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-5c4dd336f26d",
@@ -1567,7 +1677,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-2f7a2f1ac193",
@@ -1615,7 +1728,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-726fc226fc85",
@@ -1669,7 +1785,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events",
+        "agriculture & food"
+      ]
     },
     {
       "id": "az-os-d253be313340",
@@ -1685,7 +1805,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "agriculture & food",
+        "economy & business"
+      ]
     },
     {
       "id": "az-os-257d3f11b4b5",
@@ -1701,7 +1825,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-cdde80dadaae",
@@ -1717,7 +1844,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-30d667eca1ab",
@@ -1733,7 +1863,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-f7f5c83fd438",
@@ -1749,7 +1882,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-40ae4820da56",
@@ -1767,7 +1903,8 @@
       "source": "www.azleg.gov",
       "calendar_url": "https://www.azleg.gov/Alis-Today/",
       "topics": [
-        "housing"
+        "housing",
+        "capitol events"
       ]
     },
     {
@@ -1784,7 +1921,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-6cb7d0100c17",
@@ -1800,7 +1940,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-77788f964d69",
@@ -1818,7 +1961,8 @@
       "source": "www.azleg.gov",
       "calendar_url": "https://www.azleg.gov/Alis-Today/",
       "topics": [
-        "education"
+        "education",
+        "capitol events"
       ]
     },
     {
@@ -1854,7 +1998,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-3f932b8996b5",
@@ -1870,7 +2017,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events",
+        "ceremonies"
+      ]
     },
     {
       "id": "az-os-e098b4f39297",
@@ -1886,7 +2037,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-c92ccfbc5f21",
@@ -1902,7 +2056,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-af886149cb4a",
@@ -1918,7 +2075,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-6d32b89093da",
@@ -1934,7 +2094,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-ea85aaeffd86",
@@ -1950,7 +2113,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-b2b2ae4278e3",
@@ -1984,7 +2150,8 @@
       "source": "www.azleg.gov",
       "calendar_url": "https://www.azleg.gov/Alis-Today/",
       "topics": [
-        "education"
+        "education",
+        "capitol events"
       ]
     },
     {
@@ -2003,7 +2170,8 @@
       "source": "www.azleg.gov",
       "calendar_url": "https://www.azleg.gov/Alis-Today/",
       "topics": [
-        "education"
+        "education",
+        "capitol events"
       ]
     },
     {
@@ -2020,7 +2188,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-c01d6f2bb0f9",
@@ -2036,7 +2207,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-d7463ada3c19",
@@ -2052,7 +2226,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-11c8520f59b3",
@@ -2068,7 +2245,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "floor sessions"
+      ]
     },
     {
       "id": "az-os-4c12a3479da2",
@@ -2086,7 +2266,8 @@
       "source": "www.azleg.gov",
       "calendar_url": "https://www.azleg.gov/Alis-Today/",
       "topics": [
-        "environment & climate"
+        "environment & climate",
+        "capitol events"
       ]
     },
     {
@@ -2103,7 +2284,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-8e020506a3b9",
@@ -2119,7 +2303,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "floor sessions"
+      ]
     },
     {
       "id": "az-os-2289aed8634c",
@@ -2135,7 +2322,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "floor sessions"
+      ]
     },
     {
       "id": "az-os-0e07efc9b410",
@@ -2151,7 +2341,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-53fcb2dced05",
@@ -2186,7 +2379,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-711fce17fcb5",
@@ -2204,7 +2400,8 @@
       "source": "www.azleg.gov",
       "calendar_url": "https://www.azleg.gov/Alis-Today/",
       "topics": [
-        "education"
+        "education",
+        "capitol events"
       ]
     },
     {
@@ -2221,7 +2418,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "az-os-f76bf0556a5d",
@@ -2237,7 +2437,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "az-os-4c08df2872a2",
@@ -2253,7 +2456,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-140139eee032",
@@ -2269,7 +2475,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-94dd6de03b91",
@@ -2285,7 +2494,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "parks & recreation"
+      ]
     },
     {
       "id": "az-os-bdb6e5ca78be",
@@ -2301,7 +2513,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-b46329ab00cb",
@@ -2354,7 +2569,8 @@
       "source": "www.azleg.gov",
       "calendar_url": "https://www.azleg.gov/Alis-Today/",
       "topics": [
-        "education"
+        "education",
+        "capitol events"
       ]
     },
     {
@@ -2371,7 +2587,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "civil rights"
+      ]
     },
     {
       "id": "az-os-df1a61644a6d",
@@ -2387,7 +2606,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "az-os-86dab9224732",
@@ -2405,7 +2627,8 @@
       "source": "www.azleg.gov",
       "calendar_url": "https://www.azleg.gov/Alis-Today/",
       "topics": [
-        "health care"
+        "health care",
+        "capitol events"
       ]
     },
     {
@@ -2438,7 +2661,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
     },
     {
       "id": "az-os-0e24edc33ef2",
@@ -2454,7 +2680,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "veterans & military"
+      ]
     },
     {
       "id": "chi-0998b4c9-e3fe-f111-a2d0-001dd803894a",
@@ -2521,7 +2750,8 @@
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
       "topics": [
-        "budget & taxes"
+        "budget & taxes",
+        "council & board meetings"
       ]
     },
     {
@@ -2558,7 +2788,10 @@
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=E3F1E6E0-D6FF-F111-A2D0-001DD80B58E5",
       "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
+      "source": "chicityclerkelms.chicago.gov",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "chi-5c85e6af-7df9-f111-a2ce-001dd800dbb0",
@@ -2574,7 +2807,10 @@
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=5C85E6AF-7DF9-F111-A2CE-001DD800DBB0",
       "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
+      "source": "chicityclerkelms.chicago.gov",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "chi-9fbfbf41-d7ff-f111-a2d0-001dd80b58e5",
@@ -2590,7 +2826,10 @@
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9FBFBF41-D7FF-F111-A2D0-001DD80B58E5",
       "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
+      "source": "chicityclerkelms.chicago.gov",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "chi-9c1f24ce-7df9-f111-a2ce-001dd800dbb0",
@@ -2606,7 +2845,10 @@
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9C1F24CE-7DF9-F111-A2CE-001DD800DBB0",
       "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
+      "source": "chicityclerkelms.chicago.gov",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "chi-c3dd2eb9-fefe-f111-a2d0-001dd80efcf5",
@@ -2624,7 +2866,8 @@
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
       "topics": [
-        "government operations"
+        "government operations",
+        "rules & ethics"
       ]
     },
     {
@@ -2761,7 +3004,8 @@
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
       "topics": [
-        "technology & AI"
+        "technology & AI",
+        "economy & business"
       ]
     },
     {
@@ -2841,7 +3085,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "leg.colorado.gov",
-      "details_url": "https://leg.colorado.gov/agenda/committee/202612416083609"
+      "details_url": "https://leg.colorado.gov/agenda/committee/202612416083609",
+      "topics": [
+        "civil rights"
+      ]
     },
     {
       "id": "co-os-bdb266baabf4",
@@ -3618,7 +3865,10 @@
       "bills": [],
       "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3494",
       "witness_slip_url": null,
-      "source": "lims.dccouncil.gov"
+      "source": "lims.dccouncil.gov",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "dc-3513",
@@ -3634,7 +3884,10 @@
       "bills": [],
       "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3513",
       "witness_slip_url": null,
-      "source": "lims.dccouncil.gov"
+      "source": "lims.dccouncil.gov",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "dc-3495",
@@ -3650,7 +3903,10 @@
       "bills": [],
       "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3495",
       "witness_slip_url": null,
-      "source": "lims.dccouncil.gov"
+      "source": "lims.dccouncil.gov",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "dc-3514",
@@ -3666,7 +3922,10 @@
       "bills": [],
       "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3514",
       "witness_slip_url": null,
-      "source": "lims.dccouncil.gov"
+      "source": "lims.dccouncil.gov",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "dc-3496",
@@ -3682,7 +3941,10 @@
       "bills": [],
       "details_url": "https://lims.dccouncil.gov/Hearings/hearings/3496",
       "witness_slip_url": null,
-      "source": "lims.dccouncil.gov"
+      "source": "lims.dccouncil.gov",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "fl-os-bfe5e7cdb360",
@@ -3698,7 +3960,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.flsenate.gov",
-      "details_url": "https://www.flsenate.gov/Committees/Show/AG/2027"
+      "details_url": "https://www.flsenate.gov/Committees/Show/AG/2027",
+      "topics": [
+        "agriculture & food"
+      ]
     },
     {
       "id": "fl-os-f379d151ef72",
@@ -3733,7 +3998,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "guamlegislature.com",
-      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/"
+      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/",
+      "topics": [
+        "rules & ethics",
+        "appointments"
+      ]
     },
     {
       "id": "gu-os-76e21b9539d4",
@@ -3756,7 +4025,10 @@
       ],
       "witness_slip_url": null,
       "source": "guamlegislature.com",
-      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/"
+      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "hi-os-ffdce1889aac",
@@ -3813,7 +4085,8 @@
       "source": "www.legis.iowa.gov",
       "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=12/15/2026&eDate=01/04/2027",
       "topics": [
-        "government operations"
+        "government operations",
+        "rules & ethics"
       ]
     },
     {
@@ -3832,7 +4105,8 @@
       "source": "www.legis.iowa.gov",
       "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=12/15/2026&eDate=01/04/2027",
       "topics": [
-        "government operations"
+        "government operations",
+        "rules & ethics"
       ]
     },
     {
@@ -3869,7 +4143,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.la.gov",
-      "details_url": "https://www.legis.la.gov/legis/Agenda.aspx?m=26197"
+      "details_url": "https://www.legis.la.gov/legis/Agenda.aspx?m=26197",
+      "topics": [
+        "civil rights"
+      ]
     },
     {
       "id": "la-os-ee2e90692297",
@@ -4041,7 +4318,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.senate.mn",
-      "calendar_url": "https://www.senate.mn/committees/committee_bio.php?ls=94&cmte_id=1"
+      "calendar_url": "https://www.senate.mn/committees/committee_bio.php?ls=94&cmte_id=1",
+      "topics": [
+        "floor sessions"
+      ]
     },
     {
       "id": "mn-os-51c518fef734",
@@ -4057,7 +4337,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.senate.mn",
-      "calendar_url": "https://www.senate.mn/committees/committee_bio.php?ls=94&cmte_id=1"
+      "calendar_url": "https://www.senate.mn/committees/committee_bio.php?ls=94&cmte_id=1",
+      "topics": [
+        "floor sessions"
+      ]
     },
     {
       "id": "mn-os-0280a7f6bf98",
@@ -4073,7 +4356,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.senate.mn",
-      "calendar_url": "https://www.senate.mn/committees/committee_bio.php?ls=94&cmte_id=1"
+      "calendar_url": "https://www.senate.mn/committees/committee_bio.php?ls=94&cmte_id=1",
+      "topics": [
+        "floor sessions"
+      ]
     },
     {
       "id": "mn-os-630924b3e147",
@@ -4089,7 +4375,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.leg.mn.gov",
-      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2352"
+      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2352",
+      "topics": [
+        "appointments"
+      ]
     },
     {
       "id": "mn-os-963043fb3fc1",
@@ -4107,7 +4396,8 @@
       "source": "www.leg.mn.gov",
       "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2356",
       "topics": [
-        "environment & climate"
+        "environment & climate",
+        "parks & recreation"
       ]
     },
     {
@@ -4140,7 +4430,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.leg.mn.gov",
-      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2353"
+      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2353",
+      "topics": [
+        "appointments"
+      ]
     },
     {
       "id": "mn-os-0fd1582e0083",
@@ -4156,7 +4449,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.leg.mn.gov",
-      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2310"
+      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2310",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "mn-os-c51feaabdb2b",
@@ -4172,7 +4468,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.leg.mn.gov",
-      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2354"
+      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2354",
+      "topics": [
+        "appointments"
+      ]
     },
     {
       "id": "mn-os-79f12e1b20f4",
@@ -4210,7 +4509,8 @@
       "source": "www.leg.mn.gov",
       "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2355",
       "topics": [
-        "elections & voting"
+        "elections & voting",
+        "appointments"
       ]
     },
     {
@@ -4227,7 +4527,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.senate.mn",
-      "calendar_url": "https://www.senate.mn/committees/committee_bio.php?ls=94&cmte_id=1"
+      "calendar_url": "https://www.senate.mn/committees/committee_bio.php?ls=94&cmte_id=1",
+      "topics": [
+        "floor sessions"
+      ]
     },
     {
       "id": "ms-os-4212543b63d2",
@@ -4305,7 +4608,9 @@
       "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
       "topics": [
         "budget & taxes",
-        "government operations"
+        "government operations",
+        "agriculture & food",
+        "economy & business"
       ]
     },
     {
@@ -4326,7 +4631,8 @@
       "topics": [
         "environment & climate",
         "budget & taxes",
-        "government operations"
+        "government operations",
+        "parks & recreation"
       ]
     },
     {
@@ -4403,7 +4709,8 @@
       "source": "billstatus.ls.state.ms.us",
       "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
       "topics": [
-        "budget & taxes"
+        "budget & taxes",
+        "energy & utilities"
       ]
     },
     {
@@ -4461,7 +4768,8 @@
       "source": "billstatus.ls.state.ms.us",
       "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
       "topics": [
-        "budget & taxes"
+        "budget & taxes",
+        "agriculture & food"
       ]
     },
     {
@@ -4558,7 +4866,8 @@
       "source": "billstatus.ls.state.ms.us",
       "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
       "topics": [
-        "budget & taxes"
+        "budget & taxes",
+        "veterans & military"
       ]
     },
     {
@@ -4633,7 +4942,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/legislative-consumer-committee-lcc/"
+      "details_url": "https://www.legmt.gov/event/legislative-consumer-committee-lcc/",
+      "topics": [
+        "economy & business"
+      ]
     },
     {
       "id": "mt-os-baa55ec1573c",
@@ -4649,7 +4961,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/senate-floor-session-28/"
+      "details_url": "https://www.legmt.gov/event/senate-floor-session-28/",
+      "topics": [
+        "floor sessions"
+      ]
     },
     {
       "id": "mt-os-da8078b7f39c",
@@ -4684,7 +4999,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/senate-floor-session-27/"
+      "details_url": "https://www.legmt.gov/event/senate-floor-session-27/",
+      "topics": [
+        "floor sessions"
+      ]
     },
     {
       "id": "mt-os-02bd29c4e8a4",
@@ -4702,7 +5020,8 @@
       "source": "www.legmt.gov",
       "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens/",
       "topics": [
-        "environment & climate"
+        "environment & climate",
+        "energy & utilities"
       ]
     },
     {
@@ -4778,7 +5097,8 @@
       "source": "www.legmt.gov",
       "details_url": "https://www.legmt.gov/event/s-business-labor-and-economic-affairs-bus-2/",
       "topics": [
-        "labor & workers"
+        "labor & workers",
+        "economy & business"
       ]
     },
     {
@@ -4871,7 +5191,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/senate-floor-session-25/"
+      "details_url": "https://www.legmt.gov/event/senate-floor-session-25/",
+      "topics": [
+        "floor sessions"
+      ]
     },
     {
       "id": "mt-os-495954b1bb20",
@@ -4927,7 +5250,8 @@
       "source": "www.legmt.gov",
       "details_url": "https://www.legmt.gov/event/s-business-labor-and-economic-affairs-bus/",
       "topics": [
-        "labor & workers"
+        "labor & workers",
+        "economy & business"
       ]
     },
     {
@@ -5020,7 +5344,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/senate-floor-session-24/"
+      "details_url": "https://www.legmt.gov/event/senate-floor-session-24/",
+      "topics": [
+        "floor sessions"
+      ]
     },
     {
       "id": "mt-os-1ce49ef4b654",
@@ -5036,7 +5363,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/h-agriculture-agh/"
+      "details_url": "https://www.legmt.gov/event/h-agriculture-agh/",
+      "topics": [
+        "agriculture & food"
+      ]
     },
     {
       "id": "mt-os-a6ae6150c4f7",
@@ -5054,7 +5384,8 @@
       "source": "www.legmt.gov",
       "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-2/",
       "topics": [
-        "environment & climate"
+        "environment & climate",
+        "energy & utilities"
       ]
     },
     {
@@ -5109,7 +5440,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/senate-floor-session-12/"
+      "details_url": "https://www.legmt.gov/event/senate-floor-session-12/",
+      "topics": [
+        "floor sessions"
+      ]
     },
     {
       "id": "mt-os-322bfa9c072b",
@@ -5165,7 +5499,8 @@
       "source": "www.legmt.gov",
       "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-3/",
       "topics": [
-        "environment & climate"
+        "environment & climate",
+        "energy & utilities"
       ]
     },
     {
@@ -5239,7 +5574,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2992&et=2"
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2992&et=2",
+      "topics": [
+        "veterans & military"
+      ]
     },
     {
       "id": "nh-os-c63f5c111d73",
@@ -5255,7 +5593,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2992&et=2"
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2992&et=2",
+      "topics": [
+        "veterans & military"
+      ]
     },
     {
       "id": "nh-os-cf320474ce62",
@@ -5328,7 +5669,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2986&et=2"
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2986&et=2",
+      "topics": [
+        "parks & recreation"
+      ]
     },
     {
       "id": "nh-os-d3df5a70d503",
@@ -5344,7 +5688,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2986&et=2"
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2986&et=2",
+      "topics": [
+        "parks & recreation"
+      ]
     },
     {
       "id": "nh-os-8661c97e00bb",
@@ -5398,7 +5745,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2993&et=2"
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2993&et=2",
+      "topics": [
+        "veterans & military"
+      ]
     },
     {
       "id": "nh-os-7c11bddf6e4c",
@@ -5414,7 +5764,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2993&et=2"
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2993&et=2",
+      "topics": [
+        "veterans & military"
+      ]
     },
     {
       "id": "nh-os-9ed14b3258c4",
@@ -5506,7 +5859,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3000&et=2"
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3000&et=2",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "nh-os-9e8fe598dc15",
@@ -5522,7 +5878,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3000&et=2"
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3000&et=2",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "nh-os-5e03d0cb0d99",
@@ -5538,7 +5897,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2998&et=2"
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2998&et=2",
+      "topics": [
+        "veterans & military"
+      ]
     },
     {
       "id": "nh-os-c5bcefa3bf73",
@@ -5554,7 +5916,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2998&et=2"
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2998&et=2",
+      "topics": [
+        "veterans & military"
+      ]
     },
     {
       "id": "nh-os-936c0d4bfc69",
@@ -5570,7 +5935,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2990&et=2"
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2990&et=2",
+      "topics": [
+        "parks & recreation"
+      ]
     },
     {
       "id": "nh-os-bed48f7a747c",
@@ -5586,7 +5954,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2990&et=2"
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2990&et=2",
+      "topics": [
+        "parks & recreation"
+      ]
     },
     {
       "id": "nh-os-0e34e27583cd",
@@ -5640,7 +6011,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3001&et=2"
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3001&et=2",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "nh-os-d0713e785044",
@@ -5656,7 +6030,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3001&et=2"
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3001&et=2",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "ok-os-4f2605eb64f5",
@@ -5707,7 +6084,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.scstatehouse.gov",
-      "calendar_url": "https://www.scstatehouse.gov/meetings.php?chamber=S"
+      "calendar_url": "https://www.scstatehouse.gov/meetings.php?chamber=S",
+      "topics": [
+        "floor sessions"
+      ]
     },
     {
       "id": "sd-os-139b42073328",
@@ -5774,7 +6154,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "details_url": "https://sdlegislature.gov/Interim/Committee/499/Detail"
+      "details_url": "https://sdlegislature.gov/Interim/Committee/499/Detail",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
       "id": "sd-os-8548787df805",
@@ -5942,7 +6325,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "topics": [
+        "rules & ethics"
+      ]
     },
     {
       "id": "tn-os-36ec023a033d",
@@ -6012,7 +6398,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "topics": [
+        "rules & ethics"
+      ]
     },
     {
       "id": "tn-os-eaddd431d9b6",
@@ -6085,7 +6474,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "topics": [
+        "ceremonies"
+      ]
     },
     {
       "id": "tn-os-31e04f2ae9f8",
@@ -6246,7 +6638,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "education"
+        "education",
+        "press conferences"
       ]
     },
     {
@@ -6263,7 +6656,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "press conferences"
+      ]
     },
     {
       "id": "va-os-c1eb813235a4",
@@ -6281,7 +6677,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "labor & workers"
+        "labor & workers",
+        "press conferences"
       ]
     },
     {
@@ -6300,7 +6697,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "education"
+        "education",
+        "caucuses"
       ]
     },
     {
@@ -6319,7 +6717,9 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "environment & climate"
+        "environment & climate",
+        "caucuses",
+        "energy & utilities"
       ]
     },
     {
@@ -6338,7 +6738,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "education"
+        "education",
+        "caucuses"
       ]
     },
     {
@@ -6357,7 +6758,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "lgbtq"
+        "lgbtq",
+        "caucuses"
       ]
     },
     {
@@ -6374,7 +6776,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "caucuses"
+      ]
     },
     {
       "id": "va-os-44dff02b6237",
@@ -6392,7 +6797,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "transportation"
+        "transportation",
+        "caucuses"
       ]
     },
     {
@@ -6409,7 +6815,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "press conferences"
+      ]
     },
     {
       "id": "va-os-410450c01967",
@@ -6425,7 +6834,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "caucuses"
+      ]
     },
     {
       "id": "va-os-3045bb107651",
@@ -6441,7 +6853,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "caucuses"
+      ]
     },
     {
       "id": "va-os-b2364c84e1c4",
@@ -6459,7 +6874,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "education"
+        "education",
+        "caucuses"
       ]
     },
     {
@@ -6478,7 +6894,9 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "environment & climate"
+        "environment & climate",
+        "caucuses",
+        "energy & utilities"
       ]
     },
     {
@@ -6497,7 +6915,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "lgbtq"
+        "lgbtq",
+        "caucuses"
       ]
     },
     {
@@ -6514,7 +6933,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "caucuses"
+      ]
     },
     {
       "id": "va-os-23e0ea377eb7",
@@ -6532,7 +6954,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "transportation"
+        "transportation",
+        "caucuses"
       ]
     },
     {
@@ -6549,7 +6972,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "caucuses"
+      ]
     },
     {
       "id": "va-os-22efb8515dff",
@@ -6567,7 +6993,9 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "environment & climate"
+        "environment & climate",
+        "caucuses",
+        "energy & utilities"
       ]
     },
     {
@@ -6586,7 +7014,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "education"
+        "education",
+        "caucuses"
       ]
     },
     {
@@ -6605,7 +7034,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "lgbtq"
+        "lgbtq",
+        "caucuses"
       ]
     },
     {
@@ -6622,7 +7052,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "caucuses"
+      ]
     },
     {
       "id": "va-os-dac660bd7ff7",
@@ -6640,7 +7073,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "transportation"
+        "transportation",
+        "caucuses"
       ]
     },
     {
@@ -6659,7 +7093,9 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "environment & climate"
+        "environment & climate",
+        "caucuses",
+        "energy & utilities"
       ]
     },
     {
@@ -6678,7 +7114,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "education"
+        "education",
+        "caucuses"
       ]
     },
     {
@@ -6697,7 +7134,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "lgbtq"
+        "lgbtq",
+        "caucuses"
       ]
     },
     {
@@ -6714,7 +7152,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "caucuses"
+      ]
     },
     {
       "id": "va-os-483e7a90c5d6",
@@ -6732,7 +7173,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "transportation"
+        "transportation",
+        "caucuses"
       ]
     },
     {
@@ -6749,7 +7191,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "caucuses"
+      ]
     },
     {
       "id": "va-os-76c09b67479b",
@@ -6767,7 +7212,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "education"
+        "education",
+        "caucuses"
       ]
     },
     {
@@ -6786,7 +7232,9 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "environment & climate"
+        "environment & climate",
+        "caucuses",
+        "energy & utilities"
       ]
     },
     {
@@ -6805,7 +7253,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "lgbtq"
+        "lgbtq",
+        "caucuses"
       ]
     },
     {
@@ -6822,7 +7271,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "caucuses"
+      ]
     },
     {
       "id": "va-os-7df8f59238e7",
@@ -6840,7 +7292,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "transportation"
+        "transportation",
+        "caucuses"
       ]
     },
     {
@@ -6857,7 +7310,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "caucuses"
+      ]
     },
     {
       "id": "va-os-264df0f07aeb",
@@ -6875,7 +7331,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "education"
+        "education",
+        "caucuses"
       ]
     },
     {
@@ -6894,7 +7351,9 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "environment & climate"
+        "environment & climate",
+        "caucuses",
+        "energy & utilities"
       ]
     },
     {
@@ -6913,7 +7372,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "lgbtq"
+        "lgbtq",
+        "caucuses"
       ]
     },
     {
@@ -6930,7 +7390,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "caucuses"
+      ]
     },
     {
       "id": "va-os-1d6edee2c271",
@@ -6948,7 +7411,8 @@
       "source": "lis.virginia.gov",
       "calendar_url": "https://lis.virginia.gov/schedule",
       "topics": [
-        "transportation"
+        "transportation",
+        "caucuses"
       ]
     },
     {
@@ -7022,7 +7486,10 @@
       "bills": [],
       "details_url": "https://app.leg.wa.gov/committeeschedules/Home/Agenda/34329",
       "witness_slip_url": null,
-      "source": "leg.wa.gov"
+      "source": "leg.wa.gov",
+      "topics": [
+        "economy & business"
+      ]
     },
     {
       "id": "wa-other-34348",
@@ -7188,7 +7655,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.wvlegislature.gov",
-      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027"
+      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
+      "topics": [
+        "economy & business"
+      ]
     },
     {
       "id": "wv-os-accda9f4196e",
@@ -7206,7 +7676,8 @@
       "source": "www.wvlegislature.gov",
       "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
       "topics": [
-        "environment & climate"
+        "environment & climate",
+        "energy & utilities"
       ]
     },
     {
@@ -7294,7 +7765,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.wvlegislature.gov",
-      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027"
+      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
+      "topics": [
+        "agriculture & food"
+      ]
     },
     {
       "id": "wv-os-eb4c68a10f6f",
