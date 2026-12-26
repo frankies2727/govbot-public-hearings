@@ -603,19 +603,15 @@
   /* Its own layer and containment: a new panel never redraws the map, and a pick redraws only the states it changes. */
   .mp-map { aspect-ratio: 1028 / 746; contain: layout paint; will-change: transform; }
   .mp-svg { display: block; width: 100%; height: 100%; overflow: visible; }
-  /* States are outlines only, no fills (per request): a light graphite line traced again by a lighter, shifted pencil pass;
-     a place with hearings coming up gets a green outline (the .mp-lines layer on top, so neighbours never cover it), and the
-     picked one a thicker green line. The shapes stay transparent so the whole state is still the thing you tap. */
+  /* States are outlines only, no fills (per request): every state a green line, whatever its hearings, traced again by a
+     lighter, shifted pass; the picked one a thicker green line (the .mp-lines layer on top, so neighbours never cover it). The shapes stay transparent so the whole state is still the thing you tap. */
   :root { --mp-line: #8FD9A0; } :root[data-theme="light"] { --mp-line: #1E7B3C; }
-  .mp-st { fill: transparent; stroke: var(--z-graphite-2); stroke-width: 1.1; stroke-linejoin: round; cursor: pointer; }
+  .mp-st { fill: transparent; stroke: var(--mp-line); stroke-width: 1.6; stroke-linejoin: round; cursor: pointer; }
   .mp-st:hover { stroke: var(--z-ink); stroke-width: 2.2; }
   .mp-st:focus-visible { outline: none; stroke: var(--z-ink); stroke-width: 3.4; }
-  .mp-pass { fill: none; stroke: var(--z-graphite-2); stroke-width: .7; opacity: .7; transform: translate(1.8px, 1.2px); pointer-events: none; }
+  .mp-pass { fill: none; stroke: var(--mp-line); stroke-width: .7; opacity: .5; transform: translate(1.8px, 1.2px); pointer-events: none; }
   .mp-lines path { fill: none; stroke: var(--mp-line); stroke-linejoin: round; pointer-events: none; }
-  .mp-lines .is-live { stroke-width: 2.6; }
-  .mp-lines .is-live2 { stroke-width: .9; opacity: .6; transform: translate(-1.6px, 1.4px); }
   .mp-lines .is-sel { stroke-width: 6.5; }
-  .mp-lines .is-sel.is-dead { stroke: var(--z-ink); stroke-width: 3.6; }
   .mp-lbl { font: 500 17px var(--z-font); fill: var(--z-ink); text-anchor: middle; pointer-events: none; paint-order: stroke; stroke: var(--mp-paper); stroke-width: 3px; }
   .mp-lbl.is-live { font-weight: 700; font-size: 19px; }
   /* On a phone the map is small: only the places with hearings keep a label, drawn bigger. */
@@ -1073,7 +1069,7 @@
       <div class="faq-item z-card"><h3>Can I download the data?</h3><p>Yes, free under CC BY 4.0: a spreadsheet (CSV) and a calendar file (.ics) for each place, every meeting as JSON on GitHub, and RSS feeds.</p></div>
       <div class="faq-item z-card"><h3>Who makes this site?</h3><p>Govbot, an open-source civic data project from Chi Hack Night, Chicago's weekly civic tech meetup. It is free and nonpartisan, and takes no position on any bill.</p></div>
     </div>
-    <h3 class="faq-places-h">How to take part, place by place</h3>
+    <h3 class="faq-places-h">Guides by place</h3>
     <nav class="faq-places" aria-label="How to take part in each place">
 <!-- places:start -->
       <a href="places/federal.html">USA (Federal)</a>
@@ -1895,15 +1891,8 @@
   function drawLines() {
     if (!mapLines) return;
     mapLines.textContent = "";
-    Object.keys(mapEls).forEach((c) => {
-      const el = mapEls[c][0];
-      if (!el || el.tagName !== "path" || !(places[c] && places[c].count)) return;
-      const d = el.getAttribute("d");
-      svgEl("path", { d: d, class: "is-live" }, mapLines);
-      svgEl("path", { d: d, class: "is-live2" }, mapLines);
-    });
     const sel = pickedCode && mapEls[pickedCode] && mapEls[pickedCode][0];
-    if (sel && sel.tagName === "path") svgEl("path", { d: sel.getAttribute("d"), class: "is-sel" + (places[pickedCode].count ? "" : " is-dead") }, mapLines);
+    if (sel && sel.tagName === "path") svgEl("path", { d: sel.getAttribute("d"), class: "is-sel" }, mapLines);
   }
 
   // Every place in one list too (keyboard and screen-reader friendly), with hearings first.

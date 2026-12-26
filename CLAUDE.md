@@ -193,10 +193,10 @@ with room around the word, so it reads as a circle in both themes rather than st
 The stacked per-state hearing lists, the 56-card "Weigh in — by state" grid, its A–Z letters and the "Jump to" pills were
 replaced by **01 Pick a place** (`#places`): a **pencil map** of the states (`buildMap`, `assets/us-states.json`, a
 copy of Govbot's legislation-map outlines rounded to one decimal, ~36 KB gzipped), **outlines only, no fills** (Dec 2026,
-per request): each state a light graphite line traced again by a lighter, shifted pass (`.mp-pass`); states with hearings
-coming up get a **green outline** (`--mp-line`, #8FD9A0 dark / #1E7B3C light) with "WA · 41" labels, the picked one a
-thicker line (green, or ink for a place with none), all drawn in the non-interactive `.mp-lines` layer above the shapes
-(`drawLines`, so no neighbour's line covers them and the shapes keep their keyboard order); `paintMap` writes counts,
+per request): **every state a green outline whatever its hearings** (`--mp-line`, #8FD9A0 dark / #1E7B3C light), traced
+again by a lighter, shifted pass (`.mp-pass`); places with hearings carry "WA · 41" labels; the picked one a thicker green
+line drawn in the non-interactive `.mp-lines` layer above the shapes (`drawLines`, so no neighbour's line covers it and the
+shapes keep their keyboard order); `paintMap` writes counts,
 names and outlines and runs again when the topics change. The chips under the map get green borders, not fills. Chicago a
 dot on Illinois' north-east corner. USA (Federal), Chicago, DC and the territories are chips under the map (`OFF_MAP`), and a
 "pick from the list" `<select>` (`buildPicker`, places with hearings first) reaches every place by keyboard and screen
@@ -343,7 +343,7 @@ answer in the first sentence ("To weigh in at a Virginia legislative hearing, �
 the place's how-to, numbered steps (`STEP`), up to 40 upcoming hearings, FAQs, and JSON-LD (FAQPage, HowTo,
 BreadcrumbList, an ItemList of Events with local-offset start times); all outside text `html.escape`d and the JSON-LD's
 `<` escaped. Each map panel links "Step-by-step guide for <place> →". (2) The homepage's visible **FAQs** (`#faq`,
-answer-first `.faq-item` h3 + p) and a plain list of every place page; **`scripts/sync_seo.py`** writes the `<head>`
+answer-first `.faq-item` h3 + p) and a plain list of every place page ("Guides by place"); **`scripts/sync_seo.py`** writes the `<head>`
 JSON-LD (WebSite, Organization, Dataset with its downloads, FAQPage of exactly the visible questions) between
 `seo:ld` markers and the list between `places` markers — edit the questions, run it; `PlacePages` fails on drift.
 (3) `site/robots.txt` (every crawler welcome, AI ones named) and `site/llms.txt` (what the site is, where the data
