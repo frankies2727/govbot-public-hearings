@@ -343,6 +343,7 @@
       "witness_slip_url": "https://www.regulations.gov/commenton/EPA-R09-OAR-2026-4654-0001",
       "source": "federalregister.gov",
       "topics": [
+        "environment & climate",
         "government operations"
       ]
     },
@@ -1106,7 +1107,10 @@
       "bills": [],
       "details_url": "https://app.leg.wa.gov/committeeschedules/Home/Agenda/33488",
       "witness_slip_url": null,
-      "source": "leg.wa.gov"
+      "source": "leg.wa.gov",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "wa-other-33497",
@@ -1122,7 +1126,10 @@
       "bills": [],
       "details_url": "https://app.leg.wa.gov/committeeschedules/Home/Agenda/33497",
       "witness_slip_url": null,
-      "source": "leg.wa.gov"
+      "source": "leg.wa.gov",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "wa-other-33498",
@@ -1138,7 +1145,10 @@
       "bills": [],
       "details_url": "https://app.leg.wa.gov/committeeschedules/Home/Agenda/33498",
       "witness_slip_url": null,
-      "source": "leg.wa.gov"
+      "source": "leg.wa.gov",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "wa-other-33820",

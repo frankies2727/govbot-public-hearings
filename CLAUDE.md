@@ -509,6 +509,22 @@ build a reader once it lists one); blocked — fl (House "Request Rejected" WAF,
 (Cloudflare "verify you are human" challenge, also in a real browser), hi (Cloudflare block); down — nm (www.nmlegis.gov
 doesn't resolve, from here or GitHub), wv (times out from GitHub).
 
+**Vermont from its own committee agendas (Dec 2026).** Open States' Vermont scraper stopped at the 2027-28 session
+("Session(s) 2027-2028 Session were reported … but were not found"), so `fetch_vt` reads legislature.vermont.gov itself:
+the Scheduled Committee Meetings page (`VT_MEETINGS`, `parse_vt_committees`: every committee's page id), one committee's
+Previous Meetings page for the session's `sessionId` (`parse_vt_history_page`, which also gives the committee's full name and
+room), then each committee's keyless JSON (`VT_HISTORY`, `loadHistoryByCommittee`, the table's own request), which also holds
+agendas already posted for coming days: one row per agenda item. `parse_vt_history`: a meeting is one `MeetingID` (a
+committee's day) on or after today; floor, meals, breaks, caucuses and "Committee Discussion" aren't its business
+(`_VT_ROUTINE`; a day of only those is skipped); time = its earliest business item; subject = the other items; bills
+"H.141" → H141 with their titles, linked to `/bill/status/<session>/H.141`; link = `/committee/meeting-detail/<session>/<page>/<id>`;
+a "Public hearing" type starts the subject "Public hearing:". Sessions are named by their even year (2027-28 = 2028); in
+a December of an even year the next session is read too. The room is fetched only for committees with meetings ahead (~66
+requests a refresh, 0.3 s apart). id `vt-<session>-<page>-<MeetingID>`; `vt` is in `OS_SKIP`, out of `OS_STATES`, in the
+workflow's `--jurisdictions`. Fixtures `raw/vt_meetings.html`, `vt_meeting_history.html`, `vt_history_appropriations.json`
+(2025 days); test `MorePlaces.test_vermont_committee_agendas`. On Dec 26, 2026 no 2027 agendas were posted yet (session
+opens Jan 6, 2027).
+
 **Ohio and the Puerto Rico Senate (Nov 29, 2026, second look).** `parse_oh_meetings` / `parse_oh_bill_titles` / `fetch_oh`:
 the Ohio House and Senate sites are built on the Legislature's keyless service (`OH_API`, search-prod.lis.state.oh.us/
 api/v2/general_assembly_136/): `committees/meetings/<house|senate>/<today>` = pending meetings (date, 24-hour time, room,
@@ -541,7 +557,14 @@ clients found Nov 29, 2026 (candidates, each needs only a LEGISTAR line + how_to
 phoenix, cityofdallas, sanjose, columbus, charlottenc, milwaukee, baltimore, oakland, pittsburgh, kansascity, sacramento,
 nashville, lacounty, kingcounty, alameda, santaclara; nyc and phila need a token; houston, sandiego, indy, atlantacityga,
 stlouis, tucson, albuquerque, cityofmadison answer errors; Detroit isn't on Legistar. Fixtures `raw/cle_events.json`,
-`cle_eventitems.json`, `cook_events.json`; test `MorePlaces.test_legistar_local_governments`.
+`cle_eventitems.json`, `cook_events.json`; test `MorePlaces.test_legistar_local_governments`. **Seattle, Boston, Denver and Austin city councils (Dec 2026, per request)**: four more `LEGISTAR` lines (`sea`,
+`bos`, `den`, `atx`; workflow `--jurisdictions`, `OS_SKIP`, the page's `OFF_MAP` and `LOCAL`), each with `how_to` from the
+city's own public-comment page (seattle.gov/council/meetings/public-comment; boston.gov "How to testify at a City Council
+hearing"; denvergov.org Denver City Council "Public Input"; austintexas.gov "Participate in a City Council meeting").
+A `LEGISTAR` line's optional fifth item is a pattern of bodies its calendar also holds that aren't the council (Boston's
+School Committee, Zoning Board…), left out before their agendas are fetched. Seattle's and Denver's rooms already name the
+building (no default added). "Not meeting" (Denver) counts as canceled. Milwaukee (`milwaukee`) was left out: its site says
+how to attend but not how to speak or comment. Test `MorePlaces.test_legistar_leaves_out_other_boards`.
 
 **Chicago Board of Education, Chicago Transit Board, Chicago Park District (Nov 29, 2026).** `parse_cps_list` /
 `parse_cps_meeting` / `fetch_cps`: cpsboe.org's /meetings and /committees upcoming lists (`dl.calendar`) and each meeting's

@@ -1100,6 +1100,8 @@
       <a href="places/alaska.html" data-code="ak">Alaska</a>
       <a href="places/arizona.html" data-code="az">Arizona</a>
       <a href="places/arkansas.html" data-code="ar">Arkansas</a>
+      <a href="places/austin-city-council.html" data-code="atx">Austin City Council</a>
+      <a href="places/boston-city-council.html" data-code="bos">Boston City Council</a>
       <a href="places/california.html" data-code="ca">California</a>
       <a href="places/chicago-board-of-education.html" data-code="cps">Chicago Board of Education</a>
       <a href="places/chicago.html" data-code="chi">Chicago City Council</a>
@@ -1110,6 +1112,7 @@
       <a href="places/connecticut.html" data-code="ct">Connecticut</a>
       <a href="places/cook-county-board.html" data-code="cook">Cook County Board</a>
       <a href="places/delaware.html" data-code="de">Delaware</a>
+      <a href="places/denver-city-council.html" data-code="den">Denver City Council</a>
       <a href="places/district-of-columbia.html" data-code="dc">District of Columbia</a>
       <a href="places/florida.html" data-code="fl">Florida</a>
       <a href="places/georgia.html" data-code="ga">Georgia</a>
@@ -1145,6 +1148,7 @@
       <a href="places/pennsylvania.html" data-code="pa">Pennsylvania</a>
       <a href="places/puerto-rico.html" data-code="pr">Puerto Rico</a>
       <a href="places/rhode-island.html" data-code="ri">Rhode Island</a>
+      <a href="places/seattle-city-council.html" data-code="sea">Seattle City Council</a>
       <a href="places/south-carolina.html" data-code="sc">South Carolina</a>
       <a href="places/south-dakota.html" data-code="sd">South Dakota</a>
       <a href="places/tennessee.html" data-code="tn">Tennessee</a>
@@ -1803,11 +1807,13 @@
   // Every place: the 56 jurisdictions of the participation directory plus any the feed adds
   // (Chicago), each with how to take part and how many hearings are coming up.
   const places = {};
-  const OFF_MAP = ["us", "usa", "chi", "cook", "cps", "cta", "cpd", "cle", "dc", "pr", "gu", "vi", "mp"];   // chips under the map
+  const OFF_MAP = ["us", "usa", "chi", "cook", "cps", "cta", "cpd", "cle", "sea", "bos", "den", "atx", "dc", "pr", "gu", "vi", "mp"];   // chips under the map
   // Local governments: a city or county, named short on chips and pills, flagged with their state's flag.
   const LOCAL = { chi: { short: "Chicago", kind: "city", state: "il" }, cook: { short: "Cook County", kind: "county", state: "il" },
     cps: { short: "CPS Board", kind: "board", state: "il" }, cta: { short: "CTA Board", kind: "board", state: "il" },
-    cpd: { short: "Chicago Park District", kind: "board", state: "il" }, cle: { short: "Cleveland", kind: "city", state: "oh" } };
+    cpd: { short: "Chicago Park District", kind: "board", state: "il" }, cle: { short: "Cleveland", kind: "city", state: "oh" },
+    sea: { short: "Seattle", kind: "city", state: "wa" }, bos: { short: "Boston", kind: "city", state: "ma" },
+    den: { short: "Denver", kind: "city", state: "co" }, atx: { short: "Austin", kind: "city", state: "tx" } };
   // The two federal places, told apart (same words as PLACE_HINTS in scraper/main.py).
   const PLACE_HINTS = { us: "Public comment on proposed rules, e.g. EPA, FAA", usa: "Committee hearings, e.g. House Judiciary" };
   const shortName = (c) => c === "us" ? "Federal agencies" : c === "usa" ? "Congress" : LOCAL[c] ? LOCAL[c].short : placeName(c);

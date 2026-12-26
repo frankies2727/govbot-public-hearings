@@ -18,7 +18,8 @@
    "committee_keywords": [
     "human services",
     "public health",
-    "mental health"
+    "mental health",
+    "pediatric"
    ]
   },
   "housing": {
@@ -33,6 +34,9 @@
     "zoning",
     "mortgage",
     "affordable housing"
+   ],
+   "committee_keywords": [
+    "blight"
    ]
   },
   "education": {
@@ -50,7 +54,10 @@
    ],
    "committee_keywords": [
     "higher education",
-    "schools"
+    "schools",
+    "early childhood",
+    "homeschool",
+    "charter schools"
    ]
   },
   "environment & climate": {
@@ -70,7 +77,13 @@
    ],
    "committee_keywords": [
     "natural resources",
-    "energy"
+    "energy",
+    "fish and game",
+    "outdoor heritage",
+    "wildlife",
+    "conservation",
+    "pesticide",
+    "environmental"
    ]
   },
   "labor & workers": {
@@ -120,7 +133,9 @@
    ],
    "committee_keywords": [
     "corrections",
-    "public safety"
+    "public safety",
+    "judiciary",
+    "juvenile justice"
    ]
   },
   "elections & voting": {
@@ -158,7 +173,10 @@
     "finance",
     "ways and means",
     "revenue",
-    "budget"
+    "budget",
+    "taxation",
+    "fiscal",
+    "fiscal review"
    ]
   },
   "transportation": {
@@ -200,6 +218,9 @@
     "gender-affirming",
     "same-sex",
     "nonbinary"
+   ],
+   "committee_keywords": [
+    "lgbtqia"
    ]
   },
   "government operations": {
@@ -214,6 +235,16 @@
     "procurement",
     "ethics",
     "administration"
+   ],
+   "committee_keywords": [
+    "audit",
+    "regulation review",
+    "administrative rules",
+    "contract review",
+    "contracting oversight",
+    "government oversight",
+    "building commission",
+    "oversight"
    ]
   },
   "technology & AI": {
@@ -233,6 +264,9 @@
     "data privacy",
     "cybersecurity",
     "broadband"
+   ],
+   "committee_keywords": [
+    "technology"
    ]
   }
  }

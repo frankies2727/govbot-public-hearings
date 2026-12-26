@@ -148,6 +148,54 @@ JURISDICTIONS = {
                    "and comments are public records."),
         "full_list_url": "https://cityofcleveland.legistar.com/Calendar.aspx",
     },
+    "sea": {
+        "code": "sea", "name": "Seattle City Council", "participation": "public_comment",
+        "portal_url": "https://www.seattle.gov/council/meetings/public-comment",
+        "participate_url": "https://www.seattle.gov/council/meetings/public-comment",
+        "participate_label": "Sign up to speak",
+        "how_to": ("To speak at a Seattle City Council meeting, sign up remotely or in person. The online form opens one "
+                   "hour before a meeting and closes when its public comment period ends; remote speakers are emailed the "
+                   "call-in details and get up to 2 minutes each, in order of sign-up. In person, sign the sheet inside "
+                   "Council Chambers at least 15 minutes before the meeting. You can also email all nine councilmembers "
+                   "at council@seattle.gov."),
+        "full_list_url": "https://seattle.legistar.com/Calendar.aspx",
+    },
+    "bos": {
+        "code": "bos", "name": "Boston City Council", "participation": "public_comment",
+        "portal_url": "https://www.boston.gov/departments/city-council/how-testify-city-council-hearing",
+        "participate_url": "https://www.boston.gov/departments/city-council/how-testify-city-council-hearing",
+        "participate_label": "How to testify",
+        "how_to": ("To testify at a Boston City Council committee hearing in person, arrive five minutes before the hearing "
+                   "is called to sign up; most hearings are in the Iannella Chamber on the fifth floor of City Hall, and "
+                   "you should bring 15 copies of any written material. To testify by video conference, email the "
+                   "committee or the hearing liaison named on the hearing's public notice for a link. You can also email "
+                   "or mail written testimony, naming the committee, the topic and the docket number if you have it."),
+        "full_list_url": "https://boston.legistar.com/Calendar.aspx",
+    },
+    "den": {
+        "code": "den", "name": "Denver City Council", "participation": "public_comment",
+        "portal_url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-City-Council/Public-Input",
+        "participate_url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-City-Council/Public-Input",
+        "participate_label": "Sign up to speak",
+        "how_to": ("To speak to the Denver City Council, register online or call 720-337-2000. Sign-up opens at 5 p.m. the "
+                   "Thursday before and closes at 3 p.m. on the day for Monday public hearings and General Public Comment, "
+                   "or one hour before a committee's public input session. You can speak in person in the Council Chambers "
+                   "at 1437 Bannock Street, 4th floor, or by Zoom or phone, for 3 minutes. Written testimony for a public "
+                   "hearing is due by 3 p.m. on the hearing day."),
+        "full_list_url": "https://denver.legistar.com/Calendar.aspx",
+    },
+    "atx": {
+        "code": "atx", "name": "Austin City Council", "participation": "public_comment",
+        "portal_url": "https://www.austintexas.gov/services/participate-city-council-meeting",
+        "participate_url": "https://www.austintexas.gov/services/participate-city-council-meeting",
+        "participate_label": "Register to speak",
+        "how_to": ("To speak on an item on an Austin City Council agenda, register online between 10 a.m. the Monday before "
+                   "a regular meeting and noon the day before, to speak in person or by phone; in-person speakers can also "
+                   "use the kiosks in the City Hall atrium until 45 minutes before the meeting. Each speaker gets at least "
+                   "2 minutes per item. To speak at noon on a topic not on the agenda, register with the City Clerk 21 to "
+                   "14 days ahead (online, at 512-974-2210 or in person); 10 speakers are taken, 3 minutes each."),
+        "full_list_url": "https://austintexas.legistar.com/Calendar.aspx",
+    },
     "cps": {
         "code": "cps", "name": "Chicago Board of Education", "participation": "public_comment",
         "portal_url": "https://www.cpsboe.org/meetings",
@@ -1583,6 +1631,117 @@ def fetch_mi():
 
 
 # --------------------------------------------------------------------------- #
+# Vermont: the General Assembly's own committee agendas (keyless JSON)
+# --------------------------------------------------------------------------- #
+# legislature.vermont.gov lists every committee on its Scheduled Committee Meetings page; each
+# committee's "Previous Meetings" table loads from a keyless JSON endpoint (the page's own request)
+# that also holds the agendas already posted for coming days: one row per agenda item (time, subject,
+# bill, witness). A meeting is one MeetingID (a committee's day). Sessions are bienniums named by
+# their even year (2027-2028 = 2028). Open States' Vermont scraper stopped at the 2027-28 session.
+VT_SITE = "https://legislature.vermont.gov"
+VT_MEETINGS = VT_SITE + "/committee/meetings/{}"
+VT_HISTORY_PAGE = VT_SITE + "/committee/meeting-history/{}/{}"
+VT_HISTORY = VT_SITE + "/committee/loadHistoryByCommittee/{}/?committee={}&sessionId={}"
+VT_MEETING = VT_SITE + "/committee/meeting-detail/{}/{}/{}"
+VT_BILL = VT_SITE + "/bill/status/{}/{}"
+# Agenda items that aren't the committee's business: the floor, meals, breaks, caucuses.
+_VT_ROUTINE = re.compile(r"^(adjourn|break|lunch|house floor|senate floor|joint assembly|caucus|caucuses|"
+                         r"lunch and caucuses|caucuses and lunch|no committee meeting scheduled|security briefing|"
+                         r"committee discussion)\b", re.I)
+
+
+def parse_vt_committees(html_text, bien):
+    """The Scheduled Committee Meetings page -> [(committee page id, name)]. Pure."""
+    found = re.findall(rf'href="/committee/detail/{re.escape(str(bien))}/(\d+)">\s*([^<]+?)\s*</a>', html_text or "")
+    return list(dict.fromkeys((i, html.unescape(n)) for i, n in found))
+
+
+def parse_vt_history_page(html_text):
+    """A committee's Previous Meetings page -> (its full name, its room, the sessionId its data uses). Pure."""
+    h1 = re.search(r"<h1>\s*([^<]+?)\s*<span", html_text or "")
+    room = re.search(r'primary-text-light"[^>]*>([^<]+)</span>', html_text or "")
+    sid = re.search(r"loadHistoryByCommittee/\d+/\?committee=\d+\\x26sessionId=(\d+)", html_text or "")
+    return (html.unescape(h1.group(1)) if h1 else "", html.unescape(room.group(1).strip()) if room else "",
+            sid.group(1) if sid else "")
+
+
+def _vt_time(slot):
+    t = re.match(r"(\d{1,2}):(\d\d)\s*([AP])M", slot or "", re.I)
+    return (int(t.group(1)) % 12 + (12 if t.group(3).upper() == "P" else 0), int(t.group(2))) if t else None
+
+
+def parse_vt_history(json_text, bien, page_id, committee, room, today):
+    """A committee's meetings JSON -> hearing records for meetings on or after today ("YYYY-MM-DD"). Pure."""
+    try:
+        days = json.loads(json_text or "{}").get("data") or []
+    except (json.JSONDecodeError, AttributeError):
+        return []
+    meetings = {}
+    for day in days:
+        for e in day.get("Events") or []:
+            if (e.get("SortDate") or "") >= today and e.get("MeetingID"):
+                meetings.setdefault(e["MeetingID"], []).append(e)
+    chamber = "lower" if committee.startswith("House") else "upper" if committee.startswith("Senate") else "joint"
+    out = []
+    for mid, items in meetings.items():
+        items.sort(key=lambda e: int(e.get("AgendaSupportSeqNbr") or 0))
+        work = [e for e in items if e.get("BillNumber") or (e.get("Subject") and not _VT_ROUTINE.match(e["Subject"].strip()))]
+        if not work:
+            continue                                     # only the floor, meals and breaks that day
+        times = [t for t in (_vt_time(e.get("TimeSlot")) for e in work) if t]
+        hh, mm = min(times) if times else (0, 0)
+        date = items[0]["SortDate"]
+        subjects = list(dict.fromkeys(_plain(e["Subject"]) for e in work if e.get("Subject") and not e.get("BillNumber")))
+        bills = {}
+        for e in work:
+            num = (e.get("BillNumber") or "").strip()
+            if num and num not in bills:
+                bills[num] = {"id": num.replace(".", "").replace(" ", ""), "slips": None,
+                              **({"title": _plain(e["BillTitle"])} if e.get("BillTitle") else {}),
+                              "url": VT_BILL.format(bien, num)}
+        public = any("public hearing" in (e.get("HearingType") or "").lower() for e in items)
+        title = "; ".join(s[:110] for s in subjects[:4]) + (" …" if len(subjects) > 4 else "")
+        out.append({
+            "id": f"vt-{bien}-{page_id}-{mid}", "jurisdiction": "vt", "chamber": chamber,
+            "committee": committee, "title": ("Public hearing: " if public else "") + title if title or public else "",
+            "scheduled_iso": f"{date}T{hh:02d}:{mm:02d}:00", "scheduled_display": f"{date}T{hh:02d}:{mm:02d}:00",
+            "timezone": "America/New_York", "location": room,
+            "status": "scheduled", "bills": list(bills.values()),
+            "details_url": VT_MEETING.format(bien, page_id, mid), "witness_slip_url": None,
+            "source": "legislature.vermont.gov",
+        })
+    return out
+
+
+def fetch_vt(now=None):
+    now = now or datetime.now(timezone.utc)
+    today = now.strftime("%Y-%m-%d")
+    biens = [now.year + (now.year % 2)]
+    if now.month == 12 and now.year % 2 == 0:
+        biens.append(now.year + 2)                   # December before a new biennium: its first agendas
+    out = []
+    for bien in biens:
+        committees = parse_vt_committees(fetch_text(VT_MEETINGS.format(bien)) or "", bien)
+        if not committees:
+            continue
+        name, room, sid = parse_vt_history_page(fetch_text(VT_HISTORY_PAGE.format(bien, committees[0][0])) or "")
+        if not sid:
+            continue
+        rooms = {committees[0][0]: (name, room)}
+        for page_id, short in committees:
+            got = fetch_text(VT_HISTORY.format(bien, page_id, sid)) or ""
+            time.sleep(0.3)
+            if not parse_vt_history(got, bien, page_id, short, "", today):
+                continue
+            if page_id not in rooms:                     # its full name and room, only once it has meetings ahead
+                n, r, _ = parse_vt_history_page(fetch_text(VT_HISTORY_PAGE.format(bien, page_id)) or "")
+                rooms[page_id] = (n, r)
+            full, r = rooms[page_id]
+            out.extend(parse_vt_history(got, bien, page_id, full or short, r, today))
+    return out
+
+
+# --------------------------------------------------------------------------- #
 # Northern Mariana Islands: the Commonwealth Legislature's own "Upcoming Events"
 # --------------------------------------------------------------------------- #
 # cnmileg.net's home page lists upcoming events; each opens a small event page with the time,
@@ -1858,7 +2017,13 @@ LEGISTAR = {
     "cook": ("cook-county", "Cook County Board", "America/Chicago", ""),
     "cle": ("cityofcleveland", "Cleveland City Council", "America/New_York", "Cleveland City Hall, 601 Lakeside Ave E"),
     "cpd": ("chicagoparkdistrict", "Chicago Park District Board", "America/Chicago", ""),
+    "sea": ("seattle", "Seattle City Council", "America/Los_Angeles", ""),   # its rooms name the building
+    "bos": ("boston", "Boston City Council", "America/New_York", "Boston City Hall, 1 City Hall Square",
+            r"school committee|zoning|planning|bpda|redevelopment|licensing|landmarks|commission"),
+    "den": ("denver", "Denver City Council", "America/Denver", ""),
+    "atx": ("austintexas", "Austin City Council", "America/Chicago", "Austin City Hall, 301 W. 2nd Street"),
 }
+# A fifth item, where given, is the bodies a client's calendar also holds that aren't the council (left out).
 LEGISTAR_DAYS = 45            # meetings this far ahead
 LEGISTAR_MAX = 60             # meetings read per place per refresh (each costs one agenda request)
 # Comment sentences that only say how to watch, or when the notice went out.
@@ -1894,7 +2059,8 @@ def parse_legistar_items(items_json, client):
 
 def parse_legistar_events(events_json, code, items_by_event=None):
     """A place's Legistar meetings -> hearing records. items_by_event: {EventId: items JSON}. Pure."""
-    client, name, tz, building = LEGISTAR[code]
+    client, name, tz, building = LEGISTAR[code][:4]
+    skip = re.compile(LEGISTAR[code][4], re.I) if len(LEGISTAR[code]) > 4 else None
     try:
         events = json.loads(events_json or "[]")
     except ValueError:
@@ -1903,6 +2069,8 @@ def parse_legistar_events(events_json, code, items_by_event=None):
     for e in events if isinstance(events, list) else []:
         day = (e.get("EventDate") or "")[:10]
         if not re.fullmatch(r"\d{4}-\d\d-\d\d", day) or not e.get("EventId"):
+            continue
+        if skip and skip.search(e.get("EventBodyName") or ""):
             continue
         t = re.match(r"(\d{1,2}):(\d\d)\s*([AP])M", e.get("EventTime") or "", re.I)
         hh = (int(t.group(1)) % 12 + (12 if t.group(3).upper() == "P" else 0)) if t else 0
@@ -1915,7 +2083,7 @@ def parse_legistar_events(events_json, code, items_by_event=None):
             "scheduled_iso": iso, "scheduled_display": iso, "timezone": tz,
             "location": ", ".join(x for x in (_plain(e.get("EventLocation") or "").rstrip("."), building)
                                   if x and not (x == building and building.split(",")[0] in (e.get("EventLocation") or ""))),
-            "status": "canceled" if re.search(r"\bcancel", status, re.I) else "scheduled",
+            "status": "canceled" if re.search(r"\bcancel|\bnot meeting\b", status, re.I) else "scheduled",
             "bills": parse_legistar_items((items_by_event or {}).get(e["EventId"]), client),
             "details_url": e.get("EventInSiteURL") or None, "witness_slip_url": None,
             "source": f"{client}.legistar.com",
@@ -1930,7 +2098,9 @@ def fetch_legistar(code, now):
     events_json = fetch_text(f"{api}events?$filter=EventDate+ge+datetime'{start}'+and+EventDate+lt+datetime'{end}'"
                              "&$orderby=EventDate") or "[]"
     try:
-        ids = [e["EventId"] for e in json.loads(events_json)][:LEGISTAR_MAX]
+        skip = re.compile(LEGISTAR[code][4], re.I) if len(LEGISTAR[code]) > 4 else None
+        ids = [e["EventId"] for e in json.loads(events_json)
+               if not (skip and skip.search(e.get("EventBodyName") or ""))][:LEGISTAR_MAX]
     except (ValueError, KeyError, TypeError):
         return []
     items = {}
@@ -2953,7 +3123,7 @@ def participation_jurisdictions(path):
 ARCHIVE_SKIP = {"us"}
 # Places our own scrapers cover in full, so Open States' meetings for them are ignored. (Iowa is
 # not here: our scraper reads only its public hearings, Open States its committee meetings.)
-OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "mp", "nc", "oh", "pr", "chi", "cook", "cle", "cpd", "cps", "cta", "us", "usa"}       # federal comment periods are archived by the Federal Register
+OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "vt", "mp", "nc", "oh", "pr", "chi", "cook", "cle", "cpd", "sea", "bos", "den", "atx", "cps", "cta", "us", "usa"}       # federal comment periods are archived by the Federal Register
 
 
 def _archive_record(h):
@@ -4206,6 +4376,8 @@ def main():
             hearings.extend(fetch_dc(now))
         if "mi" in codes:                    # Michigan's committee meetings (legislature.mi.gov)
             hearings.extend(fetch_mi())
+        if "vt" in codes:                    # Vermont's committee agendas (legislature.vermont.gov)
+            hearings.extend(fetch_vt())
         if "mp" in codes:                    # Northern Mariana Islands' upcoming committee meetings
             hearings.extend(fetch_mp())
         if "nc" in codes:                    # North Carolina's Legislative Calendar
