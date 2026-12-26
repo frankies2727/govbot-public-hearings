@@ -207,13 +207,17 @@ list stays on the page). No separate page is opened; the links stay real links (
 tabs, crawlers and no-JS. **Every place we read is in the index** (`place_data` adds each `JURISDICTIONS` entry with no
 hearings), so the map's "More public hearings:" chips match the guide list (Cleveland, the Park District, Congress and new
 cities used to vanish while they had none). Chip names have no acronyms (Chicago Board of Education, Chicago Transit Board,
-United States Virgin Islands). Chicago a
-dot on Illinois' north-east corner. USA (Federal), Chicago, DC and the territories are chips under the map (`OFF_MAP`), and
+United States Virgin Islands). **Cities are dots where they are** (Dec 2026, per request): `CITY_PTS` holds each city's point in the map's own
+coordinates (Albers USA of its longitude/latitude, as us-states.json was drawn, fitted to the map's box with d3-geo once;
+within a few pixels), drawn for every city we read (`.mp-city`, focusable buttons, a pulsing ring when a topic matches);
+`CITY_LBL` moves a name that would hit a neighbour or the edge. **State letters sit at each state's visual middle**:
+`l` in us-states.json, the point deepest inside its largest piece (computed once in Python), and step aside when a city
+dot is right there (Denver, Austin). USA (Federal), Chicago, DC and the territories are chips under the map (`OFF_MAP`), and
 each state shape is a focusable `role=button` (the "All upcoming hearings" pill and the "pick from the list" `<select>` were
 removed Dec 2026, per request, since they didn't follow the topic filter; "All upcoming" stays reachable from the intro
 panel and `#hg-all`). Picking (`pick`) fills **one panel** (`#mp-panel`, sticky beside
 the map on wide screens, under it on phones, scrolled into view): flag, name, "N upcoming" and how-to-take-part pills,
-the place's how-to text, its "Official: …" portal button and "Follow this state (RSS)", then its hearings card (built
+the place's how-to text and tips **folded in a "How to take part" `<details>`, closed by default** (`.mp-how`, per request; the step-by-step guide link inside it), its "Official: …" portal button and "Follow this state (RSS)", then its hearings card (built
 once per place by `renderHearings` into `groups[code]`; federal keeps its scrolling kinds). Before a pick the panel lists
 the places with hearings as quick buttons (`showIntro`). Places merge the participation directory with the feed's
 jurisdictions (`buildPlaces`, so Chicago has one). `#hg-<code>` links (search, shared feeds, Govbot's old addresses)
@@ -567,10 +571,16 @@ stlouis, tucson, albuquerque, cityofmadison answer errors; Detroit isn't on Legi
 `bos`, `den`, `atx`; workflow `--jurisdictions`, `OS_SKIP`, the page's `OFF_MAP` and `LOCAL`), each with `how_to` from the
 city's own public-comment page (seattle.gov/council/meetings/public-comment; boston.gov "How to testify at a City Council
 hearing"; denvergov.org Denver City Council "Public Input"; austintexas.gov "Participate in a City Council meeting").
-A `LEGISTAR` line's optional fifth item is a pattern of bodies its calendar also holds that aren't the council (Boston's
-School Committee, Zoning Board…), left out before their agendas are fetched. Seattle's and Denver's rooms already name the
-building (no default added). "Not meeting" (Denver) counts as canceled. Milwaukee (`milwaukee`) was left out: its site says
-how to attend but not how to speak or comment. Test `MorePlaces.test_legistar_leaves_out_other_boards`.
+A `LEGISTAR` line's optional fifth item says which of its bodies are the council and its committees (city calendars also
+hold boards and commissions): `{"only": pattern}` or `{"skip": pattern}` (`legistar_wanted`, applied before agendas are
+fetched). Seattle's and Denver's rooms already name the building (no default added). "Not meeting" (Denver), and a body name
+saying "canceled" (Oakland), count as canceled. **Eight more (Dec 2026, per request):** Milwaukee (`mke`; its site says only
+that meetings are open to attend, so its how-to says exactly that), Phoenix (`phx`), Dallas (`dal`), San José (`sjc`),
+Oakland (`oak`), Nashville (`nash`), Sacramento (`sac`), Kansas City (`kc`, committees: where testimony is taken), how-to
+from each city's own pages or its clerk's agenda PDFs; a participate link only where that page is itself the form or the
+rules (Phoenix's Request to Speak guide, Nashville's public comment page, Sacramento's Public Participation Hub). Left out:
+Columbus, Charlotte, Pittsburgh (their sites answer 403 to automated readers, and their agendas don't say how to take part)
+and Baltimore (its testimony page is empty). Test `MorePlaces.test_legistar_leaves_out_other_boards`.
 
 **Chicago Board of Education, Chicago Transit Board, Chicago Park District (Nov 29, 2026).** `parse_cps_list` /
 `parse_cps_meeting` / `fetch_cps`: cpsboe.org's /meetings and /committees upcoming lists (`dl.calendar`) and each meeting's

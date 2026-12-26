@@ -647,6 +647,16 @@
   .tp-box { margin: 0 0 16px; }
   .tp-box .tp-row { margin: 0; }
   .mp-more-box { --rb-fill: var(--z-card); margin-top: 12px; }
+  .mp-how { margin: 10px 0 4px; }
+  .mp-how > summary { margin: 0; cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 8px; padding: 6px 0; }
+  .mp-how > summary::-webkit-details-marker { display: none; }
+  .mp-how > summary::before { content: "\25B8"; display: inline-block; font-size: 15px; transition: transform .15s; }
+  .mp-how[open] > summary::before { transform: rotate(90deg); }
+  .mp-how > summary:focus-visible { outline: 3px solid var(--z-ink); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { .mp-how > summary::before { transition: none; } }
+  .mp-city.is-hit .mp-city-ring { animation: mp-pulse 1.6s ease-in-out infinite; }
+  .mp-map.is-off .mp-city.is-hit .mp-city-ring { animation-play-state: paused; }
+  @media (prefers-reduced-motion: reduce) { .mp-city.is-hit .mp-city-ring { animation: none; } }
   .mp-more-box .mp-more-h { margin: 0; }
   .mp-extra .mp-chip { border: 2.5px solid var(--mp-line); }   /* every place green, whatever its hearings */
   .mp-more { margin-top: 14px; }
@@ -1115,6 +1125,7 @@
       <a href="places/colorado.html" data-guide="co">Colorado</a>
       <a href="places/connecticut.html" data-guide="ct">Connecticut</a>
       <a href="places/cook-county-board.html" data-guide="cook">Cook County Board</a>
+      <a href="places/dallas-city-council.html" data-guide="dal">Dallas City Council</a>
       <a href="places/delaware.html" data-guide="de">Delaware</a>
       <a href="places/denver-city-council.html" data-guide="den">Denver City Council</a>
       <a href="places/district-of-columbia.html" data-guide="dc">District of Columbia</a>
@@ -1127,16 +1138,19 @@
       <a href="places/indiana.html" data-guide="in">Indiana</a>
       <a href="places/iowa.html" data-guide="ia">Iowa</a>
       <a href="places/kansas.html" data-guide="ks">Kansas</a>
+      <a href="places/kansas-city-council.html" data-guide="kc">Kansas City Council</a>
       <a href="places/kentucky.html" data-guide="ky">Kentucky</a>
       <a href="places/louisiana.html" data-guide="la">Louisiana</a>
       <a href="places/maine.html" data-guide="me">Maine</a>
       <a href="places/maryland.html" data-guide="md">Maryland</a>
       <a href="places/massachusetts.html" data-guide="ma">Massachusetts</a>
       <a href="places/michigan.html" data-guide="mi">Michigan</a>
+      <a href="places/milwaukee-common-council.html" data-guide="mke">Milwaukee Common Council</a>
       <a href="places/minnesota.html" data-guide="mn">Minnesota</a>
       <a href="places/mississippi.html" data-guide="ms">Mississippi</a>
       <a href="places/missouri.html" data-guide="mo">Missouri</a>
       <a href="places/montana.html" data-guide="mt">Montana</a>
+      <a href="places/nashville-metropolitan-council.html" data-guide="nash">Nashville Metropolitan Council</a>
       <a href="places/nebraska.html" data-guide="ne">Nebraska</a>
       <a href="places/nevada.html" data-guide="nv">Nevada</a>
       <a href="places/new-hampshire.html" data-guide="nh">New Hampshire</a>
@@ -1146,12 +1160,16 @@
       <a href="places/north-carolina.html" data-guide="nc">North Carolina</a>
       <a href="places/north-dakota.html" data-guide="nd">North Dakota</a>
       <a href="places/northern-mariana-islands.html" data-guide="mp">Northern Mariana Islands</a>
+      <a href="places/oakland-city-council.html" data-guide="oak">Oakland City Council</a>
       <a href="places/ohio.html" data-guide="oh">Ohio</a>
       <a href="places/oklahoma.html" data-guide="ok">Oklahoma</a>
       <a href="places/oregon.html" data-guide="or">Oregon</a>
       <a href="places/pennsylvania.html" data-guide="pa">Pennsylvania</a>
+      <a href="places/phoenix-city-council.html" data-guide="phx">Phoenix City Council</a>
       <a href="places/puerto-rico.html" data-guide="pr">Puerto Rico</a>
       <a href="places/rhode-island.html" data-guide="ri">Rhode Island</a>
+      <a href="places/sacramento-city-council.html" data-guide="sac">Sacramento City Council</a>
+      <a href="places/san-jos-city-council.html" data-guide="sjc">San José City Council</a>
       <a href="places/seattle-city-council.html" data-guide="sea">Seattle City Council</a>
       <a href="places/south-carolina.html" data-guide="sc">South Carolina</a>
       <a href="places/south-dakota.html" data-guide="sd">South Dakota</a>
@@ -1811,13 +1829,23 @@
   // Every place: the 56 jurisdictions of the participation directory plus any the feed adds
   // (Chicago), each with how to take part and how many hearings are coming up.
   const places = {};
-  const OFF_MAP = ["us", "usa", "chi", "cook", "cps", "cta", "cpd", "cle", "sea", "bos", "den", "atx", "dc", "pr", "gu", "vi", "mp"];   // chips under the map
+  // Where each city we read sits on the map: Albers USA (the projection of us-states.json) of the city's longitude and
+  // latitude, fitted to the map's coordinates (made once with d3-geo; to within a few pixels).
+  const CITY_PTS = { chi: [905, 221], mke: [898, 196], cle: [1004, 218], sea: [369, 45], bos: [1173, 163], den: [612, 268], atx: [732, 487],
+    phx: [468, 391], dal: [751, 431], sjc: [313, 268], oak: [309, 256], sac: [327, 243], nash: [931, 348], kc: [790, 289] };
+  // Where a city's name goes when the default (up and right) would sit on a neighbour or past the edge: [dx, dy, anchor].
+  const CITY_LBL = { mke: [-13, -8, "end"], bos: [-4, 26, "end"], oak: [-13, -2, "end"], sjc: [-13, 16, "end"], sac: [13, -8, "start"] };
+  const OFF_MAP = ["us", "usa", "chi", "cook", "cps", "cta", "cpd", "cle", "sea", "bos", "den", "atx", "mke", "phx", "dal", "sjc", "oak", "nash", "sac", "kc", "dc", "pr", "gu", "vi", "mp"];   // chips under the map
   // Local governments: a city or county, named short on chips and pills, flagged with their state's flag.
   const LOCAL = { chi: { short: "Chicago", kind: "city", state: "il" }, cook: { short: "Cook County", kind: "county", state: "il" },
     cps: { short: "Chicago Board of Education", kind: "board", state: "il" }, cta: { short: "Chicago Transit Board", kind: "board", state: "il" },
     cpd: { short: "Chicago Park District", kind: "board", state: "il" }, cle: { short: "Cleveland", kind: "city", state: "oh" },
     sea: { short: "Seattle", kind: "city", state: "wa" }, bos: { short: "Boston", kind: "city", state: "ma" },
-    den: { short: "Denver", kind: "city", state: "co" }, atx: { short: "Austin", kind: "city", state: "tx" } };
+    den: { short: "Denver", kind: "city", state: "co" }, atx: { short: "Austin", kind: "city", state: "tx" },
+    mke: { short: "Milwaukee", kind: "city", state: "wi" }, phx: { short: "Phoenix", kind: "city", state: "az" },
+    dal: { short: "Dallas", kind: "city", state: "tx" }, sjc: { short: "San José", kind: "city", state: "ca" },
+    oak: { short: "Oakland", kind: "city", state: "ca" }, nash: { short: "Nashville", kind: "city", state: "tn" },
+    sac: { short: "Sacramento", kind: "city", state: "ca" }, kc: { short: "Kansas City", kind: "city", state: "mo" } };
   // The two federal places, told apart (same words as PLACE_HINTS in scraper/main.py).
   const PLACE_HINTS = { us: "Public comment on proposed rules, e.g. EPA, FAA", usa: "Committee hearings, e.g. House Judiciary" };
   const shortName = (c) => c === "us" ? "Federal agencies" : c === "usa" ? "Congress" : c === "vi" ? "United States Virgin Islands"
@@ -1868,24 +1896,31 @@
           const code = st.id.toLowerCase();
           const b = mapEls[code][0].getBBox();
           if (b.width < 28 || b.height < 22) return;
-          const t = svgEl("text", { x: b.x + b.width / 2, y: b.y + b.height / 2 + 5, class: "mp-lbl" }, labels);
+          // At the state's visual middle (`l`, the point deepest inside its largest piece, from us-states.json),
+          // else the middle of its box.
+          let [lx, ly] = st.l || [b.x + b.width / 2, b.y + b.height / 2];
+          // A city dot right there (Denver in Colorado, Austin in Texas): the state's letters step aside.
+          Object.keys(CITY_PTS).forEach((c) => { const [cx, cy] = CITY_PTS[c];
+            if (places[c] && Math.abs(cx - lx) < 40 && Math.abs(cy - ly) < 24) ly += cy >= ly ? -24 : 24; });
+          const t = svgEl("text", { x: lx, y: ly + 5, class: "mp-lbl" }, labels);
           t.dataset.abbr = st.id;
           mapLbls[code] = t;
         });
-        // Chicago: a dot near Illinois' north-east corner, where the city sits on the lake.
-        const il = mapEls.il && mapEls.il[0].getBBox();
-        if (il && places.chi) {
-          const cx = il.x + il.width * 0.86, cy = il.y + il.height * 0.16;
+        // Cities we read, as dots where they are (CITY_PTS: each city's own point in the map's projection).
+        Object.keys(CITY_PTS).forEach((code) => {
+          if (!places[code]) return;
+          const [cx, cy] = CITY_PTS[code], name = placeName(code);
           const g = svgEl("g", { class: "mp-city", tabindex: 0, role: "button" }, svg);
-          g.dataset.code = "chi";
-          g.dataset.name = "Chicago City Council";
+          g.dataset.code = code;
+          g.dataset.name = name;
           svgEl("title", {}, g);
-          svgEl("circle", { cx: cx, cy: cy, r: 11, class: "mp-city-ring" }, g);
-          svgEl("circle", { cx: cx, cy: cy, r: 5, class: "mp-city-dot" }, g);
-          const t = svgEl("text", { x: cx + 15, y: cy - 10, class: "mp-city-lbl" }, g);
-          t.textContent = "Chicago";
-          (mapEls.chi = mapEls.chi || []).push(g);
-        }
+          svgEl("circle", { cx: cx, cy: cy, r: 9, class: "mp-city-ring" }, g);
+          svgEl("circle", { cx: cx, cy: cy, r: 4, class: "mp-city-dot" }, g);
+          const [dx, dy, anchor] = CITY_LBL[code] || [13, -8, "start"];
+          const t = svgEl("text", { x: cx + dx, y: cy + dy, class: "mp-city-lbl", "text-anchor": anchor }, g);
+          t.textContent = LOCAL[code] ? LOCAL[code].short : name;
+          (mapEls[code] = mapEls[code] || []).push(g);
+        });
         paintMap();
       });
       svg.addEventListener("click", (e) => { const el = e.target.closest("[data-code]"); if (el) pick(el.dataset.code, true); });
@@ -2155,13 +2190,16 @@
     head.append(id);
     panel.append(head);
 
-    panel.append(eln("h4", "mp-sub", "How to take part"));
-    if (p.how_to) panel.append(eln("p", "mp-p", p.how_to));
+    // How to take part: folded away by default (per request), so the hearings come first; a <details> opens it.
+    const how = eln("details", "mp-how");
+    how.append(eln("summary", "mp-sub", "How to take part"));
+    if (p.how_to) how.append(eln("p", "mp-p", p.how_to));
     if (tips.length) {
       const ul = eln("ul", "mp-tips");
       tips.forEach((t) => ul.append(eln("li", null, t)));
-      panel.append(ul);
+      how.append(ul);
     }
+    panel.append(how);
     const acts = eln("div", "mp-acts");
     const tool = partLink(code, p);
     if (tool) acts.append(tool);
@@ -2183,7 +2221,7 @@
     const guide = eln("a", "ws-plain mp-guide", "Step-by-step guide for " + p.name + " →");
     guide.dataset.guide = code;
     guide.href = "places/" + placeSlug(code, p.name) + ".html";
-    panel.append(guide);
+    how.append(guide);
     if (code === "il") {
       const ws = eln("a", "ws-plain mp-ws", "File a witness slip: how it works and the bills open now ↓");
       ws.href = "#witness-slips";

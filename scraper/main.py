@@ -196,6 +196,60 @@ JURISDICTIONS = {
                    "14 days ahead (online, at 512-974-2210 or in person); 10 speakers are taken, 3 minutes each."),
         "full_list_url": "https://austintexas.legistar.com/Calendar.aspx",
     },
+    "mke": {
+        "code": "mke", "name": "Milwaukee Common Council", "participation": "public_comment",
+        "portal_url": "https://city.milwaukee.gov/cityclerk",
+        "how_to": "Meetings of the Milwaukee Common Council and its standing committees are open to attend in person: the Council meets in the 3rd-floor chambers of City Hall, 200 E. Wells Street, and its committees in the 301 committee rooms. The city's website doesn't say how the public speaks or comments; each meeting's agenda on the Council's meeting calendar has its details.",
+        "full_list_url": "https://milwaukee.legistar.com/Calendar.aspx",
+    },
+    "phx": {
+        "code": "phx", "name": "Phoenix City Council", "participation": "public_comment",
+        "portal_url": "https://www.phoenix.gov/administration/departments/cityclerk/programs-services/city-council-meetings/about.html",
+        "participate_url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/documents/council-support/hybrid%20council%20meetings%20-%20attendance%20options%20guide.pdf",
+        "participate_label": "Request to speak",
+        "how_to": "To speak at a Phoenix City Council meeting, submit a Request to Speak for the agenda item (or item 000 for Citizen Comments): online or by phone at 602-262-6001 at least 2 hours before the meeting, or at the kiosks in the Council Chambers or City Hall until the item is called. Citizen Comments run up to 30 minutes at the end of the formal meeting, three minutes per speaker; speakers on agenda items are asked to keep to about two minutes.",
+        "full_list_url": "https://phoenix.legistar.com/Calendar.aspx",
+    },
+    "dal": {
+        "code": "dal", "name": "Dallas City Council", "participation": "public_comment",
+        "portal_url": "https://dallascityhall.com/government/citysecretary/Pages/default.aspx",
+        "how_to": "To speak at a Dallas City Council meeting, sign up with the City Secretary's Office by calling (214) 670-3738 by 5 p.m. on the last regular business day before the meeting. Meetings are held by videoconference and in the Council Chambers on the 6th floor of City Hall, 1500 Marilla Street, and the public may attend either way.",
+        "full_list_url": "https://cityofdallas.legistar.com/Calendar.aspx",
+    },
+    "sjc": {
+        "code": "sjc", "name": "San José City Council", "participation": "public_comment",
+        "portal_url": "https://sanjose.legistar.com/Calendar.aspx",
+        "how_to": "To speak at a San José City Council meeting, fill out a Speaker's Card in the Chambers before the item is heard, or join by Zoom or phone and raise your hand when the Mayor calls the item; speakers usually get one minute, at the Chair's discretion. You can also send written comments through eComment on the Council's meeting calendar, or email city.clerk@sanjoseca.gov by 5 p.m. the day before the meeting.",
+        "full_list_url": "https://sanjose.legistar.com/Calendar.aspx",
+    },
+    "oak": {
+        "code": "oak", "name": "Oakland City Council", "participation": "public_comment",
+        "portal_url": "https://oakland.legistar.com/Calendar.aspx",
+        "how_to": "To speak at an Oakland City Council meeting, fill out a speaker card for each item: in person, give it to the City Clerk before the item is called; online, use the meeting's eComment link on the Council's meeting calendar to sign in to speak at least 24 hours before the meeting, and you're called on in Zoom. Items not on the agenda are heard during Open Forum at the end, and written eComments are taken until the meeting's scheduled start.",
+        "full_list_url": "https://oakland.legistar.com/Calendar.aspx",
+    },
+    "nash": {
+        "code": "nash", "name": "Nashville Metropolitan Council", "participation": "public_comment",
+        "portal_url": "https://www.nashville.gov/departments/council/public-comment-period",
+        "participate_url": "https://www.nashville.gov/departments/council/public-comment-period",
+        "participate_label": "Public comment rules",
+        "how_to": "To speak during the Metro Council's Public Comment Period, sign up in person outside the David Scobey Council Chamber (Historic Metro Courthouse, 2nd floor) between 5 and 6 p.m. on the day of the meeting, with proof of Tennessee residency. Each speaker gets up to two minutes, within 20 minutes in all at Council meetings (8 minutes at committee meetings, whose sign-up sheets go up 30 minutes before the start). Public hearing items need no sign-up but are in person only: line up at the podium when the Vice Mayor calls the hearing.",
+        "full_list_url": "https://nashville.legistar.com/Calendar.aspx",
+    },
+    "sac": {
+        "code": "sac", "name": "Sacramento City Council", "participation": "public_comment",
+        "portal_url": "https://publiccomment.cityofsacramento.gov/",
+        "participate_url": "https://publiccomment.cityofsacramento.gov/",
+        "participate_label": "Register to speak",
+        "how_to": "To speak at a Sacramento City Council meeting, register with the digital speaker slip on the City's Public Participation Hub once the agenda is published; it stays open until the staff presentation on the item ends. You can speak in person or, for City Council meetings, by phone, for two minutes per item on up to four items. Written comments go through the same hub and are filed in the record, not read aloud.",
+        "full_list_url": "https://sacramento.legistar.com/Calendar.aspx",
+    },
+    "kc": {
+        "code": "kc", "name": "Kansas City Council", "participation": "public_comment",
+        "portal_url": "https://kansascity.legistar.com/Calendar.aspx",
+        "how_to": "To testify on an ordinance in Kansas City, attend its council committee meeting in person or join by Zoom; public testimony is limited to 2 minutes. You can also email written testimony to public.testimony@kcmo.org, which the clerk adds to the public record.",
+        "full_list_url": "https://kansascity.legistar.com/Calendar.aspx",
+    },
     "cps": {
         "code": "cps", "name": "Chicago Board of Education", "participation": "public_comment",
         "portal_url": "https://www.cpsboe.org/meetings",
@@ -2019,11 +2073,40 @@ LEGISTAR = {
     "cpd": ("chicagoparkdistrict", "Chicago Park District Board", "America/Chicago", ""),
     "sea": ("seattle", "Seattle City Council", "America/Los_Angeles", ""),   # its rooms name the building
     "bos": ("boston", "Boston City Council", "America/New_York", "Boston City Hall, 1 City Hall Square",
-            r"school committee|zoning|planning|bpda|redevelopment|licensing|landmarks|commission"),
+            {"skip": r"school committee|zoning|planning|bpda|redevelopment|licensing|landmarks|commission"}),
     "den": ("denver", "Denver City Council", "America/Denver", ""),
     "atx": ("austintexas", "Austin City Council", "America/Chicago", "Austin City Hall, 301 W. 2nd Street"),
+    "mke": ("milwaukee", "Milwaukee Common Council", "America/Chicago", "Milwaukee City Hall, 200 E. Wells Street",
+            {"only": r"^(common council|community & economic development committee|finance & personnel committee|"
+                     r"judiciary & legislation committee|licenses committee|public safety and health committee|"
+                     r"public works committee|steering & rules committee|zoning, neighborhoods & development committee)$"}),
+    "phx": ("phoenix", "Phoenix City Council", "America/Phoenix", "Phoenix City Council Chambers, 200 W. Jefferson Street",
+            {"skip": r"information packet"}),
+    "dal": ("cityofdallas", "Dallas City Council", "America/Chicago", "Dallas City Hall, 1500 Marilla Street",
+            {"skip": r"commission|board|corporation|panel|fund|zone|center"}),
+    "sjc": ("sanjose", "San José City Council", "America/Los_Angeles", "San José City Hall, 200 E. Santa Clara Street",
+            {"skip": r"commission|board|authority|hearing|advisory|miscellaneous|closed session|measure t|youth"}),
+    "oak": ("oakland", "Oakland City Council", "America/Los_Angeles", "Oakland City Hall, 1 Frank H. Ogawa Plaza",
+            {"skip": r"office of the mayor"}),
+    "nash": ("nashville", "Nashville Metropolitan Council", "America/Chicago", "Historic Metro Courthouse, 1 Public Square",
+             {"only": r"^(metropolitan council|.*committee)$"}),
+    "sac": ("sacramento", "Sacramento City Council", "America/Los_Angeles", "Sacramento City Hall, 915 I Street",
+            {"skip": r"commission|board|authority|plan|fund|trust|closed session|litigation|workers"}),
+    "kc": ("kansascity", "Kansas City Council", "America/Chicago", "Kansas City City Hall, 414 E. 12th Street",
+           {"only": r"^(council|business session|finance, governance and public safety committee|"
+                    r"neighborhood planning and development committee|transportation, infrastructure and operations committee|"
+                    r"joint committee of the council standing committees)$"}),
 }
-# A fifth item, where given, is the bodies a client's calendar also holds that aren't the council (left out).
+# A fifth item, where given, says which of a client's bodies are the council and its committees: "only" those
+# matching, or all but those matching "skip" (city calendars also hold boards and commissions).
+
+
+def legistar_wanted(code, body):
+    opt = LEGISTAR[code][4] if len(LEGISTAR[code]) > 4 else {}
+    b = (body or "").strip()
+    if opt.get("only") and not re.search(opt["only"], b, re.I):
+        return False
+    return not (opt.get("skip") and re.search(opt["skip"], b, re.I))
 LEGISTAR_DAYS = 45            # meetings this far ahead
 LEGISTAR_MAX = 60             # meetings read per place per refresh (each costs one agenda request)
 # Comment sentences that only say how to watch, or when the notice went out.
@@ -2060,7 +2143,6 @@ def parse_legistar_items(items_json, client):
 def parse_legistar_events(events_json, code, items_by_event=None):
     """A place's Legistar meetings -> hearing records. items_by_event: {EventId: items JSON}. Pure."""
     client, name, tz, building = LEGISTAR[code][:4]
-    skip = re.compile(LEGISTAR[code][4], re.I) if len(LEGISTAR[code]) > 4 else None
     try:
         events = json.loads(events_json or "[]")
     except ValueError:
@@ -2070,13 +2152,13 @@ def parse_legistar_events(events_json, code, items_by_event=None):
         day = (e.get("EventDate") or "")[:10]
         if not re.fullmatch(r"\d{4}-\d\d-\d\d", day) or not e.get("EventId"):
             continue
-        if skip and skip.search(e.get("EventBodyName") or ""):
+        if not legistar_wanted(code, e.get("EventBodyName")):
             continue
         t = re.match(r"(\d{1,2}):(\d\d)\s*([AP])M", e.get("EventTime") or "", re.I)
         hh = (int(t.group(1)) % 12 + (12 if t.group(3).upper() == "P" else 0)) if t else 0
         iso = f"{day}T{hh:02d}:{t.group(2) if t else '00'}:00"
         comment = e.get("EventComment") or ""
-        status = (e.get("EventAgendaStatusName") or "") + " " + comment
+        status = (e.get("EventAgendaStatusName") or "") + " " + comment + " " + (e.get("EventBodyName") or "")
         out.append({
             "id": f"{code}-lg-{e['EventId']}", "jurisdiction": code, "chamber": "other",
             "committee": _plain(e.get("EventBodyName") or name), "title": legistar_subject(comment),
@@ -2098,9 +2180,7 @@ def fetch_legistar(code, now):
     events_json = fetch_text(f"{api}events?$filter=EventDate+ge+datetime'{start}'+and+EventDate+lt+datetime'{end}'"
                              "&$orderby=EventDate") or "[]"
     try:
-        skip = re.compile(LEGISTAR[code][4], re.I) if len(LEGISTAR[code]) > 4 else None
-        ids = [e["EventId"] for e in json.loads(events_json)
-               if not (skip and skip.search(e.get("EventBodyName") or ""))][:LEGISTAR_MAX]
+        ids = [e["EventId"] for e in json.loads(events_json) if legistar_wanted(code, e.get("EventBodyName"))][:LEGISTAR_MAX]
     except (ValueError, KeyError, TypeError):
         return []
     items = {}
@@ -3123,7 +3203,7 @@ def participation_jurisdictions(path):
 ARCHIVE_SKIP = {"us"}
 # Places our own scrapers cover in full, so Open States' meetings for them are ignored. (Iowa is
 # not here: our scraper reads only its public hearings, Open States its committee meetings.)
-OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "vt", "mp", "nc", "oh", "pr", "chi", "cook", "cle", "cpd", "sea", "bos", "den", "atx", "cps", "cta", "us", "usa"}       # federal comment periods are archived by the Federal Register
+OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "vt", "mp", "nc", "oh", "pr", "chi", "cook", "cle", "cpd", "sea", "bos", "den", "atx", "mke", "phx", "dal", "sjc", "oak", "nash", "sac", "kc", "cps", "cta", "us", "usa"}       # federal comment periods are archived by the Federal Register
 
 
 def _archive_record(h):
