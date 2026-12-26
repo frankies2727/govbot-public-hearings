@@ -1125,6 +1125,7 @@
       <a href="places/colorado.html" data-guide="co">Colorado</a>
       <a href="places/connecticut.html" data-guide="ct">Connecticut</a>
       <a href="places/cook-county-board.html" data-guide="cook">Cook County Board</a>
+      <a href="places/dallas-city-council.html" data-guide="dal">Dallas City Council</a>
       <a href="places/delaware.html" data-guide="de">Delaware</a>
       <a href="places/denver-city-council.html" data-guide="den">Denver City Council</a>
       <a href="places/district-of-columbia.html" data-guide="dc">District of Columbia</a>
@@ -1137,16 +1138,19 @@
       <a href="places/indiana.html" data-guide="in">Indiana</a>
       <a href="places/iowa.html" data-guide="ia">Iowa</a>
       <a href="places/kansas.html" data-guide="ks">Kansas</a>
+      <a href="places/kansas-city-council.html" data-guide="kc">Kansas City Council</a>
       <a href="places/kentucky.html" data-guide="ky">Kentucky</a>
       <a href="places/louisiana.html" data-guide="la">Louisiana</a>
       <a href="places/maine.html" data-guide="me">Maine</a>
       <a href="places/maryland.html" data-guide="md">Maryland</a>
       <a href="places/massachusetts.html" data-guide="ma">Massachusetts</a>
       <a href="places/michigan.html" data-guide="mi">Michigan</a>
+      <a href="places/milwaukee-common-council.html" data-guide="mke">Milwaukee Common Council</a>
       <a href="places/minnesota.html" data-guide="mn">Minnesota</a>
       <a href="places/mississippi.html" data-guide="ms">Mississippi</a>
       <a href="places/missouri.html" data-guide="mo">Missouri</a>
       <a href="places/montana.html" data-guide="mt">Montana</a>
+      <a href="places/nashville-metropolitan-council.html" data-guide="nash">Nashville Metropolitan Council</a>
       <a href="places/nebraska.html" data-guide="ne">Nebraska</a>
       <a href="places/nevada.html" data-guide="nv">Nevada</a>
       <a href="places/new-hampshire.html" data-guide="nh">New Hampshire</a>
@@ -1156,12 +1160,16 @@
       <a href="places/north-carolina.html" data-guide="nc">North Carolina</a>
       <a href="places/north-dakota.html" data-guide="nd">North Dakota</a>
       <a href="places/northern-mariana-islands.html" data-guide="mp">Northern Mariana Islands</a>
+      <a href="places/oakland-city-council.html" data-guide="oak">Oakland City Council</a>
       <a href="places/ohio.html" data-guide="oh">Ohio</a>
       <a href="places/oklahoma.html" data-guide="ok">Oklahoma</a>
       <a href="places/oregon.html" data-guide="or">Oregon</a>
       <a href="places/pennsylvania.html" data-guide="pa">Pennsylvania</a>
+      <a href="places/phoenix-city-council.html" data-guide="phx">Phoenix City Council</a>
       <a href="places/puerto-rico.html" data-guide="pr">Puerto Rico</a>
       <a href="places/rhode-island.html" data-guide="ri">Rhode Island</a>
+      <a href="places/sacramento-city-council.html" data-guide="sac">Sacramento City Council</a>
+      <a href="places/san-jos-city-council.html" data-guide="sjc">San José City Council</a>
       <a href="places/seattle-city-council.html" data-guide="sea">Seattle City Council</a>
       <a href="places/south-carolina.html" data-guide="sc">South Carolina</a>
       <a href="places/south-dakota.html" data-guide="sd">South Dakota</a>
@@ -1823,16 +1831,21 @@
   const places = {};
   // Where each city we read sits on the map: Albers USA (the projection of us-states.json) of the city's longitude and
   // latitude, fitted to the map's coordinates (made once with d3-geo; to within a few pixels).
-  const CITY_PTS = { chi: [905, 221], mke: [898, 196], cle: [1004, 218], sea: [369, 45], bos: [1173, 163], den: [612, 268], atx: [732, 487] };
+  const CITY_PTS = { chi: [905, 221], mke: [898, 196], cle: [1004, 218], sea: [369, 45], bos: [1173, 163], den: [612, 268], atx: [732, 487],
+    phx: [468, 391], dal: [751, 431], sjc: [313, 268], oak: [309, 256], sac: [327, 243], nash: [931, 348], kc: [790, 289] };
   // Where a city's name goes when the default (up and right) would sit on a neighbour or past the edge: [dx, dy, anchor].
-  const CITY_LBL = { mke: [-13, -8, "end"], bos: [-4, 26, "end"] };
-  const OFF_MAP = ["us", "usa", "chi", "cook", "cps", "cta", "cpd", "cle", "sea", "bos", "den", "atx", "dc", "pr", "gu", "vi", "mp"];   // chips under the map
+  const CITY_LBL = { mke: [-13, -8, "end"], bos: [-4, 26, "end"], oak: [-13, -2, "end"], sjc: [-13, 16, "end"], sac: [13, -8, "start"] };
+  const OFF_MAP = ["us", "usa", "chi", "cook", "cps", "cta", "cpd", "cle", "sea", "bos", "den", "atx", "mke", "phx", "dal", "sjc", "oak", "nash", "sac", "kc", "dc", "pr", "gu", "vi", "mp"];   // chips under the map
   // Local governments: a city or county, named short on chips and pills, flagged with their state's flag.
   const LOCAL = { chi: { short: "Chicago", kind: "city", state: "il" }, cook: { short: "Cook County", kind: "county", state: "il" },
     cps: { short: "Chicago Board of Education", kind: "board", state: "il" }, cta: { short: "Chicago Transit Board", kind: "board", state: "il" },
     cpd: { short: "Chicago Park District", kind: "board", state: "il" }, cle: { short: "Cleveland", kind: "city", state: "oh" },
     sea: { short: "Seattle", kind: "city", state: "wa" }, bos: { short: "Boston", kind: "city", state: "ma" },
-    den: { short: "Denver", kind: "city", state: "co" }, atx: { short: "Austin", kind: "city", state: "tx" } };
+    den: { short: "Denver", kind: "city", state: "co" }, atx: { short: "Austin", kind: "city", state: "tx" },
+    mke: { short: "Milwaukee", kind: "city", state: "wi" }, phx: { short: "Phoenix", kind: "city", state: "az" },
+    dal: { short: "Dallas", kind: "city", state: "tx" }, sjc: { short: "San José", kind: "city", state: "ca" },
+    oak: { short: "Oakland", kind: "city", state: "ca" }, nash: { short: "Nashville", kind: "city", state: "tn" },
+    sac: { short: "Sacramento", kind: "city", state: "ca" }, kc: { short: "Kansas City", kind: "city", state: "mo" } };
   // The two federal places, told apart (same words as PLACE_HINTS in scraper/main.py).
   const PLACE_HINTS = { us: "Public comment on proposed rules, e.g. EPA, FAA", usa: "Committee hearings, e.g. House Judiciary" };
   const shortName = (c) => c === "us" ? "Federal agencies" : c === "usa" ? "Congress" : c === "vi" ? "United States Virgin Islands"

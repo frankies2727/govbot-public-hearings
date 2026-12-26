@@ -571,10 +571,16 @@ stlouis, tucson, albuquerque, cityofmadison answer errors; Detroit isn't on Legi
 `bos`, `den`, `atx`; workflow `--jurisdictions`, `OS_SKIP`, the page's `OFF_MAP` and `LOCAL`), each with `how_to` from the
 city's own public-comment page (seattle.gov/council/meetings/public-comment; boston.gov "How to testify at a City Council
 hearing"; denvergov.org Denver City Council "Public Input"; austintexas.gov "Participate in a City Council meeting").
-A `LEGISTAR` line's optional fifth item is a pattern of bodies its calendar also holds that aren't the council (Boston's
-School Committee, Zoning Board…), left out before their agendas are fetched. Seattle's and Denver's rooms already name the
-building (no default added). "Not meeting" (Denver) counts as canceled. Milwaukee (`milwaukee`) was left out: its site says
-how to attend but not how to speak or comment. Test `MorePlaces.test_legistar_leaves_out_other_boards`.
+A `LEGISTAR` line's optional fifth item says which of its bodies are the council and its committees (city calendars also
+hold boards and commissions): `{"only": pattern}` or `{"skip": pattern}` (`legistar_wanted`, applied before agendas are
+fetched). Seattle's and Denver's rooms already name the building (no default added). "Not meeting" (Denver), and a body name
+saying "canceled" (Oakland), count as canceled. **Eight more (Dec 2026, per request):** Milwaukee (`mke`; its site says only
+that meetings are open to attend, so its how-to says exactly that), Phoenix (`phx`), Dallas (`dal`), San José (`sjc`),
+Oakland (`oak`), Nashville (`nash`), Sacramento (`sac`), Kansas City (`kc`, committees: where testimony is taken), how-to
+from each city's own pages or its clerk's agenda PDFs; a participate link only where that page is itself the form or the
+rules (Phoenix's Request to Speak guide, Nashville's public comment page, Sacramento's Public Participation Hub). Left out:
+Columbus, Charlotte, Pittsburgh (their sites answer 403 to automated readers, and their agendas don't say how to take part)
+and Baltimore (its testimony page is empty). Test `MorePlaces.test_legistar_leaves_out_other_boards`.
 
 **Chicago Board of Education, Chicago Transit Board, Chicago Park District (Nov 29, 2026).** `parse_cps_list` /
 `parse_cps_meeting` / `fetch_cps`: cpsboe.org's /meetings and /committees upcoming lists (`dl.calendar`) and each meeting's

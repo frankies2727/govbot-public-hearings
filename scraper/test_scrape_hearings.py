@@ -782,6 +782,14 @@ class MorePlaces(unittest.TestCase):
         self.assertEqual([r["id"] for r in recs], ["bos-lg-2"])
         self.assertEqual(recs[0]["location"], "Iannella Chamber, Boston City Hall, 1 City Hall Square")
         self.assertEqual(len(main.parse_legistar_events(ev, "sea")), 2)        # Seattle's calendar is only the council's
+        # Council bodies only, by an "only" list (Milwaukee, Kansas City) or a "skip" pattern (Dallas).
+        self.assertTrue(main.legistar_wanted("mke", "FINANCE & PERSONNEL COMMITTEE"))
+        self.assertFalse(main.legistar_wanted("mke", "BRONZEVILLE ADVISORY COMMITTEE"))
+        self.assertTrue(main.legistar_wanted("kc", "Council"))
+        self.assertFalse(main.legistar_wanted("kc", "Risk Management Committee"))
+        self.assertTrue(main.legistar_wanted("dal", "Housing and Homelessness Solutions Committee"))
+        self.assertFalse(main.legistar_wanted("dal", "Citizen Homelessness Commission"))
+        self.assertTrue(main.legistar_wanted("cle", "City Council"))                # no list: everything
 
     def test_vermont_committee_agendas(self):
         self.assertEqual(main.parse_vt_committees((RAW / "vt_meetings.html").read_text(), 2028)[:2],
