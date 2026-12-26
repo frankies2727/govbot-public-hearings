@@ -3340,8 +3340,14 @@ def place_data(doc):
                                 | (PD_OPEN if h.get("status") != "canceled" and h.get("witness_slip_url") else 0)
                                 | (PD_NOTICE if h.get("category") else 0),
                                 *([[tix[t] for t in h["topics"]]] if h.get("topics") else [])] for h in rows]}
+    # Every place we read is listed (the map's chips and the guide list), with hearings or not.
+    juris = list(doc.get("jurisdictions") or [])
+    have = {j.get("code") for j in juris}
+    juris += [{k: v for k, v in j.items() if k in ("code", "name", "participation", "portal_url", "full_list_url", "how_to",
+                                                   "participate_url", "participate_label")}
+              for c, j in JURISDICTIONS.items() if c not in have]
     index = {"generated_at": doc.get("generated_at"), "source": doc.get("source"),
-             "jurisdictions": doc.get("jurisdictions") or [], "topics": topics, "summary": summary}
+             "jurisdictions": juris, "topics": topics, "summary": summary}
     files = {code: {"generated_at": doc.get("generated_at"), "jurisdiction": code, "hearings": rows}
              for code, rows in by.items()}
     return index, files
@@ -3925,11 +3931,13 @@ def _kw(k):
 def compile_topics(path=TOPICS_FILE):
     """[(topic, include patterns, committee-name patterns)]."""
     try:
-        spec = json.loads(Path(path).read_text()).get("topics") or {}
+        raw = json.loads(Path(path).read_text())
     except (OSError, json.JSONDecodeError):
         return []
-    return [(name, [_kw(k) for k in t.get("include_keywords") or []], [_kw(k) for k in t.get("committee_keywords") or []])
-            for name, t in spec.items()]
+    # Policy topics (Govbot's) first, then what kind of meeting it is (this site's), each a whole-word match.
+    out = [(name, [_kw(k) for k in t.get("include_keywords") or []], [_kw(k) for k in t.get("committee_keywords") or []])
+           for name, t in (raw.get("topics") or {}).items()]
+    return out + [(name, [_kw(k) for k in words], []) for name, words in (raw.get("hearing_topics") or {}).items()]
 
 
 def hearing_topics(h, compiled):
@@ -3943,6 +3951,9 @@ def hearing_topics(h, compiled):
     for name, pats, cpats in compiled:
         if name not in found and (any(p.search(text) for p in pats) or any(p.search(committee) for p in cpats)):
             found.add(name)
+    if committee.strip() in ("senate", "house", "assembly", "legislative day") and "floor sessions" in order:
+        found.add("floor sessions")              # a chamber's own day on the floor, listed under its bare name
+        found.discard("capitol events")          # ("<group>'s Legislative Day" is a visitors' event; the bare name isn't)
     return sorted(found, key=lambda t: (order.index(t) if t in order else len(order), t))
 
 
