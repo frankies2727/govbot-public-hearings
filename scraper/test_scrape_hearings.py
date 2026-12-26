@@ -780,6 +780,10 @@ class MorePlaces(unittest.TestCase):
         self.assertEqual(main.hearing_topics(h, c), ["education", "budget & taxes", "transportation"])
         self.assertEqual(main.hearing_topics({"committee": "Rules", "title": "Rent-a-car rules? No: rental", "bills": []}, c), ["housing"])
         self.assertEqual(main.hearing_topics({"committee": "Parenting Caucus", "title": "", "bills": []}, c), [])   # whole words only
+        self.assertEqual(main.hearing_topics({"committee": "House Human Services & Homelessness", "title": "", "bills": []}, c),
+                         ["health care", "housing"])                                 # -ness ending; a committee-name word
+        self.assertEqual(main.hearing_topics({"committee": "House Finance", "title": "", "bills": []}, c), ["budget & taxes"])
+        self.assertEqual(main.hearing_topics({"committee": "Rules", "title": "Finance update", "bills": []}, c), [])   # committee words: the name only
         rows = [{"id": "a", "jurisdiction": "oh", "scheduled_iso": "2026-12-01T10:00:00", "timezone": None, "status": "scheduled",
                  "witness_slip_url": None, "committee": "Housing", "bills": []},
                 {"id": "b", "jurisdiction": "oh", "scheduled_iso": "2026-12-02T10:00:00", "timezone": None, "status": "scheduled",

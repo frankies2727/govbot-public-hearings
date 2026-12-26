@@ -747,6 +747,18 @@
   /* Each link only as wide as its words (display: table), so the space beside a name isn't a link. */
   .faq-places a { display: table; break-inside: avoid; text-decoration: underline; text-underline-offset: 3px; }
   .faq-place { display: block; break-inside: avoid; }
+  /* A place's guide, popped up over the page with the page dimmed behind (a <dialog>: Esc and the backdrop close it). */
+  .guide-dlg { width: min(620px, calc(100vw - 32px)); max-height: calc(100dvh - 64px); overflow-y: auto; padding: 26px 26px 24px;
+    color: var(--z-ink); font-family: var(--z-font); }
+  .guide-dlg::backdrop { background: rgba(10, 10, 8, .62); }
+  .guide-dlg[open] { animation: guide-in .18s ease-out; }
+  @keyframes guide-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .guide-dlg[open] { animation: none; } }
+  .guide-h { margin: 0; font-size: 30px; font-weight: 400; line-height: 1.15; }
+  .guide-x { position: absolute; top: 10px; right: 12px; width: 40px; height: 40px; border: var(--z-line); border-radius: 999px;
+    background: var(--z-card); color: var(--z-ink); font-size: 24px; line-height: 1; cursor: pointer; }
+  .guide-dlg .mp-head { padding-right: 44px; }
+  .guide-dlg .mp-acts { margin-top: 14px; }
   .faq-hint { display: block; font-size: 14px; line-height: 1.4; margin-bottom: 6px; }
   .mp-panel .hgroup { border: 0; padding: 0; background: none; }
   .mp-panel .hg-frame::before, .mp-panel .hg-frame::after { display: none; }
@@ -1082,71 +1094,75 @@
     <h3 class="faq-places-h">How to take part</h3>
     <nav class="faq-places" aria-label="How to take part in each place">
 <!-- places:start -->
-      <span class="faq-place"><a href="places/federal.html">Federal agencies</a> <span class="faq-hint">Public comment on proposed rules, e.g. EPA, FAA</span></span>
-      <span class="faq-place"><a href="places/congress.html">Congress</a> <span class="faq-hint">Committee hearings, e.g. House Judiciary</span></span>
-      <a href="places/alabama.html">Alabama</a>
-      <a href="places/alaska.html">Alaska</a>
-      <a href="places/arizona.html">Arizona</a>
-      <a href="places/arkansas.html">Arkansas</a>
-      <a href="places/california.html">California</a>
-      <a href="places/chicago-board-of-education.html">Chicago Board of Education</a>
-      <a href="places/chicago.html">Chicago City Council</a>
-      <a href="places/chicago-park-district-board.html">Chicago Park District Board</a>
-      <a href="places/chicago-transit-board.html">Chicago Transit Board</a>
-      <a href="places/cleveland-city-council.html">Cleveland City Council</a>
-      <a href="places/colorado.html">Colorado</a>
-      <a href="places/connecticut.html">Connecticut</a>
-      <a href="places/cook-county-board.html">Cook County Board</a>
-      <a href="places/delaware.html">Delaware</a>
-      <a href="places/district-of-columbia.html">District of Columbia</a>
-      <a href="places/florida.html">Florida</a>
-      <a href="places/georgia.html">Georgia</a>
-      <a href="places/guam.html">Guam</a>
-      <a href="places/hawaii.html">Hawaii</a>
-      <a href="places/idaho.html">Idaho</a>
-      <a href="places/illinois.html">Illinois</a>
-      <a href="places/indiana.html">Indiana</a>
-      <a href="places/iowa.html">Iowa</a>
-      <a href="places/kansas.html">Kansas</a>
-      <a href="places/kentucky.html">Kentucky</a>
-      <a href="places/louisiana.html">Louisiana</a>
-      <a href="places/maine.html">Maine</a>
-      <a href="places/maryland.html">Maryland</a>
-      <a href="places/massachusetts.html">Massachusetts</a>
-      <a href="places/michigan.html">Michigan</a>
-      <a href="places/minnesota.html">Minnesota</a>
-      <a href="places/mississippi.html">Mississippi</a>
-      <a href="places/missouri.html">Missouri</a>
-      <a href="places/montana.html">Montana</a>
-      <a href="places/nebraska.html">Nebraska</a>
-      <a href="places/nevada.html">Nevada</a>
-      <a href="places/new-hampshire.html">New Hampshire</a>
-      <a href="places/new-jersey.html">New Jersey</a>
-      <a href="places/new-mexico.html">New Mexico</a>
-      <a href="places/new-york.html">New York</a>
-      <a href="places/north-carolina.html">North Carolina</a>
-      <a href="places/north-dakota.html">North Dakota</a>
-      <a href="places/northern-mariana-islands.html">Northern Mariana Islands</a>
-      <a href="places/ohio.html">Ohio</a>
-      <a href="places/oklahoma.html">Oklahoma</a>
-      <a href="places/oregon.html">Oregon</a>
-      <a href="places/pennsylvania.html">Pennsylvania</a>
-      <a href="places/puerto-rico.html">Puerto Rico</a>
-      <a href="places/rhode-island.html">Rhode Island</a>
-      <a href="places/south-carolina.html">South Carolina</a>
-      <a href="places/south-dakota.html">South Dakota</a>
-      <a href="places/tennessee.html">Tennessee</a>
-      <a href="places/texas.html">Texas</a>
-      <a href="places/u-s-virgin-islands.html">U.S. Virgin Islands</a>
-      <a href="places/utah.html">Utah</a>
-      <a href="places/vermont.html">Vermont</a>
-      <a href="places/virginia.html">Virginia</a>
-      <a href="places/washington.html">Washington</a>
-      <a href="places/west-virginia.html">West Virginia</a>
-      <a href="places/wisconsin.html">Wisconsin</a>
-      <a href="places/wyoming.html">Wyoming</a>
+      <span class="faq-place"><a href="places/federal.html" data-code="us">Federal agencies</a> <span class="faq-hint">Public comment on proposed rules, e.g. EPA, FAA</span></span>
+      <span class="faq-place"><a href="places/congress.html" data-code="usa">Congress</a> <span class="faq-hint">Committee hearings, e.g. House Judiciary</span></span>
+      <a href="places/alabama.html" data-code="al">Alabama</a>
+      <a href="places/alaska.html" data-code="ak">Alaska</a>
+      <a href="places/arizona.html" data-code="az">Arizona</a>
+      <a href="places/arkansas.html" data-code="ar">Arkansas</a>
+      <a href="places/california.html" data-code="ca">California</a>
+      <a href="places/chicago-board-of-education.html" data-code="cps">Chicago Board of Education</a>
+      <a href="places/chicago.html" data-code="chi">Chicago City Council</a>
+      <a href="places/chicago-park-district-board.html" data-code="cpd">Chicago Park District Board</a>
+      <a href="places/chicago-transit-board.html" data-code="cta">Chicago Transit Board</a>
+      <a href="places/cleveland-city-council.html" data-code="cle">Cleveland City Council</a>
+      <a href="places/colorado.html" data-code="co">Colorado</a>
+      <a href="places/connecticut.html" data-code="ct">Connecticut</a>
+      <a href="places/cook-county-board.html" data-code="cook">Cook County Board</a>
+      <a href="places/delaware.html" data-code="de">Delaware</a>
+      <a href="places/district-of-columbia.html" data-code="dc">District of Columbia</a>
+      <a href="places/florida.html" data-code="fl">Florida</a>
+      <a href="places/georgia.html" data-code="ga">Georgia</a>
+      <a href="places/guam.html" data-code="gu">Guam</a>
+      <a href="places/hawaii.html" data-code="hi">Hawaii</a>
+      <a href="places/idaho.html" data-code="id">Idaho</a>
+      <a href="places/illinois.html" data-code="il">Illinois</a>
+      <a href="places/indiana.html" data-code="in">Indiana</a>
+      <a href="places/iowa.html" data-code="ia">Iowa</a>
+      <a href="places/kansas.html" data-code="ks">Kansas</a>
+      <a href="places/kentucky.html" data-code="ky">Kentucky</a>
+      <a href="places/louisiana.html" data-code="la">Louisiana</a>
+      <a href="places/maine.html" data-code="me">Maine</a>
+      <a href="places/maryland.html" data-code="md">Maryland</a>
+      <a href="places/massachusetts.html" data-code="ma">Massachusetts</a>
+      <a href="places/michigan.html" data-code="mi">Michigan</a>
+      <a href="places/minnesota.html" data-code="mn">Minnesota</a>
+      <a href="places/mississippi.html" data-code="ms">Mississippi</a>
+      <a href="places/missouri.html" data-code="mo">Missouri</a>
+      <a href="places/montana.html" data-code="mt">Montana</a>
+      <a href="places/nebraska.html" data-code="ne">Nebraska</a>
+      <a href="places/nevada.html" data-code="nv">Nevada</a>
+      <a href="places/new-hampshire.html" data-code="nh">New Hampshire</a>
+      <a href="places/new-jersey.html" data-code="nj">New Jersey</a>
+      <a href="places/new-mexico.html" data-code="nm">New Mexico</a>
+      <a href="places/new-york.html" data-code="ny">New York</a>
+      <a href="places/north-carolina.html" data-code="nc">North Carolina</a>
+      <a href="places/north-dakota.html" data-code="nd">North Dakota</a>
+      <a href="places/northern-mariana-islands.html" data-code="mp">Northern Mariana Islands</a>
+      <a href="places/ohio.html" data-code="oh">Ohio</a>
+      <a href="places/oklahoma.html" data-code="ok">Oklahoma</a>
+      <a href="places/oregon.html" data-code="or">Oregon</a>
+      <a href="places/pennsylvania.html" data-code="pa">Pennsylvania</a>
+      <a href="places/puerto-rico.html" data-code="pr">Puerto Rico</a>
+      <a href="places/rhode-island.html" data-code="ri">Rhode Island</a>
+      <a href="places/south-carolina.html" data-code="sc">South Carolina</a>
+      <a href="places/south-dakota.html" data-code="sd">South Dakota</a>
+      <a href="places/tennessee.html" data-code="tn">Tennessee</a>
+      <a href="places/texas.html" data-code="tx">Texas</a>
+      <a href="places/u-s-virgin-islands.html" data-code="vi">U.S. Virgin Islands</a>
+      <a href="places/utah.html" data-code="ut">Utah</a>
+      <a href="places/vermont.html" data-code="vt">Vermont</a>
+      <a href="places/virginia.html" data-code="va">Virginia</a>
+      <a href="places/washington.html" data-code="wa">Washington</a>
+      <a href="places/west-virginia.html" data-code="wv">West Virginia</a>
+      <a href="places/wisconsin.html" data-code="wi">Wisconsin</a>
+      <a href="places/wyoming.html" data-code="wy">Wyoming</a>
 <!-- places:end -->
     </nav>
+    <dialog class="guide-dlg z-card" id="guide-dlg" aria-labelledby="guide-title">
+      <button type="button" class="guide-x" id="guide-x" aria-label="Close">&times;</button>
+      <div id="guide-body"></div>
+    </dialog>
   </section>
 
   <!-- One popover shared by the "all hearings" button and every per-bill RSS
@@ -1202,6 +1218,7 @@
       buildPlaces(data);
       buildMap(m.status === "fulfilled" ? m.value : null);
       watchRainbows();
+      guidePopup();
       buildTopics();
       // With no place in the address, Illinois opens by default.
       openFromHash() || (places.il ? pick("il", false) : showIntro(data ? "" : "The hearings data didn\u2019t load right now, so the map shows how to take part in each place. Please try again shortly."));
@@ -1957,6 +1974,68 @@
     } else if (topicSel.size) panel.append(eln("p", "mp-p", "No hearings on these topics are posted right now. Pick another topic, or show every topic."));
   }
 
+  // The button says what it opens: the place's participation tool, or else just its official site.
+  function partLink(code, p) {
+    const tool = p.participate_url && ACT_LABEL[p.participation];
+    const pUrl = tool ? p.participate_url : p.portal_url;
+    if (!pUrl) return null;
+    const a = eln("a", "file-link", code === "usa" ? "Find your members of Congress ↗"
+      : code === "chi" ? "How public comment works ↗" : tool ? (p.participate_label ? p.participate_label + " ↗" : ACT_LABEL[p.participation])
+      : LOCAL[code] ? "Official meetings calendar ↗" : "Official legislature site ↗");
+    a.href = pUrl; a.target = "_blank"; a.rel = "noopener";
+    return a;
+  }
+
+  // "How to take part" list: a place's guide opens in a pop-up over the page (dimmed behind), from the data the
+  // page already has; the link stays a real link to its plain page (for crawlers, new tabs and no-JS).
+  function guidePopup() {
+    const dlg = $("guide-dlg");
+    if (!dlg || !dlg.showModal) return;
+    const body = $("guide-body");
+    document.querySelector(".faq-places").addEventListener("click", (e) => {
+      const a = e.target.closest("a[data-code]");
+      if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+      const code = a.dataset.code, p = places[code];
+      if (!p) return;
+      e.preventDefault();
+      body.textContent = "";
+      const head = eln("div", "mp-head");
+      head.append(mkFlag(code, p.name));
+      const id = eln("div", "mp-id");
+      const h = eln("h2", "guide-h", p.name);
+      h.id = "guide-title";
+      id.append(h);
+      if (PLACE_HINTS[code]) id.append(eln("p", "mp-hint", PLACE_HINTS[code]));
+      const tags = eln("div", "mp-tags");
+      if (p.count) tags.append(eln("span", "pstate-live", fmt(p.count) + " upcoming"));
+      if (p.participation) tags.append(eln("span", "pstate-kind", code === "usa" ? "Contact your members" : KIND_LABEL[p.participation] || p.participation));
+      id.append(tags);
+      head.append(id);
+      body.append(head, eln("h3", "mp-sub", "How to take part"));
+      if (p.how_to) body.append(eln("p", "mp-p", p.how_to));
+      if (tips.length) {
+        const ul = eln("ul", "mp-tips");
+        tips.forEach((t) => ul.append(eln("li", null, t)));
+        body.append(ul);
+      }
+      const acts = eln("div", "mp-acts");
+      const tool = partLink(code, p);
+      if (tool) acts.append(tool);
+      const see = eln("button", "clear-btn", p.count ? "See its " + fmt(p.count) + " upcoming hearings" : "See it on the map");
+      see.type = "button";
+      see.addEventListener("click", () => { dlg.close(); pick(code, true); });
+      acts.append(see);
+      body.append(acts);
+      const full = eln("a", "ws-plain mp-guide", "Full step-by-step guide →");
+      full.href = a.getAttribute("href");
+      body.append(full);
+      dlg.showModal();
+      $("guide-x").focus();
+    });
+    $("guide-x").addEventListener("click", () => dlg.close());
+    dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });   // a click on the dimmed backdrop
+  }
+
   // Show one place: who it is, how to take part, and its hearings.
   // Same rule as place_slug() in scraper/main.py.
   function placeSlug(code, name) {
@@ -2029,16 +2108,8 @@
       panel.append(ul);
     }
     const acts = eln("div", "mp-acts");
-    // The button says what it opens: the place's participation tool, or else just its official site.
-    const tool = p.participate_url && ACT_LABEL[p.participation];
-    const pUrl = tool ? p.participate_url : p.portal_url;
-    if (pUrl) {
-      const a = eln("a", "file-link", code === "usa" ? "Find your members of Congress ↗"
-        : code === "chi" ? "How public comment works ↗" : tool ? (p.participate_label ? p.participate_label + " ↗" : ACT_LABEL[p.participation])
-        : LOCAL[code] ? "Official meetings calendar ↗" : "Official legislature site ↗");
-      a.href = pUrl; a.target = "_blank"; a.rel = "noopener";
-      acts.append(a);
-    }
+    const tool = partLink(code, p);
+    if (tool) acts.append(tool);
     acts.append(jurisdictionRssTrigger(code, p.name));
     panel.append(acts);
     // Every place we archive (all but federal) has a calendar file and a spreadsheet in downloads/.

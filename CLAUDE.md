@@ -198,7 +198,10 @@ again by a lighter, shifted pass (`.mp-pass`); places with hearings carry "WA ·
 line drawn in the non-interactive `.mp-lines` layer above the shapes (`drawLines`, so no neighbour's line covers it and the
 shapes keep their keyboard order); labels are just the state's letters and the chips under the map just names (no counts,
 per request), under a "More locations:" label; `paintMap` writes counts,
-names and outlines and runs again when the topics change. The chips under the map all get green borders, whatever their hearings, not fills. In the "How to take part" list each link is only as wide as its words (`display: table`), and the federal places' example lines sit outside their links (`.faq-place`). Chicago a
+names and outlines and runs again when the topics change. The chips under the map all get green borders, whatever their hearings, not fills. In the "How to take part" list each link is only as wide as its words (`display: table`), and the federal places' example lines sit outside their links (`.faq-place`). A click on one of those links opens the place's **guide in a pop-up** over the dimmed page (`guidePopup`, a `<dialog>`
+`#guide-dlg`; Esc, ✕ or the backdrop close it): flag, name, pills, how-to, tips, its participation button (`partLink`,
+shared with the panel), "See its N upcoming hearings" (closes and picks the place) and "Full step-by-step guide →" (the
+plain page). The links stay real links (`data-code` from `sync_seo.py`), so new tabs, crawlers and no-JS still get the page. Chicago a
 dot on Illinois' north-east corner. USA (Federal), Chicago, DC and the territories are chips under the map (`OFF_MAP`), and
 each state shape is a focusable `role=button` (the "All upcoming hearings" pill and the "pick from the list" `<select>` were
 removed Dec 2026, per request, since they didn't follow the topic filter; "All upcoming" stays reachable from the intro
@@ -573,7 +576,7 @@ shared opening.
 topic with an upcoming hearing, by count; several at once = any of them; one swipeable row on phones; `buildTopics`).
 Each hearing's `topics` come from the scraper (`add_topics`, after enrichment, before `assemble`): its bills' Govbot
 topics plus Govbot's keyword topics found, as whole words, in its committee, subject and bill titles. The keywords are
-`scraper/topics.json`, a copy of Govbot's `scripts/dashboard_tags.json` (refresh it when Govbot's changes). `topics` is
+`scraper/topics.json`, a copy of Govbot's `scripts/dashboard_tags.json` (refresh it when Govbot's changes), plus this site's own `committee_keywords` (words in a committee's name that say its topic: Finance, Ways and Means, Human Services, Public Safety…; matched against the committee name only). Every keyword also matches with an -s, -es or -ness ending (Homelessness). `topics` is
 not archived (worked out every run). The index gives each hearing's topics as a third item (indexes into the index's
 `topics`), and each hearing row shows its topics as tags under the committee (`.h-topics`, once per hearing; the bill
 lines no longer repeat their own Govbot tags), so the page recounts the map, chips, "All upcoming" and the intro without fetching anything
@@ -582,7 +585,7 @@ place + topics) under "Only hearings on … · Show every topic" (`topicNote`). 
 Transportation", each with its count; `showIntro` reads the topics), and on the map those places **pulse** (a wide green
 line fading in and out, `.mp-lines .is-pulse`, opacity only; paused off screen; still under reduced motion) and show their
 count ("CO · 1"; the More locations chips get a count and a pulsing ring, `.is-hit`). Clearing the topics goes back to the
-last place picked (`lastPlace`, Illinois at first). On Dec 25, 2026, 131 of 381 hearings had a
+last place picked (`lastPlace`, Illinois at first). On Dec 25, 2026, 157 of 381 hearings had a
 topic. Test `MorePlaces.test_topics`.
 
 **Search every hearing (Dec 2026).** A box in the hero (it pins under the header once scrolled past, compact, `pinSearch` / `.hh-search.is-pinned`; its slot keeps its height and `--pin-h` moves the sticky place pills and panel down; per request, so search is always in reach) ("Search every hearing") and a results page, `search.html?q=…`

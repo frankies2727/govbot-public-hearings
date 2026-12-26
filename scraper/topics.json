@@ -1,5 +1,5 @@
 {
- "source": "Mirrors chihacknight/govbot scripts/dashboard_tags.json (the keyword topics Govbot tags bills with); refresh it when Govbot's changes.",
+ "source": "Mirrors chihacknight/govbot scripts/dashboard_tags.json (the keyword topics Govbot tags bills with); refresh include_keywords when Govbot's change. committee_keywords are this site's own: words in committee names that say the topic.",
  "topics": {
   "health care": {
    "include_keywords": [
@@ -14,6 +14,11 @@
     "provider",
     "mental health",
     "birthing"
+   ],
+   "committee_keywords": [
+    "human services",
+    "public health",
+    "mental health"
    ]
   },
   "housing": {
@@ -42,6 +47,10 @@
     "curriculum",
     "tuition",
     "classroom"
+   ],
+   "committee_keywords": [
+    "higher education",
+    "schools"
    ]
   },
   "environment & climate": {
@@ -58,6 +67,10 @@
     "oil and gas",
     "hunting",
     "fishing"
+   ],
+   "committee_keywords": [
+    "natural resources",
+    "energy"
    ]
   },
   "labor & workers": {
@@ -72,6 +85,11 @@
     "paid leave",
     "unemployment",
     "workplace"
+   ],
+   "committee_keywords": [
+    "labor",
+    "workforce",
+    "employment"
    ]
   },
   "immigration": {
@@ -99,6 +117,10 @@
     "parole",
     "probation",
     "felony"
+   ],
+   "committee_keywords": [
+    "corrections",
+    "public safety"
    ]
   },
   "elections & voting": {
@@ -114,6 +136,9 @@
     "polling place",
     "vote by mail",
     "early voting"
+   ],
+   "committee_keywords": [
+    "elections"
    ]
   },
   "budget & taxes": {
@@ -128,6 +153,12 @@
     "bonding",
     "budget",
     "funds"
+   ],
+   "committee_keywords": [
+    "finance",
+    "ways and means",
+    "revenue",
+    "budget"
    ]
   },
   "transportation": {
@@ -143,6 +174,10 @@
     "driver license",
     "infrastructure",
     "snowmobile"
+   ],
+   "committee_keywords": [
+    "transit",
+    "highways"
    ]
   },
   "reproductive rights": {
