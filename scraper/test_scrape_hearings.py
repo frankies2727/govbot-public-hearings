@@ -772,6 +772,22 @@ class MorePlaces(unittest.TestCase):
             self.assertEqual([(r["i"], r.get("f")) for r in fed], [("us-1", None), ("us-2", 1)])
             self.assertEqual([r["p"] for r in json.loads((Path(d) / "search.json").read_text())["rows"]].count("us"), 1)
 
+    def test_vermont_committee_agendas(self):
+        self.assertEqual(main.parse_vt_committees((RAW / "vt_meetings.html").read_text(), 2028)[:2],
+                         [("8", "Agriculture, Food Resiliency, & Forestry"), ("9", "Appropriations")])
+        name, room, sid = main.parse_vt_history_page((RAW / "vt_meeting_history.html").read_text())
+        self.assertEqual((name, room, sid), ("House Committee on Appropriations", "Room 9", "9"))
+        recs = main.parse_vt_history((RAW / "vt_history_appropriations.json").read_text(), 2026, "9", name, room, "2025-01-01")
+        self.assertEqual(len(recs), 1)                       # Jan 8 was only the floor, lunch and adjourning
+        r = recs[0]
+        self.assertEqual((r["id"], r["chamber"], r["scheduled_iso"], r["location"]), ("vt-2026-9-169", "lower", "2025-01-10T10:45:00", "Room 9"))
+        self.assertEqual(r["title"], "Committee Organization; Joint Fiscal Office Introduction; Budget Discussion")
+        self.assertEqual(r["bills"], [{"id": "H141", "slips": None, "title": "An act relating to fiscal year 2025 budget adjustments",
+                                       "url": "https://legislature.vermont.gov/bill/status/2026/H.141"}])
+        self.assertEqual(r["details_url"], "https://legislature.vermont.gov/committee/meeting-detail/2026/9/169")
+        self.assertEqual(main.parse_vt_history((RAW / "vt_history_appropriations.json").read_text(), 2026, "9", name, room, "2025-02-01"), [])
+        self.assertEqual(main.parse_vt_history("not json", 2026, "9", name, room, "2025-01-01"), [])
+
     def test_topics(self):
         c = main.compile_topics()
         self.assertEqual(main.hearing_topics({"committee": "Joint Committee on Housing", "title": "", "bills": []}, c), ["housing"])

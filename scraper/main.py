@@ -1583,6 +1583,117 @@ def fetch_mi():
 
 
 # --------------------------------------------------------------------------- #
+# Vermont: the General Assembly's own committee agendas (keyless JSON)
+# --------------------------------------------------------------------------- #
+# legislature.vermont.gov lists every committee on its Scheduled Committee Meetings page; each
+# committee's "Previous Meetings" table loads from a keyless JSON endpoint (the page's own request)
+# that also holds the agendas already posted for coming days: one row per agenda item (time, subject,
+# bill, witness). A meeting is one MeetingID (a committee's day). Sessions are bienniums named by
+# their even year (2027-2028 = 2028). Open States' Vermont scraper stopped at the 2027-28 session.
+VT_SITE = "https://legislature.vermont.gov"
+VT_MEETINGS = VT_SITE + "/committee/meetings/{}"
+VT_HISTORY_PAGE = VT_SITE + "/committee/meeting-history/{}/{}"
+VT_HISTORY = VT_SITE + "/committee/loadHistoryByCommittee/{}/?committee={}&sessionId={}"
+VT_MEETING = VT_SITE + "/committee/meeting-detail/{}/{}/{}"
+VT_BILL = VT_SITE + "/bill/status/{}/{}"
+# Agenda items that aren't the committee's business: the floor, meals, breaks, caucuses.
+_VT_ROUTINE = re.compile(r"^(adjourn|break|lunch|house floor|senate floor|joint assembly|caucus|caucuses|"
+                         r"lunch and caucuses|caucuses and lunch|no committee meeting scheduled|security briefing|"
+                         r"committee discussion)\b", re.I)
+
+
+def parse_vt_committees(html_text, bien):
+    """The Scheduled Committee Meetings page -> [(committee page id, name)]. Pure."""
+    found = re.findall(rf'href="/committee/detail/{re.escape(str(bien))}/(\d+)">\s*([^<]+?)\s*</a>', html_text or "")
+    return list(dict.fromkeys((i, html.unescape(n)) for i, n in found))
+
+
+def parse_vt_history_page(html_text):
+    """A committee's Previous Meetings page -> (its full name, its room, the sessionId its data uses). Pure."""
+    h1 = re.search(r"<h1>\s*([^<]+?)\s*<span", html_text or "")
+    room = re.search(r'primary-text-light"[^>]*>([^<]+)</span>', html_text or "")
+    sid = re.search(r"loadHistoryByCommittee/\d+/\?committee=\d+\\x26sessionId=(\d+)", html_text or "")
+    return (html.unescape(h1.group(1)) if h1 else "", html.unescape(room.group(1).strip()) if room else "",
+            sid.group(1) if sid else "")
+
+
+def _vt_time(slot):
+    t = re.match(r"(\d{1,2}):(\d\d)\s*([AP])M", slot or "", re.I)
+    return (int(t.group(1)) % 12 + (12 if t.group(3).upper() == "P" else 0), int(t.group(2))) if t else None
+
+
+def parse_vt_history(json_text, bien, page_id, committee, room, today):
+    """A committee's meetings JSON -> hearing records for meetings on or after today ("YYYY-MM-DD"). Pure."""
+    try:
+        days = json.loads(json_text or "{}").get("data") or []
+    except (json.JSONDecodeError, AttributeError):
+        return []
+    meetings = {}
+    for day in days:
+        for e in day.get("Events") or []:
+            if (e.get("SortDate") or "") >= today and e.get("MeetingID"):
+                meetings.setdefault(e["MeetingID"], []).append(e)
+    chamber = "lower" if committee.startswith("House") else "upper" if committee.startswith("Senate") else "joint"
+    out = []
+    for mid, items in meetings.items():
+        items.sort(key=lambda e: int(e.get("AgendaSupportSeqNbr") or 0))
+        work = [e for e in items if e.get("BillNumber") or (e.get("Subject") and not _VT_ROUTINE.match(e["Subject"].strip()))]
+        if not work:
+            continue                                     # only the floor, meals and breaks that day
+        times = [t for t in (_vt_time(e.get("TimeSlot")) for e in work) if t]
+        hh, mm = min(times) if times else (0, 0)
+        date = items[0]["SortDate"]
+        subjects = list(dict.fromkeys(_plain(e["Subject"]) for e in work if e.get("Subject") and not e.get("BillNumber")))
+        bills = {}
+        for e in work:
+            num = (e.get("BillNumber") or "").strip()
+            if num and num not in bills:
+                bills[num] = {"id": num.replace(".", "").replace(" ", ""), "slips": None,
+                              **({"title": _plain(e["BillTitle"])} if e.get("BillTitle") else {}),
+                              "url": VT_BILL.format(bien, num)}
+        public = any("public hearing" in (e.get("HearingType") or "").lower() for e in items)
+        title = "; ".join(s[:110] for s in subjects[:4]) + (" …" if len(subjects) > 4 else "")
+        out.append({
+            "id": f"vt-{bien}-{page_id}-{mid}", "jurisdiction": "vt", "chamber": chamber,
+            "committee": committee, "title": ("Public hearing: " if public else "") + title if title or public else "",
+            "scheduled_iso": f"{date}T{hh:02d}:{mm:02d}:00", "scheduled_display": f"{date}T{hh:02d}:{mm:02d}:00",
+            "timezone": "America/New_York", "location": room,
+            "status": "scheduled", "bills": list(bills.values()),
+            "details_url": VT_MEETING.format(bien, page_id, mid), "witness_slip_url": None,
+            "source": "legislature.vermont.gov",
+        })
+    return out
+
+
+def fetch_vt(now=None):
+    now = now or datetime.now(timezone.utc)
+    today = now.strftime("%Y-%m-%d")
+    biens = [now.year + (now.year % 2)]
+    if now.month == 12 and now.year % 2 == 0:
+        biens.append(now.year + 2)                   # December before a new biennium: its first agendas
+    out = []
+    for bien in biens:
+        committees = parse_vt_committees(fetch_text(VT_MEETINGS.format(bien)) or "", bien)
+        if not committees:
+            continue
+        name, room, sid = parse_vt_history_page(fetch_text(VT_HISTORY_PAGE.format(bien, committees[0][0])) or "")
+        if not sid:
+            continue
+        rooms = {committees[0][0]: (name, room)}
+        for page_id, short in committees:
+            got = fetch_text(VT_HISTORY.format(bien, page_id, sid)) or ""
+            time.sleep(0.3)
+            if not parse_vt_history(got, bien, page_id, short, "", today):
+                continue
+            if page_id not in rooms:                     # its full name and room, only once it has meetings ahead
+                n, r, _ = parse_vt_history_page(fetch_text(VT_HISTORY_PAGE.format(bien, page_id)) or "")
+                rooms[page_id] = (n, r)
+            full, r = rooms[page_id]
+            out.extend(parse_vt_history(got, bien, page_id, full or short, r, today))
+    return out
+
+
+# --------------------------------------------------------------------------- #
 # Northern Mariana Islands: the Commonwealth Legislature's own "Upcoming Events"
 # --------------------------------------------------------------------------- #
 # cnmileg.net's home page lists upcoming events; each opens a small event page with the time,
@@ -2953,7 +3064,7 @@ def participation_jurisdictions(path):
 ARCHIVE_SKIP = {"us"}
 # Places our own scrapers cover in full, so Open States' meetings for them are ignored. (Iowa is
 # not here: our scraper reads only its public hearings, Open States its committee meetings.)
-OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "mp", "nc", "oh", "pr", "chi", "cook", "cle", "cpd", "cps", "cta", "us", "usa"}       # federal comment periods are archived by the Federal Register
+OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "vt", "mp", "nc", "oh", "pr", "chi", "cook", "cle", "cpd", "cps", "cta", "us", "usa"}       # federal comment periods are archived by the Federal Register
 
 
 def _archive_record(h):
@@ -4206,6 +4317,8 @@ def main():
             hearings.extend(fetch_dc(now))
         if "mi" in codes:                    # Michigan's committee meetings (legislature.mi.gov)
             hearings.extend(fetch_mi())
+        if "vt" in codes:                    # Vermont's committee agendas (legislature.vermont.gov)
+            hearings.extend(fetch_vt())
         if "mp" in codes:                    # Northern Mariana Islands' upcoming committee meetings
             hearings.extend(fetch_mp())
         if "nc" in codes:                    # North Carolina's Legislative Calendar

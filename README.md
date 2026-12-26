@@ -39,6 +39,7 @@ Free, open source, nonpartisan. Built on [Govbot](https://getgovbot.org/), Chi H
 | ⚓ | **Connecticut** | The General Assembly's own [Calendar of Events](https://www.cga.ct.gov/calendarofevents.asp) data | Written testimony for public hearings |
 | 🏙️ | **District of Columbia** | The Council's own [Hearings Management System](https://lims.dccouncil.gov/Hearings/) | Each hearing's own "Register to testify" form |
 | 🌊 | **Michigan** | The Legislature's own [Committee Meetings](https://www.legislature.mi.gov/Committees/Meetings) list | Testify in person or write to the committee clerk |
+| 🍁 | **Vermont** | The General Assembly's own [committee agendas](https://legislature.vermont.gov/committee/meetings/2028) | Each meeting's agenda page; testify or send written testimony to the committee |
 | 🌴 | **Northern Mariana Islands** | The Commonwealth Legislature's own [upcoming events](https://www.cnmileg.net/) | Each meeting's notice and agenda |
 | 🌲 | **North Carolina** | The General Assembly's own [Legislative Calendar](https://www.ncleg.gov/LegislativeCalendar) | Each meeting's own page |
 | 🌰 | **Ohio** | The Legislature's own [data service](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/) behind ohiohouse.gov and ohiosenate.gov | Each meeting's page; the witness form on the committee notice |
@@ -51,7 +52,7 @@ Free, open source, nonpartisan. Built on [Govbot](https://getgovbot.org/), Chi H
 | 🏛️ | **U.S. Congress** (House + Senate committees) | The Senate's own [schedule file](https://www.senate.gov/general/committee_schedules/hearings.xml) and the House Clerk's [committee repository](https://docs.house.gov/Committee/Calendar/ByWeek.aspx) (each meeting's published XML) | Contact your representative and senators; some committees take written statements for the record |
 | 🗺️ | **Every other state, DC, Guam & the U.S. Virgin Islands** | Each legislature's own website, read by [Open States](https://github.com/openstates/openstates-scrapers)' open-source meeting scrapers, which we run ourselves twice a day | The state's own way to take part (on the map) |
 
-Not yet: California, DC, Indiana and New York's committee meetings (their scrapers need a database dump or a free API key; New York's public hearings are in), Ohio and the Northern Mariana Islands (their scrapers get past bot protection, which we don't do), Michigan (its site blocks scrapers), Puerto Rico and American Samoa (no scraper yet).
+Not yet: California, Indiana and New York's committee meetings (their scrapers need a database dump or a free API key; New York's public hearings are in), Texas (nothing posted yet), New Mexico (its site is down), Florida and the U.S. Virgin Islands (their sites block automated readers), and American Samoa (no scraper yet).
 
 ## 📦 Take the data
 

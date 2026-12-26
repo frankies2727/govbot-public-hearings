@@ -851,7 +851,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "alaleg.gov",
-      "calendar_url": "https://alaleg.gov/schedule/meetings"
+      "calendar_url": "https://alaleg.gov/schedule/meetings",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "al-os-8547ab5501a5",
@@ -867,7 +870,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "alaleg.gov",
-      "calendar_url": "https://alaleg.gov/schedule/meetings"
+      "calendar_url": "https://alaleg.gov/schedule/meetings",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "az-os-d469794f9205",
@@ -931,7 +937,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "az-os-91ea7f1a9818",
@@ -1992,7 +2001,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "az-os-bbb369af76e4",
@@ -2072,7 +2084,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "az-os-e643e43aee15",
@@ -2337,7 +2352,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "az-os-44b65e01e299",
@@ -2741,7 +2759,10 @@
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=F479228D-F7FE-F111-A2D0-001DD80B58E5",
       "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
+      "source": "chicityclerkelms.chicago.gov",
+      "topics": [
+        "technology & AI"
+      ]
     },
     {
       "id": "chi-3220b252-41fa-f111-a2ce-001dd800dbb0",
@@ -2778,7 +2799,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=CCF2BB65-81FD-F111-A2D0-001DD803894A",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2027-01-26T10:00:00"
+      "comment_deadline": "2027-01-26T10:00:00",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "co-os-3ddb56a6b2d6",
@@ -2898,7 +2922,8 @@
       "source": "leg.colorado.gov",
       "details_url": "https://leg.colorado.gov/agenda/committee/2026121614265320",
       "topics": [
-        "government operations"
+        "government operations",
+        "technology & AI"
       ]
     },
     {
@@ -2915,7 +2940,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "leg.colorado.gov",
-      "details_url": "https://leg.colorado.gov/agenda/committee/2026121521291513"
+      "details_url": "https://leg.colorado.gov/agenda/committee/2026121521291513",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "co-os-342a7467faa5",
@@ -2931,7 +2959,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "leg.colorado.gov",
-      "details_url": "https://leg.colorado.gov/agenda/committee/2026121521292816"
+      "details_url": "https://leg.colorado.gov/agenda/committee/2026121521292816",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "co-os-c4d828ede4b7",
@@ -2947,7 +2978,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "leg.colorado.gov",
-      "details_url": "https://leg.colorado.gov/agenda/committee/2026121521293919"
+      "details_url": "https://leg.colorado.gov/agenda/committee/2026121521293919",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "co-os-7e7c52d1f246",
@@ -2963,7 +2997,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "leg.colorado.gov",
-      "details_url": "https://leg.colorado.gov/agenda/committee/2026121521295010"
+      "details_url": "https://leg.colorado.gov/agenda/committee/2026121521295010",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "co-os-f3c9f635a491",
@@ -2979,7 +3016,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "leg.colorado.gov",
-      "details_url": "https://leg.colorado.gov/agenda/committee/2026121521295912"
+      "details_url": "https://leg.colorado.gov/agenda/committee/2026121521295912",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "co-os-54550c6e0b63",
@@ -2995,7 +3035,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "leg.colorado.gov",
-      "details_url": "https://leg.colorado.gov/agenda/committee/2026121521301119"
+      "details_url": "https://leg.colorado.gov/agenda/committee/2026121521301119",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "cook-lg-9647",
@@ -3049,7 +3092,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "ct-cal-83463",
@@ -3065,7 +3111,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+      "topics": [
+        "criminal justice",
+        "government operations"
+      ]
     },
     {
       "id": "ct-cal-83259",
@@ -3081,7 +3131,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "ct-cal-83260",
@@ -3097,7 +3150,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "ct-cal-83261",
@@ -3113,7 +3169,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "ct-cal-83262",
@@ -3129,7 +3188,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "ct-cal-83263",
@@ -3145,7 +3207,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "ct-cal-83264",
@@ -3161,7 +3226,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "ct-cal-83265",
@@ -3177,7 +3245,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "ct-cal-83266",
@@ -3193,7 +3264,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "ct-cal-83267",
@@ -3209,7 +3283,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "ct-cal-83268",
@@ -3225,7 +3302,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "ct-cal-83269",
@@ -3241,7 +3321,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "ct-cal-83270",
@@ -3257,7 +3340,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "ct-cal-83271",
@@ -3273,7 +3359,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "cga.ct.gov",
-      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp"
+      "calendar_url": "https://www.cga.ct.gov/calendarofevents.asp",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "cta-20270120-board",
@@ -3722,7 +3811,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=12/15/2026&eDate=01/04/2027"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=12/15/2026&eDate=01/04/2027",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "ia-os-b72cab80bf20",
@@ -3738,7 +3830,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=12/15/2026&eDate=01/04/2027"
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=12/15/2026&eDate=01/04/2027",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "la-os-12d5d2e36199",
@@ -3790,7 +3885,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.la.gov",
-      "details_url": "https://www.legis.la.gov/legis/Agenda.aspx?m=6267"
+      "details_url": "https://www.legis.la.gov/legis/Agenda.aspx?m=6267",
+      "topics": [
+        "housing"
+      ]
     },
     {
       "id": "ma-joint-5832",
@@ -3924,7 +4022,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "legislature.maine.gov",
-      "details_url": "https://legislature.maine.gov/audio/#220?event=98233&startDate=2027-01-08T09:30:00-05:00"
+      "details_url": "https://legislature.maine.gov/audio/#220?event=98233&startDate=2027-01-08T09:30:00-05:00",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "mn-os-ccd18b1c4213",
@@ -4004,7 +4105,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.leg.mn.gov",
-      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2356"
+      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2356",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "mn-os-f3c9aa6fe261",
@@ -4086,7 +4190,8 @@
       "source": "www.leg.mn.gov",
       "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2351",
       "topics": [
-        "budget & taxes"
+        "budget & taxes",
+        "government operations"
       ]
     },
     {
@@ -4560,7 +4665,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-judiciary-jus/"
+      "details_url": "https://www.legmt.gov/event/s-judiciary-jus/",
+      "topics": [
+        "criminal justice"
+      ]
     },
     {
       "id": "mt-os-25386f075e7a",
@@ -4611,7 +4719,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-fish-and-game-fis/"
+      "details_url": "https://www.legmt.gov/event/s-fish-and-game-fis/",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "mt-os-7585e066d810",
@@ -4646,7 +4757,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/h-taxation-tah/"
+      "details_url": "https://www.legmt.gov/event/h-taxation-tah/",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "mt-os-22d1cd94e61e",
@@ -4681,7 +4795,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/h-judiciary-juh/"
+      "details_url": "https://www.legmt.gov/event/h-judiciary-juh/",
+      "topics": [
+        "criminal justice"
+      ]
     },
     {
       "id": "mt-os-40ae8c9cfc43",
@@ -4697,7 +4814,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-judiciary-jus-4/"
+      "details_url": "https://www.legmt.gov/event/s-judiciary-jus-4/",
+      "topics": [
+        "criminal justice"
+      ]
     },
     {
       "id": "mt-os-b2a9e7d784f9",
@@ -4713,7 +4833,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-taxation-tas/"
+      "details_url": "https://www.legmt.gov/event/s-taxation-tas/",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "mt-os-dcfcb28425b1",
@@ -4821,7 +4944,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-judiciary-jus-3/"
+      "details_url": "https://www.legmt.gov/event/s-judiciary-jus-3/",
+      "topics": [
+        "criminal justice"
+      ]
     },
     {
       "id": "mt-os-f69852f549bc",
@@ -4837,7 +4963,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/h-taxation-tah-2/"
+      "details_url": "https://www.legmt.gov/event/h-taxation-tah-2/",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "mt-os-704d037d03b2",
@@ -4853,7 +4982,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-taxation-tas-2/"
+      "details_url": "https://www.legmt.gov/event/s-taxation-tas-2/",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "mt-os-31acbd1e2fc4",
@@ -4939,7 +5071,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-judiciary-jus-2/"
+      "details_url": "https://www.legmt.gov/event/s-judiciary-jus-2/",
+      "topics": [
+        "criminal justice"
+      ]
     },
     {
       "id": "mt-os-1f42ac9e0ef5",
@@ -4955,7 +5090,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-taxation-tas-3/"
+      "details_url": "https://www.legmt.gov/event/s-taxation-tas-3/",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "mt-os-decdbd713166",
@@ -5836,7 +5974,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "tn-os-d6e5fe47db20",
@@ -5906,7 +6047,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "tn-os-e19a31f6234a",
@@ -5922,7 +6066,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "tn-os-c53cbeef4b81",
@@ -5954,7 +6101,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/29/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/29/2027",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "tn-os-e2500ed436f3",
@@ -5986,7 +6136,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/05/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/05/2027",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "tn-os-05d97afe731e",
@@ -6002,7 +6155,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/12/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/12/2027",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "tn-os-fb9c09ebe064",
@@ -6018,7 +6174,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/26/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/26/2027",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "tn-os-6fb1f879554e",
@@ -6034,7 +6193,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=03/12/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=03/12/2027",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "va-os-34f390f03639",
@@ -6193,7 +6355,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "lgbtq"
+      ]
     },
     {
       "id": "va-os-b542804d88c9",
@@ -6330,7 +6495,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "lgbtq"
+      ]
     },
     {
       "id": "va-os-aed8160cf534",
@@ -6435,7 +6603,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "lgbtq"
+      ]
     },
     {
       "id": "va-os-e4df1b9fb9c7",
@@ -6524,7 +6695,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "lgbtq"
+      ]
     },
     {
       "id": "va-os-c5ea0b1eb2e6",
@@ -6629,7 +6803,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "lgbtq"
+      ]
     },
     {
       "id": "va-os-7a2f1d8bf87c",
@@ -6734,7 +6911,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "lgbtq"
+      ]
     },
     {
       "id": "va-os-3cf164a614df",
@@ -6785,7 +6965,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "health care"
+      ]
     },
     {
       "id": "va-os-80f2f42d1812",
@@ -6801,7 +6984,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "health care"
+      ]
     },
     {
       "id": "va-os-c74f5652fb7a",
@@ -6817,7 +7003,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "health care"
+      ]
     },
     {
       "id": "wa-senate-34329",
@@ -6868,7 +7057,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.wvlegislature.gov",
-      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027"
+      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
+      "topics": [
+        "criminal justice"
+      ]
     },
     {
       "id": "wv-os-46b03b57da4b",
@@ -6905,7 +7097,8 @@
       "source": "www.wvlegislature.gov",
       "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
       "topics": [
-        "education"
+        "education",
+        "government operations"
       ]
     },
     {
@@ -7062,7 +7255,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.wvlegislature.gov",
-      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027"
+      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "wv-os-bbe8f0a07e6b",
@@ -7080,7 +7276,8 @@
       "source": "www.wvlegislature.gov",
       "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
       "topics": [
-        "health care"
+        "health care",
+        "government operations"
       ]
     },
     {
