@@ -199,7 +199,7 @@ line drawn in the non-interactive `.mp-lines` layer above the shapes (`drawLines
 shapes keep their keyboard order); labels are just the state's letters and the chips under the map just names (no counts,
 per request), under a "More locations:" label; `paintMap` writes counts,
 names and outlines and runs again when the topics change. The chips under the map get green borders, not fills. Chicago a
-dot on Illinois' north-east corner. USA (Federal), Chicago, DC and the territories are chips under the map (`OFF_MAP`), and a
+dot on Illinois' north-east corner. USA (Federal), Chicago, DC and the territories are chips under the map (`OFF_MAP`), and
 each state shape is a focusable `role=button` (the "All upcoming hearings" pill and the "pick from the list" `<select>` were
 removed Dec 2026, per request, since they didn't follow the topic filter; "All upcoming" stays reachable from the intro
 panel and `#hg-all`). Picking (`pick`) fills **one panel** (`#mp-panel`, sticky beside
