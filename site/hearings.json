@@ -2663,7 +2663,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=01FCA74E-13FE-F111-A2D0-001DD803894A",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2026-01-11T10:00:00"
+      "comment_deadline": "2026-01-11T10:00:00",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "chi-6ebe7ecf-2cfe-f111-a2d0-001dd803894a",
@@ -2679,7 +2682,10 @@
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=6EBE7ECF-2CFE-F111-A2D0-001DD803894A",
       "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
+      "source": "chicityclerkelms.chicago.gov",
+      "topics": [
+        "criminal justice"
+      ]
     },
     {
       "id": "chi-334754f4-38fe-f111-a2d0-001dd80b58e5",
@@ -3677,7 +3683,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.capitol.hawaii.gov",
-      "details_url": "https://www.capitol.hawaii.gov/sessions/session2027/hearingnotices/HEARING_FIN_2027_SUMMARY_INFO_.HTM"
+      "details_url": "https://www.capitol.hawaii.gov/sessions/session2027/hearingnotices/HEARING_FIN_2027_SUMMARY_INFO_.HTM",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "hi-os-8137022bd3e4",
@@ -3693,7 +3702,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.capitol.hawaii.gov",
-      "details_url": "https://www.capitol.hawaii.gov/sessions/session2027/hearingnotices/HEARING_HSH_01-19-27_INFO_.HTM"
+      "details_url": "https://www.capitol.hawaii.gov/sessions/session2027/hearingnotices/HEARING_HSH_01-19-27_INFO_.HTM",
+      "topics": [
+        "health care",
+        "housing"
+      ]
     },
     {
       "id": "ia-os-61046d49c467",
@@ -5120,7 +5133,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3005&et=2"
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3005&et=2",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "nh-os-971a2dee5867",
@@ -5276,7 +5292,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2988&et=2"
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2988&et=2",
+      "topics": [
+        "labor & workers"
+      ]
     },
     {
       "id": "nh-os-f6bafdd7abd6",
@@ -5292,7 +5311,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2988&et=2"
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2988&et=2",
+      "topics": [
+        "labor & workers"
+      ]
     },
     {
       "id": "nh-os-0982cb11dde0",
@@ -5442,7 +5464,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2991&et=2"
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2991&et=2",
+      "topics": [
+        "labor & workers"
+      ]
     },
     {
       "id": "nh-os-2b5daa9dccb9",
@@ -5458,7 +5483,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2991&et=2"
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2991&et=2",
+      "topics": [
+        "labor & workers"
+      ]
     },
     {
       "id": "nh-os-0bbd96028a53",
@@ -5506,7 +5534,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.okhouse.gov",
-      "details_url": "https://www.okhouse.gov/events/ap-psfty-20270106-08300000"
+      "details_url": "https://www.okhouse.gov/events/ap-psfty-20270106-08300000",
+      "topics": [
+        "criminal justice"
+      ]
     },
     {
       "id": "sc-os-8feb27eeb828",
@@ -6086,7 +6117,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "labor & workers"
+      ]
     },
     {
       "id": "va-os-cb3271489e9c",
@@ -6140,7 +6174,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "va-os-7a3488ef4628",
@@ -6188,7 +6225,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "va-os-8ab1b9c4c1c9",
@@ -6252,7 +6292,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "va-os-cce679ea6e1c",
@@ -6319,7 +6362,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "va-os-975ca3846f74",
@@ -6370,7 +6416,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "va-os-30f791ef0722",
@@ -6418,7 +6467,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "va-os-e27bca4223e5",
@@ -6453,7 +6505,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "va-os-47101b75e302",
@@ -6501,7 +6556,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "va-os-9653c8841e95",
@@ -6533,7 +6591,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "va-os-7d077106b42d",
@@ -6600,7 +6661,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "va-os-8a672520b621",
@@ -6632,7 +6696,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "va-os-d707a7f36ba8",
@@ -6699,7 +6766,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "va-os-f9879027d401",
@@ -6779,7 +6849,10 @@
       "bills": [],
       "details_url": "https://app.leg.wa.gov/committeeschedules/Home/Agenda/34348",
       "witness_slip_url": null,
-      "source": "leg.wa.gov"
+      "source": "leg.wa.gov",
+      "topics": [
+        "labor & workers"
+      ]
     },
     {
       "id": "wv-os-3884a069c9cc",
@@ -6811,7 +6884,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.wvlegislature.gov",
-      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027"
+      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "wv-os-1cc9e5d676c4",
@@ -6846,7 +6922,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.wvlegislature.gov",
-      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027"
+      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "wv-os-5b4d89d7c836",

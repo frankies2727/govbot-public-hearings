@@ -3159,7 +3159,7 @@ def place_data(doc):
     for h in doc.get("hearings") or []:
         by.setdefault(h["jurisdiction"], []).append(h)
     summary = {}
-    topics = [name for name, _ in compile_topics()]
+    topics = [c[0] for c in compile_topics()]
     for h in doc.get("hearings") or []:       # a topic only Govbot's bill data names goes last
         topics += [t for t in h.get("topics") or [] if t not in topics]
     tix = {t: i for i, t in enumerate(topics)}
@@ -3747,12 +3747,18 @@ def _norm_bill_id(s):
 TOPICS_FILE = Path(__file__).with_name("topics.json")
 
 
+def _kw(k):
+    """A keyword as a whole word, also with a plural or -ness ending (homeless -> homelessness)."""
+    return re.compile(r"\b" + re.escape(k.lower()).replace(r"\ ", r"\s+") + r"(?:s|es|ness)?\b")
+
+
 def compile_topics(path=TOPICS_FILE):
+    """[(topic, include patterns, committee-name patterns)]."""
     try:
         spec = json.loads(Path(path).read_text()).get("topics") or {}
     except (OSError, json.JSONDecodeError):
         return []
-    return [(name, [re.compile(r"\b" + re.escape(k.lower()).replace(r"\ ", r"\s+") + r"\b") for k in t.get("include_keywords") or []])
+    return [(name, [_kw(k) for k in t.get("include_keywords") or []], [_kw(k) for k in t.get("committee_keywords") or []])
             for name, t in spec.items()]
 
 
@@ -3760,11 +3766,12 @@ def hearing_topics(h, compiled):
     """A hearing's topics, in topics.json's order. Pure."""
     bills = h.get("bills") or []
     found = {t for b in bills for t in b.get("govbot_tags") or []}
-    text = " ".join([h.get("committee") or "", h.get("title") or "",
+    committee = (h.get("committee") or "").lower()
+    text = " ".join([committee, h.get("title") or "",
                      *(b.get("govbot_title") or b.get("title") or "" for b in bills)]).lower()
-    order = [name for name, _ in compiled]
-    for name, pats in compiled:
-        if name not in found and any(p.search(text) for p in pats):
+    order = [c[0] for c in compiled]
+    for name, pats, cpats in compiled:
+        if name not in found and (any(p.search(text) for p in pats) or any(p.search(committee) for p in cpats)):
             found.add(name)
     return sorted(found, key=lambda t: (order.index(t) if t in order else len(order), t))
 

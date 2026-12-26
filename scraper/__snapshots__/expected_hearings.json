@@ -687,7 +687,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=5C971227-8CD4-F111-A05C-001DD80FDA55",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2026-11-27T10:30:00"
+      "comment_deadline": "2026-11-27T10:30:00",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "chi-9d3b8797-cfe2-f111-84ea-001dd80aa3cc",
@@ -780,7 +783,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=F8691F79-75DF-F111-84EA-001DD80EFCF5",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2026-12-04T10:00:00"
+      "comment_deadline": "2026-12-04T10:00:00",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "chi-898baf5a-97c8-f111-aaae-001dd803847b",
@@ -829,7 +835,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=0220DEF4-DDE1-F111-84EA-001DD80AA3CC",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2026-12-09T10:00:00"
+      "comment_deadline": "2026-12-09T10:00:00",
+      "topics": [
+        "criminal justice"
+      ]
     },
     {
       "id": "chi-de8de804-76df-f111-84ea-001dd80efcf5",
@@ -846,7 +855,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=DE8DE804-76DF-F111-84EA-001DD80EFCF5",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2026-12-11T10:00:00"
+      "comment_deadline": "2026-12-11T10:00:00",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "chi-e47d115d-3de4-f111-84ea-001dd80aa3cc",
@@ -888,7 +900,10 @@
       ],
       "details_url": "https://ilga.gov/House/hearings/details/3114/23224",
       "witness_slip_url": "https://ilga.gov/legislation/BillStatus?DocTypeID=HB&DocNum=1643&GAID=18&SessionID=114",
-      "source": "ilga.gov"
+      "source": "ilga.gov",
+      "topics": [
+        "criminal justice"
+      ]
     },
     {
       "id": "il-house-3201-24010",
