@@ -655,7 +655,7 @@
     scrollbar-width: thin; scrollbar-color: var(--z-graphite) transparent; }
   /* Pinned flush with the panel's top edge where the panel scrolls (it has 20px of top padding), under the site header elsewhere. */
   @media (min-width: 961px) { .mp-jumpwrap { top: -20px; } }
-  @media (max-width: 960px) { .mp-jumpwrap { top: 66px; } }
+  @media (max-width: 960px) { .mp-jumpwrap { top: calc(66px + var(--pin-h, 0px)); } }
   /* On a phone the pills are one row you swipe sideways, so they don't cover the screen. */
   @media (max-width: 620px) { .mp-jumpwrap { margin: 0 -14px 6px; }
     .mp-jump { flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; max-height: none; padding: 8px 14px; scrollbar-width: none; }
@@ -701,13 +701,9 @@
   .mp-chip.is-live { background-color: color-mix(in srgb, var(--mp-live) 45%, var(--z-card)); }
   .mp-chip[aria-pressed="true"] { background-color: var(--mp-sel); color: var(--z-on-color); box-shadow: 3px 4px 0 var(--z-press); }
   .mp-chip-n { padding: 0 8px; border: 1px solid currentColor; border-radius: 999px; font-size: 13px; background: var(--z-card); color: var(--z-ink); }
-  .mp-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 12px 0 0; font-size: 14px; color: var(--z-body); }
-  .mp-key { display: inline-block; width: 22px; height: 14px; border: 1.5px solid var(--z-graphite); border-radius: 3px; background: var(--mp-paper); }
-  .mp-key.is-live { background: repeating-linear-gradient(-55deg, var(--mp-live) 0 3px, color-mix(in srgb, var(--mp-live) 35%, var(--mp-paper)) 3px 7px); }
-  .mp-key:not(.is-live) { margin-left: 12px; }
   /* The panel: sticky beside the map on wide screens, under it on phones. */
   .mp-panel { padding: 20px 22px 22px; min-height: 260px; outline: none; scroll-margin-top: 90px; }
-  @media (min-width: 961px) { .mp-panel { position: sticky; top: 84px; max-height: calc(100dvh - 104px); overflow-y: auto; } }
+  @media (min-width: 961px) { .mp-panel { position: sticky; top: calc(84px + var(--pin-h, 0px)); max-height: calc(100dvh - 104px - var(--pin-h, 0px)); overflow-y: auto; } }
   @media (max-width: 620px) { .mp-panel { padding: 16px 14px 18px; } }
   .mp-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 6px; }
   .mp-head .mp-flag { margin-top: 6px; }
@@ -804,6 +800,25 @@
   .hearing-row.is-found { outline: 3px solid var(--z-c3); outline-offset: -3px; border-radius: 6px; padding-left: 12px; padding-right: 12px; }
   @media (hover: none) { .hh-search .hs-kbd { display: none; } }
   .hs-found-h { margin: 0 0 6px; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; }
+
+  /* The search box stays in reach: once the hero's box scrolls under the header it pins there, compact
+     (label and hint hidden), as a paper strip with a pencil rule under it. The slot keeps its height, so
+     nothing jumps; --pin-h moves the sticky place pills and panel down by the strip's height. */
+  .hh-search.is-pinned { position: fixed; top: var(--gb-hh, 80px); left: 0; right: 0; z-index: 40; max-width: none; margin: 0;
+    padding: 10px 16px; background: var(--z-paper); border-bottom: 1.5px solid var(--z-graphite); box-shadow: 0 3px 0 var(--z-press); }
+  .hh-search.is-pinned > .p-search-wrap { max-width: 680px; margin: 0 auto; }
+  .hh-search.is-pinned .hh-search-lbl, .hh-search.is-pinned .hh-search-hint { display: none; }
+  .hh-search.is-pinned .p-search { min-height: 44px; font-size: 17px; }
+  .hh-search.is-pinned .hs-drop { left: 50%; right: auto; width: min(680px, calc(100% - 32px)); transform: translateX(-50%); }
+
+  /* FAQ boxes drawn by hand: wobbly corners, a slight tilt each way, and two loose pencil passes. */
+  .faq-item.z-card { border-radius: 16px 6px 18px 7px / 7px 17px 6px 15px; transform: rotate(-.5deg); }
+  .faq-item.z-card:nth-child(even) { transform: rotate(.45deg); border-radius: 7px 17px 8px 15px / 16px 6px 18px 8px; }
+  .faq-item.z-card:nth-child(3n) { transform: rotate(-.25deg); }
+  .faq-item.z-card::before, .faq-item.z-card::after { inset: -3px; border: 1.6px solid var(--z-graphite-2); }
+  .faq-item.z-card::before { border-radius: 9px 20px 7px 18px / 18px 8px 20px 9px; transform: translate(-5px, 3px) rotate(.7deg); }
+  .faq-item.z-card::after { border-width: 1.1px; border-style: solid dashed solid solid; border-radius: 20px 9px 17px 6px / 8px 19px 9px 17px;
+    transform: translate(4px, -4px) rotate(-.9deg); opacity: .8; }
 </style>
 <script>
   // Apply the theme before first paint (no flash): dark unless the visitor picked
@@ -980,7 +995,6 @@
       <div class="mp-mapcard z-card">
         <div class="mp-map" id="mp-map"></div>
         <div class="mp-extra" id="mp-extra" role="group" aria-label="Federal, cities and territories"></div>
-        <p class="mp-legend"><span class="mp-key is-live" aria-hidden="true"></span>Hearings coming up <span class="mp-key" aria-hidden="true"></span>How to take part</p>
       </div>
       <div class="mp-panel z-card" id="mp-panel" tabindex="-1" aria-live="polite">
         <div class="gb-loading" id="hearings-loading">
@@ -2233,6 +2247,36 @@
 
   // The coloured-pencil fireworks over the hero's drawing (styles under .fw-stage). Rays get a little fixed jitter
   // (a seeded random) so every burst looks hand-drawn but the drawing is the same each visit.
+  // Keep the search box in reach: pin it under the header once the hero's box has scrolled under it.
+  (function pinSearch() {
+    const form = $("hs-form");
+    if (!form || !("IntersectionObserver" in window)) return;
+    const slot = document.createElement("div");
+    form.before(slot); slot.append(form);
+    const root = document.documentElement;
+    const hh = () => parseFloat(getComputedStyle(root).getPropertyValue("--gb-hh")) || 80;
+    let io;
+    const watch = () => {
+      if (io) io.disconnect();
+      io = new IntersectionObserver(([e]) => {
+        const under = !e.isIntersecting && e.boundingClientRect.top < hh();
+        if (under === form.classList.contains("is-pinned")) return;
+        if (under) {
+          slot.style.height = slot.offsetHeight + "px";   // hold its place so the page doesn't jump
+          form.classList.add("is-pinned");
+          root.style.setProperty("--pin-h", form.offsetHeight + "px");
+        } else {
+          form.classList.remove("is-pinned");
+          slot.style.height = "";
+          root.style.removeProperty("--pin-h");
+        }
+      }, { rootMargin: -hh() + "px 0px 0px 0px" });
+      io.observe(slot);
+    };
+    watch();
+    addEventListener("resize", () => { clearTimeout(watch.t); watch.t = setTimeout(watch, 200); });
+  })();
+
   (function drawFireworks() {
     const stage = $("hh-fw");
     if (!stage) return;

@@ -217,7 +217,7 @@ lighter offset pass; deepened on light paper), and each pill takes its group's c
 fills in its colour, lifts and casts a pencil shadow (`aria-current`), and on phones the row slides to centre it
 (`spy`, read once per frame from a passive scroll listener on the panel and the page; it unhooks itself once the
 list is replaced; instant under reduced motion). The panel's pencil outlines and the page's paper frame are straight (no tilt), since over
-a page this tall a fraction of a degree drifts into the text. **No section numbers** (the giant "01"/"02" were removed,
+a page this tall a fraction of a degree drifts into the text. **No map legend** (removed Dec 2026, per request: every place will soon have data). **FAQ boxes** are drawn by hand: wobbly corners, a slight tilt each way and two loose pencil passes (`.faq-item.z-card`). **No section numbers** (the giant "01"/"02" were removed,
 per request); the headings are "Pick a place" and "Witness slips, Illinois".
 
 **The hearing room, sketched while you watch (Nov 2026, per request), in the hero beside the fireworks.** `#hr-art`
@@ -563,7 +563,7 @@ heading over them (`.bill-group`: Michigan's "Financial institutions: credit uni
 remainder); the data keeps every description whole. On Nov 29, 2026: 10 hearings with identical descriptions, 3 with a
 shared opening.
 
-**Search every hearing (Dec 2026).** A box in the hero ("Search every hearing") and a results page, `search.html?q=…`
+**Search every hearing (Dec 2026).** A box in the hero (it pins under the header once scrolled past, compact, `pinSearch` / `.hh-search.is-pinned`; its slot keeps its height and `--pin-h` moves the sticky place pills and panel down; per request, so search is always in reach) ("Search every hearing") and a results page, `search.html?q=…`
 (`&f=open,week,state,congress,federal,local` for the filter chips), both run by `site/assets/search.js` + `search.css`
 (plain JS, no libraries). The index is `site/hearings-data/search.json`, written by `search_index()` with the place files
 (`write_place_data`), one row per hearing in short keys (`p` place, `i` id, `d` date, `w` the date chip, `c` committee,
