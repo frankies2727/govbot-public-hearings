@@ -772,6 +772,15 @@ class MorePlaces(unittest.TestCase):
             self.assertEqual([(r["i"], r.get("f")) for r in fed], [("us-1", None), ("us-2", 1)])
             self.assertEqual([r["p"] for r in json.loads((Path(d) / "search.json").read_text())["rows"]].count("us"), 1)
 
+    def test_legistar_leaves_out_other_boards(self):
+        ev = json.dumps([{"EventId": 1, "EventDate": "2027-01-14T00:00:00", "EventTime": "10:00 AM", "EventBodyName": "Boston School Committee"},
+                         {"EventId": 2, "EventDate": "2027-01-15T00:00:00", "EventTime": "12:00 PM", "EventBodyName": "City Council",
+                          "EventLocation": "Iannella Chamber"}])
+        recs = main.parse_legistar_events(ev, "bos")
+        self.assertEqual([r["id"] for r in recs], ["bos-lg-2"])
+        self.assertEqual(recs[0]["location"], "Iannella Chamber, Boston City Hall, 1 City Hall Square")
+        self.assertEqual(len(main.parse_legistar_events(ev, "sea")), 2)        # Seattle's calendar is only the council's
+
     def test_vermont_committee_agendas(self):
         self.assertEqual(main.parse_vt_committees((RAW / "vt_meetings.html").read_text(), 2028)[:2],
                          [("8", "Agriculture, Food Resiliency, & Forestry"), ("9", "Appropriations")])

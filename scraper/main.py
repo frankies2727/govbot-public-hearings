@@ -148,6 +148,54 @@ JURISDICTIONS = {
                    "and comments are public records."),
         "full_list_url": "https://cityofcleveland.legistar.com/Calendar.aspx",
     },
+    "sea": {
+        "code": "sea", "name": "Seattle City Council", "participation": "public_comment",
+        "portal_url": "https://www.seattle.gov/council/meetings/public-comment",
+        "participate_url": "https://www.seattle.gov/council/meetings/public-comment",
+        "participate_label": "Sign up to speak",
+        "how_to": ("To speak at a Seattle City Council meeting, sign up remotely or in person. The online form opens one "
+                   "hour before a meeting and closes when its public comment period ends; remote speakers are emailed the "
+                   "call-in details and get up to 2 minutes each, in order of sign-up. In person, sign the sheet inside "
+                   "Council Chambers at least 15 minutes before the meeting. You can also email all nine councilmembers "
+                   "at council@seattle.gov."),
+        "full_list_url": "https://seattle.legistar.com/Calendar.aspx",
+    },
+    "bos": {
+        "code": "bos", "name": "Boston City Council", "participation": "public_comment",
+        "portal_url": "https://www.boston.gov/departments/city-council/how-testify-city-council-hearing",
+        "participate_url": "https://www.boston.gov/departments/city-council/how-testify-city-council-hearing",
+        "participate_label": "How to testify",
+        "how_to": ("To testify at a Boston City Council committee hearing in person, arrive five minutes before the hearing "
+                   "is called to sign up; most hearings are in the Iannella Chamber on the fifth floor of City Hall, and "
+                   "you should bring 15 copies of any written material. To testify by video conference, email the "
+                   "committee or the hearing liaison named on the hearing's public notice for a link. You can also email "
+                   "or mail written testimony, naming the committee, the topic and the docket number if you have it."),
+        "full_list_url": "https://boston.legistar.com/Calendar.aspx",
+    },
+    "den": {
+        "code": "den", "name": "Denver City Council", "participation": "public_comment",
+        "portal_url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-City-Council/Public-Input",
+        "participate_url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-City-Council/Public-Input",
+        "participate_label": "Sign up to speak",
+        "how_to": ("To speak to the Denver City Council, register online or call 720-337-2000. Sign-up opens at 5 p.m. the "
+                   "Thursday before and closes at 3 p.m. on the day for Monday public hearings and General Public Comment, "
+                   "or one hour before a committee's public input session. You can speak in person in the Council Chambers "
+                   "at 1437 Bannock Street, 4th floor, or by Zoom or phone, for 3 minutes. Written testimony for a public "
+                   "hearing is due by 3 p.m. on the hearing day."),
+        "full_list_url": "https://denver.legistar.com/Calendar.aspx",
+    },
+    "atx": {
+        "code": "atx", "name": "Austin City Council", "participation": "public_comment",
+        "portal_url": "https://www.austintexas.gov/services/participate-city-council-meeting",
+        "participate_url": "https://www.austintexas.gov/services/participate-city-council-meeting",
+        "participate_label": "Register to speak",
+        "how_to": ("To speak on an item on an Austin City Council agenda, register online between 10 a.m. the Monday before "
+                   "a regular meeting and noon the day before, to speak in person or by phone; in-person speakers can also "
+                   "use the kiosks in the City Hall atrium until 45 minutes before the meeting. Each speaker gets at least "
+                   "2 minutes per item. To speak at noon on a topic not on the agenda, register with the City Clerk 21 to "
+                   "14 days ahead (online, at 512-974-2210 or in person); 10 speakers are taken, 3 minutes each."),
+        "full_list_url": "https://austintexas.legistar.com/Calendar.aspx",
+    },
     "cps": {
         "code": "cps", "name": "Chicago Board of Education", "participation": "public_comment",
         "portal_url": "https://www.cpsboe.org/meetings",
@@ -1969,7 +2017,13 @@ LEGISTAR = {
     "cook": ("cook-county", "Cook County Board", "America/Chicago", ""),
     "cle": ("cityofcleveland", "Cleveland City Council", "America/New_York", "Cleveland City Hall, 601 Lakeside Ave E"),
     "cpd": ("chicagoparkdistrict", "Chicago Park District Board", "America/Chicago", ""),
+    "sea": ("seattle", "Seattle City Council", "America/Los_Angeles", ""),   # its rooms name the building
+    "bos": ("boston", "Boston City Council", "America/New_York", "Boston City Hall, 1 City Hall Square",
+            r"school committee|zoning|planning|bpda|redevelopment|licensing|landmarks|commission"),
+    "den": ("denver", "Denver City Council", "America/Denver", ""),
+    "atx": ("austintexas", "Austin City Council", "America/Chicago", "Austin City Hall, 301 W. 2nd Street"),
 }
+# A fifth item, where given, is the bodies a client's calendar also holds that aren't the council (left out).
 LEGISTAR_DAYS = 45            # meetings this far ahead
 LEGISTAR_MAX = 60             # meetings read per place per refresh (each costs one agenda request)
 # Comment sentences that only say how to watch, or when the notice went out.
@@ -2005,7 +2059,8 @@ def parse_legistar_items(items_json, client):
 
 def parse_legistar_events(events_json, code, items_by_event=None):
     """A place's Legistar meetings -> hearing records. items_by_event: {EventId: items JSON}. Pure."""
-    client, name, tz, building = LEGISTAR[code]
+    client, name, tz, building = LEGISTAR[code][:4]
+    skip = re.compile(LEGISTAR[code][4], re.I) if len(LEGISTAR[code]) > 4 else None
     try:
         events = json.loads(events_json or "[]")
     except ValueError:
@@ -2014,6 +2069,8 @@ def parse_legistar_events(events_json, code, items_by_event=None):
     for e in events if isinstance(events, list) else []:
         day = (e.get("EventDate") or "")[:10]
         if not re.fullmatch(r"\d{4}-\d\d-\d\d", day) or not e.get("EventId"):
+            continue
+        if skip and skip.search(e.get("EventBodyName") or ""):
             continue
         t = re.match(r"(\d{1,2}):(\d\d)\s*([AP])M", e.get("EventTime") or "", re.I)
         hh = (int(t.group(1)) % 12 + (12 if t.group(3).upper() == "P" else 0)) if t else 0
@@ -2026,7 +2083,7 @@ def parse_legistar_events(events_json, code, items_by_event=None):
             "scheduled_iso": iso, "scheduled_display": iso, "timezone": tz,
             "location": ", ".join(x for x in (_plain(e.get("EventLocation") or "").rstrip("."), building)
                                   if x and not (x == building and building.split(",")[0] in (e.get("EventLocation") or ""))),
-            "status": "canceled" if re.search(r"\bcancel", status, re.I) else "scheduled",
+            "status": "canceled" if re.search(r"\bcancel|\bnot meeting\b", status, re.I) else "scheduled",
             "bills": parse_legistar_items((items_by_event or {}).get(e["EventId"]), client),
             "details_url": e.get("EventInSiteURL") or None, "witness_slip_url": None,
             "source": f"{client}.legistar.com",
@@ -2041,7 +2098,9 @@ def fetch_legistar(code, now):
     events_json = fetch_text(f"{api}events?$filter=EventDate+ge+datetime'{start}'+and+EventDate+lt+datetime'{end}'"
                              "&$orderby=EventDate") or "[]"
     try:
-        ids = [e["EventId"] for e in json.loads(events_json)][:LEGISTAR_MAX]
+        skip = re.compile(LEGISTAR[code][4], re.I) if len(LEGISTAR[code]) > 4 else None
+        ids = [e["EventId"] for e in json.loads(events_json)
+               if not (skip and skip.search(e.get("EventBodyName") or ""))][:LEGISTAR_MAX]
     except (ValueError, KeyError, TypeError):
         return []
     items = {}
@@ -3064,7 +3123,7 @@ def participation_jurisdictions(path):
 ARCHIVE_SKIP = {"us"}
 # Places our own scrapers cover in full, so Open States' meetings for them are ignored. (Iowa is
 # not here: our scraper reads only its public hearings, Open States its committee meetings.)
-OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "vt", "mp", "nc", "oh", "pr", "chi", "cook", "cle", "cpd", "cps", "cta", "us", "usa"}       # federal comment periods are archived by the Federal Register
+OS_SKIP = {"il", "wa", "ma", "ak", "or", "ct", "dc", "mi", "vt", "mp", "nc", "oh", "pr", "chi", "cook", "cle", "cpd", "sea", "bos", "den", "atx", "cps", "cta", "us", "usa"}       # federal comment periods are archived by the Federal Register
 
 
 def _archive_record(h):
