@@ -613,6 +613,15 @@
   .mp-pass { fill: none; stroke: var(--mp-line); stroke-width: .7; opacity: .5; transform: translate(1.8px, 1.2px); pointer-events: none; }
   .mp-lines path { fill: none; stroke: var(--mp-line); stroke-linejoin: round; pointer-events: none; }
   .mp-lines .is-sel { stroke-width: 6.5; }
+  /* With a topic picked, the places that have hearings on it pulse: a wide green line fading in and out (opacity only),
+     paused off screen, a still wide line under reduced motion. The chips under the map pulse the same way. */
+  .mp-lines .is-pulse { stroke-width: 6; animation: mp-pulse 1.6s ease-in-out infinite; }
+  @keyframes mp-pulse { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+  .mp-map.is-off .is-pulse, .mp-more-box.is-off .mp-chip.is-hit::after { animation-play-state: paused; }
+  .mp-extra .mp-chip.is-hit { position: relative; }
+  .mp-extra .mp-chip.is-hit::after { content: ""; position: absolute; inset: -5px; border: 3px solid var(--mp-line); border-radius: inherit;
+    pointer-events: none; animation: mp-pulse 1.6s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { .mp-lines .is-pulse { animation: none; opacity: .7; } .mp-extra .mp-chip.is-hit::after { animation: none; } }
   .mp-lbl { font: 500 17px var(--z-font); fill: var(--z-ink); text-anchor: middle; pointer-events: none; paint-order: stroke; stroke: var(--mp-paper); stroke-width: 3px; }
   .mp-lbl.is-live { font-weight: 700; font-size: 19px; }
   /* On a phone the map is small: only the places with hearings keep a label, drawn bigger. */
@@ -624,28 +633,22 @@
   .mp-city-dot { fill: var(--z-ink); }
   .mp-city-lbl { font: 700 15px var(--z-font); fill: var(--z-ink); paint-order: stroke; stroke: var(--mp-paper); stroke-width: 4px; }
   .mp-city:focus-visible { outline: none; } .mp-city:focus-visible .mp-city-ring { stroke-width: 4; }
-  /* The place list wears Govbot's moving six-colour border (its "Download the data" pill): a conic gradient
-     spinning behind a paper-coloured select, transform only; paused off screen, still under reduced motion. */
-  .mp-rainbow { --rb: #5EBD3E, #FFB900, #F78200, #E23838, #973999, #009CDF, #5EBD3E;
-    position: relative; display: inline-flex; padding: 3px; border-radius: 999px; overflow: hidden; isolation: isolate; }
-  .mp-rainbow::before { content: ""; position: absolute; z-index: -1; left: 50%; top: 50%; width: 140%; aspect-ratio: 1;
-    background: conic-gradient(var(--rb)); transform: translate(-50%, -50%); animation: mp-spin 4s linear infinite; }
-  .mp-rainbow.is-off::before { animation-play-state: paused; }
-  @keyframes mp-spin { to { transform: translate(-50%, -50%) rotate(1turn); } }
-  @media (prefers-reduced-motion: reduce) { .mp-rainbow::before { animation: none; } }
-  /* Our own down-arrow (the browser's is faint on dark paper): a chevron in the ink colour, so it reads as a dropdown. */
-  .mp-rainbow::after { content: ""; position: absolute; right: 16px; top: 50%; width: 20px; height: 12px; transform: translateY(-50%);
-    background: var(--z-ink); pointer-events: none;
-    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 9'%3E%3Cpath d='M1.5 1.5 7 7l5.5-5.5' fill='none' stroke='black' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
-    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 9'%3E%3Cpath d='M1.5 1.5 7 7l5.5-5.5' fill='none' stroke='black' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; }
-  .mp-select { -webkit-appearance: none; appearance: none; min-height: 42px; max-width: 100%; padding: 6px 60px 6px 14px; border: 0; border-radius: 999px; background-color: var(--z-card);
-    background-image: var(--z-pencil); color: var(--z-ink); font: inherit; font-size: 15px; font-weight: 500; cursor: pointer; }
-  .mp-select:focus-visible { outline: 3px solid var(--z-ink); outline-offset: 3px; }
-  .mp-rainbow .mp-select { background-image: linear-gradient(var(--z-graphite-2), var(--z-graphite-2)), var(--z-pencil);
-    background-size: 1.5px 60%, auto; background-position: right 48px center, 0 0; background-repeat: no-repeat, repeat; }
-  .mp-all { font-weight: 500; }
-  .mp-all[hidden] { display: none; }
-  .mp-all[aria-pressed="true"] { border-width: 3.5px; font-weight: 700; box-shadow: 3px 4px 0 var(--z-press); }
+  /* Topics and More locations wear Govbot's moving six-colour border (its "Download the data" pill), as a squared outline:
+     a conic gradient spinning behind a paper-coloured inner box, transform only; paused off screen, still under reduced motion. */
+  .rb-box { --rb: #5EBD3E, #FFB900, #F78200, #E23838, #973999, #009CDF, #5EBD3E; --rb-fill: var(--z-paper);
+    position: relative; padding: 3px; border-radius: 3px; overflow: hidden; isolation: isolate; }
+  .rb-box[hidden] { display: none; }
+  .rb-box::before { content: ""; position: absolute; z-index: -1; left: 50%; top: 50%; width: 150%; aspect-ratio: 1;
+    background: conic-gradient(var(--rb)); transform: translate(-50%, -50%); animation: rb-spin 5s linear infinite; }
+  .rb-box.is-off::before { animation-play-state: paused; }
+  @keyframes rb-spin { to { transform: translate(-50%, -50%) rotate(1turn); } }
+  @media (prefers-reduced-motion: reduce) { .rb-box::before { animation: none; } }
+  .rb-in { background: var(--rb-fill); border-radius: 1px; padding: 10px 12px; }
+  .tp-box { margin: 0 0 16px; }
+  .tp-box .tp-row { margin: 0; }
+  .mp-more-box { --rb-fill: var(--z-card); margin-top: 12px; }
+  .mp-more-box .mp-more-h { margin: 0; }
+  .mp-extra .mp-chip { border: 2.5px solid var(--mp-line); }   /* every place green, whatever its hearings */
   .mp-more { margin-top: 14px; }
   /* "All upcoming hearings": sticky Jump-to pills (each place's colour and count), then one group per place. */
   .mp-jumpwrap { position: sticky; top: 0; z-index: 2; margin: 0 -22px 6px; }
@@ -741,8 +744,10 @@
   .faq-item p { margin: 0; font-size: 17px; line-height: 1.5; }
   .faq-places-h { margin: 34px 0 10px; font-size: 22px; font-weight: 500; }
   .faq-places { columns: 4 170px; column-gap: 22px; font-size: 16px; line-height: 1.9; }
-  .faq-places a { display: block; break-inside: avoid; text-decoration: underline; text-underline-offset: 3px; }
-  .faq-hint { display: inline-block; width: 100%; font-size: 14px; line-height: 1.4; margin-bottom: 6px; }   /* inline-block: the link's underline doesn't carry into it */
+  /* Each link only as wide as its words (display: table), so the space beside a name isn't a link. */
+  .faq-places a { display: table; break-inside: avoid; text-decoration: underline; text-underline-offset: 3px; }
+  .faq-place { display: block; break-inside: avoid; }
+  .faq-hint { display: block; font-size: 14px; line-height: 1.4; margin-bottom: 6px; }
   .mp-panel .hgroup { border: 0; padding: 0; background: none; }
   .mp-panel .hg-frame::before, .mp-panel .hg-frame::after { display: none; }
   .mp-panel .hgroup-head { padding-bottom: 8px; }
@@ -993,11 +998,8 @@
         <p>Tap a state, Chicago or the federal agencies to see the hearings coming up there and how to weigh in.</p>
       </div>
     </div>
-    <div class="tp-row" id="tp-row" role="group" aria-label="Filter hearings by topic" hidden><span class="tp-lbl" aria-hidden="true">Topics</span></div>
+    <div class="rb-box tp-box" id="tp-box" hidden><div class="tp-row rb-in" id="tp-row" role="group" aria-label="Filter hearings by topic"><span class="tp-lbl" aria-hidden="true">Topics</span></div></div>
     <div class="mp-tools">
-      <button type="button" class="mp-chip mp-all" id="mp-all" data-code="all">All upcoming hearings <span class="mp-chip-n" id="mp-all-n"></span></button>
-      <label class="gb-sr" for="mp-pick">Pick a state or place</label>
-      <span class="mp-rainbow" id="mp-rainbow"><select id="mp-pick" class="mp-select"><option value="">Or pick from the list…</option></select></span>
       <span class="asof" id="hearings-asof"></span>
       <button type="button" class="rss-link" id="rss-btn" aria-haspopup="dialog" aria-expanded="false"
               title="Follow every upcoming hearing in a feed reader">
@@ -1008,8 +1010,10 @@
     <div class="mp-grid">
       <div class="mp-mapcard z-card">
         <div class="mp-map" id="mp-map"></div>
-        <p class="mp-more-h" id="mp-extra-h">More locations:</p>
-        <div class="mp-extra" id="mp-extra" role="group" aria-labelledby="mp-extra-h"></div>
+        <div class="rb-box mp-more-box"><div class="rb-in">
+          <p class="mp-more-h" id="mp-extra-h">More locations:</p>
+          <div class="mp-extra" id="mp-extra" role="group" aria-labelledby="mp-extra-h"></div>
+        </div></div>
       </div>
       <div class="mp-panel z-card" id="mp-panel" tabindex="-1" aria-live="polite">
         <div class="gb-loading" id="hearings-loading">
@@ -1078,8 +1082,8 @@
     <h3 class="faq-places-h">How to take part</h3>
     <nav class="faq-places" aria-label="How to take part in each place">
 <!-- places:start -->
-      <a href="places/federal.html">Federal agencies <span class="faq-hint">Public comment on proposed rules, e.g. EPA, FAA</span></a>
-      <a href="places/congress.html">Congress <span class="faq-hint">Committee hearings, e.g. House Judiciary</span></a>
+      <span class="faq-place"><a href="places/federal.html">Federal agencies</a> <span class="faq-hint">Public comment on proposed rules, e.g. EPA, FAA</span></span>
+      <span class="faq-place"><a href="places/congress.html">Congress</a> <span class="faq-hint">Committee hearings, e.g. House Judiciary</span></span>
       <a href="places/alabama.html">Alabama</a>
       <a href="places/alaska.html">Alaska</a>
       <a href="places/arizona.html">Arizona</a>
@@ -1197,7 +1201,7 @@
       else if (!upcomingN.il) renderSlips({ hearings: [] });   // otherwise once Illinois's hearings load
       buildPlaces(data);
       buildMap(m.status === "fulfilled" ? m.value : null);
-      buildPicker();
+      watchRainbows();
       buildTopics();
       // With no place in the address, Illinois opens by default.
       openFromHash() || (places.il ? pick("il", false) : showIntro(data ? "" : "The hearings data didn\u2019t load right now, so the map shows how to take part in each place. Please try again shortly."));
@@ -1309,15 +1313,17 @@
         String(x.dataset.topic ? topicSel.has(x.dataset.topic) : !topicSel.size)));
       applyTopics();
     });
-    row.hidden = false;
+    $("tp-box").hidden = false;
   }
   // After the topics change: recount, redraw the map's outlines and labels, and redraw what the panel shows.
+  // With topics picked, the panel lists the places that have hearings on them; with none, it goes back to the
+  // last place picked (Illinois at first).
+  let lastPlace = "il";
   function applyTopics() {
     tally();
     paintMap();
-    fillPicker();
-    if (current === "all") pickAll(false);
-    else if (current) pick(current, false);
+    if (topicSel.size) showIntro("");
+    else if (places[lastPlace]) pick(lastPlace, false);
     else showIntro("");
   }
   // "Only hearings on: …", with a way back to every topic.
@@ -1883,9 +1889,14 @@
   function paintMap() {
     Object.keys(mapEls).forEach((c) => {
       const n = (places[c] && places[c].count) || 0;
+      const hit = topicSel.size > 0 && n > 0;   // a place with hearings on the topics picked: its count shows, its outline pulses
       mapEls[c].forEach((el) => {
         el.classList.toggle("is-live", !!n);
+        el.classList.toggle("is-hit", hit);
         if (el.tagName === "BUTTON") {
+          let cn = el.querySelector(".mp-chip-n");
+          if (hit && !cn) el.append(cn = eln("span", "mp-chip-n"));
+          if (cn) { cn.textContent = hit ? fmt(n) : ""; cn.hidden = !hit; }
           el.setAttribute("aria-label", placeName(c) + ": " + countLabel(n));
         } else {
           el.setAttribute("aria-label", el.dataset.name + ": " + countLabel(n));
@@ -1893,7 +1904,7 @@
         }
       });
       const t = mapLbls[c];
-      if (t) { t.textContent = t.dataset.abbr; t.classList.toggle("is-live", !!n); }
+      if (t) { t.textContent = t.dataset.abbr + (hit ? " · " + fmt(n) : ""); t.classList.toggle("is-live", !!n); }
     });
     drawLines();
   }
@@ -1901,41 +1912,35 @@
   function drawLines() {
     if (!mapLines) return;
     mapLines.textContent = "";
+    if (topicSel.size) Object.keys(mapEls).forEach((c) => {
+      const el = mapEls[c].find((x) => x.tagName === "path");
+      if (el && places[c] && places[c].count) svgEl("path", { d: el.getAttribute("d"), class: "is-pulse" }, mapLines);
+    });
     const sel = pickedCode && mapEls[pickedCode] && mapEls[pickedCode][0];
     if (sel && sel.tagName === "path") svgEl("path", { d: sel.getAttribute("d"), class: "is-sel" }, mapLines);
   }
 
-  // Every place in one list too (keyboard and screen-reader friendly), with hearings first.
-  function buildPicker() {
-    const rb = $("mp-rainbow");
-    if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => rb.classList.toggle("is-off", !e.isIntersecting)).observe(rb);
-    const all = $("mp-all");
-    all.addEventListener("click", () => pick("all", true));
-    const sel = $("mp-pick");
-    fillPicker();
-    sel.addEventListener("change", () => { if (sel.value) pick(sel.value, true); });
-  }
-  function fillPicker() {
-    const sel = $("mp-pick"), keep = sel.value;
-    while (sel.options.length > 1) sel.remove(1);
-    const codes = Object.keys(places).sort((a, b) => (places[b].count > 0) - (places[a].count > 0) || placeName(a).localeCompare(placeName(b)));
-    codes.forEach((c) => sel.append(new Option(placeName(c) + (places[c].count ? " · " + fmt(places[c].count) + " upcoming" : ""), c)));
-    sel.value = keep;
-    $("mp-all-n").textContent = fmt(totalUpcoming);
-    $("mp-all").hidden = !totalUpcoming && !topicSel.size;
+  // The moving borders and the map's pulse stop while off screen.
+  function watchRainbows() {
+    if (!("IntersectionObserver" in window)) return;
+    const io = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle("is-off", !e.isIntersecting)));
+    document.querySelectorAll(".rb-box, .mp-map").forEach((b) => io.observe(b));
   }
 
   // Before a place is picked: where the hearings are, as quick buttons.
   function showIntro(note) {
     current = null;
+    markPicked(null);
+    $("witness-slips").hidden = true;
     const panel = $("mp-panel");
     panel.textContent = "";
-    panel.append(eln("h3", "mp-h", "Where you can weigh in now"));
+    panel.append(eln("h3", "mp-h", topicSel.size ? "Where there are hearings on " + [...topicSel].map(topicLabel).join(", ") : "Where you can weigh in now"));
     if (note) panel.append(eln("p", "mp-p", note));
     topicNote(panel);
     const live = Object.keys(places).filter((c) => places[c].count).sort((a, b) => fedRank(a) - fedRank(b) || placeName(a).localeCompare(placeName(b)));
     if (live.length) {
-      panel.append(eln("p", "mp-p", "These places have hearings or comment periods coming up. Tap one, or any state on the map to see how to take part there."));
+      panel.append(eln("p", "mp-p", topicSel.size ? "Pick a place to see its hearings on " + ([...topicSel].length > 1 ? "these topics" : "this topic") + " and how to take part."
+        : "These places have hearings or comment periods coming up. Tap one, or any state on the map to see how to take part there."));
       const row = eln("div", "mp-quick");
       live.forEach((c) => {
         const b = eln("button", "mp-chip is-live");
@@ -1949,7 +1954,7 @@
       all.type = "button";
       all.addEventListener("click", () => pick("all", true));
       panel.append(all);
-    }
+    } else if (topicSel.size) panel.append(eln("p", "mp-p", "No hearings on these topics are posted right now. Pick another topic, or show every topic."));
   }
 
   // Show one place: who it is, how to take part, and its hearings.
@@ -1998,8 +2003,8 @@
     const p = places[code];
     if (!p) return;
     current = code;
+    lastPlace = code;
     markPicked(code);
-    $("mp-pick").value = code;
     const panel = $("mp-panel");
     panel.textContent = "";
     panel.scrollTop = 0;
@@ -2098,7 +2103,6 @@
     current = "all";
     const token = ++pickToken;
     markPicked("all");
-    $("mp-pick").value = "";
     const panel = $("mp-panel");
     panel.textContent = "";
     panel.append(eln("h3", "mp-h", "All upcoming hearings"));
@@ -2175,13 +2179,12 @@
   }
   // Mark the picked place on the map, its chip and the "All" button.
   function markPicked(code) {
-    pickedCode = code;
+    pickedCode = code;   // null: nothing picked (the topic list)
     drawLines();
     Object.keys(mapEls).forEach((c) => mapEls[c].forEach((el) => {
       el.classList.toggle("is-sel", c === code);
       if (el.tagName === "BUTTON") el.setAttribute("aria-pressed", String(c === code));
     }));
-    $("mp-all").setAttribute("aria-pressed", String(code === "all"));
   }
   // After a pick: the address bar names it, and on a phone the panel (under the map) comes into view.
   function settle(panel, code) {
