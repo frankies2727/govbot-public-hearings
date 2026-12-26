@@ -613,6 +613,15 @@
   .mp-pass { fill: none; stroke: var(--mp-line); stroke-width: .7; opacity: .5; transform: translate(1.8px, 1.2px); pointer-events: none; }
   .mp-lines path { fill: none; stroke: var(--mp-line); stroke-linejoin: round; pointer-events: none; }
   .mp-lines .is-sel { stroke-width: 6.5; }
+  /* With a topic picked, the places that have hearings on it pulse: a wide green line fading in and out (opacity only),
+     paused off screen, a still wide line under reduced motion. The chips under the map pulse the same way. */
+  .mp-lines .is-pulse { stroke-width: 6; animation: mp-pulse 1.6s ease-in-out infinite; }
+  @keyframes mp-pulse { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+  .mp-map.is-off .is-pulse, .mp-more-box.is-off .mp-chip.is-hit::after { animation-play-state: paused; }
+  .mp-extra .mp-chip.is-hit { position: relative; }
+  .mp-extra .mp-chip.is-hit::after { content: ""; position: absolute; inset: -5px; border: 3px solid var(--mp-line); border-radius: inherit;
+    pointer-events: none; animation: mp-pulse 1.6s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { .mp-lines .is-pulse { animation: none; opacity: .7; } .mp-extra .mp-chip.is-hit::after { animation: none; } }
   .mp-lbl { font: 500 17px var(--z-font); fill: var(--z-ink); text-anchor: middle; pointer-events: none; paint-order: stroke; stroke: var(--mp-paper); stroke-width: 3px; }
   .mp-lbl.is-live { font-weight: 700; font-size: 19px; }
   /* On a phone the map is small: only the places with hearings keep a label, drawn bigger. */
@@ -1307,11 +1316,14 @@
     $("tp-box").hidden = false;
   }
   // After the topics change: recount, redraw the map's outlines and labels, and redraw what the panel shows.
+  // With topics picked, the panel lists the places that have hearings on them; with none, it goes back to the
+  // last place picked (Illinois at first).
+  let lastPlace = "il";
   function applyTopics() {
     tally();
     paintMap();
-    if (current === "all") pickAll(false);
-    else if (current) pick(current, false);
+    if (topicSel.size) showIntro("");
+    else if (places[lastPlace]) pick(lastPlace, false);
     else showIntro("");
   }
   // "Only hearings on: …", with a way back to every topic.
@@ -1877,9 +1889,14 @@
   function paintMap() {
     Object.keys(mapEls).forEach((c) => {
       const n = (places[c] && places[c].count) || 0;
+      const hit = topicSel.size > 0 && n > 0;   // a place with hearings on the topics picked: its count shows, its outline pulses
       mapEls[c].forEach((el) => {
         el.classList.toggle("is-live", !!n);
+        el.classList.toggle("is-hit", hit);
         if (el.tagName === "BUTTON") {
+          let cn = el.querySelector(".mp-chip-n");
+          if (hit && !cn) el.append(cn = eln("span", "mp-chip-n"));
+          if (cn) { cn.textContent = hit ? fmt(n) : ""; cn.hidden = !hit; }
           el.setAttribute("aria-label", placeName(c) + ": " + countLabel(n));
         } else {
           el.setAttribute("aria-label", el.dataset.name + ": " + countLabel(n));
@@ -1887,7 +1904,7 @@
         }
       });
       const t = mapLbls[c];
-      if (t) { t.textContent = t.dataset.abbr; t.classList.toggle("is-live", !!n); }
+      if (t) { t.textContent = t.dataset.abbr + (hit ? " · " + fmt(n) : ""); t.classList.toggle("is-live", !!n); }
     });
     drawLines();
   }
@@ -1895,28 +1912,35 @@
   function drawLines() {
     if (!mapLines) return;
     mapLines.textContent = "";
+    if (topicSel.size) Object.keys(mapEls).forEach((c) => {
+      const el = mapEls[c].find((x) => x.tagName === "path");
+      if (el && places[c] && places[c].count) svgEl("path", { d: el.getAttribute("d"), class: "is-pulse" }, mapLines);
+    });
     const sel = pickedCode && mapEls[pickedCode] && mapEls[pickedCode][0];
     if (sel && sel.tagName === "path") svgEl("path", { d: sel.getAttribute("d"), class: "is-sel" }, mapLines);
   }
 
-  // The moving borders stop while off screen.
+  // The moving borders and the map's pulse stop while off screen.
   function watchRainbows() {
     if (!("IntersectionObserver" in window)) return;
     const io = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle("is-off", !e.isIntersecting)));
-    document.querySelectorAll(".rb-box").forEach((b) => io.observe(b));
+    document.querySelectorAll(".rb-box, .mp-map").forEach((b) => io.observe(b));
   }
 
   // Before a place is picked: where the hearings are, as quick buttons.
   function showIntro(note) {
     current = null;
+    markPicked(null);
+    $("witness-slips").hidden = true;
     const panel = $("mp-panel");
     panel.textContent = "";
-    panel.append(eln("h3", "mp-h", "Where you can weigh in now"));
+    panel.append(eln("h3", "mp-h", topicSel.size ? "Where there are hearings on " + [...topicSel].map(topicLabel).join(", ") : "Where you can weigh in now"));
     if (note) panel.append(eln("p", "mp-p", note));
     topicNote(panel);
     const live = Object.keys(places).filter((c) => places[c].count).sort((a, b) => fedRank(a) - fedRank(b) || placeName(a).localeCompare(placeName(b)));
     if (live.length) {
-      panel.append(eln("p", "mp-p", "These places have hearings or comment periods coming up. Tap one, or any state on the map to see how to take part there."));
+      panel.append(eln("p", "mp-p", topicSel.size ? "Pick a place to see its hearings on " + ([...topicSel].length > 1 ? "these topics" : "this topic") + " and how to take part."
+        : "These places have hearings or comment periods coming up. Tap one, or any state on the map to see how to take part there."));
       const row = eln("div", "mp-quick");
       live.forEach((c) => {
         const b = eln("button", "mp-chip is-live");
@@ -1930,7 +1954,7 @@
       all.type = "button";
       all.addEventListener("click", () => pick("all", true));
       panel.append(all);
-    }
+    } else if (topicSel.size) panel.append(eln("p", "mp-p", "No hearings on these topics are posted right now. Pick another topic, or show every topic."));
   }
 
   // Show one place: who it is, how to take part, and its hearings.
@@ -1979,6 +2003,7 @@
     const p = places[code];
     if (!p) return;
     current = code;
+    lastPlace = code;
     markPicked(code);
     const panel = $("mp-panel");
     panel.textContent = "";
@@ -2154,7 +2179,7 @@
   }
   // Mark the picked place on the map, its chip and the "All" button.
   function markPicked(code) {
-    pickedCode = code;
+    pickedCode = code;   // null: nothing picked (the topic list)
     drawLines();
     Object.keys(mapEls).forEach((c) => mapEls[c].forEach((el) => {
       el.classList.toggle("is-sel", c === code);

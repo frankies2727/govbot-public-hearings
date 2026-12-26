@@ -578,7 +578,11 @@ not archived (worked out every run). The index gives each hearing's topics as a 
 `topics`), and each hearing row shows its topics as tags under the committee (`.h-topics`, once per hearing; the bill
 lines no longer repeat their own Govbot tags), so the page recounts the map, chips, "All upcoming" and the intro without fetching anything
 (`tally`, `applyTopics`); a place's list and "All upcoming" show only matching hearings (`hasTopic`; cards cached per
-place + topics) under "Only hearings on … · Show every topic" (`topicNote`). On Dec 25, 2026, 131 of 381 hearings had a
+place + topics) under "Only hearings on … · Show every topic" (`topicNote`). **Picking a topic** turns the panel into the list of places with hearings on it ("Where there are hearings on
+Transportation", each with its count; `showIntro` reads the topics), and on the map those places **pulse** (a wide green
+line fading in and out, `.mp-lines .is-pulse`, opacity only; paused off screen; still under reduced motion) and show their
+count ("CO · 1"; the More locations chips get a count and a pulsing ring, `.is-hit`). Clearing the topics goes back to the
+last place picked (`lastPlace`, Illinois at first). On Dec 25, 2026, 131 of 381 hearings had a
 topic. Test `MorePlaces.test_topics`.
 
 **Search every hearing (Dec 2026).** A box in the hero (it pins under the header once scrolled past, compact, `pinSearch` / `.hh-search.is-pinned`; its slot keeps its height and `--pin-h` moves the sticky place pills and panel down; per request, so search is always in reach) ("Search every hearing") and a results page, `search.html?q=…`
