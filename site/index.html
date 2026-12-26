@@ -638,7 +638,7 @@
   .rb-box { --rb: #5EBD3E, #FFB900, #F78200, #E23838, #973999, #009CDF, #5EBD3E; --rb-fill: var(--z-paper);
     position: relative; padding: 3px; border-radius: 3px; overflow: hidden; isolation: isolate; }
   .rb-box[hidden] { display: none; }
-  .rb-box::before { content: ""; position: absolute; z-index: -1; left: 50%; top: 50%; width: 150%; aspect-ratio: 1;
+  .rb-box::before { content: ""; position: absolute; z-index: -1; left: 50%; top: 50%; width: var(--rb-d, 150%); aspect-ratio: 1;
     background: conic-gradient(var(--rb)); transform: translate(-50%, -50%); animation: rb-spin 5s linear infinite; }
   .rb-box.is-off::before { animation-play-state: paused; }
   @keyframes rb-spin { to { transform: translate(-50%, -50%) rotate(1turn); } }
@@ -658,6 +658,16 @@
   .mp-map.is-off .mp-city.is-hit .mp-city-ring { animation-play-state: paused; }
   @media (prefers-reduced-motion: reduce) { .mp-city.is-hit .mp-city-ring { animation: none; } }
   .mp-more-box .mp-more-h { margin: 0; }
+  .mp-more-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+  .mp-clear { min-height: 34px; padding: 3px 12px; font-size: 14px; }
+  .mp-clear[hidden] { display: none; }
+  /* A topic picked: places with none on it lose their letters and green line and can't be picked; chips grey out. */
+  .mp-svg.is-filtered .mp-sketch { display: none; }
+  .mp-st.is-dim { stroke: var(--z-graphite-2); stroke-opacity: .3; pointer-events: none; }
+  .mp-lbl.is-dim { display: none; }
+  .mp-city.is-dim { opacity: .3; pointer-events: none; }
+  .mp-city.is-dim .mp-city-lbl { display: none; }
+  .mp-extra .mp-chip:disabled { border-color: var(--z-graphite-2); color: var(--z-graphite-2); opacity: .55; cursor: not-allowed; box-shadow: none; }
   .mp-extra .mp-chip { border: 2.5px solid var(--mp-line); }   /* every place green, whatever its hearings */
   .mp-more { margin-top: 14px; }
   /* "All upcoming hearings": sticky Jump-to pills (each place's colour and count), then one group per place. */
@@ -1037,7 +1047,8 @@
       <div class="mp-mapcard z-card">
         <div class="mp-map" id="mp-map"></div>
         <div class="rb-box mp-more-box"><div class="rb-in">
-          <p class="mp-more-h" id="mp-extra-h">More public hearings:</p>
+          <div class="mp-more-top"><p class="mp-more-h" id="mp-extra-h">More public hearings:</p>
+            <button type="button" class="clear-btn mp-clear" id="mp-clear" hidden>Clear filters</button></div>
           <div class="mp-extra" id="mp-extra" role="group" aria-labelledby="mp-extra-h"></div>
         </div></div>
       </div>
@@ -1357,6 +1368,7 @@
       applyTopics();
     });
     $("tp-box").hidden = false;
+    $("mp-clear").addEventListener("click", () => row.querySelector('button[data-topic=""]').click());
   }
   // After the topics change: recount, redraw the map's outlines and labels, and redraw what the panel shows.
   // With topics picked, the panel lists the places that have hearings on them; with none, it goes back to the
@@ -1923,10 +1935,10 @@
         });
         paintMap();
       });
-      svg.addEventListener("click", (e) => { const el = e.target.closest("[data-code]"); if (el) pick(el.dataset.code, true); });
+      svg.addEventListener("click", (e) => { const el = e.target.closest("[data-code]:not(.is-dim)"); if (el) pick(el.dataset.code, true); });
       svg.addEventListener("keydown", (e) => {
         if (e.key !== "Enter" && e.key !== " ") return;
-        const el = e.target.closest("[data-code]"); if (!el) return;
+        const el = e.target.closest("[data-code]:not(.is-dim)"); if (!el) return;
         e.preventDefault(); pick(el.dataset.code, true);
       });
     } else {
@@ -1953,9 +1965,13 @@
     Object.keys(mapEls).forEach((c) => {
       const n = (places[c] && places[c].count) || 0;
       const hit = topicSel.size > 0 && n > 0;   // a place with hearings on the topics picked: its count shows, its outline pulses
+      const off = topicSel.size > 0 && !n;      // none on those topics: no letters, no green line, can't be picked
       mapEls[c].forEach((el) => {
         el.classList.toggle("is-live", !!n);
         el.classList.toggle("is-hit", hit);
+        el.classList.toggle("is-dim", off);
+        if (el.tagName === "BUTTON") el.disabled = off;
+        else { el.setAttribute("tabindex", off ? "-1" : "0"); if (off) el.setAttribute("aria-disabled", "true"); else el.removeAttribute("aria-disabled"); }
         if (el.tagName === "BUTTON") {
           let cn = el.querySelector(".mp-chip-n");
           if (hit && !cn) el.append(cn = eln("span", "mp-chip-n"));
@@ -1967,8 +1983,11 @@
         }
       });
       const t = mapLbls[c];
-      if (t) { t.textContent = t.dataset.abbr + (hit ? " · " + fmt(n) : ""); t.classList.toggle("is-live", !!n); }
+      if (t) { t.textContent = t.dataset.abbr + (hit ? " · " + fmt(n) : ""); t.classList.toggle("is-live", !!n); t.classList.toggle("is-dim", off); }
     });
+    const svg = document.querySelector(".mp-svg");
+    if (svg) svg.classList.toggle("is-filtered", topicSel.size > 0);
+    $("mp-clear").hidden = !topicSel.size;
     drawLines();
   }
   let pickedCode = null;
@@ -1988,6 +2007,14 @@
     if (!("IntersectionObserver" in window)) return;
     const io = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle("is-off", !e.isIntersecting)));
     document.querySelectorAll(".rb-box, .mp-map").forEach((b) => io.observe(b));
+    // The spinning square must cover the box's corners whatever its shape (a tall box on a phone): its diagonal.
+    if ("ResizeObserver" in window) {
+      const fit = new ResizeObserver((es) => es.forEach((e) => {
+        const r = e.target.getBoundingClientRect();
+        e.target.style.setProperty("--rb-d", Math.ceil(Math.hypot(r.width, r.height)) + 2 + "px");
+      }));
+      document.querySelectorAll(".rb-box").forEach((b) => fit.observe(b));
+    }
   }
 
   // Before a place is picked: where the hearings are, as quick buttons.
