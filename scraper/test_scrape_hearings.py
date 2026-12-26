@@ -290,6 +290,7 @@ class Snapshot(unittest.TestCase):
     def test_offline_build_matches_snapshot(self):
         from datetime import datetime, timezone
         hearings = main.build_from_fixtures(RAW)
+        main.add_topics(hearings)                     # as main() does before assemble
         doc = main.assemble(hearings, ["us", "il", "wa", "ma", "ak", "chi"], "fixtures (offline snapshot)",
                             datetime(2026, 8, 28, tzinfo=timezone.utc))
         expected = json.loads(EXPECTED.read_text())
