@@ -1,0 +1,102 @@
+{
+  "bills": [
+    {
+      "id": "Appt 03705",
+      "slips": null,
+      "title": "Reappointment of Joel C. Ing as member, Housing Levy Oversight Committee, for a term to December 31, 2029.",
+      "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17754&GUID=7B89DECD-85D9-4BA2-9E91-423203AE375A"
+    },
+    {
+      "id": "Appt 03706",
+      "slips": null,
+      "title": "Reappointment of James W. Lovell as member, Housing Levy Oversight Committee, for a term to December 31, 2029.",
+      "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17756&GUID=EB62D261-F403-4AA4-B424-2FA33EF934E2"
+    },
+    {
+      "id": "Appt 03707",
+      "slips": null,
+      "title": "Reappointment of Patience M. Malaba as member, Housing Levy Oversight Committee, for a term to December 31, 2029.",
+      "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17755&GUID=D305F692-F224-4C1E-9B4A-4AE3B16B29A8"
+    },
+    {
+      "id": "Appt 03708",
+      "slips": null,
+      "title": "Reappointment of Noah Fay as member, Housing Levy Oversight Committee, for a term to December 31, 2029.",
+      "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17786&GUID=8B31F08D-CA88-40F1-9A00-F64377C90151"
+    },
+    {
+      "id": "Appt 03709",
+      "slips": null,
+      "title": "Reappointment of Andrea Caupain Sanderson as member, Housing Levy Oversight Committee, for a term to December 31, 2029.",
+      "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17785&GUID=C6A8A4AA-E396-446A-B75D-1EFB20DF5F22"
+    },
+    {
+      "id": "Appt 03710",
+      "slips": null,
+      "title": "Reappointment of Clover Thurk as member, Housing Levy Oversight Committee, for a term to December 31, 2029.",
+      "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17782&GUID=7A9298A8-869B-47BE-A3EC-556C7E83F561"
+    },
+    {
+      "id": "Appt 03699",
+      "slips": null,
+      "title": "Appointment of Rik Deskin as member, Seattle Film Commission, for a term to April 23, 2027.",
+      "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17752&GUID=24272D8B-F052-4E37-9E0B-92E21CD19F4C"
+    },
+    {
+      "id": "Appt 03700",
+      "slips": null,
+      "title": "Appointment of Anna Lee du Mas as member, Seattle Film Commission, for a term to April 23, 2027.",
+      "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17758&GUID=C1329867-79EA-407F-BA0D-AA252621249E"
+    },
+    {
+      "id": "Appt 03701",
+      "slips": null,
+      "title": "Appointment of Jamil Suleman as member, Seattle Film Commission, for a term to April 23, 2027.",
+      "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17759&GUID=D823B041-2ABF-4723-A7F0-E419578F0A6D"
+    },
+    {
+      "id": "Appt 03702",
+      "slips": null,
+      "title": "Reappointment of Champ Ensminger as member, Seattle Film Commission, for a term to April 23, 2029.",
+      "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17750&GUID=BAB194C7-088F-41B1-ACEB-862AA649B851"
+    },
+    {
+      "id": "Appt 03703",
+      "slips": null,
+      "title": "Reappointment of Mark A. Freid as member, Seattle Film Commission, for a term to April 23, 2029.",
+      "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17751&GUID=76688E9B-190B-4970-9D4B-37A314EC4D86"
+    },
+    {
+      "id": "Appt 03704",
+      "slips": null,
+      "title": "Reappointment of Michael Huang as member, Seattle Film Commission, for a term to April 23, 2029.",
+      "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17753&GUID=C80A1C66-485D-43F7-B0D7-467394FFE873"
+    },
+    {
+      "id": "CB 121334",
+      "slips": null,
+      "title": "An ordinance relating to land use and zoning; allowing certain applicants to elect to use, as an alternative to standard mandatory housing affordability payment calculation amounts under Chapter 23.58C of the Seattle…",
+      "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17693&GUID=8306755C-7223-4996-A768-2550783B57D1"
+    },
+    {
+      "id": "Res 32225",
+      "slips": null,
+      "title": "A resolution establishing the Council’s intent to consider an inclusionary requirement for new market rate residential development in the Neighborhood Residential zone to mitigate the impact of new market rate…",
+      "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17688&GUID=F1887D2F-AD2C-4B66-A64B-D818CA251494"
+    }
+  ],
+  "chamber": "other",
+  "committee": "City Council",
+  "details_url": null,
+  "first_seen": "2026-12-26T05:56:49Z",
+  "id": "sea-lg-6968",
+  "jurisdiction": "sea",
+  "location": "Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104",
+  "scheduled_display": "2027-01-12T14:00:00",
+  "scheduled_iso": "2027-01-12T14:00:00",
+  "source": "seattle.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/Los_Angeles",
+  "title": "",
+  "witness_slip_url": null
+}

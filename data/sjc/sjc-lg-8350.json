@@ -1,0 +1,42 @@
+{
+  "bills": [
+    {
+      "id": "ROGC 27-007",
+      "slips": null,
+      "title": "Review January 12, 2027 Final Agenda. a. Add New Items to Final Agenda b. Assign \"Time Certain\" to Agenda Items (if needed) c. Review of Notice of Waiver Requirements for Agenda Items or Documents (if needed)",
+      "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16638&GUID=8AD18084-B4C1-4C94-8F35-69FBD6DF0EE0"
+    },
+    {
+      "id": "ROGC 27-008",
+      "slips": null,
+      "title": "Review January 19, 2027 Draft Agenda - Cancelled.",
+      "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16639&GUID=44E9C093-90E9-444A-AF2B-99AB7D31E972"
+    },
+    {
+      "id": "ROGC 27-012",
+      "slips": null,
+      "title": "The Public Record for December 3, 2026 - December 22, 2026. (City Clerk)",
+      "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16643&GUID=8A4E356C-FE79-4CDF-8948-E613DD421C90"
+    },
+    {
+      "id": "ROGC 27-009",
+      "slips": null,
+      "title": "Release Date for Study Session. (City Manager)",
+      "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16640&GUID=27144D1D-6A94-4AA2-BD31-C4B7B9DFD950"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Joint Meeting for the Rules and Open Government Committee and Committee of the Whole",
+  "details_url": "https://sanjose.legistar.com/MeetingDetail.aspx?LEGID=8350&GID=317&G=920296E4-80BE-4CA2-A78F-32C5EFCF78AF",
+  "first_seen": "2026-12-26T05:56:49Z",
+  "id": "sjc-lg-8350",
+  "jurisdiction": "sjc",
+  "location": "Hybrid Meeting - Council Chambers and Virtually https://sanjoseca.zoom.us/j/96135272141, San José City Hall, 200 E. Santa Clara Street",
+  "scheduled_display": "2027-01-06T14:00:00",
+  "scheduled_iso": "2027-01-06T14:00:00",
+  "source": "sanjose.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/Los_Angeles",
+  "title": "On the agenda: Cable Channel 24; https://www.sanjoseca.gov/news-stories/watch-a-meeting; https://www.youtube.com/CityofSanJoseCalifornia Not available Not available How to submit written Public…; By email to city.clerk@sanjoseca.gov by 8:00 a.m. the day of the meeting …",
+  "witness_slip_url": null
+}

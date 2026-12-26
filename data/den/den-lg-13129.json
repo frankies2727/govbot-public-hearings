@@ -1,0 +1,36 @@
+{
+  "bills": [
+    {
+      "id": "26-1951",
+      "slips": null,
+      "title": "Approves a contract with Brothers Redevelopment, Inc. for $1,055,954.00 with an end date of 12-31-2029 to address the needs of Denver homeowners facing housing instability as a result of financial hardship, citywide…",
+      "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58090&GUID=624210B8-7B81-4022-8AE6-77F735869857"
+    },
+    {
+      "id": "26-1952",
+      "slips": null,
+      "title": "Amends a contract with Brothers Redevelopment, INC to add $3,620,000.00 for a new total of $13,719,685.00 and add 12 months for a new end date 3-31-2028 to provide Temporary Rental and Utility Assistance (TRUA) that…",
+      "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58091&GUID=69280115-7D07-4F7E-ACE2-47C3E507B200"
+    },
+    {
+      "id": "26-1953",
+      "slips": null,
+      "title": "Amends a contract with The Community Firm (dba Community Economic Defense Project) to add $600,000.00 for a new total of $2,865,224.00 and to add 12 months for a new end date of 12-31-2027 to provide information on and…",
+      "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58092&GUID=C243F5D8-E5B8-458E-8A87-B1C797EE2E6F"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Community Planning and Housing",
+  "details_url": "https://denver.legistar.com/MeetingDetail.aspx?LEGID=13129&GID=655&G=928A1C29-26D7-4A5D-8DD4-947A533B1CC6",
+  "first_seen": "2026-12-26T05:56:49Z",
+  "id": "den-lg-13129",
+  "jurisdiction": "den",
+  "location": "City & County Building, Room 391",
+  "scheduled_display": "2026-12-29T13:30:00",
+  "scheduled_iso": "2026-12-29T13:30:00",
+  "source": "denver.legistar.com",
+  "status": "canceled",
+  "timezone": "America/Denver",
+  "title": "Committee canceled. Consent agenda included.",
+  "witness_slip_url": null
+}

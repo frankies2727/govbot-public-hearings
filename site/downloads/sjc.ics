@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Govbot//Public Hearings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San José City Council hearings · Govbot
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sjc-lg-8350@govbot-public-hearings
+DTSTAMP:20261226T055649Z
+DTSTART:20270106T220000Z
+SUMMARY:Joint Meeting for the Rules and Open Government Committee and Commi
+ ttee of the Whole
+DESCRIPTION:On the agenda: Cable Channel 24\; https://www.sanjoseca.gov/new
+ s-stories/watch-a-meeting\; https://www.youtube.com/CityofSanJoseCaliforni
+ a Not available Not available How to submit written Public…\; By email t
+ o city.clerk@sanjoseca.gov by 8:00 a.m. the day of the meeting …\nBills:
+  ROGC 27-007\, ROGC 27-008\, ROGC 27-012\, ROGC 27-009\nhttps://sanjose.le
+ gistar.com/MeetingDetail.aspx?LEGID=8350&GID=317&G=920296E4-80BE-4CA2-A78F
+ -32C5EFCF78AF
+LOCATION:Hybrid Meeting - Council Chambers and Virtually https://sanjoseca.
+ zoom.us/j/96135272141\, San José City Hall\, 200 E. Santa Clara Street
+URL:https://sanjose.legistar.com/MeetingDetail.aspx?LEGID=8350&GID=317&G=92
+ 0296E4-80BE-4CA2-A78F-32C5EFCF78AF
+END:VEVENT
+BEGIN:VEVENT
+UID:sjc-lg-8325@govbot-public-hearings
+DTSTAMP:20261226T055649Z
+DTSTART:20270112T213000Z
+SUMMARY:City Council
+DESCRIPTION:Closed Session at 9:30 a.m.\nBills: 26-602\, 27-021\, 27-024\, 
+ 27-001\, 27-002\, 27-003\, 27-007\, 27-008\, 27-010\, 27-009\, 27-011\, 27
+ -015\, 27-022\, 27-016\, 27-017\, 27-018\, 27-019\, 27-020\nhttps://sanjos
+ e.legistar.com/MeetingDetail.aspx?LEGID=8325&GID=317&G=920296E4-80BE-4CA2-
+ A78F-32C5EFCF78AF
+LOCATION:Hybrid Meeting - Council Chambers and Virtually https://sanjoseca.
+ zoom.us/j/94615177558\, San José City Hall\, 200 E. Santa Clara Street
+URL:https://sanjose.legistar.com/MeetingDetail.aspx?LEGID=8325&GID=317&G=92
+ 0296E4-80BE-4CA2-A78F-32C5EFCF78AF
+END:VEVENT
+END:VCALENDAR

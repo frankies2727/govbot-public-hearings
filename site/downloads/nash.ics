@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Govbot//Public Hearings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nashville Metropolitan Council hearings · Govbot
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:nash-lg-2443@govbot-public-hearings
+DTSTAMP:20261226T055649Z
+DTSTART:20270108T000000Z
+SUMMARY:Metropolitan Council
+DESCRIPTION:Special Called Meeting\nBills: Public Comment Period\, RS2026-2
+ 472\, RS2026-2473\nhttps://nashville.legistar.com/MeetingDetail.aspx?LEGID
+ =2443&GID=787&G=99456586-FDA1-4896-A3EB-8389754A06F8
+LOCATION:David Scobey Council Chamber\, Historic Metro Courthouse\, 1 Publi
+ c Square
+URL:https://nashville.legistar.com/MeetingDetail.aspx?LEGID=2443&GID=787&G=
+ 99456586-FDA1-4896-A3EB-8389754A06F8
+END:VEVENT
+END:VCALENDAR

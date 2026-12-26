@@ -1,0 +1,42 @@
+{
+  "bills": [
+    {
+      "id": "27-0336",
+      "slips": null,
+      "title": "Approval Of The Draft Minutes From The Committee Meeting Of December 17, 2026",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37843&GUID=622B421B-322D-4EAD-8F47-1E1A8AECEBF3"
+    },
+    {
+      "id": "27-0337",
+      "slips": null,
+      "title": "Determination Of Schedule Of Outstanding Committee Items",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37844&GUID=7622D02F-AC6D-4B81-86F7-05BC75A8FBF1"
+    },
+    {
+      "id": "27-0338",
+      "slips": null,
+      "title": "Review Of Draft Agendas, Pending Lists, City Council And Committee Meetings",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37845&GUID=80C84A4E-8F35-4878-89AB-A1342BCF3656"
+    },
+    {
+      "id": "27-0318",
+      "slips": null,
+      "title": "Subject: César E. Chávez Branch Library And Park Renaming From: Oakland Public Library And Councilmember Gallo Recommendation: Adopting A Resolution: (1) Renaming César E. Chávez Branch Library To Fruitvale Branch…",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37823&GUID=F7B8B20B-D588-4460-B258-F003A4385623"
+    }
+  ],
+  "chamber": "other",
+  "committee": "*Rules & Legislation Committee",
+  "details_url": "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9642&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E",
+  "first_seen": "2026-12-26T05:56:49Z",
+  "id": "oak-lg-9642",
+  "jurisdiction": "oak",
+  "location": "City Council Chamber, 3rd Floor, Oakland City Hall, 1 Frank H. Ogawa Plaza",
+  "scheduled_display": "2027-01-07T10:30:00",
+  "scheduled_iso": "2027-01-07T10:30:00",
+  "source": "oakland.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/Los_Angeles",
+  "title": "",
+  "witness_slip_url": null
+}

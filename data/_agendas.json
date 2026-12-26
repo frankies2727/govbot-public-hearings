@@ -1,10 +1,24 @@
 {
+  "https://alaleg.gov/schedule/2926": [
+    [
+      "",
+      false
+    ],
+    "2026-12-26"
+  ],
+  "https://alaleg.gov/schedule/2927": [
+    [
+      "",
+      false
+    ],
+    "2026-12-26"
+  ],
   "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=01FCA74E-13FE-F111-A2D0-001DD803894A": [
     [
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=0998B4C9-E3FE-F111-A2D0-001DD803894A": [
     [
@@ -32,7 +46,7 @@
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=83FCFFF3-57FD-F111-A2D0-001DD80FDAD3": [
     [
@@ -53,7 +67,7 @@
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=C3DD2EB9-FEFE-F111-A2D0-001DD80EFCF5": [
     [
@@ -151,7 +165,7 @@
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3006&et=2": [
     [
@@ -243,6 +257,20 @@
       false
     ],
     "2026-12-24"
+  ],
+  "https://kansascity.legistar.com/MeetingDetail.aspx?LEGID=19703&GID=821&G=D2E89A09-8736-4EFB-B4AE-572E0903BD5A": [
+    [
+      "",
+      false
+    ],
+    "2026-12-26"
+  ],
+  "https://kansascity.legistar.com/MeetingDetail.aspx?LEGID=19704&GID=821&G=D2E89A09-8736-4EFB-B4AE-572E0903BD5A": [
+    [
+      "",
+      false
+    ],
+    "2026-12-26"
   ],
   "https://leg.colorado.gov/agenda/committee/2026121015345721": [
     [
@@ -356,33 +384,33 @@
     ],
     "2026-12-24"
   ],
-  "https://sdlegislature.gov/Interim/Committee/497/Detail": [
+  "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9641&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E": [
     [
-      "",
+      "Amending Ordinance No. 13898 C.M.S. To Provide Wage Increases For The Unrepresented Chief of Police And…; Amending Ordinance No. 13910 C.M.S. To Provide Wage Increases For The Unrepresented Assistant Fire Chief,…; Amending Ordinance No. 13910 C.M.S. To Provide Wage Increases For Employees In Unrepresented Classification…",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
-  "https://sdlegislature.gov/Interim/Committee/499/Detail": [
+  "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9642&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E": [
     [
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
-  "https://sdlegislature.gov/Interim/Committee/521/Detail": [
+  "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3897&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6": [
     [
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
-  "https://sdlegislature.gov/Interim/Committee/522/Detail": [
+  "https://sanjose.legistar.com/MeetingDetail.aspx?LEGID=8350&GID=317&G=920296E4-80BE-4CA2-A78F-32C5EFCF78AF": [
     [
-      "",
-      false
+      "Cable Channel 24; https://www.sanjoseca.gov/news-stories/watch-a-meeting; https://www.youtube.com/CityofSanJoseCalifornia Not available Not available How to submit written Public…; By email to city.clerk@sanjoseca.gov by 8:00 a.m. the day of the meeting …",
+      true
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://sdlegislature.gov/api/Documents/310737.html": [
     [
@@ -412,6 +440,20 @@
     ],
     "2026-12-23"
   ],
+  "https://sdlegislature.gov/api/Documents/311381.html": [
+    [
+      "",
+      false
+    ],
+    "2026-12-26"
+  ],
+  "https://sdlegislature.gov/api/Documents/311398.html": [
+    [
+      "",
+      false
+    ],
+    "2026-12-26"
+  ],
   "https://sdlegislature.gov/api/Documents/311467.html": [
     [
       "",
@@ -438,14 +480,14 @@
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://www.flsenate.gov/Committees/Show/ED/2027": [
     [
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://www.leg.mn.gov/cal?type=single&mtgid=c_2228": [
     [
@@ -466,35 +508,35 @@
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://www.leg.mn.gov/cal?type=single&mtgid=c_2352": [
     [
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://www.leg.mn.gov/cal?type=single&mtgid=c_2353": [
     [
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://www.leg.mn.gov/cal?type=single&mtgid=c_2354": [
     [
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://www.leg.mn.gov/cal?type=single&mtgid=c_2355": [
     [
       "Review voting procedures; Voting For more agenda information, click here INTERPRETATION SERVICES, ACCESSIBILITY, AND ACCOMMODATION…",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://www.leg.mn.gov/cal?type=single&mtgid=c_2356": [
     [
@@ -557,35 +599,35 @@
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://www.legmt.gov/event/s-education-and-cultural-resources-eds/": [
     [
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-2/": [
     [
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-3/": [
     [
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://www.legmt.gov/event/s-energy-and-telecommunications-ens/": [
     [
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://www.legmt.gov/event/s-fish-and-game-fis/": [
     [
@@ -634,14 +676,14 @@
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://www.legmt.gov/event/s-legislative-administration-les/": [
     [
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ],
   "https://www.legmt.gov/event/s-public-health-welfare-and-safety-phs/": [
     [
@@ -739,6 +781,6 @@
       "",
       false
     ],
-    "2026-12-22"
+    "2026-12-26"
   ]
 }

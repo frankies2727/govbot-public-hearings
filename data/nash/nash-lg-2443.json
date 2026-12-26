@@ -1,0 +1,36 @@
+{
+  "bills": [
+    {
+      "id": "Public Comment Period",
+      "slips": null,
+      "title": "Members of the public, who are Tennessee residents, wishing to speak may sign-up at a table outside of the Council Chamber from 5:00 p.m. to 6:00 p.m. on the day of the Council meeting. Public Comment is limited to…",
+      "url": "https://nashville.legistar.com/LegislationDetail.aspx?ID=16408&GUID=F8025E3E-24E0-478C-A4B9-210D45655D37"
+    },
+    {
+      "id": "RS2026-2472",
+      "slips": null,
+      "title": "A resolution proposing an amendment to the Metropolitan Charter of The Metropolitan Government of Nashville and Davidson County, to be submitted to the qualified voters of Davidson County at the August 5, 2027…",
+      "url": "https://nashville.legistar.com/LegislationDetail.aspx?ID=21620&GUID=188E3424-71FC-48CC-944C-636B289217B3"
+    },
+    {
+      "id": "RS2026-2473",
+      "slips": null,
+      "title": "A resolution establishing the size and composition of the Metropolitan Council pursuant to Tennessee Code Annotated § 7-1-113; directing the Metropolitan Planning Department to prepare a Council redistricting plan…",
+      "url": "https://nashville.legistar.com/LegislationDetail.aspx?ID=21622&GUID=18FD69DC-D8BB-4914-B5C6-EB17768FC112"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Metropolitan Council",
+  "details_url": "https://nashville.legistar.com/MeetingDetail.aspx?LEGID=2443&GID=787&G=99456586-FDA1-4896-A3EB-8389754A06F8",
+  "first_seen": "2026-12-26T05:56:49Z",
+  "id": "nash-lg-2443",
+  "jurisdiction": "nash",
+  "location": "David Scobey Council Chamber, Historic Metro Courthouse, 1 Public Square",
+  "scheduled_display": "2027-01-07T18:00:00",
+  "scheduled_iso": "2027-01-07T18:00:00",
+  "source": "nashville.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/Chicago",
+  "title": "Special Called Meeting",
+  "witness_slip_url": null
+}

@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://alaleg.gov/schedule/meetings",
   "chamber": "other",
   "committee": "Contract Review Permanent Legislative Oversight Committee Meeting",
+  "details_url": "https://alaleg.gov/schedule/2926",
   "first_seen": "2026-12-07T20:57:45Z",
   "id": "al-os-0b7ccc730393",
   "jurisdiction": "al",

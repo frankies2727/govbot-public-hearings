@@ -1,0 +1,78 @@
+{
+  "bills": [
+    {
+      "id": "27-0315",
+      "slips": null,
+      "title": "Subject: Amending And Restating The City Council’s Rules Of Procedure From: Council President Jenkins Recommendation: Adopt A Resolution Amending And Restating The Council’s Rules Of Procedure In Their Entirety In…",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37820&GUID=E6C60AE9-CB23-417F-B0ED-45D277D857B0"
+    },
+    {
+      "id": "27-0321",
+      "slips": null,
+      "title": "Approval Of The Draft Minutes From The Special Meeting Of December 15, 2026 At 12:30PM And The Meeting Of December 15, 2026 At 3:30PM.",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37826&GUID=805D4AED-BBCA-4333-9827-7AA94D41DE28"
+    },
+    {
+      "id": "27-0322",
+      "slips": null,
+      "title": "Subject: Declaration Of A Local Emergency Due To AIDS Epidemic From: Office Of The Council President Recommendation: Adopt A Resolution Renewing And Continuing The City Council's Declaration Of A Local Emergency Due To…",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37827&GUID=095851E9-1109-4F3C-9467-6ED009A0F4C2"
+    },
+    {
+      "id": "27-0323",
+      "slips": null,
+      "title": "Subject: Declaration Of Medical Cannabis Health Emergency From: Office Of The Council President Recommendation: Adopt A Resolution Renewing The City Council's Declaration Of A Local Public Health Emergency With Respect…",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37828&GUID=C1DECA74-F708-45C1-BC17-51540716100E"
+    },
+    {
+      "id": "27-0324",
+      "slips": null,
+      "title": "Subject: Declaration Of A Local Emergency On Homelessness From: Office Of The Council President Recommendation: Adopt A Resolution Renewing And Continuing The City Council's Declaration Of A Local Emergency Due To The…",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37829&GUID=A0F3B5E1-E8A0-4608-AE38-91D8056CC48A"
+    },
+    {
+      "id": "27-0316",
+      "slips": null,
+      "title": "Subject: A Presentation By Assemblymember Wicks From: Council President Kevin Jenkins Recommendation: Receive A Presentation By California State Assemblymember Buffy Wicks (District 14) On Legislative Priorities…",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37821&GUID=2377F981-D855-4509-82EA-7CE052542210"
+    },
+    {
+      "id": "27-0234",
+      "slips": null,
+      "title": "Subject: Salary Ordinance Amendment For Various Classifications From: Human Resources Management Department Recommendation: Adopt An Ordinance Amending The Salary Schedule Of Ordinance No. 12187 C.M.S. (“Salary…",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37737&GUID=1E40FF1D-529B-47E5-9180-347906AA7C34"
+    },
+    {
+      "id": "27-0327",
+      "slips": null,
+      "title": "Subject: Resolution Recognizing January 2027 As National Human Trafficking Prevention Month In The City Of Oakland From: Councilmember Wang Recommendation: Adopt A Resolution Recognizing January 2027 As National Human…",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37833&GUID=C3231C45-78BC-4CCE-8B04-4B0A3E3A7B25"
+    },
+    {
+      "id": "27-0331",
+      "slips": null,
+      "title": "Subject: Approve Amendments To The Salary Ordinance And Other Related Ordinances To Provide Wage Increases For The Unrepresented Employees In UN1, UR1, UU1, And US1 From: Human Resources Management Department…",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37838&GUID=6B960096-DADE-45C5-9B9A-40F19035CEF2"
+    },
+    {
+      "id": "27-0335",
+      "slips": null,
+      "title": "Subject: Resolution Honoring Mr. Willie George Dixon From: Councilmember Ken Houston Recommendation: Adopt A Resolution Honoring Mr. Willie George Dixon, The Longest Living Member Of The International Longshore And…",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37842&GUID=2B14A17F-6866-4D4D-91DE-C0F795455E8D"
+    }
+  ],
+  "chamber": "other",
+  "committee": "* Concurrent Meeting of the Oakland Redevelopment Successor Agency and the City Council",
+  "details_url": "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9641&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E",
+  "first_seen": "2026-12-26T05:56:49Z",
+  "id": "oak-lg-9641",
+  "jurisdiction": "oak",
+  "location": "City Council Chamber, 3rd Floor, Oakland City Hall, 1 Frank H. Ogawa Plaza",
+  "scheduled_display": "2027-01-05T15:30:00",
+  "scheduled_iso": "2027-01-05T15:30:00",
+  "source": "oakland.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/Los_Angeles",
+  "title": "On the agenda: Amending Ordinance No. 13898 C.M.S. To Provide Wage Increases For The Unrepresented Chief of Police And…; Amending Ordinance No. 13910 C.M.S. To Provide Wage Increases For The Unrepresented Assistant Fire Chief,…; Amending Ordinance No. 13910 C.M.S. To Provide Wage Increases For Employees In Unrepresented Classification…",
+  "witness_slip_url": null
+}

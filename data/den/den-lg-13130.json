@@ -1,0 +1,17 @@
+{
+  "bills": [],
+  "chamber": "other",
+  "committee": "Parks, Art and Culture",
+  "details_url": "https://denver.legistar.com/MeetingDetail.aspx?LEGID=13130&GID=655&G=928A1C29-26D7-4A5D-8DD4-947A533B1CC6",
+  "first_seen": "2026-12-26T05:56:49Z",
+  "id": "den-lg-13130",
+  "jurisdiction": "den",
+  "location": "City and County Building, room 391",
+  "scheduled_display": "2026-12-29T10:30:00",
+  "scheduled_iso": "2026-12-29T10:30:00",
+  "source": "denver.legistar.com",
+  "status": "canceled",
+  "timezone": "America/Denver",
+  "title": "Committee not meeting. No consent agenda.",
+  "witness_slip_url": null
+}

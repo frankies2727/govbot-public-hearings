@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Govbot//Public Hearings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oakland City Council hearings · Govbot
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:oak-lg-9640@govbot-public-hearings
+DTSTAMP:20261226T055649Z
+DTSTART:20270104T190000Z
+SUMMARY:Special Concurrent Meeting of the Oakland Redevelopment Successor A
+ gency/City Council
+DESCRIPTION:2027 Inauguration Ceremony\nBills: 27-0325\, 27-0320\, 27-0319\
+ nhttps://oakland.legistar.com/MeetingDetail.aspx?LEGID=9640&GID=134&G=1552
+ 9D0E-EFE8-4C09-817E-CE554309072E
+LOCATION:City Council Chamber\, 3rd Floor\, Oakland City Hall\, 1 Frank H. 
+ Ogawa Plaza
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9640&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+END:VEVENT
+BEGIN:VEVENT
+UID:oak-lg-9641@govbot-public-hearings
+DTSTAMP:20261226T055649Z
+DTSTART:20270105T233000Z
+SUMMARY:* Concurrent Meeting of the Oakland Redevelopment Successor Agency 
+ and the City Council
+DESCRIPTION:On the agenda: Amending Ordinance No. 13898 C.M.S. To Provide W
+ age Increases For The Unrepresented Chief of Police And…\; Amending Ordi
+ nance No. 13910 C.M.S. To Provide Wage Increases For The Unrepresented Ass
+ istant Fire Chief\,…\; Amending Ordinance No. 13910 C.M.S. To Provide Wa
+ ge Increases For Employees In Unrepresented Classification…\nBills: 27-0
+ 315\, 27-0321\, 27-0322\, 27-0323\, 27-0324\, 27-0316\, 27-0234\, 27-0327\
+ , 27-0331\, 27-0335\nhttps://oakland.legistar.com/MeetingDetail.aspx?LEGID
+ =9641&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E
+LOCATION:City Council Chamber\, 3rd Floor\, Oakland City Hall\, 1 Frank H. 
+ Ogawa Plaza
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9641&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+END:VEVENT
+BEGIN:VEVENT
+UID:oak-lg-9642@govbot-public-hearings
+DTSTAMP:20261226T055649Z
+DTSTART:20270107T183000Z
+SUMMARY:*Rules & Legislation Committee
+DESCRIPTION:Bills: 27-0336\, 27-0337\, 27-0338\, 27-0318\nhttps://oakland.l
+ egistar.com/MeetingDetail.aspx?LEGID=9642&GID=134&G=15529D0E-EFE8-4C09-817
+ E-CE554309072E
+LOCATION:City Council Chamber\, 3rd Floor\, Oakland City Hall\, 1 Frank H. 
+ Ogawa Plaza
+URL:https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9642&GID=134&G=15
+ 529D0E-EFE8-4C09-817E-CE554309072E
+END:VEVENT
+END:VCALENDAR

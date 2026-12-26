@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Govbot//Public Hearings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sacramento City Council hearings · Govbot
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sac-lg-3568@govbot-public-hearings
+DTSTAMP:20261226T055649Z
+DTSTART:20261229T220000Z
+SUMMARY:City Council - 2PM
+DESCRIPTION:No Meetings Closed
+LOCATION:City Hall Complex\, 915 I Street\, Sacramento\, CA 95814\, Sacrame
+ nto City Hall\, 915 I Street
+END:VEVENT
+BEGIN:VEVENT
+UID:sac-lg-3567@govbot-public-hearings
+DTSTAMP:20261226T055649Z
+DTSTART:20261230T010000Z
+SUMMARY:City Council - 5PM
+DESCRIPTION:No Meetings
+LOCATION:City Hall Complex\, 915 I Street\, Sacramento\, CA 95814\, Sacrame
+ nto City Hall\, 915 I Street
+END:VEVENT
+BEGIN:VEVENT
+UID:sac-lg-3897@govbot-public-hearings
+DTSTAMP:20261226T055649Z
+DTSTART:20270112T190000Z
+SUMMARY:Law and Legislation Committee
+DESCRIPTION:Bills: 2026-01959\, 2026-01890\, 2026-01891\, 2026-01936\nhttps
+ ://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3897&GID=646&G=3EE0468
+ 5-7C57-4738-A77D-51059B035AC6
+LOCATION:City Hall Complex\, 915 I Street\, Sacramento\, CA 95814\, Sacrame
+ nto City Hall\, 915 I Street
+URL:https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3897&GID=646&G
+ =3EE04685-7C57-4738-A77D-51059B035AC6
+END:VEVENT
+BEGIN:VEVENT
+UID:sac-lg-4015@govbot-public-hearings
+DTSTAMP:20261226T055649Z
+DTSTART:20270112T220000Z
+SUMMARY:City Council - 2PM
+DESCRIPTION:No Meeting Scheduled\nhttps://sacramento.legistar.com/MeetingDe
+ tail.aspx?LEGID=4015&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6
+LOCATION:City Hall Complex\, 915 I Street\, Sacramento\, CA 95814\, Sacrame
+ nto City Hall\, 915 I Street
+URL:https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=4015&GID=646&G
+ =3EE04685-7C57-4738-A77D-51059B035AC6
+END:VEVENT
+BEGIN:VEVENT
+UID:sac-lg-3894@govbot-public-hearings
+DTSTAMP:20261226T055649Z
+DTSTART:20270113T010000Z
+SUMMARY:City Council - 5PM
+DESCRIPTION:No agenda items have been scheduled for this meeting.\nhttps://
+ sacramento.legistar.com/MeetingDetail.aspx?LEGID=3894&GID=646&G=3EE04685-7
+ C57-4738-A77D-51059B035AC6
+LOCATION:City Hall Complex\, 915 I Street\, Sacramento\, CA 95814\, Sacrame
+ nto City Hall\, 915 I Street
+URL:https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3894&GID=646&G
+ =3EE04685-7C57-4738-A77D-51059B035AC6
+END:VEVENT
+BEGIN:VEVENT
+UID:sac-lg-4185@govbot-public-hearings
+DTSTAMP:20261226T055649Z
+DTSTART:20270126T220000Z
+SUMMARY:City Council - 5PM
+DESCRIPTION:Special Meeting\nhttps://sacramento.legistar.com/MeetingDetail.
+ aspx?LEGID=4185&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6
+LOCATION:City Hall Complex\, 915 I Street\, Sacramento\, CA 95814\, Sacrame
+ nto City Hall\, 915 I Street
+URL:https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=4185&GID=646&G
+ =3EE04685-7C57-4738-A77D-51059B035AC6
+END:VEVENT
+END:VCALENDAR

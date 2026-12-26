@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://alaleg.gov/schedule/meetings",
   "chamber": "house",
   "committee": "Jefferson County House Standing Committee Meeting",
+  "details_url": "https://alaleg.gov/schedule/2929",
   "first_seen": "2026-12-23T23:54:27Z",
   "id": "al-os-9db79042e422",
   "jurisdiction": "al",

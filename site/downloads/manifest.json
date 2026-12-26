@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (credit Govbot Public Hearings)",
-  "meetings": 5457,
+  "meetings": 5481,
   "places": [
     {
       "code": "ak",
@@ -30,9 +30,9 @@
       "code": "az",
       "csv": "hearings-az.csv",
       "ics": "az.ics",
-      "meetings": 119,
+      "meetings": 122,
       "name": "Arizona",
-      "upcoming": 96
+      "upcoming": 99
     },
     {
       "code": "chi",
@@ -107,6 +107,14 @@
       "upcoming": 5
     },
     {
+      "code": "den",
+      "csv": "hearings-den.csv",
+      "ics": "den.ics",
+      "meetings": 8,
+      "name": "Denver City Council",
+      "upcoming": 8
+    },
+    {
       "code": "fl",
       "csv": "hearings-fl.csv",
       "ics": "fl.ics",
@@ -142,9 +150,9 @@
       "code": "ia",
       "csv": "hearings-ia.csv",
       "ics": "ia.ics",
-      "meetings": 89,
+      "meetings": 88,
       "name": "Iowa",
-      "upcoming": 2
+      "upcoming": 1
     },
     {
       "code": "il",
@@ -153,6 +161,14 @@
       "meetings": 4,
       "name": "Illinois",
       "upcoming": 0
+    },
+    {
+      "code": "kc",
+      "csv": "hearings-kc.csv",
+      "ics": "kc.ics",
+      "meetings": 2,
+      "name": "Kansas City Council",
+      "upcoming": 2
     },
     {
       "code": "ky",
@@ -198,9 +214,9 @@
       "code": "mn",
       "csv": "hearings-mn.csv",
       "ics": "mn.ics",
-      "meetings": 32,
+      "meetings": 30,
       "name": "Minnesota",
-      "upcoming": 12
+      "upcoming": 9
     },
     {
       "code": "mo",
@@ -233,6 +249,14 @@
       "meetings": 57,
       "name": "Montana",
       "upcoming": 31
+    },
+    {
+      "code": "nash",
+      "csv": "hearings-nash.csv",
+      "ics": "nash.ics",
+      "meetings": 1,
+      "name": "Nashville Metropolitan Council",
+      "upcoming": 1
     },
     {
       "code": "nc",
@@ -283,6 +307,14 @@
       "upcoming": 0
     },
     {
+      "code": "oak",
+      "csv": "hearings-oak.csv",
+      "ics": "oak.ics",
+      "meetings": 3,
+      "name": "Oakland City Council",
+      "upcoming": 3
+    },
+    {
       "code": "oh",
       "csv": "hearings-oh.csv",
       "ics": "oh.ics",
@@ -331,12 +363,20 @@
       "upcoming": 0
     },
     {
+      "code": "sac",
+      "csv": "hearings-sac.csv",
+      "ics": "sac.ics",
+      "meetings": 6,
+      "name": "Sacramento City Council",
+      "upcoming": 6
+    },
+    {
       "code": "sc",
       "csv": "hearings-sc.csv",
       "ics": "sc.ics",
-      "meetings": 31,
+      "meetings": 29,
       "name": "South Carolina",
-      "upcoming": 2
+      "upcoming": 0
     },
     {
       "code": "sd",
@@ -345,6 +385,22 @@
       "meetings": 310,
       "name": "South Dakota",
       "upcoming": 12
+    },
+    {
+      "code": "sea",
+      "csv": "hearings-sea.csv",
+      "ics": "sea.ics",
+      "meetings": 4,
+      "name": "Seattle City Council",
+      "upcoming": 4
+    },
+    {
+      "code": "sjc",
+      "csv": "hearings-sjc.csv",
+      "ics": "sjc.ics",
+      "meetings": 2,
+      "name": "San José City Council",
+      "upcoming": 2
     },
     {
       "code": "tn",
@@ -359,7 +415,7 @@
       "csv": "hearings-usa.csv",
       "ics": "usa.ics",
       "meetings": 82,
-      "name": "U.S. Congress",
+      "name": "Congress",
       "upcoming": 0
     },
     {

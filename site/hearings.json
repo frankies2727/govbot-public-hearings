@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:36:47Z",
+  "generated_at": "2026-12-26T05:56:49Z",
   "source": "ilga.gov + leg.wa.gov + malegislature.gov + akleg.gov + chicityclerkelms.chicago.gov + legis.iowa.gov + nyassembly.gov + oregonlegislature.gov + cga.ct.gov + lims.dccouncil.gov + legislature.mi.gov + cnmileg.net + ncleg.gov + lis.state.oh.us + senado.pr.gov + legistar.com + cpsboe.org + transitchicago.com + senate.gov + docs.house.gov + federalregister.gov (govbot scrape-hearings) + each legislature's own site via Open States' meeting scrapers",
   "jurisdictions": [
     {
@@ -8,7 +8,7 @@
       "participation": "public_comment",
       "portal_url": "https://www.regulations.gov/",
       "open_total": 239,
-      "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F25%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
+      "full_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F26%2F2026&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE",
       "notice_total": 786,
       "notice_categories": [
         {
@@ -47,7 +47,7 @@
           "total": 111
         }
       ],
-      "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F25%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
+      "notice_list_url": "https://www.federalregister.gov/documents/search?conditions%5Bcomment_date%5D%5Bgte%5D=12%2F26%2F2026&conditions%5Btype%5D%5B%5D=NOTICE"
     },
     {
       "code": "al",
@@ -115,6 +115,16 @@
       "portal_url": "https://lims.dccouncil.gov/Hearings/"
     },
     {
+      "code": "den",
+      "name": "Denver City Council",
+      "participation": "public_comment",
+      "portal_url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-City-Council/Public-Input",
+      "participate_url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-City-Council/Public-Input",
+      "participate_label": "Sign up to speak",
+      "how_to": "To speak to the Denver City Council, register online or call 720-337-2000. Sign-up opens at 5 p.m. the Thursday before and closes at 3 p.m. on the day for Monday public hearings and General Public Comment, or one hour before a committee's public input session. You can speak in person in the Council Chambers at 1437 Bannock Street, 4th floor, or by Zoom or phone, for 3 minutes. Written testimony for a public hearing is due by 3 p.m. on the hearing day.",
+      "full_list_url": "https://denver.legistar.com/Calendar.aspx"
+    },
+    {
       "code": "fl",
       "name": "Florida",
       "participation": "appearance_form",
@@ -137,6 +147,14 @@
       "name": "Iowa",
       "participation": "public_comment",
       "portal_url": "https://www.legis.iowa.gov/committees/publicHearings"
+    },
+    {
+      "code": "kc",
+      "name": "Kansas City Council",
+      "participation": "public_comment",
+      "portal_url": "https://kansascity.legistar.com/Calendar.aspx",
+      "how_to": "To testify on an ordinance in Kansas City, attend its council committee meeting in person or join by Zoom; public testimony is limited to 2 minutes. You can also email written testimony to public.testimony@kcmo.org, which the clerk adds to the public record.",
+      "full_list_url": "https://kansascity.legistar.com/Calendar.aspx"
     },
     {
       "code": "la",
@@ -175,6 +193,16 @@
       "portal_url": "https://participate.legmt.gov/"
     },
     {
+      "code": "nash",
+      "name": "Nashville Metropolitan Council",
+      "participation": "public_comment",
+      "portal_url": "https://www.nashville.gov/departments/council/public-comment-period",
+      "participate_url": "https://www.nashville.gov/departments/council/public-comment-period",
+      "participate_label": "Public comment rules",
+      "how_to": "To speak during the Metro Council's Public Comment Period, sign up in person outside the David Scobey Council Chamber (Historic Metro Courthouse, 2nd floor) between 5 and 6 p.m. on the day of the meeting, with proof of Tennessee residency. Each speaker gets up to two minutes, within 20 minutes in all at Council meetings (8 minutes at committee meetings, whose sign-up sheets go up 30 minutes before the start). Public hearing items need no sign-up but are in person only: line up at the podium when the Vice Mayor calls the hearing.",
+      "full_list_url": "https://nashville.legistar.com/Calendar.aspx"
+    },
+    {
       "code": "nc",
       "name": "North Carolina",
       "participation": "public_comment",
@@ -187,22 +215,52 @@
       "portal_url": "https://www.gencourt.state.nh.us/"
     },
     {
+      "code": "oak",
+      "name": "Oakland City Council",
+      "participation": "public_comment",
+      "portal_url": "https://oakland.legistar.com/Calendar.aspx",
+      "how_to": "To speak at an Oakland City Council meeting, fill out a speaker card for each item: in person, give it to the City Clerk before the item is called; online, use the meeting's eComment link on the Council's meeting calendar to sign in to speak at least 24 hours before the meeting, and you're called on in Zoom. Items not on the agenda are heard during Open Forum at the end, and written eComments are taken until the meeting's scheduled start.",
+      "full_list_url": "https://oakland.legistar.com/Calendar.aspx"
+    },
+    {
       "code": "ok",
       "name": "Oklahoma",
       "participation": "contact_only",
       "portal_url": "https://www.oklegislature.gov/"
     },
     {
-      "code": "sc",
-      "name": "South Carolina",
-      "participation": "contact_only",
-      "portal_url": "https://www.scstatehouse.gov/"
+      "code": "sac",
+      "name": "Sacramento City Council",
+      "participation": "public_comment",
+      "portal_url": "https://publiccomment.cityofsacramento.gov/",
+      "participate_url": "https://publiccomment.cityofsacramento.gov/",
+      "participate_label": "Register to speak",
+      "how_to": "To speak at a Sacramento City Council meeting, register with the digital speaker slip on the City's Public Participation Hub once the agenda is published; it stays open until the staff presentation on the item ends. You can speak in person or, for City Council meetings, by phone, for two minutes per item on up to four items. Written comments go through the same hub and are filed in the record, not read aloud.",
+      "full_list_url": "https://sacramento.legistar.com/Calendar.aspx"
     },
     {
       "code": "sd",
       "name": "South Dakota",
       "participation": "written_testimony",
       "portal_url": "https://sdlegislature.gov/"
+    },
+    {
+      "code": "sea",
+      "name": "Seattle City Council",
+      "participation": "public_comment",
+      "portal_url": "https://www.seattle.gov/council/meetings/public-comment",
+      "participate_url": "https://www.seattle.gov/council/meetings/public-comment",
+      "participate_label": "Sign up to speak",
+      "how_to": "To speak at a Seattle City Council meeting, sign up remotely or in person. The online form opens one hour before a meeting and closes when its public comment period ends; remote speakers are emailed the call-in details and get up to 2 minutes each, in order of sign-up. In person, sign the sheet inside Council Chambers at least 15 minutes before the meeting. You can also email all nine councilmembers at council@seattle.gov.",
+      "full_list_url": "https://seattle.legistar.com/Calendar.aspx"
+    },
+    {
+      "code": "sjc",
+      "name": "San José City Council",
+      "participation": "public_comment",
+      "portal_url": "https://sanjose.legistar.com/Calendar.aspx",
+      "how_to": "To speak at a San José City Council meeting, fill out a Speaker's Card in the Chambers before the item is heard, or join by Zoom or phone and raise your hand when the Mayor calls the item; speakers usually get one minute, at the Chair's discretion. You can also send written comments through eComment on the Council's meeting calendar, or email city.clerk@sanjoseca.gov by 5 p.m. the day before the meeting.",
+      "full_list_url": "https://sanjose.legistar.com/Calendar.aspx"
     },
     {
       "code": "tn",
@@ -232,7 +290,7 @@
   "counts": {
     "us": 21,
     "al": 3,
-    "az": 96,
+    "az": 99,
     "chi": 17,
     "co": 12,
     "cook": 1,
@@ -240,21 +298,27 @@
     "ct": 15,
     "cta": 12,
     "dc": 5,
+    "den": 8,
     "fl": 2,
     "gu": 2,
     "hi": 2,
-    "ia": 2,
+    "ia": 1,
+    "kc": 2,
     "la": 3,
     "ma": 3,
     "me": 2,
-    "mn": 12,
+    "mn": 9,
     "ms": 20,
     "mt": 31,
+    "nash": 1,
     "nc": 2,
     "nh": 25,
+    "oak": 3,
     "ok": 1,
-    "sc": 2,
+    "sac": 6,
     "sd": 12,
+    "sea": 4,
+    "sjc": 2,
     "tn": 15,
     "va": 45,
     "wa": 2,
@@ -840,7 +904,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "alaleg.gov",
-      "calendar_url": "https://alaleg.gov/schedule/meetings",
+      "details_url": "https://alaleg.gov/schedule/2929",
       "topics": [
         "elections & voting"
       ]
@@ -859,7 +923,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "alaleg.gov",
-      "calendar_url": "https://alaleg.gov/schedule/meetings",
+      "details_url": "https://alaleg.gov/schedule/2926",
       "topics": [
         "government operations"
       ]
@@ -878,7 +942,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "alaleg.gov",
-      "calendar_url": "https://alaleg.gov/schedule/meetings",
+      "details_url": "https://alaleg.gov/schedule/2927",
       "topics": [
         "government operations"
       ]
@@ -2686,6 +2750,60 @@
       ]
     },
     {
+      "id": "az-os-8b2d8680f67f",
+      "jurisdiction": "az",
+      "chamber": "other",
+      "committee": "RESCHEDULED- AZ Pharmacist's Day at the Capitol",
+      "title": "",
+      "scheduled_iso": "2027-02-24T06:00:00",
+      "scheduled_display": "2027-02-24T06:00:00",
+      "timezone": "America/Phoenix",
+      "location": "See Agenda",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.azleg.gov",
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "capitol events"
+      ]
+    },
+    {
+      "id": "az-os-b11f5ed9b9f6",
+      "jurisdiction": "az",
+      "chamber": "other",
+      "committee": "Arizona Families for Vaccines Children's Health Day",
+      "title": "",
+      "scheduled_iso": "2027-02-24T09:00:00",
+      "scheduled_display": "2027-02-24T09:00:00",
+      "timezone": "America/Phoenix",
+      "location": "Wesley Bolin Plaza",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.azleg.gov",
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "health care"
+      ]
+    },
+    {
+      "id": "az-os-522d18633fc7",
+      "jurisdiction": "az",
+      "chamber": "other",
+      "committee": "Celebrating Arizona Youth",
+      "title": "",
+      "scheduled_iso": "2027-02-24T13:30:00",
+      "scheduled_display": "2027-02-24T13:30:00",
+      "timezone": "America/Phoenix",
+      "location": "Historic Senate Chamber",
+      "status": "scheduled",
+      "bills": [],
+      "witness_slip_url": null,
+      "source": "www.azleg.gov",
+      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+    },
+    {
       "id": "chi-0998b4c9-e3fe-f111-a2d0-001dd803894a",
       "jurisdiction": "chi",
       "chamber": "other",
@@ -3947,6 +4065,464 @@
       ]
     },
     {
+      "id": "den-lg-13133",
+      "jurisdiction": "den",
+      "chamber": "other",
+      "committee": "Mayor-Council",
+      "title": "Meeting cancelled.",
+      "scheduled_iso": "2026-12-29T09:30:00",
+      "scheduled_display": "2026-12-29T09:30:00",
+      "timezone": "America/Denver",
+      "location": "City & County Building Parr-Widener Room 389",
+      "status": "canceled",
+      "bills": [
+        {
+          "id": "26-1931",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58073&GUID=5EDD21A8-877E-40A3-8CF0-5935D81F811D",
+          "title": "Approves a contract with The Denver Rescue Mission for $2,820,539.00 with an end date of 12-31-2029 to provide overnight only, low-barrier shelter services at Holly Street Shelter, in Council District 8 (HOST-202686294)."
+        },
+        {
+          "id": "26-1932",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58074&GUID=C0F6DA93-A97B-4CF6-BF87-2556BCE84E8D",
+          "title": "Approves a contract with Catholic Charities & Community Services of the Archdiocese of Denver, INC for $13,917,326.00 with an and date of 12-31-2029 for providing low-barrier 24/7 shelter services for women at 4330 E…"
+        },
+        {
+          "id": "26-1929",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58071&GUID=687CAAEE-989B-462F-9164-91AE6B220317",
+          "title": "Amends a contract with SCHOOL DISTRICT NO. 1 IN THE CITY AND COUNTY OF DENVER to add $1,500,00.00 for a new total of $3,000,000.00 to administer the Denver Youth Employment Program for the 2027 funding year to provide…"
+        },
+        {
+          "id": "26-1938",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58080&GUID=D9FA599B-8D4F-41F2-968B-C3C5F41BD073",
+          "title": "Approves the Lease Agreement with Catholic Charities and Community Services of the Archdiocese of Denver, Inc. for $30.00 ($10.00/year) with a term of January 1, 2027 to December 31, 2029, to operate a 24/7 women’s…"
+        },
+        {
+          "id": "26-1905",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58047&GUID=78615C85-B4ED-4074-ADE9-8260E68AB4C0",
+          "title": "Approves the Mayor’s appointment to the Bluebird Business Improvement District. Approves the Mayor’s appointment of Justin Franks to the Bluebird Business Improvement District for a term from 11-1-2026 through…"
+        },
+        {
+          "id": "26-1906",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58048&GUID=76F7295B-F73C-4ECC-9F5F-633DC3E4320A",
+          "title": "Approving the City Council appointment of Solomon Greene to the Housing Stability Strategic Advisors."
+        },
+        {
+          "id": "26-1908",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58050&GUID=53A06871-70FC-4728-AE4B-867F74F2A7CC",
+          "title": "Approves the Mayor’s appointment to the Denver Immigrant and Refugee Commission (DIRC). Approves the Mayor’s appointment of Keila Lopez to the Denver Immigrant and Refugee Commission (DIRC) for a term from 1-8-2027…"
+        },
+        {
+          "id": "26-1909",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58051&GUID=5EDD28A2-B7BA-4C15-A885-5A6C7B07BD1B",
+          "title": "Approves the Mayor’s reappointment to the Denver Immigrant and Refugee Commission (DIRC). Approves the Mayor’s reappointment of Ola Kukoyi to the Denver Immigrant and Refugee Commission (DIRC) for a term from 1-8-2027…"
+        },
+        {
+          "id": "26-1910",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58052&GUID=5487C162-2C20-4815-8154-C8A989A32E06",
+          "title": "Approves the Mayor’s appointment to the Denver Immigrant and Refugee Commission (DIRC). Approves the Mayor’s appointment of Ron Cazares to the Denver Immigrant and Refugee Commission (DIRC) for a term from 1-8-2027…"
+        },
+        {
+          "id": "26-1911",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58053&GUID=3ED62943-32DD-4870-BDF2-410D2EA15089",
+          "title": "Approves the Mayor’s appointment to the Denver Nonprofit Engagement Commission (DNEC). Approves the Mayor’s appointment of Brian Jordan to the Denver Nonprofit Engagement Commission (DNEC) for a term from 1-1-2027…"
+        },
+        {
+          "id": "26-1912",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58054&GUID=9D7B441A-A1D9-42E8-9316-43B8E87B7817",
+          "title": "Approves the Mayor’s appointment to the Denver Nonprofit Engagement Commission (DNEC). Approves the Mayor’s appointment of Svetlana Mikhaylova to the Denver Nonprofit Engagement Commission (DNEC) for a term from…"
+        },
+        {
+          "id": "26-1913",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58055&GUID=A20F6B64-C8E1-4804-A968-82F56B5ED603",
+          "title": "Approves the Mayor’s appointment to the Denver Nonprofit Engagement Commission (DNEC). Approves the Mayor’s appointment of Yvette Plummer to the Denver Nonprofit Engagement Commission (DNEC) for a term from 1-1-2027…"
+        },
+        {
+          "id": "26-1914",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58056&GUID=622ACA73-FC8D-4A73-B784-9448623C7F97",
+          "title": "Approves the Mayor’s appointment to the Prosperity Denver Fund Board of Directors (PDF). Approves the Mayor’s appointment of Bruce Hoyt to the Prosperity Denver Fund Board of Directors (PDF) for a term from 1-19-2027…"
+        },
+        {
+          "id": "26-1915",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58057&GUID=3EC27263-FBE8-4604-BFDD-A43BD1D93B5B",
+          "title": "Approves the Mayor’s reappointment to the Prosperity Denver Fund Board of Directors (PDF). Approves the Mayor’s reappointment of Jason Wardrip to the Prosperity Denver Fund Board of Directors (PDF) for a term from…"
+        },
+        {
+          "id": "26-1916",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58058&GUID=81325791-C4B5-4452-A138-9A5964FFECA5",
+          "title": "Approves the Mayor’s appointment to the Prosperity Denver Fund Board of Directors (PDF). Approves the Mayor’s appointment of Mary Haynes to the Prosperity Denver Fund Board of Directors (PDF) for a term from 1-19-2027…"
+        },
+        {
+          "id": "26-1917",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58059&GUID=F947E59B-6C87-41E2-89FC-7D9F34186E5C",
+          "title": "Approves the Mayor’s reappointment to the Prosperity Denver Fund Board of Directors (PDF). Approves the Mayor’s reappointment of Milagros Barsallo Rubio to the Prosperity Denver Fund Board of Directors (PDF) for a term…"
+        },
+        {
+          "id": "26-1918",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58060&GUID=FA845F27-B62B-40FE-BC1D-F5A0A44277D0",
+          "title": "Approves the Mayor’s appointment to the Tourism Improvement District. Approves the Mayor’s appointment of Cheryl Biggins to the Tourism Improvement District for a term from 9-1-2025 through 8-31-2028 or until a…"
+        },
+        {
+          "id": "26-1919",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58061&GUID=C3107059-6C8E-4A22-BFE0-1829C224EE9B",
+          "title": "Approves the Mayor’s reappointment to the Tourism Improvement District. Approves the Mayor’s reappointment of Christopher Cheney to the Tourism Improvement District for a term from 9-1-2025 through 8-31-2028 or until a…"
+        },
+        {
+          "id": "26-1920",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58062&GUID=AF0E7C59-B6A7-47E5-A50B-85FFD1718191",
+          "title": "Approves the Mayor’s appointment to the Tourism Improvement District. Approves the Mayor’s appointment of Julian Tucker to the Tourism Improvement District for a term from 9-1-2026 through 8-31-2029 or until a…"
+        },
+        {
+          "id": "26-1921",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58063&GUID=85DBD6FE-56E8-4F63-9961-B5FB190E28FE",
+          "title": "Approves the Mayor’s appointment to the Tourism Improvement District. Approves the Mayor’s appointment of Siiri Lobe to the Tourism Improvement District for a term from 9-1-2024 through 8-31-2027 or until a successor…"
+        },
+        {
+          "id": "26-1922",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58064&GUID=A5E322C5-04A1-4346-9885-23B1ABF6206E",
+          "title": "Approves the Mayor’s appointment to the Denver Women's Commission. Approves the Mayor’s appointment of Cassandra Ablan to the Denver Women's Commission for a term from 1-1-2027 through 12-31-2028 or until a successor…"
+        },
+        {
+          "id": "26-1923",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58065&GUID=165FBD31-760D-404B-8712-AEED303CDFA3",
+          "title": "Approves the Mayor’s appointment to the Denver Women's Commission. Approves the Mayor’s appointment of Radha Kilaru to the Denver Women's Commission for a term from 1-1-2027 through 12-31-2028 or until a successor is…"
+        },
+        {
+          "id": "26-1936",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58078&GUID=3F2C3682-6C05-467F-9294-32A429EC56A3",
+          "title": "Approves a contract with Fast Enterprises, LLC for $12,291,700.00 with an end date of 12-31-2031 for the purchase of software licensing and ongoing support of the Gentax tax collection software, citywide…"
+        },
+        {
+          "id": "26-1904",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58046&GUID=1CB31A38-3FDD-4148-A53D-DFEB7DF6B45A",
+          "title": "Amends a contract with La Raza Services, Inc., d/b/a Servicios de La Raza, by adding $2,751,607.94 for a new total of $12,786,607.94 and adding 12 months for a new end date of 12-31-2027 to continue to provide…"
+        },
+        {
+          "id": "26-1924",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58066&GUID=C2183E71-9A64-41DA-8AEF-F8D70EAB9DB0",
+          "title": "Amends a contract with Clean Harbors Environmental Services, Inc to add 2 years for a new end date of 5-28-2029 for professional response to incidences involving, management of, and disposal of hazardous materials and…"
+        },
+        {
+          "id": "26-1925",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58067&GUID=1880A39C-7A4B-4739-B613-B1C91F9814D5",
+          "title": "Approves a contract with All Star Environmental Services Inc for $5,000,000.00 with an end date of 12-31-2030 for asbestos removal and regulated building material abatement, indoor air quality and mold remediation…"
+        },
+        {
+          "id": "26-1926",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58068&GUID=5A836D4A-9D26-4D32-9C95-AC8DE96A78AF",
+          "title": "Approves a contract with Pinyon Environmental Inc for $2,000,000.00 for a contract term of 7-31-2031 to furnish environmental, engineering, scientific or other necessary services (including furnishing all labor and…"
+        },
+        {
+          "id": "26-1927",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58069&GUID=42D308D0-E4BD-4B4B-A5BB-94076DBF46C2",
+          "title": "Amends a contract with Mile High Council on Alcoholism and Drug Abuse; d/b/a Mile High Behavioral Healthcare to add $542,700.83 for a new total of $965,678.63 and to add 12 months for a new end date of 9-30-2027 to…"
+        },
+        {
+          "id": "26-1933",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58075&GUID=9200F730-E534-4E2C-B0D1-BF2C49975A41",
+          "title": "Amends an Intergovernmental Agreement with Denver Health and Hospital Authority to add $3,213,851.00 for a new total of $7,553,213.00 and to add two years for a new end date of 12-31-2028 to continue providing medical…"
+        },
+        {
+          "id": "26-1937",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58079&GUID=9740B44C-089F-45FB-9C16-2724653D3E2F",
+          "title": "Amends a contract with B.I., Inc. to add six months for a new end date of 7-30-2027, for the on-demand purchase of electronic offender monitoring products and services for Community Corrections. No change to contract…"
+        },
+        {
+          "id": "26-1939",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58081&GUID=F776453D-F4EB-42F2-A133-758F42024F46",
+          "title": "To set a public hearing before City Council on February 16, 2027 to approve the respective Service Plans for the proposed Burnham Yard Maintenance Metropolitan District, Burnham Yard Stadium Metropolitan District, and…"
+        },
+        {
+          "id": "26-1940",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58082&GUID=0DC02BB7-08C8-48E8-BA90-F8BB3560D505",
+          "title": "To set a public hearing to approve the Burnham Yard Urban Redevelopment Plan."
+        },
+        {
+          "id": "26-1930",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58072&GUID=BE917FE4-55B0-43E3-AC41-3C1CC2CAD7EC",
+          "title": "Amends a contract with Flatiron Dragados Constructors, Inc. to add $12,384,065.49 for a new total of $24,522,132.00 and to add 130 days for a new end date of 12-31-2027 for Morrison Road Improvements CM/GC Construction…"
+        },
+        {
+          "id": "26-1934",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58076&GUID=CE9B79A6-0286-478F-8AA3-CF8FE5D6D5E1",
+          "title": "Amends a contract with WM Curbside, LLC to add $225,000.00 for a new total of $1,050,000.00 and to add 1 year for a new end date of 12-14-2027 to collect and dispose of Household Hazardous Waste citywide…"
+        },
+        {
+          "id": "26-1935",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58077&GUID=34FF60EF-D19D-469E-8617-17EB013A58DD",
+          "title": "Amends a lease agreement with the US Government General Services Administration to reflect a change in leasehold space at Denver International Airport, in Council District 11 (PLANE-202262713/ PLANE-202684939-02)."
+        }
+      ],
+      "details_url": "https://denver.legistar.com/MeetingDetail.aspx?LEGID=13133&GID=655&G=928A1C29-26D7-4A5D-8DD4-947A533B1CC6",
+      "witness_slip_url": null,
+      "source": "denver.legistar.com",
+      "topics": [
+        "health care",
+        "housing",
+        "education",
+        "labor & workers",
+        "immigration",
+        "budget & taxes",
+        "transportation",
+        "government operations",
+        "economy & business",
+        "appointments",
+        "council & board meetings"
+      ]
+    },
+    {
+      "id": "den-lg-13124",
+      "jurisdiction": "den",
+      "chamber": "other",
+      "committee": "Governance and Intergovernmental Relations",
+      "title": "Committee not meeting. Consent agenda included.",
+      "scheduled_iso": "2026-12-29T10:30:00",
+      "scheduled_display": "2026-12-29T10:30:00",
+      "timezone": "America/Denver",
+      "location": "City & County Building, room 391",
+      "status": "canceled",
+      "bills": [
+        {
+          "id": "26-1950",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58089&GUID=598C4EA9-C90D-43C0-A3B8-938369A2BB2D",
+          "title": "Approves Classification Notice #1919"
+        },
+        {
+          "id": "26-1954",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58093&GUID=56B38AD5-A88A-4444-807B-98A3C5F25A7B",
+          "title": "Approves the Mayor’s appointment to the Old South Gaylord Business Improvement District. Approves the Mayor’s appointment of Michael De Sena to the Old South Gaylord Business Improvement District for a term from…"
+        },
+        {
+          "id": "26-1955",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58094&GUID=1D84667E-C9FB-4FA2-B338-FFB921C2185E",
+          "title": "Approves the Mayor’s appointment to the Denver African American Commission (DAAC). Approves the Mayor’s appointment of Denise Pearson to the Denver African American Commission (DAAC) for a term from 1-1-2027 through…"
+        },
+        {
+          "id": "26-1956",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58095&GUID=F86CA1BC-BFA8-42B2-8723-AC80EC477DAB",
+          "title": "Approves the Mayor’s appointment to the Denver African American Commission (DAAC). Approves the Mayor’s appointment of Max Haynes to the Denver African American Commission (DAAC) for a term from 1-1-2027 through…"
+        },
+        {
+          "id": "26-1957",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58096&GUID=AEB32A6E-C75A-4637-95B8-E1B1B0703479",
+          "title": "Approves the Mayor’s appointment to the Denver African American Commission (DAAC). Approves the Mayor’s appointment of Rashad Brimah to the Denver African American Commission (DAAC) for a term from 1-1-2027 through…"
+        },
+        {
+          "id": "26-1958",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58097&GUID=513DCC78-D552-4528-BD6F-312533A28E69",
+          "title": "Approves the Mayor’s appointment to the Denver African American Commission (DAAC). Approves the Mayor’s appointment of Victoria Oliver to the Denver African American Commission (DAAC) for a term from 1-1-2027 through…"
+        }
+      ],
+      "details_url": "https://denver.legistar.com/MeetingDetail.aspx?LEGID=13124&GID=655&G=928A1C29-26D7-4A5D-8DD4-947A533B1CC6",
+      "witness_slip_url": null,
+      "source": "denver.legistar.com",
+      "topics": [
+        "economy & business",
+        "appointments"
+      ]
+    },
+    {
+      "id": "den-lg-13128",
+      "jurisdiction": "den",
+      "chamber": "other",
+      "committee": "Finance and Business",
+      "title": "Committee not meeting. Consent agenda included.",
+      "scheduled_iso": "2026-12-29T10:30:00",
+      "scheduled_display": "2026-12-29T10:30:00",
+      "timezone": "America/Denver",
+      "location": "City & County Building, room 391",
+      "status": "canceled",
+      "bills": [
+        {
+          "id": "26-1946",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58087&GUID=CC12BCE9-0097-4548-835C-0907C6B9A16A",
+          "title": "Approves a contract with Polarized Water Solutions for $1,500,000.00 with an end date of 12-31-2029 to provide scheduled and on-call Sand Trap, Grease Trap, and Sewage Pump Maintenance & Repair Services, citywide…"
+        }
+      ],
+      "details_url": "https://denver.legistar.com/MeetingDetail.aspx?LEGID=13128&GID=655&G=928A1C29-26D7-4A5D-8DD4-947A533B1CC6",
+      "witness_slip_url": null,
+      "source": "denver.legistar.com",
+      "topics": [
+        "environment & climate",
+        "budget & taxes",
+        "economy & business"
+      ]
+    },
+    {
+      "id": "den-lg-13130",
+      "jurisdiction": "den",
+      "chamber": "other",
+      "committee": "Parks, Art and Culture",
+      "title": "Committee not meeting. No consent agenda.",
+      "scheduled_iso": "2026-12-29T10:30:00",
+      "scheduled_display": "2026-12-29T10:30:00",
+      "timezone": "America/Denver",
+      "location": "City and County Building, room 391",
+      "status": "canceled",
+      "bills": [],
+      "details_url": "https://denver.legistar.com/MeetingDetail.aspx?LEGID=13130&GID=655&G=928A1C29-26D7-4A5D-8DD4-947A533B1CC6",
+      "witness_slip_url": null,
+      "source": "denver.legistar.com",
+      "topics": [
+        "parks & recreation"
+      ]
+    },
+    {
+      "id": "den-lg-13129",
+      "jurisdiction": "den",
+      "chamber": "other",
+      "committee": "Community Planning and Housing",
+      "title": "Committee canceled. Consent agenda included.",
+      "scheduled_iso": "2026-12-29T13:30:00",
+      "scheduled_display": "2026-12-29T13:30:00",
+      "timezone": "America/Denver",
+      "location": "City & County Building, Room 391",
+      "status": "canceled",
+      "bills": [
+        {
+          "id": "26-1951",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58090&GUID=624210B8-7B81-4022-8AE6-77F735869857",
+          "title": "Approves a contract with Brothers Redevelopment, Inc. for $1,055,954.00 with an end date of 12-31-2029 to address the needs of Denver homeowners facing housing instability as a result of financial hardship, citywide…"
+        },
+        {
+          "id": "26-1952",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58091&GUID=69280115-7D07-4F7E-ACE2-47C3E507B200",
+          "title": "Amends a contract with Brothers Redevelopment, INC to add $3,620,000.00 for a new total of $13,719,685.00 and add 12 months for a new end date 3-31-2028 to provide Temporary Rental and Utility Assistance (TRUA) that…"
+        },
+        {
+          "id": "26-1953",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58092&GUID=C243F5D8-E5B8-458E-8A87-B1C797EE2E6F",
+          "title": "Amends a contract with The Community Firm (dba Community Economic Defense Project) to add $600,000.00 for a new total of $2,865,224.00 and to add 12 months for a new end date of 12-31-2027 to provide information on and…"
+        }
+      ],
+      "details_url": "https://denver.legistar.com/MeetingDetail.aspx?LEGID=13129&GID=655&G=928A1C29-26D7-4A5D-8DD4-947A533B1CC6",
+      "witness_slip_url": null,
+      "source": "denver.legistar.com",
+      "topics": [
+        "housing",
+        "economy & business",
+        "energy & utilities"
+      ]
+    },
+    {
+      "id": "den-lg-13127",
+      "jurisdiction": "den",
+      "chamber": "other",
+      "committee": "Health and Safety",
+      "title": "Committee canceled. Consent agenda included.",
+      "scheduled_iso": "2026-12-30T10:30:00",
+      "scheduled_display": "2026-12-30T10:30:00",
+      "timezone": "America/Denver",
+      "location": "City & County Building, Room 391",
+      "status": "canceled",
+      "bills": [
+        {
+          "id": "26-1948",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58088&GUID=204E2B86-BDA1-4477-BE76-AEF2FE16A770",
+          "title": "Approves an intergovernmental agreement with State of Colorado, Judicial Department for $1,250,000.00 and through 12-31-2028 for the Denver Juvenile Probation Supportive Services project providing integrated…"
+        }
+      ],
+      "details_url": "https://denver.legistar.com/MeetingDetail.aspx?LEGID=13127&GID=655&G=928A1C29-26D7-4A5D-8DD4-947A533B1CC6",
+      "witness_slip_url": null,
+      "source": "denver.legistar.com",
+      "topics": [
+        "health care",
+        "criminal justice",
+        "government operations"
+      ]
+    },
+    {
+      "id": "den-lg-13125",
+      "jurisdiction": "den",
+      "chamber": "other",
+      "committee": "South Platte River Committee",
+      "title": "Committee not meeting. Consent agenda included.",
+      "scheduled_iso": "2026-12-30T13:30:00",
+      "scheduled_display": "2026-12-30T13:30:00",
+      "timezone": "America/Denver",
+      "location": "City & County Building, Council Committee Room, Room 391 1437 Bannock Street",
+      "status": "canceled",
+      "bills": [
+        {
+          "id": "26-1945",
+          "slips": null,
+          "url": "https://denver.legistar.com/LegislationDetail.aspx?ID=58086&GUID=1762E84B-CDF9-442F-A765-C8B9AE5BDD97",
+          "title": "Relinquishes a portion of the utility easement established by Vacating Ordinance No. 840, Series of 1990, Reception No. 1990120712. Located at 655 Curtis Street, in Council District 3."
+        }
+      ],
+      "details_url": "https://denver.legistar.com/MeetingDetail.aspx?LEGID=13125&GID=655&G=928A1C29-26D7-4A5D-8DD4-947A533B1CC6",
+      "witness_slip_url": null,
+      "source": "denver.legistar.com",
+      "topics": [
+        "capitol events",
+        "energy & utilities"
+      ]
+    },
+    {
+      "id": "den-lg-13126",
+      "jurisdiction": "den",
+      "chamber": "other",
+      "committee": "Transportation and Infrastructure",
+      "title": "Committee not meeting. No consent agenda.",
+      "scheduled_iso": "2026-12-30T13:30:00",
+      "scheduled_display": "2026-12-30T13:30:00",
+      "timezone": "America/Denver",
+      "location": "City & County Building, room 391",
+      "status": "canceled",
+      "bills": [],
+      "details_url": "https://denver.legistar.com/MeetingDetail.aspx?LEGID=13126&GID=655&G=928A1C29-26D7-4A5D-8DD4-947A533B1CC6",
+      "witness_slip_url": null,
+      "source": "denver.legistar.com",
+      "topics": [
+        "transportation"
+      ]
+    },
+    {
       "id": "fl-os-bfe5e7cdb360",
       "jurisdiction": "fl",
       "chamber": "senate",
@@ -3998,7 +4574,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "guamlegislature.com",
-      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/",
+      "details_url": "https://drive.google.com/open?id=1LIPZ0dFdfpdSdXcXAAr8ARiJr1FM-pW7",
       "topics": [
         "rules & ethics",
         "appointments"
@@ -4025,7 +4601,7 @@
       ],
       "witness_slip_url": null,
       "source": "guamlegislature.com",
-      "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/",
+      "details_url": "https://calendar.google.com/calendar/event?eid=N3VxNWpkb25qN3YwZHBmOGdhMjM5ZHIwNzEgd2VibWFzdGVyQGd1YW1sZWdpc2xhdHVyZS5jb20",
       "topics": [
         "ceremonies"
       ]
@@ -4070,7 +4646,7 @@
       ]
     },
     {
-      "id": "ia-os-61046d49c467",
+      "id": "ia-os-32abfd9553c1",
       "jurisdiction": "ia",
       "chamber": "other",
       "committee": "Administrative Rules Review Committee",
@@ -4083,30 +4659,135 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=H&bDate=12/15/2026&eDate=01/04/2027",
+      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=12/16/2026&eDate=01/05/2027",
       "topics": [
         "government operations",
         "rules & ethics"
       ]
     },
     {
-      "id": "ia-os-b72cab80bf20",
-      "jurisdiction": "ia",
+      "id": "kc-lg-19703",
+      "jurisdiction": "kc",
       "chamber": "other",
-      "committee": "Administrative Rules Review Committee",
+      "committee": "Transportation, Infrastructure and Operations Committee",
       "title": "",
-      "scheduled_iso": "2027-01-12T15:00:00",
-      "scheduled_display": "2027-01-12T15:00:00",
+      "scheduled_iso": "2027-01-05T10:30:00",
+      "scheduled_display": "2027-01-05T10:30:00",
       "timezone": "America/Chicago",
-      "location": "Room 116",
+      "location": "26th Floor, Council Chamber, Kansas City City Hall, 414 E. 12th Street",
       "status": "scheduled",
-      "bills": [],
+      "bills": [
+        {
+          "id": "261071",
+          "slips": null,
+          "url": "https://kansascity.legistar.com/LegislationDetail.aspx?ID=51207&GUID=7E12FFBC-E0C4-4C56-A144-0B4CF0BEB152",
+          "title": "Sponsor: Director of Public Works Department Adopting the Walkability Plan and its final methodology as the City’s framework for identifying and prioritizing pedestrian corridors; directing the City Manager to use the…"
+        },
+        {
+          "id": "261074",
+          "slips": null,
+          "url": "https://kansascity.legistar.com/LegislationDetail.aspx?ID=51231&GUID=B10F480E-01D4-445C-9D5C-A897146C2A7A",
+          "title": "Sponsor(s): Directors of General Services Water Services Departments Authorizing the Manager of Procurement Services to execute a two-year extension and $3,602,150.00 Sixth Amendment with Doxim Utilitec, LLC, for the…"
+        },
+        {
+          "id": "261076",
+          "slips": null,
+          "url": "https://kansascity.legistar.com/LegislationDetail.aspx?ID=51312&GUID=2BF70421-3B74-4B8E-B5C6-D01864B7834B",
+          "title": "Sponsor: Director of Finance Department Adjusting various appropriations in connection with completions and closures of projects included in previous GO Bond 5-Year plans; adjusting various appropriations to project…"
+        },
+        {
+          "id": "261022",
+          "slips": null,
+          "url": "https://kansascity.legistar.com/LegislationDetail.aspx?ID=51218&GUID=6B540520-C5BB-40D5-8049-E0EE0A9C8B3B",
+          "title": "Sponsor: Director of Public Works Department Authorizing the Director of Public Works to act as the City’s representative and designee to execute certain agreements with the Missouri Department of Transportation for…"
+        }
+      ],
+      "details_url": "https://kansascity.legistar.com/MeetingDetail.aspx?LEGID=19703&GID=821&G=D2E89A09-8736-4EFB-B4AE-572E0903BD5A",
       "witness_slip_url": null,
-      "source": "www.legis.iowa.gov",
-      "calendar_url": "https://www.legis.iowa.gov/committees/meetings/meetingsListChamber?chamber=S&bDate=12/15/2026&eDate=01/04/2027",
+      "source": "kansascity.legistar.com",
       "topics": [
-        "government operations",
-        "rules & ethics"
+        "environment & climate",
+        "budget & taxes",
+        "transportation",
+        "government operations"
+      ]
+    },
+    {
+      "id": "kc-lg-19704",
+      "jurisdiction": "kc",
+      "chamber": "other",
+      "committee": "Neighborhood Planning and Development Committee",
+      "title": "",
+      "scheduled_iso": "2027-01-05T13:30:00",
+      "scheduled_display": "2027-01-05T13:30:00",
+      "timezone": "America/Chicago",
+      "location": "26th Floor, Council Chamber, Kansas City City Hall, 414 E. 12th Street",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "261065",
+          "slips": null,
+          "url": "https://kansascity.legistar.com/LegislationDetail.aspx?ID=51177&GUID=C27F50E2-A93B-4718-8193-02C8F577AC32",
+          "title": "Sponsor: Director of Health Department Accepting and approving a one-year grant award with the Missouri Department of Health and Senior Services (“DHSS”) to provide continued funding for Maternal and Child Health (MCH)…"
+        },
+        {
+          "id": "261072",
+          "slips": null,
+          "url": "https://kansascity.legistar.com/LegislationDetail.aspx?ID=51304&GUID=81579AFD-F1A6-4132-803B-CD4AC162841E",
+          "title": "Sponsor: Director of Health Department Authorizing the Manager of Procurement Services to execute a $50,784.00 Third Amendment with Justice System Partners to provide evaluation services for violence prevention funding…"
+        },
+        {
+          "id": "261073",
+          "slips": null,
+          "url": "https://kansascity.legistar.com/LegislationDetail.aspx?ID=51315&GUID=7CCB39BD-0D07-4DE2-AF73-77B90F8C373A",
+          "title": "Sponsor: Councilmember Crispin Rea RESOLUTION - Recognizing the Columbus Park Toolkit as a guide for future development and redevelopment for that part of Kansas City, Missouri."
+        },
+        {
+          "id": "261078",
+          "slips": null,
+          "url": "https://kansascity.legistar.com/LegislationDetail.aspx?ID=51316&GUID=63D3EB2D-4285-4B9A-8610-C29520AF9E40",
+          "title": "Sponsor: Councilmember Eric Bunch Approving a major amendment to a development plan on about 4.5 acres generally located at 300 E. 39th Street in District MPD to allow for K - 12 education to be added to the approved…"
+        },
+        {
+          "id": "260498",
+          "slips": null,
+          "url": "https://kansascity.legistar.com/LegislationDetail.aspx?ID=50662&GUID=91B0712A-95C7-4D44-886A-4022D92A5D60",
+          "title": "Sponsor: Mayor Quinton Lucas Calling an election on August 4, 2026, for the purpose of submitting to the voters of Kansas City a question authorizing City to establish semiannual vacant property registration fees not…"
+        },
+        {
+          "id": "260949",
+          "slips": null,
+          "url": "https://kansascity.legistar.com/LegislationDetail.aspx?ID=51179&GUID=713E8792-928C-4504-85F4-63DDBA278E2C",
+          "title": "Sponsor: Councilmember Kevin O’Neill RESOLUTION - Amending the Shoal Creek Valley Area Plan by amending the Proposed Land Use Plan and Map for an approximately 23.65-acre tract of land generally located at the…"
+        },
+        {
+          "id": "260962",
+          "slips": null,
+          "url": "https://kansascity.legistar.com/LegislationDetail.aspx?ID=51197&GUID=D4BEC25B-E115-44A5-9050-039CAE22EB40",
+          "title": "Sponsor: Councilmember Nathan Willett Rezoning an area of about 23.65 acres located at the southeast corner of N.E. 104th Street and N.E. Cookingham Drive from Districts B2-2 and R7.5 to District B2-2, approving a…"
+        },
+        {
+          "id": "260995",
+          "slips": null,
+          "url": "https://kansascity.legistar.com/LegislationDetail.aspx?ID=51229&GUID=720CB3AC-1D31-4D0D-BCFE-65C040E318F9",
+          "title": "Sponsor(s): Councilmembers Nathan Willett and Wes Rogers Providing for the allocation of responsibility for funding of improvements to sanitary sewer facilities to serve approximately 1,148 acres in Kansas City, Platte…"
+        },
+        {
+          "id": "261016",
+          "slips": null,
+          "url": "https://kansascity.legistar.com/LegislationDetail.aspx?ID=51261&GUID=131CC9E3-BB2E-4F93-94CC-4D7CF128931B",
+          "title": "Sponsor: Director of City Planning and Development Department Amending Chapter 18, Code of Ordinances, Building and Rehabilitation Code, by repealing and replacing Section 18-20, Fees, to revise fees for permits…"
+        }
+      ],
+      "details_url": "https://kansascity.legistar.com/MeetingDetail.aspx?LEGID=19704&GID=821&G=D2E89A09-8736-4EFB-B4AE-572E0903BD5A",
+      "witness_slip_url": null,
+      "source": "kansascity.legistar.com",
+      "topics": [
+        "health care",
+        "education",
+        "elections & voting",
+        "budget & taxes",
+        "government operations"
       ]
     },
     {
@@ -4302,63 +4983,6 @@
       "details_url": "https://legislature.maine.gov/audio/#220?event=98233&startDate=2027-01-08T09:30:00-05:00",
       "topics": [
         "government operations"
-      ]
-    },
-    {
-      "id": "mn-os-ccd18b1c4213",
-      "jurisdiction": "mn",
-      "chamber": "senate",
-      "committee": "Senate",
-      "title": "",
-      "scheduled_iso": "2026-12-25T08:00:00",
-      "scheduled_display": "2026-12-25T08:00:00",
-      "timezone": "America/Chicago",
-      "location": "Minnesota Senate Bldg. 1150",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "www.senate.mn",
-      "calendar_url": "https://www.senate.mn/committees/committee_bio.php?ls=94&cmte_id=1",
-      "topics": [
-        "floor sessions"
-      ]
-    },
-    {
-      "id": "mn-os-51c518fef734",
-      "jurisdiction": "mn",
-      "chamber": "senate",
-      "committee": "Senate",
-      "title": "",
-      "scheduled_iso": "2026-12-31T08:00:00",
-      "scheduled_display": "2026-12-31T08:00:00",
-      "timezone": "America/Chicago",
-      "location": "Minnesota Senate Bldg. 1150",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "www.senate.mn",
-      "calendar_url": "https://www.senate.mn/committees/committee_bio.php?ls=94&cmte_id=1",
-      "topics": [
-        "floor sessions"
-      ]
-    },
-    {
-      "id": "mn-os-0280a7f6bf98",
-      "jurisdiction": "mn",
-      "chamber": "senate",
-      "committee": "Senate",
-      "title": "",
-      "scheduled_iso": "2027-01-01T08:00:00",
-      "scheduled_display": "2027-01-01T08:00:00",
-      "timezone": "America/Chicago",
-      "location": "Minnesota Senate Bldg. 1150",
-      "status": "scheduled",
-      "bills": [],
-      "witness_slip_url": null,
-      "source": "www.senate.mn",
-      "calendar_url": "https://www.senate.mn/committees/committee_bio.php?ls=94&cmte_id=1",
-      "topics": [
-        "floor sessions"
       ]
     },
     {
@@ -5523,6 +6147,45 @@
       ]
     },
     {
+      "id": "nash-lg-2443",
+      "jurisdiction": "nash",
+      "chamber": "other",
+      "committee": "Metropolitan Council",
+      "title": "Special Called Meeting",
+      "scheduled_iso": "2027-01-07T18:00:00",
+      "scheduled_display": "2027-01-07T18:00:00",
+      "timezone": "America/Chicago",
+      "location": "David Scobey Council Chamber, Historic Metro Courthouse, 1 Public Square",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "Public Comment Period",
+          "slips": null,
+          "url": "https://nashville.legistar.com/LegislationDetail.aspx?ID=16408&GUID=F8025E3E-24E0-478C-A4B9-210D45655D37",
+          "title": "Members of the public, who are Tennessee residents, wishing to speak may sign-up at a table outside of the Council Chamber from 5:00 p.m. to 6:00 p.m. on the day of the Council meeting. Public Comment is limited to…"
+        },
+        {
+          "id": "RS2026-2472",
+          "slips": null,
+          "url": "https://nashville.legistar.com/LegislationDetail.aspx?ID=21620&GUID=188E3424-71FC-48CC-944C-636B289217B3",
+          "title": "A resolution proposing an amendment to the Metropolitan Charter of The Metropolitan Government of Nashville and Davidson County, to be submitted to the qualified voters of Davidson County at the August 5, 2027…"
+        },
+        {
+          "id": "RS2026-2473",
+          "slips": null,
+          "url": "https://nashville.legistar.com/LegislationDetail.aspx?ID=21622&GUID=18FD69DC-D8BB-4914-B5C6-EB17768FC112",
+          "title": "A resolution establishing the size and composition of the Metropolitan Council pursuant to Tennessee Code Annotated § 7-1-113; directing the Metropolitan Planning Department to prepare a Council redistricting plan…"
+        }
+      ],
+      "details_url": "https://nashville.legistar.com/MeetingDetail.aspx?LEGID=2443&GID=787&G=99456586-FDA1-4896-A3EB-8389754A06F8",
+      "witness_slip_url": null,
+      "source": "nashville.legistar.com",
+      "topics": [
+        "elections & voting",
+        "government operations"
+      ]
+    },
+    {
       "id": "nc-cal-134384",
       "jurisdiction": "nc",
       "chamber": "other",
@@ -6036,6 +6699,180 @@
       ]
     },
     {
+      "id": "oak-lg-9640",
+      "jurisdiction": "oak",
+      "chamber": "other",
+      "committee": "Special Concurrent Meeting of the Oakland Redevelopment Successor Agency/City Council",
+      "title": "2027 Inauguration Ceremony",
+      "scheduled_iso": "2027-01-04T11:00:00",
+      "scheduled_display": "2027-01-04T11:00:00",
+      "timezone": "America/Los_Angeles",
+      "location": "City Council Chamber, 3rd Floor, Oakland City Hall, 1 Frank H. Ogawa Plaza",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "27-0325",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37830&GUID=DA06E2E8-3E23-4038-A9F6-EC69975CA335",
+          "title": "Subject: Election Of The President Of The City Council From: Office Of The City Clerk Recommendation: Adopt A Resolution Electing Councilmember ___________________ As President Of The City Council For The Term…"
+        },
+        {
+          "id": "27-0320",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37825&GUID=AC9A56E2-EF98-40A8-BF54-6D0566DABD28",
+          "title": "Subject: Designation Of President Pro Tempore From: Office Of The City Clerk Recommendation: Adopt A Resolution Electing Councilmember_______________ As President Pro Tempore Of The City Council For A One-Year Or…"
+        },
+        {
+          "id": "27-0319",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37824&GUID=C9FB9F92-D9D8-4C90-B056-0669A6D52A07",
+          "title": "Subject: Council President Committee Appointments From: Office Of The City Clerk Recommendation: Adopt A Resolution Pursuant To Rule 4 Of The Council’s Rules Of Procedure To Confirm The Council President’s Appointments…"
+        }
+      ],
+      "details_url": "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9640&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E",
+      "witness_slip_url": null,
+      "source": "oakland.legistar.com",
+      "topics": [
+        "elections & voting",
+        "government operations",
+        "ceremonies",
+        "rules & ethics",
+        "appointments",
+        "council & board meetings"
+      ]
+    },
+    {
+      "id": "oak-lg-9641",
+      "jurisdiction": "oak",
+      "chamber": "other",
+      "committee": "* Concurrent Meeting of the Oakland Redevelopment Successor Agency and the City Council",
+      "title": "On the agenda: Amending Ordinance No. 13898 C.M.S. To Provide Wage Increases For The Unrepresented Chief of Police And…; Amending Ordinance No. 13910 C.M.S. To Provide Wage Increases For The Unrepresented Assistant Fire Chief,…; Amending Ordinance No. 13910 C.M.S. To Provide Wage Increases For Employees In Unrepresented Classification…",
+      "scheduled_iso": "2027-01-05T15:30:00",
+      "scheduled_display": "2027-01-05T15:30:00",
+      "timezone": "America/Los_Angeles",
+      "location": "City Council Chamber, 3rd Floor, Oakland City Hall, 1 Frank H. Ogawa Plaza",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "27-0315",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37820&GUID=E6C60AE9-CB23-417F-B0ED-45D277D857B0",
+          "title": "Subject: Amending And Restating The City Council’s Rules Of Procedure From: Council President Jenkins Recommendation: Adopt A Resolution Amending And Restating The Council’s Rules Of Procedure In Their Entirety In…"
+        },
+        {
+          "id": "27-0321",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37826&GUID=805D4AED-BBCA-4333-9827-7AA94D41DE28",
+          "title": "Approval Of The Draft Minutes From The Special Meeting Of December 15, 2026 At 12:30PM And The Meeting Of December 15, 2026 At 3:30PM."
+        },
+        {
+          "id": "27-0322",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37827&GUID=095851E9-1109-4F3C-9467-6ED009A0F4C2",
+          "title": "Subject: Declaration Of A Local Emergency Due To AIDS Epidemic From: Office Of The Council President Recommendation: Adopt A Resolution Renewing And Continuing The City Council's Declaration Of A Local Emergency Due To…"
+        },
+        {
+          "id": "27-0323",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37828&GUID=C1DECA74-F708-45C1-BC17-51540716100E",
+          "title": "Subject: Declaration Of Medical Cannabis Health Emergency From: Office Of The Council President Recommendation: Adopt A Resolution Renewing The City Council's Declaration Of A Local Public Health Emergency With Respect…"
+        },
+        {
+          "id": "27-0324",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37829&GUID=A0F3B5E1-E8A0-4608-AE38-91D8056CC48A",
+          "title": "Subject: Declaration Of A Local Emergency On Homelessness From: Office Of The Council President Recommendation: Adopt A Resolution Renewing And Continuing The City Council's Declaration Of A Local Emergency Due To The…"
+        },
+        {
+          "id": "27-0316",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37821&GUID=2377F981-D855-4509-82EA-7CE052542210",
+          "title": "Subject: A Presentation By Assemblymember Wicks From: Council President Kevin Jenkins Recommendation: Receive A Presentation By California State Assemblymember Buffy Wicks (District 14) On Legislative Priorities…"
+        },
+        {
+          "id": "27-0234",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37737&GUID=1E40FF1D-529B-47E5-9180-347906AA7C34",
+          "title": "Subject: Salary Ordinance Amendment For Various Classifications From: Human Resources Management Department Recommendation: Adopt An Ordinance Amending The Salary Schedule Of Ordinance No. 12187 C.M.S. (“Salary…"
+        },
+        {
+          "id": "27-0327",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37833&GUID=C3231C45-78BC-4CCE-8B04-4B0A3E3A7B25",
+          "title": "Subject: Resolution Recognizing January 2027 As National Human Trafficking Prevention Month In The City Of Oakland From: Councilmember Wang Recommendation: Adopt A Resolution Recognizing January 2027 As National Human…"
+        },
+        {
+          "id": "27-0331",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37838&GUID=6B960096-DADE-45C5-9B9A-40F19035CEF2",
+          "title": "Subject: Approve Amendments To The Salary Ordinance And Other Related Ordinances To Provide Wage Increases For The Unrepresented Employees In UN1, UR1, UU1, And US1 From: Human Resources Management Department…"
+        },
+        {
+          "id": "27-0335",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37842&GUID=2B14A17F-6866-4D4D-91DE-C0F795455E8D",
+          "title": "Subject: Resolution Honoring Mr. Willie George Dixon From: Councilmember Ken Houston Recommendation: Adopt A Resolution Honoring Mr. Willie George Dixon, The Longest Living Member Of The International Longshore And…"
+        }
+      ],
+      "details_url": "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9641&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E",
+      "witness_slip_url": null,
+      "source": "oakland.legistar.com",
+      "topics": [
+        "health care",
+        "housing",
+        "labor & workers",
+        "criminal justice",
+        "government operations",
+        "rules & ethics",
+        "council & board meetings"
+      ]
+    },
+    {
+      "id": "oak-lg-9642",
+      "jurisdiction": "oak",
+      "chamber": "other",
+      "committee": "*Rules & Legislation Committee",
+      "title": "",
+      "scheduled_iso": "2027-01-07T10:30:00",
+      "scheduled_display": "2027-01-07T10:30:00",
+      "timezone": "America/Los_Angeles",
+      "location": "City Council Chamber, 3rd Floor, Oakland City Hall, 1 Frank H. Ogawa Plaza",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "27-0336",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37843&GUID=622B421B-322D-4EAD-8F47-1E1A8AECEBF3",
+          "title": "Approval Of The Draft Minutes From The Committee Meeting Of December 17, 2026"
+        },
+        {
+          "id": "27-0337",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37844&GUID=7622D02F-AC6D-4B81-86F7-05BC75A8FBF1",
+          "title": "Determination Of Schedule Of Outstanding Committee Items"
+        },
+        {
+          "id": "27-0338",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37845&GUID=80C84A4E-8F35-4878-89AB-A1342BCF3656",
+          "title": "Review Of Draft Agendas, Pending Lists, City Council And Committee Meetings"
+        },
+        {
+          "id": "27-0318",
+          "slips": null,
+          "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37823&GUID=F7B8B20B-D588-4460-B258-F003A4385623",
+          "title": "Subject: César E. Chávez Branch Library And Park Renaming From: Oakland Public Library And Councilmember Gallo Recommendation: Adopting A Resolution: (1) Renaming César E. Chávez Branch Library To Fruitvale Branch…"
+        }
+      ],
+      "details_url": "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9642&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E",
+      "witness_slip_url": null,
+      "source": "oakland.legistar.com",
+      "topics": [
+        "rules & ethics",
+        "council & board meetings"
+      ]
+    },
+    {
       "id": "ok-os-4f2605eb64f5",
       "jurisdiction": "ok",
       "chamber": "other",
@@ -6055,38 +6892,143 @@
       ]
     },
     {
-      "id": "sc-os-8feb27eeb828",
-      "jurisdiction": "sc",
-      "chamber": "house",
-      "committee": "House of Representatives",
-      "title": "",
-      "scheduled_iso": "2027-01-12T12:00:00",
-      "scheduled_display": "2027-01-12T12:00:00",
-      "timezone": "America/New_York",
-      "location": "South Carolina State House, 1100 Gervais St, Columbia, SC 29208, House Chamber",
+      "id": "sac-lg-3568",
+      "jurisdiction": "sac",
+      "chamber": "other",
+      "committee": "City Council - 2PM",
+      "title": "No Meetings Closed",
+      "scheduled_iso": "2026-12-29T14:00:00",
+      "scheduled_display": "2026-12-29T14:00:00",
+      "timezone": "America/Los_Angeles",
+      "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814, Sacramento City Hall, 915 I Street",
       "status": "scheduled",
       "bills": [],
+      "details_url": null,
       "witness_slip_url": null,
-      "source": "www.scstatehouse.gov",
-      "calendar_url": "https://www.scstatehouse.gov/meetings.php?chamber=H"
+      "source": "sacramento.legistar.com",
+      "topics": [
+        "council & board meetings"
+      ]
     },
     {
-      "id": "sc-os-d8bc992b2050",
-      "jurisdiction": "sc",
-      "chamber": "senate",
-      "committee": "Senate",
-      "title": "",
-      "scheduled_iso": "2027-01-12T12:00:00",
-      "scheduled_display": "2027-01-12T12:00:00",
-      "timezone": "America/New_York",
-      "location": "South Carolina State House, 1100 Gervais St, Columbia, SC 29208, Senate Chamber",
+      "id": "sac-lg-3567",
+      "jurisdiction": "sac",
+      "chamber": "other",
+      "committee": "City Council - 5PM",
+      "title": "No Meetings",
+      "scheduled_iso": "2026-12-29T17:00:00",
+      "scheduled_display": "2026-12-29T17:00:00",
+      "timezone": "America/Los_Angeles",
+      "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814, Sacramento City Hall, 915 I Street",
       "status": "scheduled",
       "bills": [],
+      "details_url": null,
       "witness_slip_url": null,
-      "source": "www.scstatehouse.gov",
-      "calendar_url": "https://www.scstatehouse.gov/meetings.php?chamber=S",
+      "source": "sacramento.legistar.com",
       "topics": [
-        "floor sessions"
+        "council & board meetings"
+      ]
+    },
+    {
+      "id": "sac-lg-3897",
+      "jurisdiction": "sac",
+      "chamber": "other",
+      "committee": "Law and Legislation Committee",
+      "title": "",
+      "scheduled_iso": "2027-01-12T11:00:00",
+      "scheduled_display": "2027-01-12T11:00:00",
+      "timezone": "America/Los_Angeles",
+      "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814, Sacramento City Hall, 915 I Street",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "2026-01959",
+          "slips": null,
+          "url": "https://sacramento.legistar.com/LegislationDetail.aspx?ID=21976&GUID=1F036BA1-241B-4C88-A0B0-015B79C2144B",
+          "title": "Law and Legislation Committee Meeting Minutes"
+        },
+        {
+          "id": "2026-01890",
+          "slips": null,
+          "url": "https://sacramento.legistar.com/LegislationDetail.aspx?ID=21906&GUID=A3673638-1EB8-429E-8F33-7B594477AB04",
+          "title": "Provide an Update on Current Councilmember Proposals that Have Been Heard Before the Law and Legislation Committee"
+        },
+        {
+          "id": "2026-01891",
+          "slips": null,
+          "url": "https://sacramento.legistar.com/LegislationDetail.aspx?ID=21907&GUID=AF713F06-D9A3-49DD-8887-1BB70F14BE5B",
+          "title": "Discussion of an Enhanced Vacant Property Program to Monitor Vacant Properties and Incentivize Economic Development"
+        },
+        {
+          "id": "2026-01936",
+          "slips": null,
+          "url": "https://sacramento.legistar.com/LegislationDetail.aspx?ID=21953&GUID=DE0ABB68-FB2D-4E7B-9491-441D9B96FBFB",
+          "title": "Review an Ordinance Amending Sections 13.04.030 and 13.04.230 of the Sacramento City Code, Relating to Structures Overlying City Utilities"
+        }
+      ],
+      "details_url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3897&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
+      "witness_slip_url": null,
+      "source": "sacramento.legistar.com",
+      "topics": [
+        "economy & business",
+        "energy & utilities"
+      ]
+    },
+    {
+      "id": "sac-lg-4015",
+      "jurisdiction": "sac",
+      "chamber": "other",
+      "committee": "City Council - 2PM",
+      "title": "No Meeting Scheduled",
+      "scheduled_iso": "2027-01-12T14:00:00",
+      "scheduled_display": "2027-01-12T14:00:00",
+      "timezone": "America/Los_Angeles",
+      "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814, Sacramento City Hall, 915 I Street",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=4015&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
+      "witness_slip_url": null,
+      "source": "sacramento.legistar.com",
+      "topics": [
+        "council & board meetings"
+      ]
+    },
+    {
+      "id": "sac-lg-3894",
+      "jurisdiction": "sac",
+      "chamber": "other",
+      "committee": "City Council - 5PM",
+      "title": "No agenda items have been scheduled for this meeting.",
+      "scheduled_iso": "2027-01-12T17:00:00",
+      "scheduled_display": "2027-01-12T17:00:00",
+      "timezone": "America/Los_Angeles",
+      "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814, Sacramento City Hall, 915 I Street",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3894&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
+      "witness_slip_url": null,
+      "source": "sacramento.legistar.com",
+      "topics": [
+        "council & board meetings"
+      ]
+    },
+    {
+      "id": "sac-lg-4185",
+      "jurisdiction": "sac",
+      "chamber": "other",
+      "committee": "City Council - 5PM",
+      "title": "Special Meeting",
+      "scheduled_iso": "2027-01-26T14:00:00",
+      "scheduled_display": "2027-01-26T14:00:00",
+      "timezone": "America/Los_Angeles",
+      "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814, Sacramento City Hall, 915 I Street",
+      "status": "scheduled",
+      "bills": [],
+      "details_url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=4185&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
+      "witness_slip_url": null,
+      "source": "sacramento.legistar.com",
+      "topics": [
+        "council & board meetings"
       ]
     },
     {
@@ -6103,7 +7045,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "details_url": "https://sdlegislature.gov/Interim/Committee/521/Detail"
+      "details_url": "https://sdlegislature.gov/api/Documents/311398.html"
     },
     {
       "id": "sd-os-cb686c337958",
@@ -6119,7 +7061,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "details_url": "https://sdlegislature.gov/Interim/Committee/522/Detail"
+      "details_url": "https://sdlegislature.gov/api/Documents/311381.html"
     },
     {
       "id": "sd-os-19ca939b2bad",
@@ -6135,7 +7077,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "details_url": "https://sdlegislature.gov/Interim/Committee/497/Detail",
+      "calendar_url": "https://sdlegislature.gov/Interim/Committee/497/Detail",
       "topics": [
         "budget & taxes"
       ]
@@ -6154,7 +7096,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "details_url": "https://sdlegislature.gov/Interim/Committee/499/Detail",
+      "calendar_url": "https://sdlegislature.gov/Interim/Committee/499/Detail",
       "topics": [
         "council & board meetings"
       ]
@@ -6312,7 +7254,342 @@
       ]
     },
     {
-      "id": "tn-os-bf0ee70a2b6b",
+      "id": "sea-lg-6964",
+      "jurisdiction": "sea",
+      "chamber": "other",
+      "committee": "Council Briefing",
+      "title": "Cancellation Notice",
+      "scheduled_iso": "2026-12-28T14:00:00",
+      "scheduled_display": "2026-12-28T14:00:00",
+      "timezone": "America/Los_Angeles",
+      "location": "Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104",
+      "status": "canceled",
+      "bills": [],
+      "details_url": null,
+      "witness_slip_url": null,
+      "source": "seattle.legistar.com"
+    },
+    {
+      "id": "sea-lg-6967",
+      "jurisdiction": "sea",
+      "chamber": "other",
+      "committee": "Council Briefing",
+      "title": "Cancellation Notice",
+      "scheduled_iso": "2027-01-04T14:00:00",
+      "scheduled_display": "2027-01-04T14:00:00",
+      "timezone": "America/Los_Angeles",
+      "location": "Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104",
+      "status": "canceled",
+      "bills": [],
+      "details_url": "https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6967&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C",
+      "witness_slip_url": null,
+      "source": "seattle.legistar.com"
+    },
+    {
+      "id": "sea-lg-6921",
+      "jurisdiction": "sea",
+      "chamber": "other",
+      "committee": "City Council",
+      "title": "Cancellation Notice",
+      "scheduled_iso": "2027-01-05T14:00:00",
+      "scheduled_display": "2027-01-05T14:00:00",
+      "timezone": "America/Los_Angeles",
+      "location": "Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104",
+      "status": "canceled",
+      "bills": [],
+      "details_url": "https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6921&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C",
+      "witness_slip_url": null,
+      "source": "seattle.legistar.com",
+      "topics": [
+        "council & board meetings"
+      ]
+    },
+    {
+      "id": "sea-lg-6968",
+      "jurisdiction": "sea",
+      "chamber": "other",
+      "committee": "City Council",
+      "title": "",
+      "scheduled_iso": "2027-01-12T14:00:00",
+      "scheduled_display": "2027-01-12T14:00:00",
+      "timezone": "America/Los_Angeles",
+      "location": "Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "Appt 03705",
+          "slips": null,
+          "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17754&GUID=7B89DECD-85D9-4BA2-9E91-423203AE375A",
+          "title": "Reappointment of Joel C. Ing as member, Housing Levy Oversight Committee, for a term to December 31, 2029."
+        },
+        {
+          "id": "Appt 03706",
+          "slips": null,
+          "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17756&GUID=EB62D261-F403-4AA4-B424-2FA33EF934E2",
+          "title": "Reappointment of James W. Lovell as member, Housing Levy Oversight Committee, for a term to December 31, 2029."
+        },
+        {
+          "id": "Appt 03707",
+          "slips": null,
+          "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17755&GUID=D305F692-F224-4C1E-9B4A-4AE3B16B29A8",
+          "title": "Reappointment of Patience M. Malaba as member, Housing Levy Oversight Committee, for a term to December 31, 2029."
+        },
+        {
+          "id": "Appt 03708",
+          "slips": null,
+          "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17786&GUID=8B31F08D-CA88-40F1-9A00-F64377C90151",
+          "title": "Reappointment of Noah Fay as member, Housing Levy Oversight Committee, for a term to December 31, 2029."
+        },
+        {
+          "id": "Appt 03709",
+          "slips": null,
+          "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17785&GUID=C6A8A4AA-E396-446A-B75D-1EFB20DF5F22",
+          "title": "Reappointment of Andrea Caupain Sanderson as member, Housing Levy Oversight Committee, for a term to December 31, 2029."
+        },
+        {
+          "id": "Appt 03710",
+          "slips": null,
+          "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17782&GUID=7A9298A8-869B-47BE-A3EC-556C7E83F561",
+          "title": "Reappointment of Clover Thurk as member, Housing Levy Oversight Committee, for a term to December 31, 2029."
+        },
+        {
+          "id": "Appt 03699",
+          "slips": null,
+          "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17752&GUID=24272D8B-F052-4E37-9E0B-92E21CD19F4C",
+          "title": "Appointment of Rik Deskin as member, Seattle Film Commission, for a term to April 23, 2027."
+        },
+        {
+          "id": "Appt 03700",
+          "slips": null,
+          "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17758&GUID=C1329867-79EA-407F-BA0D-AA252621249E",
+          "title": "Appointment of Anna Lee du Mas as member, Seattle Film Commission, for a term to April 23, 2027."
+        },
+        {
+          "id": "Appt 03701",
+          "slips": null,
+          "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17759&GUID=D823B041-2ABF-4723-A7F0-E419578F0A6D",
+          "title": "Appointment of Jamil Suleman as member, Seattle Film Commission, for a term to April 23, 2027."
+        },
+        {
+          "id": "Appt 03702",
+          "slips": null,
+          "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17750&GUID=BAB194C7-088F-41B1-ACEB-862AA649B851",
+          "title": "Reappointment of Champ Ensminger as member, Seattle Film Commission, for a term to April 23, 2029."
+        },
+        {
+          "id": "Appt 03703",
+          "slips": null,
+          "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17751&GUID=76688E9B-190B-4970-9D4B-37A314EC4D86",
+          "title": "Reappointment of Mark A. Freid as member, Seattle Film Commission, for a term to April 23, 2029."
+        },
+        {
+          "id": "Appt 03704",
+          "slips": null,
+          "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17753&GUID=C80A1C66-485D-43F7-B0D7-467394FFE873",
+          "title": "Reappointment of Michael Huang as member, Seattle Film Commission, for a term to April 23, 2029."
+        },
+        {
+          "id": "CB 121334",
+          "slips": null,
+          "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17693&GUID=8306755C-7223-4996-A768-2550783B57D1",
+          "title": "An ordinance relating to land use and zoning; allowing certain applicants to elect to use, as an alternative to standard mandatory housing affordability payment calculation amounts under Chapter 23.58C of the Seattle…"
+        },
+        {
+          "id": "Res 32225",
+          "slips": null,
+          "url": "https://seattle.legistar.com/LegislationDetail.aspx?ID=17688&GUID=F1887D2F-AD2C-4B66-A64B-D818CA251494",
+          "title": "A resolution establishing the Council’s intent to consider an inclusionary requirement for new market rate residential development in the Neighborhood Residential zone to mitigate the impact of new market rate…"
+        }
+      ],
+      "details_url": null,
+      "witness_slip_url": null,
+      "source": "seattle.legistar.com",
+      "topics": [
+        "housing",
+        "appointments",
+        "council & board meetings"
+      ]
+    },
+    {
+      "id": "sjc-lg-8350",
+      "jurisdiction": "sjc",
+      "chamber": "other",
+      "committee": "Joint Meeting for the Rules and Open Government Committee and Committee of the Whole",
+      "title": "On the agenda: Cable Channel 24; https://www.sanjoseca.gov/news-stories/watch-a-meeting; https://www.youtube.com/CityofSanJoseCalifornia Not available Not available How to submit written Public…; By email to city.clerk@sanjoseca.gov by 8:00 a.m. the day of the meeting …",
+      "scheduled_iso": "2027-01-06T14:00:00",
+      "scheduled_display": "2027-01-06T14:00:00",
+      "timezone": "America/Los_Angeles",
+      "location": "Hybrid Meeting - Council Chambers and Virtually https://sanjoseca.zoom.us/j/96135272141, San José City Hall, 200 E. Santa Clara Street",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "ROGC 27-007",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16638&GUID=8AD18084-B4C1-4C94-8F35-69FBD6DF0EE0",
+          "title": "Review January 12, 2027 Final Agenda. a. Add New Items to Final Agenda b. Assign \"Time Certain\" to Agenda Items (if needed) c. Review of Notice of Waiver Requirements for Agenda Items or Documents (if needed)"
+        },
+        {
+          "id": "ROGC 27-008",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16639&GUID=44E9C093-90E9-444A-AF2B-99AB7D31E972",
+          "title": "Review January 19, 2027 Draft Agenda - Cancelled."
+        },
+        {
+          "id": "ROGC 27-012",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16643&GUID=8A4E356C-FE79-4CDF-8948-E613DD421C90",
+          "title": "The Public Record for December 3, 2026 - December 22, 2026. (City Clerk)"
+        },
+        {
+          "id": "ROGC 27-009",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16640&GUID=27144D1D-6A94-4AA2-BD31-C4B7B9DFD950",
+          "title": "Release Date for Study Session. (City Manager)"
+        }
+      ],
+      "details_url": "https://sanjose.legistar.com/MeetingDetail.aspx?LEGID=8350&GID=317&G=920296E4-80BE-4CA2-A78F-32C5EFCF78AF",
+      "witness_slip_url": null,
+      "source": "sanjose.legistar.com",
+      "topics": [
+        "rules & ethics"
+      ]
+    },
+    {
+      "id": "sjc-lg-8325",
+      "jurisdiction": "sjc",
+      "chamber": "other",
+      "committee": "City Council",
+      "title": "Closed Session at 9:30 a.m.",
+      "scheduled_iso": "2027-01-12T13:30:00",
+      "scheduled_display": "2027-01-12T13:30:00",
+      "timezone": "America/Los_Angeles",
+      "location": "Hybrid Meeting - Council Chambers and Virtually https://sanjoseca.zoom.us/j/94615177558, San José City Hall, 200 E. Santa Clara Street",
+      "status": "scheduled",
+      "bills": [
+        {
+          "id": "26-602",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=15915&GUID=615F2E10-BDB6-4332-9319-F40D57363982",
+          "title": "Language Access Instructions / Instrucciones de interpretación / Hướng dẫn diễn giải"
+        },
+        {
+          "id": "27-021",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16631&GUID=9FA660C9-1A3D-4BE9-BD37-266C3AB224B4",
+          "title": "Closed Session Agenda"
+        },
+        {
+          "id": "27-024",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16634&GUID=2C37240D-8A70-4E89-85E2-D43F8280492F",
+          "title": "Final Adoption of Ordinances."
+        },
+        {
+          "id": "27-001",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16612&GUID=37EC06DE-4C70-4AAC-9144-BC192454948F",
+          "title": "City Council Appointments of Committees, Boards, and Commissions."
+        },
+        {
+          "id": "27-002",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16616&GUID=50DE0B9F-0E12-4EDE-BFDD-865432A6C2B5",
+          "title": "Settlement of Alvarado Loaiza v. City of San José, et. al."
+        },
+        {
+          "id": "27-003",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16617&GUID=7034E21B-A656-40E2-8DF3-A19C5DB77C8C",
+          "title": "Amendment to the Master Consultant Agreement with Fairbank, Maslin, Maullin, Metz & Associates, Inc. for Polling and Surveying Services."
+        },
+        {
+          "id": "27-007",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16619&GUID=DF188777-86D5-4872-B7F6-1C952D4291C0",
+          "title": "First Quarter Financial Reports for Fiscal Year 2026-2027."
+        },
+        {
+          "id": "27-008",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16620&GUID=83D38A56-0845-4593-8401-0B3F578E4290",
+          "title": "Affordable Housing Impact Fee Fiscal Year 2025-2026 Annual Report and Five-Year Report and Commercial Linkage Fee Fiscal Year 2025-2026 Annual Report."
+        },
+        {
+          "id": "27-010",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16622&GUID=9E5F7716-B6DC-4AAB-8F1E-1859C0ED49DA",
+          "title": "Amendment to the City Pay Plan and Energy Department Position Changes."
+        },
+        {
+          "id": "27-009",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16621&GUID=81C9DFFD-2F97-4702-8834-D6221B31BFEA",
+          "title": "Approval of “Free Use” of City Hall Facilities for the Family, Friends, and Neighbor Caregiver Support Network Celebration Ceremony."
+        },
+        {
+          "id": "27-011",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16623&GUID=9A69D741-28BB-4F4D-A8FF-448B3224BE9D",
+          "title": "Northern California Regional Intelligence Center Memorandum of Agreement with the County of San Mateo."
+        },
+        {
+          "id": "27-015",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16625&GUID=5E635B87-BB78-49CE-9370-2D0C3AE59248",
+          "title": "Team San José and Convention and Visitors Annual Performance Audit."
+        },
+        {
+          "id": "27-022",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16632&GUID=BBB9BA14-4188-452F-8017-FF3017CFFE3C",
+          "title": "Appeals Hearing Board Interview."
+        },
+        {
+          "id": "27-016",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16626&GUID=64FF5897-84C8-49CE-B0C7-9973095FC9CC",
+          "title": "January 2027 Intergovernmental Relations Report."
+        },
+        {
+          "id": "27-017",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16627&GUID=A46B825F-9423-4099-8162-A381E42195D0",
+          "title": "2027 Legislative Priorities and Legislative Program."
+        },
+        {
+          "id": "27-018",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16628&GUID=E1F14DC3-9FCD-4D99-875E-0A0A98D363BD",
+          "title": "Mobilehome Replacement Pilot Program."
+        },
+        {
+          "id": "27-019",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16629&GUID=872984E3-55EE-4CBC-BA62-ACB0B6A6733E",
+          "title": "Third Substantial Amendment to the Fiscal Year 2025-2026 Annual Action Plan."
+        },
+        {
+          "id": "27-020",
+          "slips": null,
+          "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16630&GUID=B18FF62B-A23C-483A-9DB1-B7F2E930000A",
+          "title": "San José Innovative Project Pathway Program Early Consideration Review Process for the Paseo Place Project Located at 150 South 1st Street (File No. PDC26-016)."
+        }
+      ],
+      "details_url": "https://sanjose.legistar.com/MeetingDetail.aspx?LEGID=8325&GID=317&G=920296E4-80BE-4CA2-A78F-32C5EFCF78AF",
+      "witness_slip_url": null,
+      "source": "sanjose.legistar.com",
+      "topics": [
+        "housing",
+        "environment & climate",
+        "government operations",
+        "ceremonies",
+        "energy & utilities",
+        "appointments",
+        "council & board meetings"
+      ]
+    },
+    {
+      "id": "tn-os-a1b5e97bf006",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Ad hoc Committee on Rules",
@@ -6325,13 +7602,13 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027",
       "topics": [
         "rules & ethics"
       ]
     },
     {
-      "id": "tn-os-36ec023a033d",
+      "id": "tn-os-2b53514e5dfb",
       "jurisdiction": "tn",
       "chamber": "house",
       "committee": "Convening of the House",
@@ -6344,10 +7621,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027"
     },
     {
-      "id": "tn-os-fabb818ab450",
+      "id": "tn-os-576c58c1df71",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Joint Committee to Review the Audits & Operations of the Comptroller",
@@ -6360,13 +7637,13 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027",
       "topics": [
         "government operations"
       ]
     },
     {
-      "id": "tn-os-d6e5fe47db20",
+      "id": "tn-os-62a1fd77ba46",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Joint Committee to Canvass the Returns of Election for Governor",
@@ -6379,13 +7656,13 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027",
       "topics": [
         "elections & voting"
       ]
     },
     {
-      "id": "tn-os-23f13408901b",
+      "id": "tn-os-51c6e9c3df99",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Select Committee on Rules",
@@ -6398,13 +7675,13 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027",
       "topics": [
         "rules & ethics"
       ]
     },
     {
-      "id": "tn-os-eaddd431d9b6",
+      "id": "tn-os-e59f4315aded",
       "jurisdiction": "tn",
       "chamber": "joint",
       "committee": "Joint Convention - Election of Constitutional Officers",
@@ -6417,13 +7694,13 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027",
       "topics": [
         "elections & voting"
       ]
     },
     {
-      "id": "tn-os-117b0f32daa0",
+      "id": "tn-os-085beea285da",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission",
@@ -6436,13 +7713,13 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027",
       "topics": [
         "government operations"
       ]
     },
     {
-      "id": "tn-os-e19a31f6234a",
+      "id": "tn-os-af2f64800efe",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Fiscal Review",
@@ -6455,13 +7732,13 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027",
       "topics": [
         "budget & taxes"
       ]
     },
     {
-      "id": "tn-os-c53cbeef4b81",
+      "id": "tn-os-3e7a2410c025",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Inauguration of Governor Marsha Blackburn",
@@ -6474,13 +7751,13 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/16/2027",
       "topics": [
         "ceremonies"
       ]
     },
     {
-      "id": "tn-os-31e04f2ae9f8",
+      "id": "tn-os-541ee3d964e9",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission Executive Subcommittee",
@@ -6493,13 +7770,13 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/29/2027",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/30/2027",
       "topics": [
         "government operations"
       ]
     },
     {
-      "id": "tn-os-e2500ed436f3",
+      "id": "tn-os-b056269dc324",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "TACIR",
@@ -6512,10 +7789,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/29/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/30/2027"
     },
     {
-      "id": "tn-os-836e6861b581",
+      "id": "tn-os-a654bc43349b",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "Fiscal Review",
@@ -6528,13 +7805,13 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/05/2027",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/06/2027",
       "topics": [
         "budget & taxes"
       ]
     },
     {
-      "id": "tn-os-05d97afe731e",
+      "id": "tn-os-3edcf08f40dd",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission",
@@ -6547,13 +7824,13 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/12/2027",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/13/2027",
       "topics": [
         "government operations"
       ]
     },
     {
-      "id": "tn-os-fb9c09ebe064",
+      "id": "tn-os-64209f3db0df",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission Executive Subcommittee",
@@ -6566,13 +7843,13 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/26/2027",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=02/27/2027",
       "topics": [
         "government operations"
       ]
     },
     {
-      "id": "tn-os-6fb1f879554e",
+      "id": "tn-os-fb1def1e1e09",
       "jurisdiction": "tn",
       "chamber": "other",
       "committee": "State Building Commission",
@@ -6585,7 +7862,7 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=03/12/2027",
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=03/13/2027",
       "topics": [
         "government operations"
       ]

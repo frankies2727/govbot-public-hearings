@@ -1,0 +1,36 @@
+{
+  "bills": [
+    {
+      "id": "27-0325",
+      "slips": null,
+      "title": "Subject: Election Of The President Of The City Council From: Office Of The City Clerk Recommendation: Adopt A Resolution Electing Councilmember ___________________ As President Of The City Council For The Term…",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37830&GUID=DA06E2E8-3E23-4038-A9F6-EC69975CA335"
+    },
+    {
+      "id": "27-0320",
+      "slips": null,
+      "title": "Subject: Designation Of President Pro Tempore From: Office Of The City Clerk Recommendation: Adopt A Resolution Electing Councilmember_______________ As President Pro Tempore Of The City Council For A One-Year Or…",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37825&GUID=AC9A56E2-EF98-40A8-BF54-6D0566DABD28"
+    },
+    {
+      "id": "27-0319",
+      "slips": null,
+      "title": "Subject: Council President Committee Appointments From: Office Of The City Clerk Recommendation: Adopt A Resolution Pursuant To Rule 4 Of The Council’s Rules Of Procedure To Confirm The Council President’s Appointments…",
+      "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37824&GUID=C9FB9F92-D9D8-4C90-B056-0669A6D52A07"
+    }
+  ],
+  "chamber": "other",
+  "committee": "Special Concurrent Meeting of the Oakland Redevelopment Successor Agency/City Council",
+  "details_url": "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9640&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E",
+  "first_seen": "2026-12-26T05:56:49Z",
+  "id": "oak-lg-9640",
+  "jurisdiction": "oak",
+  "location": "City Council Chamber, 3rd Floor, Oakland City Hall, 1 Frank H. Ogawa Plaza",
+  "scheduled_display": "2027-01-04T11:00:00",
+  "scheduled_iso": "2027-01-04T11:00:00",
+  "source": "oakland.legistar.com",
+  "status": "scheduled",
+  "timezone": "America/Los_Angeles",
+  "title": "2027 Inauguration Ceremony",
+  "witness_slip_url": null
+}

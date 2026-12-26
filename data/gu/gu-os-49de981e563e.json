@@ -1,8 +1,8 @@
 {
   "bills": [],
-  "calendar_url": "https://guamlegislature.com/index/schedules-and-calendars/",
   "chamber": "other",
   "committee": "*Education Financial Supervisory Commission Meeting - EFSC",
+  "details_url": "https://drive.google.com/open?id=1ZA42knNpvkeYb7-yUqxUndxmN7UevaMP",
   "first_seen": "2026-11-28T05:04:21Z",
   "id": "gu-os-49de981e563e",
   "jurisdiction": "gu",

@@ -11,21 +11,25 @@ UID:al-os-9db79042e422@govbot-public-hearings
 DTSTAMP:20261223T235427Z
 DTSTART:20261229T170000Z
 SUMMARY:Jefferson County House Standing Committee Meeting
-DESCRIPTION:Voting on Chair and Vice Chair of House Standing Committee
+DESCRIPTION:Voting on Chair and Vice Chair of House Standing Committee\nhtt
+ ps://alaleg.gov/schedule/2929
 LOCATION:Birmingham Business Alliance 2117 2nd Ave North\, Birmingham 35203
+URL:https://alaleg.gov/schedule/2929
 END:VEVENT
 BEGIN:VEVENT
 UID:al-os-0b7ccc730393@govbot-public-hearings
 DTSTAMP:20261207T205745Z
 DTSTART:20270107T193000Z
 SUMMARY:Contract Review Permanent Legislative Oversight Committee Meeting
-DESCRIPTION:
+DESCRIPTION:https://alaleg.gov/schedule/2926
+URL:https://alaleg.gov/schedule/2926
 END:VEVENT
 BEGIN:VEVENT
 UID:al-os-8547ab5501a5@govbot-public-hearings
 DTSTAMP:20261207T205745Z
 DTSTART:20270204T143000Z
 SUMMARY:Contract Review Permanent Legislative Oversight Committee Meeting
-DESCRIPTION:
+DESCRIPTION:https://alaleg.gov/schedule/2927
+URL:https://alaleg.gov/schedule/2927
 END:VEVENT
 END:VCALENDAR

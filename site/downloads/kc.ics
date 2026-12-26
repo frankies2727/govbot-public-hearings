@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Govbot//Public Hearings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kansas City Council hearings · Govbot
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:kc-lg-19703@govbot-public-hearings
+DTSTAMP:20261226T055649Z
+DTSTART:20270105T163000Z
+SUMMARY:Transportation\, Infrastructure and Operations Committee
+DESCRIPTION:Bills: 261071\, 261074\, 261076\, 261022\nhttps://kansascity.le
+ gistar.com/MeetingDetail.aspx?LEGID=19703&GID=821&G=D2E89A09-8736-4EFB-B4A
+ E-572E0903BD5A
+LOCATION:26th Floor\, Council Chamber\, Kansas City City Hall\, 414 E. 12th
+  Street
+URL:https://kansascity.legistar.com/MeetingDetail.aspx?LEGID=19703&GID=821&
+ G=D2E89A09-8736-4EFB-B4AE-572E0903BD5A
+END:VEVENT
+BEGIN:VEVENT
+UID:kc-lg-19704@govbot-public-hearings
+DTSTAMP:20261226T055649Z
+DTSTART:20270105T193000Z
+SUMMARY:Neighborhood Planning and Development Committee
+DESCRIPTION:Bills: 261065\, 261072\, 261073\, 261078\, 260498\, 260949\, 26
+ 0962\, 260995\, 261016\nhttps://kansascity.legistar.com/MeetingDetail.aspx
+ ?LEGID=19704&GID=821&G=D2E89A09-8736-4EFB-B4AE-572E0903BD5A
+LOCATION:26th Floor\, Council Chamber\, Kansas City City Hall\, 414 E. 12th
+  Street
+URL:https://kansascity.legistar.com/MeetingDetail.aspx?LEGID=19704&GID=821&
+ G=D2E89A09-8736-4EFB-B4AE-572E0903BD5A
+END:VEVENT
+END:VCALENDAR
