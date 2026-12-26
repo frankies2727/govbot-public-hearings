@@ -4158,9 +4158,14 @@ def drop_empty_and_repeats(hearings):
     keeping the one with its own link (two different meetings at one time, like Chicago's public hearing and
     its committee meeting, each have their own page and stay); (2) an entry that is only a chamber's name, with
     no subject and no page of its own (Minnesota's "Senate" on days the Senate offices are closed; a floor day
-    listed with nothing to open). Returns the kept list, in order. Pure."""
+    listed with nothing to open); (3) Arizona's Capitol events (advocacy days, receptions, races: the Legislature
+    lists them with no page of their own, and they aren't hearings; its committee meetings always come with their
+    own agenda, so an Arizona entry with no link of its own is one of those; per request, Dec 2026).
+    Returns the kept list, in order. Pure."""
     out, seen = [], {}
     for h in hearings:
+        if h.get("jurisdiction") == "az" and not h.get("details_url") and not h.get("witness_slip_url"):
+            continue
         if (_CHAMBER_ONLY.match((h.get("committee") or "").strip()) and not (h.get("title") or "").strip()
                 and not h.get("details_url") and not h.get("witness_slip_url")):
             continue

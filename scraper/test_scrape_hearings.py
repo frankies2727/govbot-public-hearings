@@ -841,6 +841,11 @@ class MorePlaces(unittest.TestCase):
                 {"id": "e", "jurisdiction": "us", "committee": "EPA", "scheduled_iso": "2027-01-12T00:00:00"},
                 {"id": "f", "jurisdiction": "us", "committee": "EPA", "scheduled_iso": "2027-01-12T00:00:00"}]
         self.assertEqual(sorted(h["id"] for h in main.drop_empty_and_repeats(rows)), ["b", "d", "e", "f"])
+        az = [{"id": "ev", "jurisdiction": "az", "committee": "Arizona Beverage Day", "scheduled_iso": "2027-02-01T09:00:00",
+               "calendar_url": "https://www.azleg.gov/Alis-Today/"},
+              {"id": "cm", "jurisdiction": "az", "committee": "Joint Appropriations", "scheduled_iso": "2027-02-01T09:00:00",
+               "details_url": "https://www.azleg.gov/agendas/0610012139130.docx.htm"}]
+        self.assertEqual([h["id"] for h in main.drop_empty_and_repeats(az)], ["cm"])     # Capitol events out, committees stay
 
     def test_topics(self):
         c = main.compile_topics()
