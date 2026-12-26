@@ -639,6 +639,7 @@
   .tp-box .tp-row { margin: 0; }
   .mp-more-box { --rb-fill: var(--z-card); margin-top: 12px; }
   .mp-more-box .mp-more-h { margin: 0; }
+  .mp-extra .mp-chip { border: 2.5px solid var(--mp-line); }   /* every place green, whatever its hearings */
   .mp-more { margin-top: 14px; }
   /* "All upcoming hearings": sticky Jump-to pills (each place's colour and count), then one group per place. */
   .mp-jumpwrap { position: sticky; top: 0; z-index: 2; margin: 0 -22px 6px; }
@@ -734,8 +735,10 @@
   .faq-item p { margin: 0; font-size: 17px; line-height: 1.5; }
   .faq-places-h { margin: 34px 0 10px; font-size: 22px; font-weight: 500; }
   .faq-places { columns: 4 170px; column-gap: 22px; font-size: 16px; line-height: 1.9; }
-  .faq-places a { display: block; break-inside: avoid; text-decoration: underline; text-underline-offset: 3px; }
-  .faq-hint { display: inline-block; width: 100%; font-size: 14px; line-height: 1.4; margin-bottom: 6px; }   /* inline-block: the link's underline doesn't carry into it */
+  /* Each link only as wide as its words (display: table), so the space beside a name isn't a link. */
+  .faq-places a { display: table; break-inside: avoid; text-decoration: underline; text-underline-offset: 3px; }
+  .faq-place { display: block; break-inside: avoid; }
+  .faq-hint { display: block; font-size: 14px; line-height: 1.4; margin-bottom: 6px; }
   .mp-panel .hgroup { border: 0; padding: 0; background: none; }
   .mp-panel .hg-frame::before, .mp-panel .hg-frame::after { display: none; }
   .mp-panel .hgroup-head { padding-bottom: 8px; }
@@ -1070,8 +1073,8 @@
     <h3 class="faq-places-h">How to take part</h3>
     <nav class="faq-places" aria-label="How to take part in each place">
 <!-- places:start -->
-      <a href="places/federal.html">Federal agencies <span class="faq-hint">Public comment on proposed rules, e.g. EPA, FAA</span></a>
-      <a href="places/congress.html">Congress <span class="faq-hint">Committee hearings, e.g. House Judiciary</span></a>
+      <span class="faq-place"><a href="places/federal.html">Federal agencies</a> <span class="faq-hint">Public comment on proposed rules, e.g. EPA, FAA</span></span>
+      <span class="faq-place"><a href="places/congress.html">Congress</a> <span class="faq-hint">Committee hearings, e.g. House Judiciary</span></span>
       <a href="places/alabama.html">Alabama</a>
       <a href="places/alaska.html">Alaska</a>
       <a href="places/arizona.html">Arizona</a>

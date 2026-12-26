@@ -198,7 +198,7 @@ again by a lighter, shifted pass (`.mp-pass`); places with hearings carry "WA ·
 line drawn in the non-interactive `.mp-lines` layer above the shapes (`drawLines`, so no neighbour's line covers it and the
 shapes keep their keyboard order); labels are just the state's letters and the chips under the map just names (no counts,
 per request), under a "More locations:" label; `paintMap` writes counts,
-names and outlines and runs again when the topics change. The chips under the map get green borders, not fills. Chicago a
+names and outlines and runs again when the topics change. The chips under the map all get green borders, whatever their hearings, not fills. In the "How to take part" list each link is only as wide as its words (`display: table`), and the federal places' example lines sit outside their links (`.faq-place`). Chicago a
 dot on Illinois' north-east corner. USA (Federal), Chicago, DC and the territories are chips under the map (`OFF_MAP`), and
 each state shape is a focusable `role=button` (the "All upcoming hearings" pill and the "pick from the list" `<select>` were
 removed Dec 2026, per request, since they didn't follow the topic filter; "All upcoming" stays reachable from the intro
