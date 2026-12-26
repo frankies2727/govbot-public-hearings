@@ -56,6 +56,21 @@ you found when you report back:
   (`_date_tokens`, Kentucky's "12-1-26 Agenda.pdf"). Senate rows link their senate.gov video page or nothing.
   The page labels the link by what it opens (`linkLabel`: "Hearing details / Hearing agenda / Watch the hearing ↗").
   "See all N ↗" lists are the only links to a list. Tests: `HearingLinks`.
+- **Own links found where the meeting scrapers drop them (Dec 2026, per request).** `add_own_links` (each refresh, after
+  enrichment) reads a place's own data and matches each calendar-only meeting by local start time + name (`match_own_links`,
+  never on time alone): Alabama's meeting list (`parse_al_meetings`, the GraphQL its schedule page loads → `/schedule/<id>`),
+  South Dakota's `Documents/Schedule` (`parse_sd_schedule` → the agenda page, only once it's published: a 404 until then) and
+  Guam's public Google Calendar (`parse_gu_calendar` → the event's attached agenda PDF, else its own event page). Link rules:
+  a meeting's own path counts (`_MEETING_ID`: Virginia's Commonwealth Calendar `/Event/Details/<id>`, Alabama's
+  `/schedule/<id>`); a BoardDocs front page and South Dakota's committee profiles (`/Committee/<id>/Detail`) don't.
+  `drop_empty_and_repeats` (every run) leaves out a meeting listed twice (same place, name and start, with links and subjects
+  that don't disagree; the one with its own link stays: Iowa's joint meeting on both chambers' pages; two meetings at one
+  time with their own pages, like Chicago's public hearing and committee meeting, both stay) and an entry that's only a chamber's
+  name with no subject and no link (Minnesota's "Senate" on days the offices are closed; South Carolina's bare floor days).
+  Checked Dec 26, 2026: still no per-meeting page anywhere for Arizona's Capitol events (advocacy days, receptions: the
+  site's event list gives none) or Mississippi's hearings; Tennessee, West Virginia, Connecticut, Iowa and the CTA post each
+  meeting's agenda only days ahead, and the existing readers pick it up then. Tests `MorePlaces.test_each_meeting_gets_its_own_link`,
+  `test_repeats_and_empty_entries_left_out`; fixtures `raw/al_meetings.json`, `sd_schedule.json`, `gu_calendar.ics`.
 - **No dead links (per request, Nov 2026).** Each refresh asks every upcoming meeting's own link whether it's still
   there (`drop_dead_links` / `link_gone`: HEAD then GET, only a 404/410 counts; timeouts and blocks never do). A gone
   link (Kentucky renamed an agenda after moving a meeting) is replaced by the place's official calendar as
