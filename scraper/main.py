@@ -46,6 +46,7 @@ Usage:
 """
 
 import argparse
+import base64
 import collections
 import html
 import http.client
@@ -2937,8 +2938,12 @@ def _os_bill_id(name):
 # meeting id. With nothing better, a row gets no link rather than a calendar.
 _GENERIC_LINK = re.compile(
     r"schedule|sched\.|calendar|alis-today|upcominghearings|downloads\.asp|weeklyview|"
-    r"meetingslist|meetings\.php|/committees?/?(#|$)|search|committee_bio", re.I)
-_MEETING_ID = re.compile(r"[?&](id|mtgid|event|eventid|meeting|meetingid|agendaid|key|m)=[^&]*\d", re.I)
+    r"meetingslist|meetings\.php|/committees?/?(#|$)|search|committee_bio|"
+    r"board\.nsf/public|/committee/\d+/detail", re.I)       # a BoardDocs front page; South Dakota's committee profiles
+# An id in the query, or a meeting's own path (Virginia's Commonwealth Calendar /Event/Details/<id>, Alabama's
+# /schedule/<id>, Minnesota's /schedule/individual/<id>).
+_MEETING_ID = re.compile(r"[?&](id|mtgid|event|eventid|meeting|meetingid|agendaid|key|m)=[^&]*\d|"
+                         r"/event/details/\d+|/schedule/(individual/)?\d+(/|$)", re.I)
 
 
 # Data feeds a scraper reads behind the scenes (JSON, APIs) are never shown as links: people
@@ -4050,6 +4055,155 @@ def add_topics(hearings, compiled=None):
     return n
 
 
+# --------------------------------------------------------------------------- #
+# Each meeting's own page, where a place's site has one the meeting scrapers don't pass on
+# --------------------------------------------------------------------------- #
+# Some places' meetings (from Open States' scrapers) reach us with only their schedule page as source,
+# though the site gives every meeting its own page or agenda (Dec 2026, per request: "every hearing
+# links its own"). For those, read the site's own data and match each meeting by its local start time
+# and name. Alabama: the Legislature's meeting list (the GraphQL its schedule page loads) → /schedule/<id>.
+# South Dakota: its Documents/Schedule list → the meeting's agenda page, once it's published.
+# Guam: the Legislature's public Google Calendar → the session's agenda PDF, else the event's own page.
+AL_GRAPHQL = "https://alaleg.gov/graphql"
+AL_MEETING = "https://alaleg.gov/schedule/{}"
+SD_SCHEDULE = "https://sdlegislature.gov/api/Documents/Schedule"
+SD_AGENDA = "https://sdlegislature.gov/api/Documents/{}.html"
+GU_ICS = "https://calendar.google.com/calendar/ical/webmaster%40guamlegislature.com/public/basic.ics"
+
+
+def _local(iso_utc, tz):
+    from zoneinfo import ZoneInfo
+    try:
+        dt = datetime.fromisoformat(iso_utc.replace("Z", "+00:00"))
+    except (ValueError, AttributeError):
+        return ""
+    return dt.astimezone(ZoneInfo(tz)).strftime("%Y-%m-%dT%H:%M:%S")
+
+
+def _same_name(a, b):
+    """Two spellings of one meeting's name: one holds the other, or they share their first two words."""
+    fa, fb = fold(a), fold(b)
+    if not fa or not fb:
+        return False
+    return fa in fb or fb in fa or fa.split()[:2] == fb.split()[:2]
+
+
+def parse_al_meetings(json_text):
+    """Alabama's meeting list -> [(local start, name, its own page)]. Pure."""
+    try:
+        rows = json.loads(json_text or "{}")["data"]["meetings"]["data"] or []
+    except (ValueError, KeyError, TypeError):
+        return []
+    return [(_local(r.get("startDate"), "America/Chicago"), r.get("title") or r.get("committeeName") or "",
+             r.get("agendaUrl") or AL_MEETING.format(r["id"])) for r in rows if r.get("id")]
+
+
+def parse_sd_schedule(json_text):
+    """South Dakota's schedule -> [(local start, committee, agenda page)], meetings only. Pure."""
+    try:
+        rows = json.loads(json_text or "{}").get("sessionMeetings") or []
+    except (ValueError, AttributeError):
+        return []
+    out = []
+    for r in rows:
+        if r.get("NoMeeting") or not r.get("DocumentId"):
+            continue
+        name = (r.get("InterimYearCommitteeName") or r.get("CommitteeFullName")
+                or re.split(r"\s+Agenda\b", r.get("Title") or "")[0])
+        out.append(((r.get("DocumentDate") or "")[:19], name, SD_AGENDA.format(r["DocumentId"])))
+    return out
+
+
+def parse_gu_calendar(ics_text):
+    """Guam's public calendar -> [(local start, summary, link)]: the event's attached PDF (its agenda), else
+    the event's own page on the calendar. Pure."""
+    text = re.sub(r"\r?\n[ \t]", "", ics_text or "")
+    out = []
+    for ev in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", text, re.S):
+        f = lambda k: (re.search(rf"^{k}[^:\n]*:(.*)$", ev, re.M) or [None, ""])[1].strip()
+        start, uid = f("DTSTART"), f("UID").replace("@google.com", "")
+        m = re.fullmatch(r"(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)Z", start)
+        if not m or not uid:
+            continue
+        local = _local("{}-{}-{}T{}:{}:{}Z".format(*m.groups()), "Pacific/Guam")
+        attach = re.search(r"^ATTACH[^:\n]*FMTTYPE=application/pdf[^:\n]*:(https://\S+)", ev, re.M)
+        eid = base64.b64encode(f"{uid} webmaster@guamlegislature.com".encode()).decode().rstrip("=")
+        out.append((local, f("SUMMARY").replace("\\,", ","),
+                    attach.group(1) if attach else f"https://calendar.google.com/calendar/event?eid={eid}"))
+    return out
+
+
+def match_own_links(hearings, code, meetings):
+    """Give each of a place's meetings with only a calendar link its own page from meetings
+    [(local start, name, link)]: same start time, matching name. Returns how many got one. Pure."""
+    n = 0
+    for h in hearings:
+        if h.get("jurisdiction") != code or h.get("details_url") or not h.get("scheduled_iso"):
+            continue
+        for when, name, link in meetings:
+            if when == h["scheduled_iso"] and _same_name(h.get("committee") or h.get("title") or "", name):
+                h["details_url"] = link
+                h.pop("calendar_url", None)
+                n += 1
+                break
+    return n
+
+
+_CHAMBER_ONLY = re.compile(r"^(the )?(senate|house|house of representatives|assembly|legislature)$", re.I)
+
+
+def drop_empty_and_repeats(hearings):
+    """Leave out (1) a meeting listed twice: the same place, name and start, and links and subjects that don't
+    disagree (Iowa lists a joint meeting on both chambers' pages; New Hampshire's repeats share one event page),
+    keeping the one with its own link (two different meetings at one time, like Chicago's public hearing and
+    its committee meeting, each have their own page and stay); (2) an entry that is only a chamber's name, with
+    no subject and no page of its own (Minnesota's "Senate" on days the Senate offices are closed; a floor day
+    listed with nothing to open). Returns the kept list, in order. Pure."""
+    out, seen = [], {}
+    for h in hearings:
+        if (_CHAMBER_ONLY.match((h.get("committee") or "").strip()) and not (h.get("title") or "").strip()
+                and not h.get("details_url") and not h.get("witness_slip_url")):
+            continue
+        key = (h.get("jurisdiction"), fold(h.get("committee") or ""), h.get("scheduled_iso"))
+        if key[2] and h.get("jurisdiction") != "us":     # federal rows are each their own
+            same = lambda a, b: not a or not b or a == b
+            twin = next((k for k in seen.get(key, []) if same(k.get("details_url"), h.get("details_url"))
+                         and same(fold(k.get("title") or ""), fold(h.get("title") or ""))), None)
+            if twin is not None:
+                if h.get("details_url") and not twin.get("details_url"):
+                    out[out.index(twin)] = h
+                    seen[key][seen[key].index(twin)] = h
+                continue
+            seen.setdefault(key, []).append(h)
+        out.append(h)
+    return out
+
+
+def add_own_links(hearings):
+    """The fetching side of match_own_links, for the places it covers. Fail-soft per place."""
+    n = 0
+    codes = {h.get("jurisdiction") for h in hearings if not h.get("details_url") and h.get("calendar_url")}
+    if "al" in codes:
+        body = json.dumps({"query": "query m($d: DateTime){ meetings(where:{startDate:{gte:$d}}){data{id startDate title "
+                                    "committeeName agendaUrl}}}",
+                           "variables": {"d": datetime.now(timezone.utc).strftime("%Y-%m-%dT00:00:00Z")}}).encode()
+        try:
+            req = urllib.request.Request(AL_GRAPHQL, data=body, headers={
+                "User-Agent": UA, "Content-Type": "application/json", "Origin": "https://alaleg.gov",
+                "Referer": "https://alaleg.gov/", "X-Requested-With": "XMLHttpRequest"})
+            with _open(req, FETCH_TIMEOUT) as r:
+                n += match_own_links(hearings, "al", parse_al_meetings(r.read().decode("utf-8", "replace")))
+        except Exception as e:                       # fail-soft: the meeting keeps its calendar link
+            print(f"warning: Alabama meetings: {e}", file=sys.stderr)
+    if "sd" in codes:
+        # Only agendas already published (the schedule lists them ahead; the page is a 404 until then).
+        listed = [m for m in parse_sd_schedule(fetch_text(SD_SCHEDULE) or "") if fetch_text(m[2])]
+        n += match_own_links(hearings, "sd", listed)
+    if "gu" in codes:
+        n += match_own_links(hearings, "gu", parse_gu_calendar(fetch_text(GU_ICS) or ""))
+    return n
+
+
 def enrich_from_govbot(hearings, data_path):
     """Cross-reference each hearing's bills against govbot's own bill dataset
     (its per-state bills/<code>.json files, merged into one data.json) and attach the govbot title + topic tags where
@@ -4538,6 +4692,13 @@ def main():
         n = enrich_from_govbot(hearings, args.dashboard_data)
         if n:
             print(f"enriched {n} hearing bills from govbot data", file=sys.stderr)
+
+    if not args.from_fixtures:
+        n = add_own_links(hearings)
+        print(f"own links: {n} meetings got their own page instead of the calendar", file=sys.stderr)
+    before = len(hearings)
+    hearings[:] = drop_empty_and_repeats(hearings)
+    print(f"tidy: left out {before - len(hearings)} repeated or empty entries", file=sys.stderr)
 
     if not args.from_fixtures:
         n = add_agenda_subjects(hearings, args.data_dir, now)

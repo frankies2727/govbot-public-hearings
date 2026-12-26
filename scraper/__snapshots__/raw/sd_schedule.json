@@ -1,0 +1,136 @@
+{
+ "sessionMeetings": [
+  {
+   "InterimYearCommitteeName": "South Dakota-Ireland Trade Commission",
+   "InterimYearCommitteeId": 521,
+   "SessionCommitteeId": null,
+   "CommitteeFullName": null,
+   "DocumentDate": "2026-12-28T14:00:00-06:00",
+   "Room": "Room 412",
+   "NoMeeting": false,
+   "DocumentId": 311398,
+   "Title": "South Dakota-Ireland Trade Commission Agenda 12/28/2026 2:00:00 PM"
+  },
+  {
+   "InterimYearCommitteeName": "Developmental Disability Service Delivery Committee",
+   "InterimYearCommitteeId": 522,
+   "SessionCommitteeId": null,
+   "CommitteeFullName": null,
+   "DocumentDate": "2026-12-29T09:00:00-06:00",
+   "Room": "Room 414",
+   "NoMeeting": false,
+   "DocumentId": 311381,
+   "Title": "Developmental Disability Service Delivery Committee Agenda 12/29/2026 9:00:00 AM"
+  },
+  {
+   "InterimYearCommitteeName": "Bonding Committee",
+   "InterimYearCommitteeId": 497,
+   "SessionCommitteeId": null,
+   "CommitteeFullName": null,
+   "DocumentDate": "2027-01-06T00:00:00-06:00",
+   "Room": "Room 414",
+   "NoMeeting": false,
+   "DocumentId": 311380,
+   "Title": "Bonding Committee Agenda 1/6/2027 12:00:00 AM"
+  },
+  {
+   "InterimYearCommitteeName": "Executive Board",
+   "InterimYearCommitteeId": 499,
+   "SessionCommitteeId": null,
+   "CommitteeFullName": null,
+   "DocumentDate": "2027-01-06T00:00:00-06:00",
+   "Room": "Room 414",
+   "NoMeeting": false,
+   "DocumentId": 311379,
+   "Title": "Executive Board Agenda 1/6/2027 12:00:00 AM"
+  },
+  {
+   "InterimYearCommitteeName": null,
+   "InterimYearCommitteeId": null,
+   "SessionCommitteeId": 1344,
+   "CommitteeFullName": "Joint Committee on Appropriations",
+   "DocumentDate": "2027-01-12T16:15:00-06:00",
+   "Room": "Room 362",
+   "NoMeeting": false,
+   "DocumentId": 310737,
+   "Title": "Joint Committee on Appropriations Agenda 1/12/2027 4:15:00 PM"
+  },
+  {
+   "InterimYearCommitteeName": null,
+   "InterimYearCommitteeId": null,
+   "SessionCommitteeId": 1344,
+   "CommitteeFullName": "Joint Committee on Appropriations",
+   "DocumentDate": "2027-01-13T07:45:00-06:00",
+   "Room": "Room 362",
+   "NoMeeting": false,
+   "DocumentId": 310738,
+   "Title": "Joint Committee on Appropriations Agenda 1/13/2027 7:45:00 AM"
+  },
+  {
+   "InterimYearCommitteeName": null,
+   "InterimYearCommitteeId": null,
+   "SessionCommitteeId": 1344,
+   "CommitteeFullName": "Joint Committee on Appropriations",
+   "DocumentDate": "2027-01-14T07:45:00-06:00",
+   "Room": "Room 362",
+   "NoMeeting": false,
+   "DocumentId": 310739,
+   "Title": "Joint Committee on Appropriations Agenda 1/14/2027 7:45:00 AM"
+  },
+  {
+   "InterimYearCommitteeName": null,
+   "InterimYearCommitteeId": null,
+   "SessionCommitteeId": 1344,
+   "CommitteeFullName": "Joint Committee on Appropriations",
+   "DocumentDate": "2027-01-15T07:45:00-06:00",
+   "Room": "Room 362",
+   "NoMeeting": false,
+   "DocumentId": 310740,
+   "Title": "Joint Committee on Appropriations Agenda 1/15/2027 7:45:00 AM"
+  },
+  {
+   "InterimYearCommitteeName": null,
+   "InterimYearCommitteeId": null,
+   "SessionCommitteeId": 1344,
+   "CommitteeFullName": "Joint Committee on Appropriations",
+   "DocumentDate": "2027-01-19T08:30:00-06:00",
+   "Room": "Room 362",
+   "NoMeeting": false,
+   "DocumentId": 311467,
+   "Title": "Joint Committee on Appropriations Agenda 1/19/2027 8:30:00 AM"
+  },
+  {
+   "InterimYearCommitteeName": null,
+   "InterimYearCommitteeId": null,
+   "SessionCommitteeId": 1344,
+   "CommitteeFullName": "Joint Committee on Appropriations",
+   "DocumentDate": "2027-01-20T08:30:00-06:00",
+   "Room": "Room 362",
+   "NoMeeting": false,
+   "DocumentId": 311468,
+   "Title": "Joint Committee on Appropriations Agenda 1/20/2027 8:30:00 AM"
+  },
+  {
+   "InterimYearCommitteeName": null,
+   "InterimYearCommitteeId": null,
+   "SessionCommitteeId": 1344,
+   "CommitteeFullName": "Joint Committee on Appropriations",
+   "DocumentDate": "2027-01-21T08:30:00-06:00",
+   "Room": "Room 362",
+   "NoMeeting": false,
+   "DocumentId": 311469,
+   "Title": "Joint Committee on Appropriations Agenda 1/21/2027 8:30:00 AM"
+  },
+  {
+   "InterimYearCommitteeName": null,
+   "InterimYearCommitteeId": null,
+   "SessionCommitteeId": 1344,
+   "CommitteeFullName": "Joint Committee on Appropriations",
+   "DocumentDate": "2027-01-22T08:00:00-06:00",
+   "Room": "Room 362",
+   "NoMeeting": false,
+   "DocumentId": 311470,
+   "Title": "Joint Committee on Appropriations Agenda 1/22/2027 8:00:00 AM"
+  }
+ ]
+}

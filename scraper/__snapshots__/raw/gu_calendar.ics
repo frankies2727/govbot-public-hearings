@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+X-WR-TIMEZONE:Pacific/Guam
+BEGIN:VEVENT
+DTSTART:20261228T000000Z
+DTEND:20261228T070000Z
+DTSTAMP:20261226T053946Z
+UID:5crg13v4j6fvg2a3ab5iucqdi4@google.com
+CREATED:20261218T214225Z
+DESCRIPTION:<p><i>Håfa Adai\,</i></p><p><i> </i></p><p><i>I Liheslaturan Guåhan</i> will resume Session on Monday\, December 28\, 2026\, at 10:00 A.M. in the <b>Speaker Antonio R. Unpingco Legislative Session Hall </b>in the Guam Congress Building.</p><p> </p><p>The placement of bills\, resolutions\, and appointments on the session agenda will be pursuant to our standing rules.  A copy of the session agenda can be viewed at\; </p><p><a href="https://drive.google.com/file/d/1s2g4p43ofCexZZpgN-jy69rDy04fNWPv/view?usp=sharing" target="_blank"><u><u>https://drive.google.com/file/<u></u>d/1s2g4p43ofCexZZpgN-<u></u>jy69rDy04fNWPv/view?usp=<u></u>sharing</u></u></a></p><p> </p><p>The Session will be broadcast on GTA Channel 21\, Docomo Channel 117 or 112-4 and at heep://<a href="http://www.guamlegislature.gov/live_feed.htm" target="_blank"><u><u>www.guamlegislature.<u></u>gov/live_feed.htm</u></u></a>.  A recording of the session will be available online via Guam Legislature Media on YouTube after the session.</p><p> </p><p>Si Yu’os Ma’ase</p><p>  </p><p>FRANK F. BLAS\, JR.</p><p>Speaker</p>
+LAST-MODIFIED:20261221T054944Z
+LOCATION:Speaker Antonio R. Unpingco Legislative Session Hall in the Guam Congress Building.
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:SESSION – Speaker Frank F. Blas Jr.
+TRANSP:OPAQUE
+ATTACH;FILENAME="December 28, 2026 DAILY AGENDA.pdf";FMTTYPE=application/pdf:https://drive.google.com/open?id=1LIPZ0dFdfpdSdXcXAAr8ARiJr1FM-pW7
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261228T003000Z
+DTEND:20261228T013000Z
+DTSTAMP:20261226T053946Z
+UID:7uq5jdonj7v0dpf8ga239dr071@google.com
+CREATED:20261222T073834Z
+DESCRIPTION:<p>Håfa Adai! </p><p> </p><p>Please be advised that on <b>Monday</b><b>\, December 28\, 2026</b>\, <b>at 10:30 A.M.\,</b> <b>at</b> <b>the Large Conference Room\, Adelup\, Governor's Complex\, </b>Senator Vincent A.V. Borja <b>will present</b> <b>Resolution No. 249-38 (LS)\, </b>relative to commending the Honorable Lourdes Aflague Leon Guerrero\, <i>I Maga'hågan Guåhan</i>\, and the Honorable Joshua Franquez Tenorio\, <i>I Segundu Na Maga'låhen Guåhan</i>\, on the completion of two historic terms of public service to the people of Guam\; and extending <i>Un Dångkolo Na Si Yu'os Ma'åse' </i>for their steadfast leadership\, fiscal stewardship\, and enduring dedication to <i>Inafa'maolek</i>.  </p><p><br></p><p>We look forward to your participation. </p><p>12.22.26 4:09pm (FN)</p>
+LAST-MODIFIED:20261222T073834Z
+LOCATION:Large Conference Room\, Adelup\, Governor's Complex\,
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:* PRESENTATION for Resolution No. 249-38 (LS) -Senator Vincent A.V. Borja  
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

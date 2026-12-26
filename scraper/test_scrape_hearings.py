@@ -807,6 +807,41 @@ class MorePlaces(unittest.TestCase):
         self.assertEqual(main.parse_vt_history((RAW / "vt_history_appropriations.json").read_text(), 2026, "9", name, room, "2025-02-01"), [])
         self.assertEqual(main.parse_vt_history("not json", 2026, "9", name, room, "2025-01-01"), [])
 
+    def test_each_meeting_gets_its_own_link(self):
+        al = main.parse_al_meetings((RAW / "al_meetings.json").read_text())
+        self.assertIn(("2026-12-29T11:00:00", "Jefferson County House Standing Committee Meeting", "https://alaleg.gov/schedule/2929"), al)
+        sd = main.parse_sd_schedule((RAW / "sd_schedule.json").read_text())
+        self.assertIn(("2026-12-28T14:00:00", "South Dakota-Ireland Trade Commission", "https://sdlegislature.gov/api/Documents/311398.html"), sd)
+        gu = main.parse_gu_calendar((RAW / "gu_calendar.ics").read_text())
+        self.assertEqual(gu[0][:2], ("2026-12-28T10:00:00", "SESSION – Speaker Frank F. Blas Jr."))
+        self.assertEqual(gu[0][2], "https://drive.google.com/open?id=1LIPZ0dFdfpdSdXcXAAr8ARiJr1FM-pW7")       # its agenda PDF
+        self.assertEqual(gu[1][2], "https://calendar.google.com/calendar/event?eid="
+                         "N3VxNWpkb25qN3YwZHBmOGdhMjM5ZHIwNzEgd2VibWFzdGVyQGd1YW1sZWdpc2xhdHVyZS5jb20")      # its own event page
+        rows = [{"jurisdiction": "al", "committee": "Jefferson County House Standing Committee", "scheduled_iso": "2026-12-29T11:00:00",
+                 "calendar_url": "https://alaleg.gov/schedule/meetings"},
+                {"jurisdiction": "al", "committee": "Something Else", "scheduled_iso": "2026-12-29T11:00:00",
+                 "calendar_url": "https://alaleg.gov/schedule/meetings"}]
+        self.assertEqual(main.match_own_links(rows, "al", al), 1)
+        self.assertEqual((rows[0]["details_url"], "calendar_url" in rows[0]), ("https://alaleg.gov/schedule/2929", False))
+        self.assertNotIn("details_url", rows[1])                                    # never matched on the time alone
+        # Link rules: a meeting's own path counts; a board's front page and a committee profile don't.
+        self.assertTrue(main.specific_link("https://commonwealthcalendar.virginia.gov/Event/Details/79315"))
+        self.assertTrue(main.specific_link("https://alaleg.gov/schedule/2929"))
+        self.assertFalse(main.specific_link("https://go.boarddocs.com/va/vbwd/Board.nsf/Public"))
+        self.assertFalse(main.specific_link("https://sdlegislature.gov/Interim/Committee/521/Detail"))
+        self.assertFalse(main.specific_link("https://alaleg.gov/schedule/meetings"))
+
+    def test_repeats_and_empty_entries_left_out(self):
+        rows = [{"id": "a", "jurisdiction": "ia", "committee": "Administrative Rules Review Committee", "scheduled_iso": "2027-01-12T15:00:00"},
+                {"id": "b", "jurisdiction": "ia", "committee": "Administrative Rules Review Committee", "scheduled_iso": "2027-01-12T15:00:00",
+                 "details_url": "https://x/agenda.pdf"},
+                {"id": "c", "jurisdiction": "mn", "committee": "Senate", "title": "", "scheduled_iso": "2026-12-31T08:00:00",
+                 "calendar_url": "https://www.senate.mn/x"},
+                {"id": "d", "jurisdiction": "mn", "committee": "Senate", "title": "The Senate will be in Session", "scheduled_iso": "2027-01-12T12:00:00"},
+                {"id": "e", "jurisdiction": "us", "committee": "EPA", "scheduled_iso": "2027-01-12T00:00:00"},
+                {"id": "f", "jurisdiction": "us", "committee": "EPA", "scheduled_iso": "2027-01-12T00:00:00"}]
+        self.assertEqual(sorted(h["id"] for h in main.drop_empty_and_repeats(rows)), ["b", "d", "e", "f"])
+
     def test_topics(self):
         c = main.compile_topics()
         self.assertEqual(main.hearing_topics({"committee": "Joint Committee on Housing", "title": "", "bills": []}, c), ["housing"])
