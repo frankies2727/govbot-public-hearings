@@ -650,10 +650,16 @@
   .mp-how { margin: 10px 0 4px; }
   .mp-how > summary { margin: 0; cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 8px; padding: 6px 0; }
   .mp-how > summary::-webkit-details-marker { display: none; }
-  .mp-how > summary::before { content: "\25B8"; display: inline-block; font-size: 15px; transition: transform .15s; }
-  .mp-how[open] > summary::before { transform: rotate(90deg); }
+  .mp-how > summary { justify-content: space-between; width: 100%; }
+  .mp-how-toggle { display: inline-flex; align-items: center; gap: 6px; padding: 3px 12px; border: var(--z-line); border-radius: 999px;
+    background-color: var(--z-card); background-image: var(--z-pencil); font-size: 13px; letter-spacing: .08em; }
+  .mp-how-toggle::before { content: "Show"; }
+  .mp-how-toggle::after { content: "\25BE"; font-size: 14px; display: inline-block; transition: transform .15s; }
+  .mp-how[open] .mp-how-toggle::before { content: "Hide"; }
+  .mp-how[open] .mp-how-toggle::after { transform: rotate(180deg); }
+  .mp-how > summary:hover .mp-how-toggle { box-shadow: 2px 3px 0 var(--z-press); }
   .mp-how > summary:focus-visible { outline: 3px solid var(--z-ink); outline-offset: 3px; }
-  @media (prefers-reduced-motion: reduce) { .mp-how > summary::before { transition: none; } }
+  @media (prefers-reduced-motion: reduce) { .mp-how-toggle::after { transition: none; } }
   .mp-city.is-hit .mp-city-ring { animation: mp-pulse 1.6s ease-in-out infinite; }
   .mp-map.is-off .mp-city.is-hit .mp-city-ring { animation-play-state: paused; }
   @media (prefers-reduced-motion: reduce) { .mp-city.is-hit .mp-city-ring { animation: none; } }
@@ -2219,7 +2225,9 @@
 
     // How to take part: folded away by default (per request), so the hearings come first; a <details> opens it.
     const how = eln("details", "mp-how");
-    how.append(eln("summary", "mp-sub", "How to take part"));
+    const sum = eln("summary", "mp-sub", "How to take part");
+    sum.append(eln("span", "mp-how-toggle"));   // "Show ▾" / "Hide ▴" (CSS), so it reads as something that opens
+    how.append(sum);
     if (p.how_to) how.append(eln("p", "mp-p", p.how_to));
     if (tips.length) {
       const ul = eln("ul", "mp-tips");

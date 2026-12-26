@@ -217,7 +217,7 @@ each state shape is a focusable `role=button` (the "All upcoming hearings" pill 
 removed Dec 2026, per request, since they didn't follow the topic filter; "All upcoming" stays reachable from the intro
 panel and `#hg-all`). Picking (`pick`) fills **one panel** (`#mp-panel`, sticky beside
 the map on wide screens, under it on phones, scrolled into view): flag, name, "N upcoming" and how-to-take-part pills,
-the place's how-to text and tips **folded in a "How to take part" `<details>`, closed by default** (`.mp-how`, per request; the step-by-step guide link inside it), its "Official: …" portal button and "Follow this state (RSS)", then its hearings card (built
+the place's how-to text and tips **folded in a "How to take part" `<details>`, closed by default** (`.mp-how`, per request; a "Show ▾" / "Hide ▴" pill on the right of its heading, `.mp-how-toggle`; the step-by-step guide link inside it), its "Official: …" portal button and "Follow this state (RSS)", then its hearings card (built
 once per place by `renderHearings` into `groups[code]`; federal keeps its scrolling kinds). Before a pick the panel lists
 the places with hearings as quick buttons (`showIntro`). Places merge the participation directory with the feed's
 jurisdictions (`buildPlaces`, so Chicago has one). `#hg-<code>` links (search, shared feeds, Govbot's old addresses)
