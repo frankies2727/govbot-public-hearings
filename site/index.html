@@ -718,6 +718,7 @@
   @media (max-width: 620px) { .mp-panel { padding: 16px 14px 18px; } }
   .mp-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 6px; }
   .mp-head .mp-flag { margin-top: 6px; }
+  .mp-hint { margin: 0 0 6px; font-size: 15px; }
   .mp-flag { width: 44px; height: auto; flex: none; border: 1.5px solid var(--z-graphite); border-radius: 4px; }
   .mp-h { margin: 0; font-size: 28px; line-height: 1.15; }
   .mp-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
@@ -741,6 +742,7 @@
   .faq-places-h { margin: 34px 0 10px; font-size: 22px; font-weight: 500; }
   .faq-places { columns: 4 170px; column-gap: 22px; font-size: 16px; line-height: 1.9; }
   .faq-places a { display: block; break-inside: avoid; text-decoration: underline; text-underline-offset: 3px; }
+  .faq-hint { display: inline-block; width: 100%; font-size: 14px; line-height: 1.4; margin-bottom: 6px; }   /* inline-block: the link's underline doesn't carry into it */
   .mp-panel .hgroup { border: 0; padding: 0; background: none; }
   .mp-panel .hg-frame::before, .mp-panel .hg-frame::after { display: none; }
   .mp-panel .hgroup-head { padding-bottom: 8px; }
@@ -1076,8 +1078,8 @@
     <h3 class="faq-places-h">How to take part</h3>
     <nav class="faq-places" aria-label="How to take part in each place">
 <!-- places:start -->
-      <a href="places/federal.html">USA (Federal)</a>
-      <a href="places/congress.html">U.S. Congress</a>
+      <a href="places/federal.html">Federal agencies <span class="faq-hint">Public comment on proposed rules, e.g. EPA, FAA</span></a>
+      <a href="places/congress.html">Congress <span class="faq-hint">Committee hearings, e.g. House Judiciary</span></a>
       <a href="places/alabama.html">Alabama</a>
       <a href="places/alaska.html">Alaska</a>
       <a href="places/arizona.html">Arizona</a>
@@ -1783,7 +1785,9 @@
   const LOCAL = { chi: { short: "Chicago", kind: "city", state: "il" }, cook: { short: "Cook County", kind: "county", state: "il" },
     cps: { short: "CPS Board", kind: "board", state: "il" }, cta: { short: "CTA Board", kind: "board", state: "il" },
     cpd: { short: "Chicago Park District", kind: "board", state: "il" }, cle: { short: "Cleveland", kind: "city", state: "oh" } };
-  const shortName = (c) => c === "us" ? "USA (Federal)" : c === "usa" ? "Congress" : LOCAL[c] ? LOCAL[c].short : placeName(c);
+  // The two federal places, told apart (same words as PLACE_HINTS in scraper/main.py).
+  const PLACE_HINTS = { us: "Public comment on proposed rules, e.g. EPA, FAA", usa: "Committee hearings, e.g. House Judiciary" };
+  const shortName = (c) => c === "us" ? "Federal agencies" : c === "usa" ? "Congress" : LOCAL[c] ? LOCAL[c].short : placeName(c);
   // Federal comment periods first, then Congress, then everyone else (A-Z).
   const fedRank = (c) => (c === "us" ? 0 : c === "usa" ? 1 : 2);
   function buildPlaces(data) {
@@ -2004,6 +2008,7 @@
     head.append(mkFlag(code, p.name));
     const id = eln("div", "mp-id");
     id.append(eln("h3", "mp-h", p.name));
+    if (PLACE_HINTS[code]) id.append(eln("p", "mp-hint", PLACE_HINTS[code]));
     const tags = eln("div", "mp-tags");
     if (p.count) tags.append(eln("span", "pstate-live", fmt(p.count) + " upcoming"));
     if (p.participation) tags.append(eln("span", "pstate-kind", code === "usa" ? "Contact your members" : KIND_LABEL[p.participation] || p.participation));

@@ -81,7 +81,8 @@ def render(page):
     page = re.sub(r"(<!-- seo:ld:start -->\n).*?(<!-- seo:ld:end -->)",
                   lambda m: m.group(1) + ld(page) + "\n" + m.group(2), page, count=1, flags=re.S)
     links = "\n".join(
-        f'      <a href="places/{scraper.place_slug(c, n)}.html">{html.escape(n)}</a>'
+        f'      <a href="places/{scraper.place_slug(c, n)}.html">{html.escape(n)}'
+        + (f' <span class="faq-hint">{html.escape(scraper.PLACE_HINTS[c])}</span>' if c in scraper.PLACE_HINTS else "") + '</a>'
         for c, n in places())
     return re.sub(r"(<!-- places:start -->\n).*?(<!-- places:end -->)",
                   lambda m: m.group(1) + links + "\n" + m.group(2), page, count=1, flags=re.S)

@@ -4,7 +4,7 @@
   "jurisdictions": [
     {
       "code": "us",
-      "name": "USA (Federal)",
+      "name": "Federal agencies",
       "participation": "public_comment",
       "portal_url": "https://www.regulations.gov/",
       "open_total": 6,

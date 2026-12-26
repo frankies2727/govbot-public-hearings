@@ -350,7 +350,11 @@ JSON-LD (WebSite, Organization, Dataset with its downloads, FAQPage of exactly t
 (3) `site/robots.txt` (every crawler welcome, AI ones named) and `site/llms.txt` (what the site is, where the data
 is, how to cite). README opens with the answer and ends with FAQs. Keep new copy answer-first, short, factual.
 
-**U.S. Congress (Nov 2026), code `usa`** (Govbot's code for federal bills, so agenda bills pick up Govbot's titles;
+**The two federal places' names (Dec 2026, per request):** `us` is "Federal agencies" and `usa` is "Congress" (they were
+"USA (Federal)" and "U.S. Congress", easy to mix up), each with a one-line example wherever it's listed: `PLACE_HINTS`
+in `scraper/main.py` (the "How to take part" list, via `sync_seo.py`) and the same words in the page's `PLACE_HINTS`
+(under the name in the panel): "Public comment on proposed rules, e.g. EPA, FAA" / "Committee hearings, e.g. House
+Judiciary". Older notes below say "USA (Federal)" / "U.S. Congress" for these. **U.S. Congress (Nov 2026), code `usa`** (Govbot's code for federal bills, so agenda bills pick up Govbot's titles;
 `us` stays the Federal Register's comment periods; `fedRank` / `rank` put `us` then `usa` first). `fetch_usa`, our own
 scraper, no key: the Senate's `hearings.xml` (`parse_senate_hearings`; one request; "No committee hearings" rows
 skipped; details link = senate.gov's hearings page) and the House Clerk's committee repository: the week calendar
