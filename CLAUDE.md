@@ -161,8 +161,8 @@ even from an older file), and **one** button at the bottom — **"See all Y ↗"
 → `notice_list_url`. (The per-kind "See all" buttons, the `notices-<kind>.json` lists and the scraper's
 `--notices-dir`/`notice_lists` were removed with this.) **Every state list shows at most 7**
 (`SHOW_MAX`), reads **"x of y showing"** (`showing()`; the federal header totals rules + notices), and a
-longer list ends with just a **"See all N ↗"** button to its `portal_url` (`seeAllRow`, `.hgroup-more`; no line of text
-before it, per request) — search's `#hg-<code>` links land on the state's section, which may
+longer list ends with just a **"See all N on <site> ↗"** button to its `portal_url` (`seeAllRow` / `seeAllLabel`: the
+link's host minus "www.", e.g. "on azleg.gov", per request, so it's clear it leaves; no line of text before it) — search's `#hg-<code>` links land on the state's section, which may
 not show a hearing past the 7th (the states' `.hgroup-rows` scrollbars are ink);
 the old Regulations.gov `DEMO_KEY` path was rate-limited and its placeholder seed had expired, so both
 were removed) — federal leads the list, above the states. It writes `site/hearings.json` + a whole-calendar
@@ -193,10 +193,11 @@ with room around the word, so it reads as a circle in both themes rather than st
 The stacked per-state hearing lists, the 56-card "Weigh in — by state" grid, its A–Z letters and the "Jump to" pills were
 replaced by **01 Pick a place** (`#places`): a **pencil map** of the states (`buildMap`, `assets/us-states.json`, a
 copy of Govbot's legislation-map outlines rounded to one decimal, ~36 KB gzipped), **outlines only, no fills** (Dec 2026,
-per request): each state a light graphite line traced again by a lighter, shifted pass (`.mp-pass`); states with hearings
-coming up get a **green outline** (`--mp-line`, #8FD9A0 dark / #1E7B3C light) with "WA · 41" labels, the picked one a
-thicker line (green, or ink for a place with none), all drawn in the non-interactive `.mp-lines` layer above the shapes
-(`drawLines`, so no neighbour's line covers them and the shapes keep their keyboard order); `paintMap` writes counts,
+per request): **every state a green outline whatever its hearings** (`--mp-line`, #8FD9A0 dark / #1E7B3C light), traced
+again by a lighter, shifted pass (`.mp-pass`); places with hearings carry "WA · 41" labels; the picked one a thicker green
+line drawn in the non-interactive `.mp-lines` layer above the shapes (`drawLines`, so no neighbour's line covers it and the
+shapes keep their keyboard order); labels are just the state's letters and the chips under the map just names (no counts,
+per request), under a "More locations:" label; `paintMap` writes counts,
 names and outlines and runs again when the topics change. The chips under the map get green borders, not fills. Chicago a
 dot on Illinois' north-east corner. USA (Federal), Chicago, DC and the territories are chips under the map (`OFF_MAP`), and a
 "pick from the list" `<select>` (`buildPicker`, places with hearings first) reaches every place by keyboard and screen
@@ -343,13 +344,17 @@ answer in the first sentence ("To weigh in at a Virginia legislative hearing, �
 the place's how-to, numbered steps (`STEP`), up to 40 upcoming hearings, FAQs, and JSON-LD (FAQPage, HowTo,
 BreadcrumbList, an ItemList of Events with local-offset start times); all outside text `html.escape`d and the JSON-LD's
 `<` escaped. Each map panel links "Step-by-step guide for <place> →". (2) The homepage's visible **FAQs** (`#faq`,
-answer-first `.faq-item` h3 + p) and a plain list of every place page; **`scripts/sync_seo.py`** writes the `<head>`
+answer-first `.faq-item` h3 + p) and a plain list of every place page ("How to take part"); **`scripts/sync_seo.py`** writes the `<head>`
 JSON-LD (WebSite, Organization, Dataset with its downloads, FAQPage of exactly the visible questions) between
 `seo:ld` markers and the list between `places` markers — edit the questions, run it; `PlacePages` fails on drift.
 (3) `site/robots.txt` (every crawler welcome, AI ones named) and `site/llms.txt` (what the site is, where the data
 is, how to cite). README opens with the answer and ends with FAQs. Keep new copy answer-first, short, factual.
 
-**U.S. Congress (Nov 2026), code `usa`** (Govbot's code for federal bills, so agenda bills pick up Govbot's titles;
+**The two federal places' names (Dec 2026, per request):** `us` is "Federal agencies" and `usa` is "Congress" (they were
+"USA (Federal)" and "U.S. Congress", easy to mix up), each with a one-line example wherever it's listed: `PLACE_HINTS`
+in `scraper/main.py` (the "How to take part" list, via `sync_seo.py`) and the same words in the page's `PLACE_HINTS`
+(under the name in the panel): "Public comment on proposed rules, e.g. EPA, FAA" / "Committee hearings, e.g. House
+Judiciary". Older notes below say "USA (Federal)" / "U.S. Congress" for these. **U.S. Congress (Nov 2026), code `usa`** (Govbot's code for federal bills, so agenda bills pick up Govbot's titles;
 `us` stays the Federal Register's comment periods; `fedRank` / `rank` put `us` then `usa` first). `fetch_usa`, our own
 scraper, no key: the Senate's `hearings.xml` (`parse_senate_hearings`; one request; "No committee hearings" rows
 skipped; details link = senate.gov's hearings page) and the House Clerk's committee repository: the week calendar
@@ -399,10 +404,9 @@ committee meetings still come from Open States: `OS_SKIP` (il wa ma ak chi us us
 so a place can have both, and an Open States run prunes only its own (`-os-`) archive files. Fixture
 `raw/ia_public_hearings.html`; tests `IowaPublicHearings`. The "Hearing" kind pill is circled too (blue, `--z-c1`).
 
-**Place pills pinned in both views (Nov 2026, per request).** `placePills` builds the pill row once for both: in "All
-upcoming" ("Jump to") a pill jumps to its place's group; with a place picked ("Places") the row leads with "All upcoming"
-and every place with hearings, the current one filled (`aria-current`) and scrolled into view, and a pill switches
-places (`pick` / `pickAll`). Pinned at the top of the panel (`.mp-jumpwrap`, sticky), short with its own thin scrollbar
+**Place pills in "All upcoming" (Nov 2026; the "Places" row in a picked place's panel was removed Dec 2026, per
+request).** `placePills` builds the "Jump to" row: a pill jumps to its place's group. With no place in the address, the
+page opens **Illinois** (`start` → `pick("il")`). Pinned at the top of the panel (`.mp-jumpwrap`, sticky), short with its own thin scrollbar
 on wide screens (`.mp-jump` max-height 118px), one swipeable row on phones. `upcomingByPlace` gives both the same order
 and colours (`zc(gi)`).
 
@@ -572,7 +576,8 @@ Each hearing's `topics` come from the scraper (`add_topics`, after enrichment, b
 topics plus Govbot's keyword topics found, as whole words, in its committee, subject and bill titles. The keywords are
 `scraper/topics.json`, a copy of Govbot's `scripts/dashboard_tags.json` (refresh it when Govbot's changes). `topics` is
 not archived (worked out every run). The index gives each hearing's topics as a third item (indexes into the index's
-`topics`), so the page recounts the map, chips, list picker, "All upcoming" and the intro without fetching anything
+`topics`), and each hearing row shows its topics as tags under the committee (`.h-topics`, once per hearing; the bill
+lines no longer repeat their own Govbot tags), so the page recounts the map, chips, list picker, "All upcoming" and the intro without fetching anything
 (`tally`, `applyTopics`); a place's list and "All upcoming" show only matching hearings (`hasTopic`; cards cached per
 place + topics) under "Only hearings on … · Show every topic" (`topicNote`). On Dec 25, 2026, 131 of 381 hearings had a
 topic. Test `MorePlaces.test_topics`.

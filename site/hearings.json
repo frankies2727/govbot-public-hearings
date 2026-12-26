@@ -4,7 +4,7 @@
   "jurisdictions": [
     {
       "code": "us",
-      "name": "USA (Federal)",
+      "name": "Federal agencies",
       "participation": "public_comment",
       "portal_url": "https://www.regulations.gov/",
       "open_total": 239,
@@ -283,7 +283,10 @@
       "details_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24054/procurement-list-proposed-additions-and-deletions",
       "witness_slip_url": "https://www.regulations.gov/commenton/CPPBSD_FRDOC_0001-0515",
       "source": "federalregister.gov",
-      "category": "other"
+      "category": "other",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-13006",
@@ -307,7 +310,10 @@
       "details_url": "https://www.federalregister.gov/documents/2026/06/29/2026-13006/determination-of-regulatory-review-period-for-purposes-of-patent-extension-vyalev",
       "witness_slip_url": "https://www.federalregister.gov/documents/2026/06/29/2026-13006/determination-of-regulatory-review-period-for-purposes-of-patent-extension-vyalev",
       "source": "federalregister.gov",
-      "category": "other"
+      "category": "other",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-21724",
@@ -355,7 +361,11 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21741/agency-information-collection-activities-proposed-collection-renewal-comment-request",
       "witness_slip_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21741/agency-information-collection-activities-proposed-collection-renewal-comment-request",
       "source": "federalregister.gov",
-      "category": "paperwork"
+      "category": "paperwork",
+      "topics": [
+        "health care",
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-21742",
@@ -379,7 +389,10 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21742/processing-public-comments-in-agency-rulemaking-request-for-comments",
       "witness_slip_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21742/processing-public-comments-in-agency-rulemaking-request-for-comments",
       "source": "federalregister.gov",
-      "category": "rfi"
+      "category": "rfi",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-21802",
@@ -403,7 +416,10 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21802/radio-broadcasting-services-am-or-fm-proposals-to-change-the-community-of-license",
       "witness_slip_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21802/radio-broadcasting-services-am-or-fm-proposals-to-change-the-community-of-license",
       "source": "federalregister.gov",
-      "category": "permits"
+      "category": "permits",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-21922",
@@ -426,7 +442,10 @@
       ],
       "details_url": "https://www.federalregister.gov/documents/2026/10/27/2026-21922/hazardous-materials-harmonization-with-international-standards",
       "witness_slip_url": "https://www.regulations.gov/commenton/PHMSA-2025-0048-0001",
-      "source": "federalregister.gov"
+      "source": "federalregister.gov",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-21953",
@@ -450,7 +469,10 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/28/2026-21953/electronic-submission-template-for-investigational-device-exemption-ide-applications-draft-guidance",
       "witness_slip_url": "https://www.federalregister.gov/documents/2026/10/28/2026-21953/electronic-submission-template-for-investigational-device-exemption-ide-applications-draft-guidance",
       "source": "federalregister.gov",
-      "category": "permits"
+      "category": "permits",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-22121",
@@ -473,7 +495,12 @@
       ],
       "details_url": "https://www.federalregister.gov/documents/2026/10/29/2026-22121/mandatory-guidelines-for-federal-workplace-drug-testing-programs-using-oral-fluid-ofmg",
       "witness_slip_url": "https://www.regulations.gov/commenton/SAMHSA-2026-0001-0001",
-      "source": "federalregister.gov"
+      "source": "federalregister.gov",
+      "topics": [
+        "health care",
+        "labor & workers",
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-22122",
@@ -496,7 +523,12 @@
       ],
       "details_url": "https://www.federalregister.gov/documents/2026/10/29/2026-22122/mandatory-guidelines-for-federal-workplace-drug-testing-programs-using-urine-urmg",
       "witness_slip_url": "https://www.regulations.gov/commenton/SAMHSA-2026-0002-0001",
-      "source": "federalregister.gov"
+      "source": "federalregister.gov",
+      "topics": [
+        "health care",
+        "labor & workers",
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-22899",
@@ -519,7 +551,10 @@
       ],
       "details_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22899/airworthiness-directives-bombardier-inc-airplanes",
       "witness_slip_url": "https://www.regulations.gov/commenton/FAA-2026-13808-0001",
-      "source": "federalregister.gov"
+      "source": "federalregister.gov",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-22919",
@@ -542,7 +577,10 @@
       ],
       "details_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22919/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c",
       "witness_slip_url": "https://www.regulations.gov/commenton/FAA-2026-13807-0001",
-      "source": "federalregister.gov"
+      "source": "federalregister.gov",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-22928",
@@ -565,7 +603,10 @@
       ],
       "details_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22928/airworthiness-directives-leonardo-spa-helicopters",
       "witness_slip_url": "https://www.regulations.gov/commenton/FAA-2026-13796-0001",
-      "source": "federalregister.gov"
+      "source": "federalregister.gov",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-22951",
@@ -588,7 +629,10 @@
       ],
       "details_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22951/special-conditions-gulfstream-aerospace-corporation-model-gvii-g400-airplane-flight-envelope",
       "witness_slip_url": "https://www.regulations.gov/commenton/FAA-2026-9408-0001",
-      "source": "federalregister.gov"
+      "source": "federalregister.gov",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-24041",
@@ -660,7 +704,10 @@
       "details_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24136/endangered-species-file-no-29913",
       "witness_slip_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24136/endangered-species-file-no-29913",
       "source": "federalregister.gov",
-      "category": "environment"
+      "category": "environment",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-22225",
@@ -684,7 +731,10 @@
       "details_url": "https://www.federalregister.gov/documents/2026/10/30/2026-22225/submission-for-review-3206-0235-letter-reply-to-request-for-information-ri-20-64-former-spouse",
       "witness_slip_url": "https://www.regulations.gov/commenton/OPM-2026-0694-0008",
       "source": "federalregister.gov",
-      "category": "rfi"
+      "category": "rfi",
+      "topics": [
+        "elections & voting"
+      ]
     },
     {
       "id": "us-2026-22425",
@@ -708,7 +758,10 @@
       "details_url": "https://www.federalregister.gov/documents/2026/11/03/2026-22425/greater-atlantic-regional-fisheries-office-public-hearings",
       "witness_slip_url": "https://www.federalregister.gov/documents/2026/11/03/2026-22425/greater-atlantic-regional-fisheries-office-public-hearings",
       "source": "federalregister.gov",
-      "category": "meetings"
+      "category": "meetings",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-24516",
@@ -732,7 +785,11 @@
       "details_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24516/privacy-act-of-1974-system-of-records",
       "witness_slip_url": "https://www.regulations.gov/commenton/HUD-2026-1982-0001",
       "source": "federalregister.gov",
-      "category": "privacy"
+      "category": "privacy",
+      "topics": [
+        "housing",
+        "government operations"
+      ]
     },
     {
       "id": "us-2026-26038",
@@ -756,7 +813,10 @@
       "details_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26038/advancing-consumer-choice-through-early-efficient-sponsor-support-pilot-meeting-program-pilot",
       "witness_slip_url": "https://www.regulations.gov/commenton/FDA-2026-N-15182-0001",
       "source": "federalregister.gov",
-      "category": "meetings"
+      "category": "meetings",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "al-os-9db79042e422",
@@ -772,7 +832,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "alaleg.gov",
-      "calendar_url": "https://alaleg.gov/schedule/meetings"
+      "calendar_url": "https://alaleg.gov/schedule/meetings",
+      "topics": [
+        "elections & voting"
+      ]
     },
     {
       "id": "al-os-0b7ccc730393",
@@ -932,7 +995,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "housing"
+      ]
     },
     {
       "id": "az-os-a212167fa075",
@@ -1556,7 +1622,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "az-os-ac0ba4263bca",
@@ -1572,7 +1641,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "az-os-954c6794530b",
@@ -1684,7 +1756,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "housing"
+      ]
     },
     {
       "id": "az-os-339bfab519c5",
@@ -1732,7 +1807,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "az-os-8c776272fd5e",
@@ -1748,7 +1826,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "health care"
+      ]
     },
     {
       "id": "az-os-bc01b1b4c514",
@@ -1892,7 +1973,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "az-os-b027aa48938d",
@@ -2068,7 +2152,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "az-os-0d28d3d56f3c",
@@ -2100,7 +2187,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "az-os-b0e7c6124e27",
@@ -2212,7 +2302,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "az-os-17a456baa487",
@@ -2292,7 +2385,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.azleg.gov",
-      "calendar_url": "https://www.azleg.gov/Alis-Today/"
+      "calendar_url": "https://www.azleg.gov/Alis-Today/",
+      "topics": [
+        "health care"
+      ]
     },
     {
       "id": "az-os-bcf36f65ae0e",
@@ -2386,7 +2482,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=0998B4C9-E3FE-F111-A2D0-001DD803894A",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2026-12-26T12:00:00"
+      "comment_deadline": "2026-12-26T12:00:00",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "chi-02846c7e-e9fe-f111-a2d0-001dd80b58e5",
@@ -2402,7 +2501,10 @@
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=02846C7E-E9FE-F111-A2D0-001DD80B58E5",
       "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
+      "source": "chicityclerkelms.chicago.gov",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "chi-f843177d-59fe-f111-a2d0-001dd80b58e5",
@@ -2419,7 +2521,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=F843177D-59FE-F111-A2D0-001DD80B58E5",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2026-12-24T09:00:00"
+      "comment_deadline": "2026-12-24T09:00:00",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "chi-e3f1e6e0-d6ff-f111-a2d0-001dd80b58e5",
@@ -2499,7 +2604,10 @@
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=C3DD2EB9-FEFE-F111-A2D0-001DD80EFCF5",
       "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
+      "source": "chicityclerkelms.chicago.gov",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "chi-498cfa28-71fd-f111-a2d0-001dd803894a",
@@ -2516,7 +2624,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=498CFA28-71FD-F111-A2D0-001DD803894A",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2027-01-05T17:00:00"
+      "comment_deadline": "2027-01-05T17:00:00",
+      "topics": [
+        "housing"
+      ]
     },
     {
       "id": "chi-adb72886-fafa-f111-a2d0-001dd80b58e5",
@@ -2532,7 +2643,10 @@
       "bills": [],
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=ADB72886-FAFA-F111-A2D0-001DD80B58E5",
       "witness_slip_url": null,
-      "source": "chicityclerkelms.chicago.gov"
+      "source": "chicityclerkelms.chicago.gov",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "chi-01fca74e-13fe-f111-a2d0-001dd803894a",
@@ -2582,7 +2696,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=334754F4-38FE-F111-A2D0-001DD80B58E5",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2027-01-12T11:30:00"
+      "comment_deadline": "2027-01-12T11:30:00",
+      "topics": [
+        "criminal justice"
+      ]
     },
     {
       "id": "chi-83fcfff3-57fd-f111-a2d0-001dd80fdad3",
@@ -2599,7 +2716,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=83FCFFF3-57FD-F111-A2D0-001DD80FDAD3",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2027-01-11T17:00:00"
+      "comment_deadline": "2027-01-11T17:00:00",
+      "topics": [
+        "criminal justice"
+      ]
     },
     {
       "id": "chi-f479228d-f7fe-f111-a2d0-001dd80b58e5",
@@ -2632,7 +2752,10 @@
       "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=3220B252-41FA-F111-A2CE-001DD800DBB0",
       "witness_slip_url": null,
       "source": "chicityclerkelms.chicago.gov",
-      "comment_deadline": "2027-01-15T08:00:00"
+      "comment_deadline": "2027-01-15T08:00:00",
+      "topics": [
+        "housing"
+      ]
     },
     {
       "id": "chi-ccf2bb65-81fd-f111-a2d0-001dd803894a",
@@ -2665,7 +2788,14 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "leg.colorado.gov",
-      "details_url": "https://leg.colorado.gov/agenda/committee/2026121015345721"
+      "details_url": "https://leg.colorado.gov/agenda/committee/2026121015345721",
+      "topics": [
+        "education",
+        "criminal justice",
+        "budget & taxes",
+        "transportation",
+        "government operations"
+      ]
     },
     {
       "id": "co-os-95f468b9fda4",
@@ -2697,7 +2827,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "leg.colorado.gov",
-      "details_url": "https://leg.colorado.gov/agenda/committee/2026121015353721"
+      "details_url": "https://leg.colorado.gov/agenda/committee/2026121015353721",
+      "topics": [
+        "budget & taxes",
+        "government operations"
+      ]
     },
     {
       "id": "co-os-2a2ed396770e",
@@ -2713,7 +2847,12 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "leg.colorado.gov",
-      "details_url": "https://leg.colorado.gov/agenda/committee/2026121015360920"
+      "details_url": "https://leg.colorado.gov/agenda/committee/2026121015360920",
+      "topics": [
+        "health care",
+        "budget & taxes",
+        "government operations"
+      ]
     },
     {
       "id": "co-os-3466edf45bfe",
@@ -2729,7 +2868,13 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "leg.colorado.gov",
-      "details_url": "https://leg.colorado.gov/agenda/committee/2026121015362316"
+      "details_url": "https://leg.colorado.gov/agenda/committee/2026121015362316",
+      "topics": [
+        "education",
+        "criminal justice",
+        "budget & taxes",
+        "government operations"
+      ]
     },
     {
       "id": "co-os-f31a9513f920",
@@ -2745,7 +2890,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "leg.colorado.gov",
-      "details_url": "https://leg.colorado.gov/agenda/committee/2026121614265320"
+      "details_url": "https://leg.colorado.gov/agenda/committee/2026121614265320",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "co-os-7ed182874c63",
@@ -2857,7 +3005,10 @@
       "bills": [],
       "details_url": "https://cook-county.legistar.com/MeetingDetail.aspx?LEGID=9647&GID=301&G=F1990FE7-FDB2-4981-9F7C-83B7F1CFD59A",
       "witness_slip_url": null,
-      "source": "cook-county.legistar.com"
+      "source": "cook-county.legistar.com",
+      "topics": [
+        "housing"
+      ]
     },
     {
       "id": "cps-meetings-4464",
@@ -2873,7 +3024,10 @@
       "bills": [],
       "details_url": "https://www.cpsboe.org/meetings/details/4464",
       "witness_slip_url": null,
-      "source": "cpsboe.org"
+      "source": "cpsboe.org",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "ct-cal-83350",
@@ -3130,7 +3284,10 @@
       "details_url": null,
       "calendar_url": "https://www.transitchicago.com/board/",
       "witness_slip_url": null,
-      "source": "transitchicago.com"
+      "source": "transitchicago.com",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "cta-20270217-board",
@@ -3147,7 +3304,10 @@
       "details_url": null,
       "calendar_url": "https://www.transitchicago.com/board/",
       "witness_slip_url": null,
-      "source": "transitchicago.com"
+      "source": "transitchicago.com",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "cta-20270317-board",
@@ -3164,7 +3324,10 @@
       "details_url": null,
       "calendar_url": "https://www.transitchicago.com/board/",
       "witness_slip_url": null,
-      "source": "transitchicago.com"
+      "source": "transitchicago.com",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "cta-20270421-board",
@@ -3181,7 +3344,10 @@
       "details_url": null,
       "calendar_url": "https://www.transitchicago.com/board/",
       "witness_slip_url": null,
-      "source": "transitchicago.com"
+      "source": "transitchicago.com",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "cta-20270519-board",
@@ -3198,7 +3364,10 @@
       "details_url": null,
       "calendar_url": "https://www.transitchicago.com/board/",
       "witness_slip_url": null,
-      "source": "transitchicago.com"
+      "source": "transitchicago.com",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "cta-20270616-board",
@@ -3215,7 +3384,10 @@
       "details_url": null,
       "calendar_url": "https://www.transitchicago.com/board/",
       "witness_slip_url": null,
-      "source": "transitchicago.com"
+      "source": "transitchicago.com",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "cta-20270721-board",
@@ -3232,7 +3404,10 @@
       "details_url": null,
       "calendar_url": "https://www.transitchicago.com/board/",
       "witness_slip_url": null,
-      "source": "transitchicago.com"
+      "source": "transitchicago.com",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "cta-20270818-board",
@@ -3249,7 +3424,10 @@
       "details_url": null,
       "calendar_url": "https://www.transitchicago.com/board/",
       "witness_slip_url": null,
-      "source": "transitchicago.com"
+      "source": "transitchicago.com",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "cta-20270915-board",
@@ -3266,7 +3444,10 @@
       "details_url": null,
       "calendar_url": "https://www.transitchicago.com/board/",
       "witness_slip_url": null,
-      "source": "transitchicago.com"
+      "source": "transitchicago.com",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "cta-20271020-board",
@@ -3283,7 +3464,10 @@
       "details_url": null,
       "calendar_url": "https://www.transitchicago.com/board/",
       "witness_slip_url": null,
-      "source": "transitchicago.com"
+      "source": "transitchicago.com",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "cta-20271117-board",
@@ -3300,7 +3484,10 @@
       "details_url": null,
       "calendar_url": "https://www.transitchicago.com/board/",
       "witness_slip_url": null,
-      "source": "transitchicago.com"
+      "source": "transitchicago.com",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "cta-20271215-board",
@@ -3317,7 +3504,10 @@
       "details_url": null,
       "calendar_url": "https://www.transitchicago.com/board/",
       "witness_slip_url": null,
-      "source": "transitchicago.com"
+      "source": "transitchicago.com",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "dc-3494",
@@ -3429,7 +3619,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.flsenate.gov",
-      "details_url": "https://www.flsenate.gov/Committees/Show/ED/2027"
+      "details_url": "https://www.flsenate.gov/Committees/Show/ED/2027",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "gu-os-5737bb30ffe7",
@@ -3548,7 +3741,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legis.la.gov",
-      "details_url": "https://www.legis.la.gov/legis/Agenda.aspx?m=6273"
+      "details_url": "https://www.legis.la.gov/legis/Agenda.aspx?m=6273",
+      "topics": [
+        "health care",
+        "criminal justice"
+      ]
     },
     {
       "id": "la-os-7290842bec36",
@@ -3603,7 +3800,10 @@
       ],
       "details_url": "https://malegislature.gov/Events/Hearings/Detail/5832",
       "witness_slip_url": "https://malegislature.gov/Events/Hearings/Detail/5832",
-      "source": "malegislature.gov"
+      "source": "malegislature.gov",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "ma-joint-5834",
@@ -3630,7 +3830,10 @@
       ],
       "details_url": "https://malegislature.gov/Events/Hearings/Detail/5834",
       "witness_slip_url": "https://malegislature.gov/Events/Hearings/Detail/5834",
-      "source": "malegislature.gov"
+      "source": "malegislature.gov",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "ma-joint-5835",
@@ -3657,7 +3860,10 @@
       ],
       "details_url": "https://malegislature.gov/Events/Hearings/Detail/5835",
       "witness_slip_url": "https://malegislature.gov/Events/Hearings/Detail/5835",
-      "source": "malegislature.gov"
+      "source": "malegislature.gov",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "me-os-7a9c29306483",
@@ -3684,7 +3890,12 @@
       ],
       "witness_slip_url": null,
       "source": "legislature.maine.gov",
-      "details_url": "https://legislature.maine.gov/audio/#228?event=98262&startDate=2026-12-30T12:00:00-05:00"
+      "details_url": "https://legislature.maine.gov/audio/#228?event=98262&startDate=2026-12-30T12:00:00-05:00",
+      "topics": [
+        "housing",
+        "environment & climate",
+        "budget & taxes"
+      ]
     },
     {
       "id": "me-os-3287ff94d508",
@@ -3860,7 +4071,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.leg.mn.gov",
-      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2351"
+      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2351",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "mn-os-ca890e4fb971",
@@ -3876,7 +4090,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.leg.mn.gov",
-      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2355"
+      "details_url": "https://www.leg.mn.gov/cal?type=single&mtgid=c_2355",
+      "topics": [
+        "elections & voting"
+      ]
     },
     {
       "id": "mn-os-654df41c7a3b",
@@ -3908,7 +4125,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "budget & taxes",
+        "government operations"
+      ]
     },
     {
       "id": "ms-os-45a428824775",
@@ -3924,7 +4145,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "environment & climate",
+        "budget & taxes"
+      ]
     },
     {
       "id": "ms-os-6514be306c76",
@@ -3940,7 +4165,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "ms-os-fe5082aa2fec",
@@ -3956,7 +4184,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "budget & taxes",
+        "government operations"
+      ]
     },
     {
       "id": "ms-os-e522f9a95131",
@@ -3972,7 +4204,12 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "environment & climate",
+        "budget & taxes",
+        "government operations"
+      ]
     },
     {
       "id": "ms-os-ee6d79cc3a1b",
@@ -3988,7 +4225,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "ms-os-ec500d740724",
@@ -4004,7 +4244,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "ms-os-d755c1de01f6",
@@ -4020,7 +4263,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "health care",
+        "budget & taxes"
+      ]
     },
     {
       "id": "ms-os-4095fa32934e",
@@ -4036,7 +4283,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "ms-os-a43a29467c32",
@@ -4052,7 +4302,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "ms-os-8dd1f9589164",
@@ -4068,7 +4321,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "environment & climate",
+        "budget & taxes"
+      ]
     },
     {
       "id": "ms-os-612a6e65a259",
@@ -4084,7 +4341,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "ms-os-2d14733410ba",
@@ -4100,7 +4360,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "ms-os-82db6c2b8834",
@@ -4116,7 +4379,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "ms-os-4d9b840eebf0",
@@ -4132,7 +4398,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "health care",
+        "budget & taxes"
+      ]
     },
     {
       "id": "ms-os-0bf86899a0b5",
@@ -4148,7 +4418,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "environment & climate",
+        "budget & taxes"
+      ]
     },
     {
       "id": "ms-os-b2651713e950",
@@ -4164,7 +4438,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "ms-os-33e131cafe0e",
@@ -4180,7 +4457,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "ms-os-1be226e9afc3",
@@ -4196,7 +4476,11 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "environment & climate",
+        "budget & taxes"
+      ]
     },
     {
       "id": "ms-os-fb8f1d050ee5",
@@ -4212,7 +4496,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "billstatus.ls.state.ms.us",
-      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm"
+      "calendar_url": "https://billstatus.ls.state.ms.us/htms/h_sched.htm",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "mt-os-dba9c16dfd62",
@@ -4292,7 +4579,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens/"
+      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens/",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "mt-os-14462bdee585",
@@ -4324,7 +4614,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-highways-and-transportation-his/"
+      "details_url": "https://www.legmt.gov/event/s-highways-and-transportation-his/",
+      "topics": [
+        "transportation"
+      ]
     },
     {
       "id": "mt-os-0cc709022eb9",
@@ -4356,7 +4649,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-business-labor-and-economic-affairs-bus-2/"
+      "details_url": "https://www.legmt.gov/event/s-business-labor-and-economic-affairs-bus-2/",
+      "topics": [
+        "labor & workers"
+      ]
     },
     {
       "id": "mt-os-2bd4281e6bcf",
@@ -4420,7 +4716,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-legislative-administration-les-2/"
+      "details_url": "https://www.legmt.gov/event/s-legislative-administration-les-2/",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "mt-os-95848ae749a3",
@@ -4452,7 +4751,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-public-health-welfare-and-safety-phs/"
+      "details_url": "https://www.legmt.gov/event/s-public-health-welfare-and-safety-phs/",
+      "topics": [
+        "health care"
+      ]
     },
     {
       "id": "mt-os-c8089c90b3df",
@@ -4468,7 +4770,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-state-administration-sts-2/"
+      "details_url": "https://www.legmt.gov/event/s-state-administration-sts-2/",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "mt-os-4f8788445ef7",
@@ -4484,7 +4789,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-business-labor-and-economic-affairs-bus/"
+      "details_url": "https://www.legmt.gov/event/s-business-labor-and-economic-affairs-bus/",
+      "topics": [
+        "labor & workers"
+      ]
     },
     {
       "id": "mt-os-c7a2a6a92f3b",
@@ -4548,7 +4856,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-legislative-administration-les/"
+      "details_url": "https://www.legmt.gov/event/s-legislative-administration-les/",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "mt-os-87c5b2a5af21",
@@ -4596,7 +4907,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-2/"
+      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-2/",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "mt-os-2d8013cf85b6",
@@ -4660,7 +4974,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-state-administration-sts/"
+      "details_url": "https://www.legmt.gov/event/s-state-administration-sts/",
+      "topics": [
+        "government operations"
+      ]
     },
     {
       "id": "mt-os-38fcf3fd9521",
@@ -4676,7 +4993,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-education-and-cultural-resources-eds-2/"
+      "details_url": "https://www.legmt.gov/event/s-education-and-cultural-resources-eds-2/",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "mt-os-074a9b22f980",
@@ -4692,7 +5012,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-3/"
+      "details_url": "https://www.legmt.gov/event/s-energy-and-telecommunications-ens-3/",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "mt-os-c68faa6c860d",
@@ -4708,7 +5031,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.legmt.gov",
-      "details_url": "https://www.legmt.gov/event/s-education-and-cultural-resources-eds/"
+      "details_url": "https://www.legmt.gov/event/s-education-and-cultural-resources-eds/",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "nc-cal-134384",
@@ -4724,7 +5050,10 @@
       "bills": [],
       "details_url": "https://www.ncleg.gov/LegislativeCalendarEvent/134384",
       "witness_slip_url": null,
-      "source": "ncleg.gov"
+      "source": "ncleg.gov",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "nc-cal-134385",
@@ -4740,7 +5069,10 @@
       "bills": [],
       "details_url": "https://www.ncleg.gov/LegislativeCalendarEvent/134385",
       "witness_slip_url": null,
-      "source": "ncleg.gov"
+      "source": "ncleg.gov",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "nh-os-6a7725aebc3a",
@@ -4804,7 +5136,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3006&et=2"
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=3006&et=2",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "nh-os-fe2ee5d1d380",
@@ -4820,7 +5155,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3006&et=2"
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=3006&et=2",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "nh-os-a9db270e101f",
@@ -4868,7 +5206,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2987&et=2"
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2987&et=2",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "nh-os-c2c77b70fdeb",
@@ -4884,7 +5225,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2987&et=2"
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2987&et=2",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "nh-os-655aa9af67c1",
@@ -4964,7 +5308,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2989&et=2"
+      "details_url": "https://gencourt.state.nh.us/senate/schedule/eventDetails.aspx?event=2989&et=2",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "nh-os-a5d2cf7cf60e",
@@ -4980,7 +5327,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "gencourt.state.nh.us",
-      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2989&et=2"
+      "details_url": "https://gencourt.state.nh.us/house/schedule/eventDetails.aspx?event=2989&et=2",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "nh-os-011dfdb556fc",
@@ -5236,7 +5586,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "details_url": "https://sdlegislature.gov/Interim/Committee/497/Detail"
+      "details_url": "https://sdlegislature.gov/Interim/Committee/497/Detail",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "sd-os-b3b61a47aa97",
@@ -5268,7 +5621,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "details_url": "https://sdlegislature.gov/api/Documents/310737.html"
+      "details_url": "https://sdlegislature.gov/api/Documents/310737.html",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "sd-os-f39c05422027",
@@ -5284,7 +5640,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "details_url": "https://sdlegislature.gov/api/Documents/310738.html"
+      "details_url": "https://sdlegislature.gov/api/Documents/310738.html",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "sd-os-3df627d95d91",
@@ -5300,7 +5659,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "details_url": "https://sdlegislature.gov/api/Documents/310739.html"
+      "details_url": "https://sdlegislature.gov/api/Documents/310739.html",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "sd-os-aff327a2bca3",
@@ -5316,7 +5678,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "details_url": "https://sdlegislature.gov/api/Documents/310740.html"
+      "details_url": "https://sdlegislature.gov/api/Documents/310740.html",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "sd-os-ea0953b26375",
@@ -5332,7 +5697,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "details_url": "https://sdlegislature.gov/api/Documents/311467.html"
+      "details_url": "https://sdlegislature.gov/api/Documents/311467.html",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "sd-os-cd04f22ee710",
@@ -5348,7 +5716,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "details_url": "https://sdlegislature.gov/api/Documents/311468.html"
+      "details_url": "https://sdlegislature.gov/api/Documents/311468.html",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "sd-os-9fde58378ecf",
@@ -5364,7 +5735,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "details_url": "https://sdlegislature.gov/api/Documents/311469.html"
+      "details_url": "https://sdlegislature.gov/api/Documents/311469.html",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "sd-os-f14ce3d8f366",
@@ -5380,7 +5754,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "sdlegislature.gov",
-      "calendar_url": "https://sdlegislature.gov/Session/Committee/1344/Detail"
+      "calendar_url": "https://sdlegislature.gov/Session/Committee/1344/Detail",
+      "topics": [
+        "budget & taxes"
+      ]
     },
     {
       "id": "tn-os-bf0ee70a2b6b",
@@ -5444,7 +5821,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "topics": [
+        "elections & voting"
+      ]
     },
     {
       "id": "tn-os-23f13408901b",
@@ -5476,7 +5856,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "wapp.capitol.tn.gov",
-      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027"
+      "calendar_url": "https://wapp.capitol.tn.gov/apps/schedule/WeeklyView.aspx?date=01/15/2027",
+      "topics": [
+        "elections & voting"
+      ]
     },
     {
       "id": "tn-os-117b0f32daa0",
@@ -5668,7 +6051,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "va-os-1e4b6a06a363",
@@ -5716,7 +6102,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "va-os-00f21a540afc",
@@ -5732,7 +6121,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "va-os-107f4c4b6baf",
@@ -5876,7 +6268,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "va-os-0276571c5f11",
@@ -5956,7 +6351,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "va-os-ac12ed9f128a",
@@ -6036,7 +6434,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "va-os-f21872dc2fa5",
@@ -6148,7 +6549,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "va-os-f64856ae844f",
@@ -6244,7 +6648,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "lis.virginia.gov",
-      "calendar_url": "https://lis.virginia.gov/schedule"
+      "calendar_url": "https://lis.virginia.gov/schedule",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "va-os-198229c40f37",
@@ -6420,7 +6827,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.wvlegislature.gov",
-      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027"
+      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "wv-os-e6cd4c5952cb",
@@ -6452,7 +6862,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.wvlegislature.gov",
-      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027"
+      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
+      "topics": [
+        "education"
+      ]
     },
     {
       "id": "wv-os-f73347a3f287",
@@ -6484,7 +6897,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.wvlegislature.gov",
-      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027"
+      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
+      "topics": [
+        "health care"
+      ]
     },
     {
       "id": "wv-os-f9c02c2194dc",
@@ -6516,7 +6932,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.wvlegislature.gov",
-      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027"
+      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
+      "topics": [
+        "environment & climate"
+      ]
     },
     {
       "id": "wv-os-8f26f9b9594e",
@@ -6580,7 +6999,10 @@
       "bills": [],
       "witness_slip_url": null,
       "source": "www.wvlegislature.gov",
-      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027"
+      "calendar_url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
+      "topics": [
+        "health care"
+      ]
     },
     {
       "id": "wv-os-7f4064a8190f",

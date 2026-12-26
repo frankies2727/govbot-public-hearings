@@ -79,6 +79,10 @@ WINDOW_BACK_DAYS = 0
 WINDOW_FWD_DAYS = 45
 
 # Jurisdiction participation portals (where a resident actually files/​signs in).
+# The two federal places, told apart wherever they're listed (the page's "How to take part" list, the panel).
+PLACE_HINTS = {"us": "Public comment on proposed rules, e.g. EPA, FAA",
+               "usa": "Committee hearings, e.g. House Judiciary"}
+
 JURISDICTIONS = {
     "il": {
         "code": "il", "name": "Illinois", "participation": "witness_slip",
@@ -97,13 +101,13 @@ JURISDICTIONS = {
         "portal_url": "https://www.akleg.gov/poms/",
     },
     "us": {
-        "code": "us", "name": "USA (Federal)", "participation": "public_comment",
+        "code": "us", "name": "Federal agencies", "participation": "public_comment",
         "portal_url": "https://www.regulations.gov/",
     },
     # Congress's committee hearings. "usa" is Govbot's code for federal bills, so the bills on
     # each agenda pick up Govbot's titles; "us" stays the Federal Register's comment periods.
     "usa": {
-        "code": "usa", "name": "U.S. Congress", "participation": "contact_only",
+        "code": "usa", "name": "Congress", "participation": "contact_only",
         "portal_url": "https://www.congress.gov/members/find-your-member",
         # "See all" goes to the Library of Congress's schedule of every committee meeting.
         "full_list_url": "https://www.congress.gov/committee-schedule",

@@ -322,7 +322,7 @@
   .bill-row > .bill-chips { grid-column: 1; min-width: 6.4em; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
   .bill-group { display: flex; flex-direction: column; gap: 6px; padding: 8px 10px; border: var(--z-line); border-radius: 8px; }
   .bill-group-h { font-size: 14px; font-weight: 500; color: var(--z-ink); }
-  .bill-row > .bill-title, .bill-row > .bill-tags { grid-column: 2; }
+  .bill-row > .bill-title { grid-column: 2; }
   .bill-row > .bill-title { padding-top: 3px; line-height: 1.4; }
   .bill-chip { display: inline-flex; align-items: center; gap: 8px; padding: 2px 10px; border: var(--z-line); border-radius: 8px;
     background: var(--z-muted-2); font-size: 14px; text-decoration: none; }
@@ -330,6 +330,7 @@
   .chip-id { font-variant-numeric: tabular-nums; }
   .bill-title { font-size: 15px; color: var(--z-body); }
   .bill-tags { display: inline-flex; flex-wrap: wrap; gap: 5px; }
+  .h-topics { margin: 6px 0 2px; }
   .bill-tag { padding: 0 8px; border: 1px solid var(--z-sketch-2); border-radius: 999px; font-size: 12.5px; }
   .slipbar { position: relative; display: inline-flex; align-items: center; gap: 4px; min-width: 64px; padding-left: 8px; border-left: 1.5px solid var(--z-ink); }
   .slip-seg { flex: 1 1 auto; display: inline-block; height: 8px; min-width: 3px; border: 1px solid var(--z-ink); border-radius: 2px; }
@@ -603,19 +604,15 @@
   /* Its own layer and containment: a new panel never redraws the map, and a pick redraws only the states it changes. */
   .mp-map { aspect-ratio: 1028 / 746; contain: layout paint; will-change: transform; }
   .mp-svg { display: block; width: 100%; height: 100%; overflow: visible; }
-  /* States are outlines only, no fills (per request): a light graphite line traced again by a lighter, shifted pencil pass;
-     a place with hearings coming up gets a green outline (the .mp-lines layer on top, so neighbours never cover it), and the
-     picked one a thicker green line. The shapes stay transparent so the whole state is still the thing you tap. */
+  /* States are outlines only, no fills (per request): every state a green line, whatever its hearings, traced again by a
+     lighter, shifted pass; the picked one a thicker green line (the .mp-lines layer on top, so neighbours never cover it). The shapes stay transparent so the whole state is still the thing you tap. */
   :root { --mp-line: #8FD9A0; } :root[data-theme="light"] { --mp-line: #1E7B3C; }
-  .mp-st { fill: transparent; stroke: var(--z-graphite-2); stroke-width: 1.1; stroke-linejoin: round; cursor: pointer; }
+  .mp-st { fill: transparent; stroke: var(--mp-line); stroke-width: 1.6; stroke-linejoin: round; cursor: pointer; }
   .mp-st:hover { stroke: var(--z-ink); stroke-width: 2.2; }
   .mp-st:focus-visible { outline: none; stroke: var(--z-ink); stroke-width: 3.4; }
-  .mp-pass { fill: none; stroke: var(--z-graphite-2); stroke-width: .7; opacity: .7; transform: translate(1.8px, 1.2px); pointer-events: none; }
+  .mp-pass { fill: none; stroke: var(--mp-line); stroke-width: .7; opacity: .5; transform: translate(1.8px, 1.2px); pointer-events: none; }
   .mp-lines path { fill: none; stroke: var(--mp-line); stroke-linejoin: round; pointer-events: none; }
-  .mp-lines .is-live { stroke-width: 2.6; }
-  .mp-lines .is-live2 { stroke-width: .9; opacity: .6; transform: translate(-1.6px, 1.4px); }
   .mp-lines .is-sel { stroke-width: 6.5; }
-  .mp-lines .is-sel.is-dead { stroke: var(--z-ink); stroke-width: 3.6; }
   .mp-lbl { font: 500 17px var(--z-font); fill: var(--z-ink); text-anchor: middle; pointer-events: none; paint-order: stroke; stroke: var(--mp-paper); stroke-width: 3px; }
   .mp-lbl.is-live { font-weight: 700; font-size: 19px; }
   /* On a phone the map is small: only the places with hearings keep a label, drawn bigger. */
@@ -699,6 +696,8 @@
     padding-bottom: 6px; border-bottom: 1.5px solid var(--z-graphite); font-size: 14px; }
   .mp-open { font-size: 14px; letter-spacing: 0; text-transform: none; background: none; border: 0; padding: 0; color: var(--z-ink); cursor: pointer; }
   .mp-nomap { padding: 40px 10px; text-align: center; color: var(--z-body); }
+  .mp-more-h { margin: 12px 0 0; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; }
+  .mp-more-h + .mp-extra { margin-top: 6px; }
   .mp-extra, .mp-quick { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
   .mp-chip { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 4px 14px; border: var(--z-line); border-radius: 999px;
     background-color: var(--z-card); background-image: var(--z-pencil); color: var(--z-ink); font: inherit; font-size: 15px; cursor: pointer; }
@@ -719,6 +718,7 @@
   @media (max-width: 620px) { .mp-panel { padding: 16px 14px 18px; } }
   .mp-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 6px; }
   .mp-head .mp-flag { margin-top: 6px; }
+  .mp-hint { margin: 0 0 6px; font-size: 15px; }
   .mp-flag { width: 44px; height: auto; flex: none; border: 1.5px solid var(--z-graphite); border-radius: 4px; }
   .mp-h { margin: 0; font-size: 28px; line-height: 1.15; }
   .mp-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
@@ -742,6 +742,7 @@
   .faq-places-h { margin: 34px 0 10px; font-size: 22px; font-weight: 500; }
   .faq-places { columns: 4 170px; column-gap: 22px; font-size: 16px; line-height: 1.9; }
   .faq-places a { display: block; break-inside: avoid; text-decoration: underline; text-underline-offset: 3px; }
+  .faq-hint { display: inline-block; width: 100%; font-size: 14px; line-height: 1.4; margin-bottom: 6px; }   /* inline-block: the link's underline doesn't carry into it */
   .mp-panel .hgroup { border: 0; padding: 0; background: none; }
   .mp-panel .hg-frame::before, .mp-panel .hg-frame::after { display: none; }
   .mp-panel .hgroup-head { padding-bottom: 8px; }
@@ -1007,7 +1008,8 @@
     <div class="mp-grid">
       <div class="mp-mapcard z-card">
         <div class="mp-map" id="mp-map"></div>
-        <div class="mp-extra" id="mp-extra" role="group" aria-label="Federal, cities and territories"></div>
+        <p class="mp-more-h" id="mp-extra-h">More locations:</p>
+        <div class="mp-extra" id="mp-extra" role="group" aria-labelledby="mp-extra-h"></div>
       </div>
       <div class="mp-panel z-card" id="mp-panel" tabindex="-1" aria-live="polite">
         <div class="gb-loading" id="hearings-loading">
@@ -1073,11 +1075,11 @@
       <div class="faq-item z-card"><h3>Can I download the data?</h3><p>Yes, free under CC BY 4.0: a spreadsheet (CSV) and a calendar file (.ics) for each place, every meeting as JSON on GitHub, and RSS feeds.</p></div>
       <div class="faq-item z-card"><h3>Who makes this site?</h3><p>Govbot, an open-source civic data project from Chi Hack Night, Chicago's weekly civic tech meetup. It is free and nonpartisan, and takes no position on any bill.</p></div>
     </div>
-    <h3 class="faq-places-h">How to take part, place by place</h3>
+    <h3 class="faq-places-h">How to take part</h3>
     <nav class="faq-places" aria-label="How to take part in each place">
 <!-- places:start -->
-      <a href="places/federal.html">USA (Federal)</a>
-      <a href="places/congress.html">U.S. Congress</a>
+      <a href="places/federal.html">Federal agencies <span class="faq-hint">Public comment on proposed rules, e.g. EPA, FAA</span></a>
+      <a href="places/congress.html">Congress <span class="faq-hint">Committee hearings, e.g. House Judiciary</span></a>
       <a href="places/alabama.html">Alabama</a>
       <a href="places/alaska.html">Alaska</a>
       <a href="places/arizona.html">Arizona</a>
@@ -1197,7 +1199,8 @@
       buildMap(m.status === "fulfilled" ? m.value : null);
       buildPicker();
       buildTopics();
-      openFromHash() || showIntro(data ? "" : "The hearings data didn\u2019t load right now, so the map shows how to take part in each place. Please try again shortly.");
+      // With no place in the address, Illinois opens by default.
+      openFromHash() || (places.il ? pick("il", false) : showIntro(data ? "" : "The hearings data didn\u2019t load right now, so the map shows how to take part in each place. Please try again shortly."));
     });
   }
 
@@ -1373,7 +1376,7 @@
       listed.slice().sort((a, b) => actBy(a).localeCompare(actBy(b))).slice(0, SHOW_MAX).forEach((h) => rows.append(hearingRow(h)));
       group.append(rows);
       if (listed.length > SHOW_MAX && (juris.full_list_url || juris.portal_url)) {
-        group.append(seeAllRow("See all " + fmt(listed.length) + " \u2197", juris.full_list_url || juris.portal_url));
+        group.append(seeAllRow(seeAllLabel(listed.length, juris.full_list_url || juris.portal_url), juris.full_list_url || juris.portal_url));
       }
     }
     // The frame carries the card's pencil-sketch lines (the federal card scrolls, which would clip them).
@@ -1388,6 +1391,9 @@
   const SHOW_MAX = 7;
   const NOTICE_SHOW = 2;
   function showing(shown, total) { return fmt(shown) + " of " + fmt(total) + " showing"; }
+  // "on azleg.gov": where a "See all" button goes, so it's clear it leaves this site.
+  function siteName(url) { try { return new URL(url).hostname.replace(/^www\./, ""); } catch (e) { return ""; } }
+  function seeAllLabel(n, url) { const h = siteName(url); return "See all " + fmt(n) + (h ? " on " + h : "") + " \u2197"; }
   function seeAllRow(label, url) {
     const more = eln("div", "hgroup-more");
     const all = eln("a", "hgroup-portal", label);
@@ -1423,7 +1429,7 @@
       const box = fedSection("rules", "Proposed & final rules", shown, total);
       // The rules link is the Federal Register's list of exactly these, so it can say the count.
       if (total > shown.length && juris.full_list_url) {
-        box.append(seeAllRow("See all " + fmt(total) + " ↗", juris.full_list_url));
+        box.append(seeAllRow(seeAllLabel(total, juris.full_list_url), juris.full_list_url));
       }
       group.append(box);
     }
@@ -1441,7 +1447,7 @@
     });
     const total = juris.notice_total || shown;
     if (juris.notice_list_url) {
-      group.append(seeAllRow("See all " + fmt(total) + " ↗", juris.notice_list_url));
+      group.append(seeAllRow(seeAllLabel(total, juris.notice_list_url), juris.notice_list_url));
     }
   }
 
@@ -1554,6 +1560,12 @@
 
     const main = eln("div", "h-main");
     main.append(eln("div", "h-committee", h.committee || "Committee"));
+    if (h.topics && h.topics.length) {
+      const tp = eln("div", "bill-tags h-topics");
+      tp.setAttribute("aria-label", "Topics");
+      h.topics.forEach((t) => tp.append(eln("span", "bill-tag", topicLabel(t))));
+      main.append(tp);
+    }
     // The published subject says what a meeting is about. Shown where the source gives a real one
     // (Chicago, Congress, and Open States' cleaned descriptions), at most three lines.
     if (h.title && (h.jurisdiction === "chi" || h.jurisdiction === "usa" || h.id.includes("-os-") || /^(ia|ny)-hearing-|^(or|dc|mi|mp|oh|cps|cta)-|^(ct|nc)-cal-|^pr-senado-|-lg-/.test(h.id)))
@@ -1655,12 +1667,6 @@
     });
     row.append(chips);
     if (text) row.append(eln("span", "bill-title", text));
-    const tags = [...new Set(bills.flatMap((b) => b.govbot_tags || []))];
-    if (tags.length) {
-      const t = eln("span", "bill-tags");
-      tags.forEach((x) => t.append(eln("span", "bill-tag", x)));
-      row.append(t);
-    }
     return row;
   }
 
@@ -1779,7 +1785,9 @@
   const LOCAL = { chi: { short: "Chicago", kind: "city", state: "il" }, cook: { short: "Cook County", kind: "county", state: "il" },
     cps: { short: "CPS Board", kind: "board", state: "il" }, cta: { short: "CTA Board", kind: "board", state: "il" },
     cpd: { short: "Chicago Park District", kind: "board", state: "il" }, cle: { short: "Cleveland", kind: "city", state: "oh" } };
-  const shortName = (c) => c === "us" ? "USA (Federal)" : c === "usa" ? "Congress" : LOCAL[c] ? LOCAL[c].short : placeName(c);
+  // The two federal places, told apart (same words as PLACE_HINTS in scraper/main.py).
+  const PLACE_HINTS = { us: "Public comment on proposed rules, e.g. EPA, FAA", usa: "Committee hearings, e.g. House Judiciary" };
+  const shortName = (c) => c === "us" ? "Federal agencies" : c === "usa" ? "Congress" : LOCAL[c] ? LOCAL[c].short : placeName(c);
   // Federal comment periods first, then Congress, then everyone else (A-Z).
   const fedRank = (c) => (c === "us" ? 0 : c === "usa" ? 1 : 2);
   function buildPlaces(data) {
@@ -1860,7 +1868,7 @@
     OFF_MAP.filter((c) => places[c]).forEach((c) => {
       const b = eln("button", "mp-chip");
       b.type = "button"; b.dataset.code = c;
-      b.append(eln("span", null, shortName(c)), eln("span", "mp-chip-n"));
+      b.append(eln("span", null, shortName(c)));
       b.addEventListener("click", () => pick(c, true));
       extra.append(b);
       (mapEls[c] = mapEls[c] || []).push(b);
@@ -1878,8 +1886,6 @@
       mapEls[c].forEach((el) => {
         el.classList.toggle("is-live", !!n);
         if (el.tagName === "BUTTON") {
-          el.querySelector(".mp-chip-n").textContent = n ? fmt(n) : "";
-          el.querySelector(".mp-chip-n").hidden = !n;
           el.setAttribute("aria-label", placeName(c) + ": " + countLabel(n));
         } else {
           el.setAttribute("aria-label", el.dataset.name + ": " + countLabel(n));
@@ -1887,7 +1893,7 @@
         }
       });
       const t = mapLbls[c];
-      if (t) { t.textContent = t.dataset.abbr + (n ? " · " + fmt(n) : ""); t.classList.toggle("is-live", !!n); }
+      if (t) { t.textContent = t.dataset.abbr; t.classList.toggle("is-live", !!n); }
     });
     drawLines();
   }
@@ -1895,15 +1901,8 @@
   function drawLines() {
     if (!mapLines) return;
     mapLines.textContent = "";
-    Object.keys(mapEls).forEach((c) => {
-      const el = mapEls[c][0];
-      if (!el || el.tagName !== "path" || !(places[c] && places[c].count)) return;
-      const d = el.getAttribute("d");
-      svgEl("path", { d: d, class: "is-live" }, mapLines);
-      svgEl("path", { d: d, class: "is-live2" }, mapLines);
-    });
     const sel = pickedCode && mapEls[pickedCode] && mapEls[pickedCode][0];
-    if (sel && sel.tagName === "path") svgEl("path", { d: sel.getAttribute("d"), class: "is-sel" + (places[pickedCode].count ? "" : " is-dead") }, mapLines);
+    if (sel && sel.tagName === "path") svgEl("path", { d: sel.getAttribute("d"), class: "is-sel" }, mapLines);
   }
 
   // Every place in one list too (keyboard and screen-reader friendly), with hearings first.
@@ -1964,12 +1963,11 @@
     return Object.keys(upcomingN).filter((c) => upcomingN[c])
       .sort((a, b) => fedRank(a) - fedRank(b) || placeName(a).localeCompare(placeName(b)));
   }
-  // The row of place pills pinned at the top of the panel: in "All upcoming" they jump to a place's
-  // group; with one place picked they switch places. Short, with its own scrollbar on wide screens;
+  // The row of place pills pinned at the top of "All upcoming": each jumps to a place's group. Short, with its own scrollbar on wide screens;
   // one swipeable row (with a "more" cue) on phones. items: {code, gi (colour), href, name?, n?}.
   function placePills(label, items, onPick) {
     const jump = eln("nav", "mp-jump");
-    jump.setAttribute("aria-label", label === "Jump to" ? "Jump to a place" : "Pick another place");
+    jump.setAttribute("aria-label", "Jump to a place");
     jump.append(eln("span", "mp-jump-lbl", label));
     const pills = items.map((it) => {
       const a = eln("a", "mp-chip mp-jumpchip");
@@ -2005,24 +2003,12 @@
     const panel = $("mp-panel");
     panel.textContent = "";
     panel.scrollTop = 0;
-    // The place pills stay on top: one tap to another place, or back to everything.
     const token = ++pickToken;
-    const live = upcomingCodes();
-    if (live.length) {
-      const nav = placePills("Places", [{ code: "all", name: "All upcoming", n: totalUpcoming, href: "#hg-all" }]
-        .concat(live.map((c, gi) => ({ code: c, gi, href: "#hg-" + c }))), (c) => (c === "all" ? pickAll(true) : pick(c, true)));
-      const cur = nav.pills.find((a) => a.getAttribute("href") === "#hg-" + code);
-      if (cur) {
-        cur.setAttribute("aria-current", "true");
-        requestAnimationFrame(() => { nav.jump.scrollLeft = cur.offsetLeft - (nav.jump.clientWidth - cur.offsetWidth) / 2;
-          nav.jump.scrollTop = cur.offsetTop - 8; });
-      }
-      panel.append(nav.wrap);
-    }
     const head = eln("div", "mp-head");
     head.append(mkFlag(code, p.name));
     const id = eln("div", "mp-id");
     id.append(eln("h3", "mp-h", p.name));
+    if (PLACE_HINTS[code]) id.append(eln("p", "mp-hint", PLACE_HINTS[code]));
     const tags = eln("div", "mp-tags");
     if (p.count) tags.append(eln("span", "pstate-live", fmt(p.count) + " upcoming"));
     if (p.participation) tags.append(eln("span", "pstate-kind", code === "usa" ? "Contact your members" : KIND_LABEL[p.participation] || p.participation));
