@@ -1310,7 +1310,7 @@
       listed.slice().sort((a, b) => actBy(a).localeCompare(actBy(b))).slice(0, SHOW_MAX).forEach((h) => rows.append(hearingRow(h)));
       group.append(rows);
       if (listed.length > SHOW_MAX && (juris.full_list_url || juris.portal_url)) {
-        group.append(seeAllRow("Showing the next " + SHOW_MAX + ".",
+        group.append(seeAllRow("Showing the " + SHOW_MAX + " coming up soonest.",
           "See all " + fmt(listed.length) + " \u2197", juris.full_list_url || juris.portal_url));
       }
     }

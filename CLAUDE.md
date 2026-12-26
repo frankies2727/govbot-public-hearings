@@ -161,7 +161,7 @@ even from an older file), and **one** line at the bottom — "Showing the X clos
 → `notice_list_url`. (The per-kind "See all" buttons, the `notices-<kind>.json` lists and the scraper's
 `--notices-dir`/`notice_lists` were removed with this.) **Every state list shows at most 7**
 (`SHOW_MAX`), reads **"x of y showing"** (`showing()`; the federal header totals rules + notices), and a
-longer list gets "Showing the next 7. **See all N ↗**" to its `portal_url` (`seeAllRow`, `.hgroup-more`,
+longer list gets "Showing the 7 coming up soonest. **See all N ↗**" to its `portal_url` (`seeAllRow`, `.hgroup-more`,
 the button right next to the text) — search's `#hg-<code>` links land on the state's section, which may
 not show a hearing past the 7th (the states' `.hgroup-rows` scrollbars are ink);
 the old Regulations.gov `DEMO_KEY` path was rate-limited and its placeholder seed had expired, so both
