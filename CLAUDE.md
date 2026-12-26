@@ -254,7 +254,7 @@ without IntersectionObserver or under reduced motion the page loads just the fin
 it reads the same in both themes; it sits behind the word (`z-index: -1` inside the isolated `.hh-circle`) with room
 around it, so the letters are never covered. **Topics and More locations** (`.rb-box` around `#tp-row` and the chips under the map) wear Govbot's moving six-colour
 border as a squared outline (Dec 2026, per request): a conic gradient spinning behind a paper-coloured inner box
-(`.rb-in`, `--rb-fill`), transform only, paused off screen (`watchRainbows`), still under reduced motion.
+(`.rb-in`, `--rb-fill`), transform only, paused off screen (`watchRainbows`), still under reduced motion. The spinning square is as wide as the box's diagonal (`--rb-d`, a ResizeObserver), so a tall box on a phone has its border all the way round.
 
 **02 Witness slips, Illinois (Nov 2026).** A section (`#witness-slips`, yellow `--z-c3`) under the map, shown only while
 Illinois is picked (`#witness-slips` links open Illinois at it; the Illinois panel links down to it):
@@ -628,7 +628,10 @@ lines no longer repeat their own Govbot tags), so the page recounts the map, chi
 place + topics) under "Only hearings on … · Show every topic" (`topicNote`). **Picking a topic** turns the panel into the list of places with hearings on it ("Where there are hearings on
 Transportation", each with its count; `showIntro` reads the topics), and on the map those places **pulse** (a wide green
 line fading in and out, `.mp-lines .is-pulse`, opacity only; paused off screen; still under reduced motion) and show their
-count ("CO · 1"; the More locations chips get a count and a pulsing ring, `.is-hit`). Clearing the topics goes back to the
+count ("CO · 1"; the More locations chips get a count and a pulsing ring, `.is-hit`). Places with none on the picked topics **drop out of the
+map** (Dec 2026, per request): no letters, a faint grey line instead of green, the sketch layer hidden, cities faded without
+names, and none of them can be picked (`.is-dim`, `aria-disabled`, `tabindex=-1`); their chips under the map are greyed and
+`disabled`, and a **"Clear filters"** button (`#mp-clear`) shows beside "More public hearings:". Clearing the topics goes back to the
 last place picked (`lastPlace`, Illinois at first). On Dec 25, 2026, 157 of 381 hearings had a
 topic. Test `MorePlaces.test_topics`.
 
