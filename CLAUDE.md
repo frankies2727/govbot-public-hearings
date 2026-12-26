@@ -66,9 +66,9 @@ you found when you report back:
   `drop_empty_and_repeats` (every run) leaves out a meeting listed twice (same place, name and start, with links and subjects
   that don't disagree; the one with its own link stays: Iowa's joint meeting on both chambers' pages; two meetings at one
   time with their own pages, like Chicago's public hearing and committee meeting, both stay) and an entry that's only a chamber's
-  name with no subject and no link (Minnesota's "Senate" on days the offices are closed; South Carolina's bare floor days).
-  Checked Dec 26, 2026: still no per-meeting page anywhere for Arizona's Capitol events (advocacy days, receptions: the
-  site's event list gives none) or Mississippi's hearings; Tennessee, West Virginia, Connecticut, Iowa and the CTA post each
+  name with no subject and no link (Minnesota's "Senate" on days the offices are closed; South Carolina's bare floor days). **Arizona's Capitol events are left out** (per request, Dec 2026): advocacy days, receptions and races have no page of their own and aren't hearings; Arizona's committee meetings always come with their agenda, so an Arizona entry with no link of its own is a Capitol event.
+  Checked Dec 26, 2026: still no per-meeting page anywhere for Mississippi's hearings (Arizona's Capitol events have none either, so
+  they're left out); Tennessee, West Virginia, Connecticut, Iowa and the CTA post each
   meeting's agenda only days ahead, and the existing readers pick it up then. Tests `MorePlaces.test_each_meeting_gets_its_own_link`,
   `test_repeats_and_empty_entries_left_out`; fixtures `raw/al_meetings.json`, `sd_schedule.json`, `gu_calendar.ics`.
 - **No dead links (per request, Nov 2026).** Each refresh asks every upcoming meeting's own link whether it's still
